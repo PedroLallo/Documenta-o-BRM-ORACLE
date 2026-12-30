@@ -1,0 +1,14 @@
+404 Client Error: Not Found for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/ccsdk-java-api/resources/fonts/dejavu.css
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.offering_override.html
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.refund.html
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.request.html
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.service.aac.html
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.billinfo.paytype.html
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.service.state_change.html
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.notification.subscription.html
+404 Client Error: Not Found for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/event-notify/event.specs/event.html
+404 Client Error: Not Found for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/pcm-c-plus-plus-api/yourimage.gif
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/pcm-java-api/com/portal/pcm/fields/FldSubtotal.html
+404 Client Error: Not Found for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/pcm-java-api/resources/fonts/dejavu.css
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/billing-care-java-api/resources/fonts/dejavu.css
+403 Client Error: Forbidden for url: https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/ece-java-api/resources/fonts/dejavu.css
