@@ -1,0 +1,208 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="System Performance Benchmarking Metrics">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>System Performance Benchmarking Metrics</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Performance Test Summary ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Performance Test Summary">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-performance-test-summary.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:00:30-07:00">
+      <meta name="dcterms.title" content="Cloud Native Performance Test Summary ">
+      <meta name="dcterms.dateCopyrighted" content="2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="G30726-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="database-and-hardware-configuration1.html" title="Previous" type="text/html">
+      <link rel="next" href="billing-and-invoicing-performance1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CLOUD-NATIVE-PERFORMANCE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"System Performance Benchmarking Metrics","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="database-and-hardware-configuration1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="billing-and-invoicing-performance1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6" name="GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6"></a>
+         
+         <h2 id="BRMBG-GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6" class="sect2"><span class="enumeration_chapter">3 </span>System Performance Benchmarking
+        Metrics
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter details the key metrics employed during the benchmarking process for
+                        Oracle Communications Billing and Revenue Management (BRM) Cloud Native
+                        Deployment.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6__UL_HKG_Z52_Z1C">
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-3BDEF228-F60C-4E69-A524-76F519F7E5BF">CPU Usage</a></li>
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-834F10D5-133F-4FAB-949F-D1D7C4242512">Throughput per Schema</a></li>
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-D044C886-4E96-4160-B777-0C8D6E43FB79">Throughput Efficiency Indexes</a></li>
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-96ABFCBF-CC2F-4A38-A054-22BC443E4820">IOPS Efficiency</a></li>
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-85990DCA-59AE-4880-9991-059F77730BDF">Latency 95th Percentile</a></li>
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-D3F96728-B274-4786-9F85-41BFB22C7C32">Memory Usage</a></li>
+                  <li><a href="system-performance-benchmarking-metrics1.html#GUID-819F23EC-7483-47B5-9EAD-371090C24B66">Billing Care REST API Performance Metrics</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-3BDEF228-F60C-4E69-A524-76F519F7E5BF" name="GUID-3BDEF228-F60C-4E69-A524-76F519F7E5BF"></a><h3 id="BRMBG-GUID-3BDEF228-F60C-4E69-A524-76F519F7E5BF" class="sect3">CPU Usage</h3>
+               <div>
+                  <p>The benchmarking process monitors two key CPU usage metrics: App CPU Usage and
+            Database CPU Usage. These metrics represent the average percentage of CPU resources
+            utilized by the application (App CPU Usage) and database server (Database CPU Usage)
+            during peak hours.</p>
+                  <p> They are calculated as follows:</p>
+                  <ul style="list-style-type: disc;" id="GUID-3BDEF228-F60C-4E69-A524-76F519F7E5BF__UL_OGZ_NGX_Y1C">
+                     <li><span class="bold">App CPU Usage Percentage:</span>
+                        <code class="codeph">(Average number of used OCPUs across all OKE nodes during peak hours) /
+                    (Total number of OCPUs per node) x 100%</code></li>
+                     <li><span class="bold">App CPU Usage (Cores Consumed):</span><code class="codeph"> (Application CPU Usage
+                    percentage) x (Total Number of Worker Nodes) x (Number of Cores)</code></li>
+                     <li><span class="bold">Database CPU Usage Percentage:</span><code class="codeph"> (Average number of used
+                    CPU cores across both database nodes during peak hours) / (Total number of CPU
+                    cores per database instance) x 100%</code></li>
+                     <li><span class="bold">Database CPU Usage (Cores Consumed):</span>
+                        <code class="codeph">(Database CPU Usage percentage) x (Total Number of RAC Nodes) x (Number of
+                    Cores per Node)</code></li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-834F10D5-133F-4FAB-949F-D1D7C4242512" name="GUID-834F10D5-133F-4FAB-949F-D1D7C4242512"></a><h3 id="BRMBG-GUID-834F10D5-133F-4FAB-949F-D1D7C4242512" class="sect3">Throughput per Schema</h3>
+               <div>
+                  <p>Throughput (ops/sec) per Schema is a metric that reflects the transaction processing
+            speed for each individual schema within the system. It essentially measures the number
+            of transactions processed per second for a specific schema. It is calculated as
+            follows:</p>
+                  <p><code class="codeph">Throughput (ops/sec) per Schema = (# of Accounts in a Schema) /
+                (Processing Time per Account for that Schema)</code></p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D044C886-4E96-4160-B777-0C8D6E43FB79" name="GUID-D044C886-4E96-4160-B777-0C8D6E43FB79"></a><h3 id="BRMBG-GUID-D044C886-4E96-4160-B777-0C8D6E43FB79" class="sect3">Throughput Efficiency Indexes</h3>
+               <div>
+                  <div class="p">The benchmarking process utilizes three Throughput Efficiency Indexes: 
+                     <ul style="list-style-type: disc;" id="GUID-D044C886-4E96-4160-B777-0C8D6E43FB79__UL_BK3_HBZ_Z2C">
+                        <li>Overall Throughput Efficiency Index</li>
+                        <li>Application Throughput Efficiency Index</li>
+                        <li>Database Throughput Efficiency Index</li>
+                     </ul>
+                  </div>
+                  <p>They are calculated as follows:</p>
+                  <ul style="list-style-type: disc;" id="GUID-D044C886-4E96-4160-B777-0C8D6E43FB79__UL_NYY_YGX_Y1C">
+                     <li><span class="bold">Overall Throughput Efficient Index:</span> This is calculated by
+                dividing the Total Throughput (op/sec) by the sum of App oCPU consumed and DB oCPU
+                consumed. This index provides an overall system efficiency rating, encompassing both
+                application and database resource utilization.
+                     </li>
+                     <li><span class="bold">App Throughput Efficient Index:</span> This metric focuses specifically
+                on application efficiency. It's calculated by dividing the Total Throughput
+                (ops/sec) by the App oCPU consumed alone. Analyzing this index helps identify how
+                efficiently the application utilizes CPU resources for processing transactions.
+                     </li>
+                     <li><span class="bold">Database Throughput Efficient Index:</span> Similar to the App
+                Throughput Efficient Index, this metric focuses on database efficiency. It's
+                calculated by dividing the Total Throughput (ops/sec) by the DB oCPU consumed to
+                assess how effectively the database server utilizes its CPU resources for processing
+                transactions.
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-96ABFCBF-CC2F-4A38-A054-22BC443E4820" name="GUID-96ABFCBF-CC2F-4A38-A054-22BC443E4820"></a><h3 id="BRMBG-GUID-96ABFCBF-CC2F-4A38-A054-22BC443E4820" class="sect3">IOPS Efficiency</h3>
+               <div>
+                  <p>The benchmarking process also evaluates input/output operations per second
+            (IOPS) efficiency through three metrics: IOPS Overall Efficiency, IOPS Read Efficiency,
+            and IOPS Write Efficiency. </p>
+                  <p>They are calculated as follows:</p>
+                  <ul style="list-style-type: disc;" id="GUID-96ABFCBF-CC2F-4A38-A054-22BC443E4820__UL_Y4C_XHX_Y1C">
+                     <li><span class="bold">IOPS Overall Efficiency</span>: This metric is calculated by dividing
+                the Total Throughput (ops/sec) by the combined Read IOPS and Write IOPS. It provides
+                an overall picture of IOPS efficiency for all system operations.
+                     </li>
+                     <li><span class="bold">IOPS Read Efficiency</span>: This metric focuses on read operations
+                specifically. It is calculated by dividing the Total Throughput (ops/sec) by the
+                Read IOPS, offering insights into how efficiently the system processes read
+                requests.
+                     </li>
+                     <li><span class="bold">IOPS Write Efficiency</span>: Similar to IOPS Read Efficiency, this
+                metric focuses on write operations. It's calculated by dividing the Total Throughput
+                (ops/sec) by the Write IOPS, providing insights into how efficiently the system
+                handles write requests.
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-85990DCA-59AE-4880-9991-059F77730BDF" name="GUID-85990DCA-59AE-4880-9991-059F77730BDF"></a><h3 id="BRMBG-GUID-85990DCA-59AE-4880-9991-059F77730BDF" class="sect3">Latency 95th Percentile</h3>
+               <div>
+                  <p>Latency refers to the time taken by the system to process a transaction. The 95th
+            percentile latency is a metric that indicates the time taken to process 95% of
+            transactions within the system. </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D3F96728-B274-4786-9F85-41BFB22C7C32" name="GUID-D3F96728-B274-4786-9F85-41BFB22C7C32"></a><h3 id="BRMBG-GUID-D3F96728-B274-4786-9F85-41BFB22C7C32" class="sect3">Memory Usage</h3>
+               <div>
+                  <p>Memory usage is monitored for both the application (App Memory Usage) and the
+            database server (DB Memory Usage) during peak hours.</p>
+                  <p>They are calculated as follows:</p>
+                  <ul style="list-style-type: disc;" id="GUID-D3F96728-B274-4786-9F85-41BFB22C7C32__UL_EKH_X3X_Y1C">
+                     <li><span class="bold">App Memory Usage</span>: (Average used memory per OKE node during peak hours) x
+                (Total number of OKE nodes)
+                     </li>
+                     <li><span class="bold">Database Memory Usage</span>: (Average used memory per database instance during peak
+                hours) x (Number of database instances)
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-819F23EC-7483-47B5-9EAD-371090C24B66" name="GUID-819F23EC-7483-47B5-9EAD-371090C24B66"></a><h3 id="BRMBG-GUID-819F23EC-7483-47B5-9EAD-371090C24B66" class="sect3">Billing Care REST API Performance
+        Metrics</h3>
+               <div>
+                  <p>Some common metrics captured during testing for the Billing Care REST API
+                        include:</p>
+                  <ul style="list-style-type: disc;" id="GUID-819F23EC-7483-47B5-9EAD-371090C24B66__UL_YJL_5V2_Z1C">
+                     <li><span class="bold">Response Times:</span> Time taken by the API to respond to each request.
+                                Analyzed to identify potential bottlenecks.
+                     </li>
+                     <li><span class="bold">Throughput (ops/sec):</span> Number of API requests processed per
+                                second. Provides an overall picture of processing speed under
+                                load.
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

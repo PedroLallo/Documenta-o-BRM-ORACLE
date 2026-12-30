@@ -1,0 +1,1628 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Preparing Your BRM Cloud Native Environment">
+      <meta name="abstract" content="Learn how to prepare your system for the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native Helm charts and BRM images.">
+      <meta name="description" content="Learn how to prepare your system for the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native Helm charts and BRM images.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-D7EB6BC8-4D9C-4B58-85E2-3BBB4FE6280D">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to prepare your system for the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native Helm charts and BRM images.">
+      <meta name="description" content="Learn how to prepare your system for the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native Helm charts and BRM images.">
+      <title>Preparing Your BRM Cloud Native Environment</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Deployment Guide">
+      <meta property="og:description" content="Learn how to prepare your system for the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native Helm charts and BRM images.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Deployment Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-deployment-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:31-07:00">
+      <meta name="dcterms.title" content="Cloud Native Deployment Guide">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86189-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="setting-prerequisite-software.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-deploying-brm-cloud-native1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNV">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Preparing Your BRM Cloud Native Environment","description":"Learn how to prepare your system for the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native Helm charts and BRM images.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="setting-prerequisite-software.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-deploying-brm-cloud-native1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-D7EB6BC8-4D9C-4B58-85E2-3BBB4FE6280D" name="GUID-D7EB6BC8-4D9C-4B58-85E2-3BBB4FE6280D"></a>
+         
+         <h2 id="BRMNV-GUID-D7EB6BC8-4D9C-4B58-85E2-3BBB4FE6280D" class="sect2"><span class="enumeration_chapter">5 </span>Preparing Your BRM Cloud Native
+        Environment
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to prepare your system for the Oracle Communications Billing
+        and Revenue Management (BRM) cloud native deployment by downloading the BRM cloud native
+        Helm charts and BRM images.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-D7EB6BC8-4D9C-4B58-85E2-3BBB4FE6280D__UL_VHB_PSR_5PB">
+                  <li>
+                     
+                     <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B">Tasks for Preparing Your BRM Cloud Native Environment</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243">Pulling WebLogic Images for PDC, Billing Care, Billing Care REST API, and Business Operations Center</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B" name="GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B"></a><h3 id="BRMNV-GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B" class="sect3">Tasks for Preparing Your BRM Cloud
+        Native Environment</h3>
+               <div>
+                  <p>Prepare your system for the BRM cloud native deployment by performing the
+            following high-level tasks:</p>
+                  <ol id="GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B__OL_KQY_KQX_VYB">
+                     <li>
+                        
+                        <p>Downloading the Helm charts for the BRM cloud native deployment. See
+                        <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li id="GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B__LI_ZLS_P1F_BZB">
+                        
+                        <p>Downloading the BRM cloud native images in one of these ways:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-FAFEA34B-863A-4FBE-92D3-17E6E6F9CA6B__UL_JMQ_XQX_VYB">
+                           <li>
+                              
+                              <p>From the Oracle Container Registry. To do so, see <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>From the Oracle Software Delivery website. To do so, see <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>If you plan to deploy Pricing Design Center (PDC), Billing Care, the
+                    Billing Care REST API, or Business Operations Center, downloading the Oracle
+                    WebLogic cloud native image. See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243">Pulling WebLogic Images for PDC, Billing Care, Billing Care REST API, and Business Operations Center</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146" name="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146"></a><h3 id="BRMNV-GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146" class="sect3">Downloading Packages for the BRM
+        Cloud Native Helm Charts and Docker Files</h3>
+               <div>
+                  <p>To download the BRM cloud native Helm charts and Docker files:</p>
+                  <ol id="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146__OL_XGS_YGJ_HZB">
+                     <li>
+                        
+                        <p>Go to <a href="https://edelivery.oracle.com" target="_blank">https://edelivery.oracle.com</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Sign in to the Oracle Software Delivery website using an Oracle
+                    account.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Search for and select <span class="bold">Oracle Communications Billing and Revenue
+                        Management Cloud Native Deployment Option 15.0.</span><span class="italic">x</span><span class="bold">.0.0</span>, and
+                    then click <span class="bold">Continue</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Select the following and then click <span class="bold">Continue</span>: 
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146__UL_PRY_XV4_JZB">
+                           <li>
+                              
+                              <p>Oracle Communications Billing and Revenue Management Cloud Native
+                            Deployment Option 15.0.<span class="italic">x</span>.0.0-CN
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Elastic Charging Engine Cloud Native Deployment
+                            Option 15.0.<span class="italic">x</span>.0.0-CN
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Pricing Design Center Cloud Native
+                            Deployment Option 15.0.<span class="italic">x</span>.0.0-CN
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Accept the Oracle standard terms and restrictions and then click
+                    <span class="bold">Continue</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Select the following packages and then click <span class="bold">Download</span>: 
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146__UL_BNT_NJJ_HZB">
+                           <li>
+                              
+                              <p>Oracle Communications Cloud Native Helm Chart 15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Elastic Charging Engine Cloud Native Deployment
+                            Option Helm Chart 15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Cloud Native Operator Job Helm Chart
+                                15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Cloud Native Database Initializer Helm
+                            Chart 15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Cloud Native Docker Build Files
+                            15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Elastic Charging Engine Cloud Native
+                            Docker Files 15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Cloud Native Pricing Design Center
+                            15.0.<span class="italic">x</span>.0.0
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>Each package is downloaded as a separate Zip file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Extract the following Helm chart and Docker archive files from each
+                    Zip file:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146__UL_L5R_MLJ_HZB">
+                           <li>
+                              
+                              <p>BRM Helm Chart:
+                                <span class="bold">oc-cn-helm-chart-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tgz</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>ECE Helm Chart:
+                                <span class="bold">oc-cn-ece-helm-chart-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Operator Job Helm Chart:
+                                    <span class="bold">oc-cn-op-job-helm-chart-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span></span><span class="bold">.tgz</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Database Initializer Helm Chart:
+                                    <span class="bold">oc-cn-init-db-helm-chart-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span></span><span class="bold">.tgz</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>BRM Dockerfiles:
+                                <span class="bold">oc-cn-docker-files-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>ECE Dockerfiles:
+                                <span class="bold">oc-cn-ece-docker-files-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Extract the Helm charts and Dockerfiles from the archive files by
+                    running these commands:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">tar xvzf oc-cn-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tgz</span>
+
+<span class="bold">tar xvzf oc-cn-ece-helm-chart-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span>
+
+<span class="bold">tar xvzf oc-cn-op-job-helm-chart-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span>
+
+<span class="bold">tar xvzf oc-cn-init-db-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span>
+
+<span class="bold">tar xvzf oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span>
+
+<span class="bold">tar xvzf oc-cn-ece-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span></pre>
+                        <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146__TABLE_S5J_CV2_WYB" title="This table lists the files and directories extracted from the Helm archive files.">Table 5-1</a> lists the files and directories extracted from the archive
+                    files.
+                        </p>
+                        
+                        <div class="tblformal" id="GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146__TABLE_S5J_CV2_WYB">
+                           <p class="titleintable">Table 5-1 Extracted Files</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="Extracted Files" summary="This table lists the files and directories extracted from the&#xA;                        Helm archive files." frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="40%" id="d12826e440">Archive File</th>
+                                    <th align="left" valign="bottom" width="60%" id="d12826e442">Extracted Directories</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="40%" id="d12826e446" headers="d12826e440 ">
+                                       
+                                       <p><span class="bold">oc-cn-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span></p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="60%" headers="d12826e446 d12826e442 ">
+                                       
+                                       <p><span class="bold">oc-cn-helm-chart</span> directory: Contains the
+                                        BRM Helm chart files.
+                                       </p>
+                                       
+                                       <p><span class="bold">sample_configurations</span> directory: This
+                                        directory contains the default configuration XML files, such
+                                        as <span class="bold">bus_params_AR.xml</span> and
+                                            <span class="bold">pin_config_export_gl.xml</span>.
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="40%" id="d12826e475" headers="d12826e440 ">
+                                       
+                                       <p><span class="bold">oc-cn-ece-helm-chart-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="60%" headers="d12826e475 d12826e442 ">
+                                       
+                                       <p><span class="bold">oc-cn-ece-helm-chart</span> directory: Contains
+                                        the ECE Helm chart files.
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="40%" id="d12826e497" headers="d12826e440 ">
+                                       
+                                       <p><span class="bold">oc-cn-op-job-helm-chart-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="60%" headers="d12826e497 d12826e442 ">
+                                       
+                                       <p><span class="bold">oc-cn-op-job-helm-chart</span> directory:
+                                        Contains the WebLogic Operator Job Helm chart files.
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="40%" id="d12826e519" headers="d12826e440 ">
+                                       
+                                       <p><span class="bold">oc-cn-init-db-helm-chart-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="60%" headers="d12826e519 d12826e442 ">
+                                       
+                                       <p><span class="bold">oc-cn-init-db-helm-chart</span> directory:
+                                        Contains the Database Initializer Helm chart files.
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="40%" id="d12826e541" headers="d12826e440 ">
+                                       
+                                       <p><span class="bold">oc-cn-docker-files-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="60%" headers="d12826e541 d12826e442 ">
+                                       
+                                       <p><span class="bold">oc-cn-docker-files</span> directory: Contains the Dockerfiles
+                                        for BRM, PDC, PDC REST Services Manager, Pipeline
+                                        Configuration Center, Business Operations Center, and
+                                        Billing Care.
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="40%" id="d12826e563" headers="d12826e440 ">
+                                       
+                                       <p><span class="bold">oc-cn-ece-docker-files-<span class="bold">15.0.</span></span><span class="italic">x</span><span class="bold"><span class="bold">.0.0</span>.tgz</span></p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="60%" headers="d12826e563 d12826e442 ">
+                                       
+                                       <p><span class="bold">docker_files</span> directory: Contains the Dockerfiles for
+                                        ECE.
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-7749E025-F101-4326-B49E-E14755963D87" name="GUID-7749E025-F101-4326-B49E-E14755963D87"></a><h3 id="BRMNV-GUID-7749E025-F101-4326-B49E-E14755963D87" class="sect3">Pulling BRM Images from the Oracle
+        Container Registry</h3>
+               <div>
+                  <p>To pull BRM cloud native images, such as the Connection Manager (CM) image
+            and the Data Manager (DM) image, from the Oracle Container Registry, do the
+            following:</p>
+                  <ol id="GUID-7749E025-F101-4326-B49E-E14755963D87__OL_GLG_GJQ_VYB">
+                     <li>
+                        
+                        <p>In a web browser, go to <a href="https://container-registry.oracle.com" target="_blank">https://container-registry.oracle.com</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Sign in to the Oracle Container Registry using an Oracle account.</p>
+                        
+                        <div class="infoboxnote" id="GUID-7749E025-F101-4326-B49E-E14755963D87__GUID-443035B7-536C-438E-96FB-A5307E75C698">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>To pull images for licensed software on the Oracle Container
+                        Registry, you must have an Oracle account. You can create an Oracle account
+                        at <a href="https://profile.oracle.com/myprofile/account/create-account.jspx" target="_blank">https://profile.oracle.com/myprofile/account/create-account.jspx</a>.
+                           </p>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Select the <span class="bold">Oracle Communications Cloud Scale Monetization</span> container.
+                        </p>
+                        
+                        <p>The Oracle Communications Cloud Scale Monetization page appears.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Select one of the repository names from <a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87__TABLE_MPG_YX2_WYB" title="This table lists the images that you can download.">Table 5-2</a>.
+                        </p>
+                        
+                        <p>The repository page appears.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Accept the Oracle terms and restrictions by: </p>
+                        
+                        <ol type="a" id="GUID-7749E025-F101-4326-B49E-E14755963D87__OL_SQM_MY2_WYB">
+                           <li>
+                              
+                              <p>(For non-CPU images) Selecting your desired language.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Clicking <span class="bold">Continue</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Scrolling to the bottom of the terms and restrictions pages
+                            and clicking <span class="bold">Accept</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                        <p>If successful, you will see something similar to this:</p>
+                        <br><div class="imageleft"><img class="imageleft" id="GUID-7749E025-F101-4326-B49E-E14755963D87__IMAGE_K4L_WDX_VYB" height="172" width="196" src="img/repo-success.gif" alt="Description of repo-success.gif follows" title="Description of repo-success.gif follows" longdesc="img_text/repo-success.html"><br><a href="img_text/repo-success.html">Description of the illustration repo-success.gif</a></div><br>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>On your host system, log in to the Oracle Container Registry using
+                    the Podman command-line interface (CLI):</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman login container-registry.oracle.com</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>When prompted for a user name and password, enter your Oracle
+                    credentials.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Pull the BRM cloud native image from the registry:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman pull container-registry.oracle.com/communications_monetization/</span><span class="italic">imageName</span><span class="bold">:</span><span class="italic">tag</span></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-7749E025-F101-4326-B49E-E14755963D87__UL_MNF_CFW_VYB">
+                           <li>
+                              
+                              <p><span class="italic">imageName</span> is the name of a software image listed in
+                                <a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87__TABLE_MPG_YX2_WYB" title="This table lists the images that you can download.">Table 5-2</a>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">tag</span> is the tag name for the BRM cloud native image,
+                            such as <span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For example, to pull the CM cloud native image from the registry:</p>
+                        <pre class="oac_no_warn" dir="ltr">podman pull container-registry.oracle.com/communications_monetization/cm:15.0.<span class="italic">x</span>.0.0</pre>
+                        <p>The image is pulled from the Oracle Container Registry and stored
+                    locally, where it is ready to be used to deploy containers.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Confirm the images have been pulled from the Oracle Container
+                    Registry:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman images</span></pre>
+                        <p>If successful, you will see something similar to this:</p>
+                        <pre class="oac_no_warn" dir="ltr">REPOSITORY                                                           TAG            IMAGE ID        CREATED       
+container-registry.oracle.com/communications_monetization/cm         15.0.<span class="italic">x</span>.0.0     133dd3580b87    2 seconds ago
+container-registry.oracle.com/communications_monetization/dm_kafka   15.0.<span class="italic">x</span>.0.0     136dd3593b47    3 seconds ago</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Log out of the registry to prevent unauthorized access and to remove
+                    any record of sign-in credentials that Podman might store for future
+                    operations:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman logout container-registry.oracle.com</span></pre>
+                        </li>
+                  </ol>
+                  <p><a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87__TABLE_MPG_YX2_WYB" title="This table lists the images that you can download.">Table 5-2</a> lists the image names for the BRM cloud native components.
+                  </p>
+                  <div class="tblformal" id="GUID-7749E025-F101-4326-B49E-E14755963D87__TABLE_MPG_YX2_WYB">
+                     <p class="titleintable">Table 5-2 BRM Cloud Native Images</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="BRM Cloud Native Images" summary="This table lists the images that you can download." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="50%" id="d12826e804">
+                            Component Name
+                        </th>
+                              <th align="left" valign="bottom" width="50%" id="d12826e809">
+                            Image Name
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e816" headers="d12826e804 ">
+                                 
+                                 <p>Batch Controller</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e816 d12826e809 ">
+                                 
+                                 <p><span class="bold">batch_controller</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e828" headers="d12826e804 ">
+                                 
+                                 <p>Batch Pipeline</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e828 d12826e809 ">
+                                 
+                                 <p><span class="bold">batch_pipeline</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e840" headers="d12826e804 ">
+                                 
+                                 <p>Billing Care</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e840 d12826e809 ">
+                                 
+                                 <p><span class="bold">billingcare</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e852" headers="d12826e804 ">
+                                 
+                                 <p>Billing Care REST API</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e852 d12826e809 ">
+                                 
+                                 <p><span class="bold">bcws</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e864" headers="d12826e804 ">
+                                 
+                                 <p>BRM Applications</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e864 d12826e809 ">
+                                 
+                                 <p><span class="bold">brm_apps</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e876" headers="d12826e804 ">
+                                 
+                                 <p>BRM REST Services Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e876 d12826e809 ">
+                                 
+                                 <p><span class="bold">brm-rest-services-manager</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e888" headers="d12826e804 ">
+                                 
+                                 <p>BRM SDK</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e888 d12826e809 ">
+                                 
+                                 <p><span class="bold">brm_sdk</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e900" headers="d12826e804 ">
+                                 
+                                 <p>Business Operations Center</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e900 d12826e809 ">
+                                 
+                                 <p><span class="bold">boc</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e912" headers="d12826e804 ">
+                                 
+                                 <p>Connection Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e912 d12826e809 ">
+                                 
+                                 <p><span class="bold">cm</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e924" headers="d12826e804 ">
+                                 
+                                 <p>Database Initializer</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e924 d12826e809 ">
+                                 
+                                 <p><span class="bold">init_db</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e936" headers="d12826e804 ">
+                                 
+                                 <p>Database Upgrade</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e936 d12826e809 ">
+                                 
+                                 <p><span class="bold">upgrade</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e949" headers="d12826e804 ">
+                                 
+                                 <p>Elastic Charging Engine</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e949 d12826e809 ">
+                                 
+                                 <p><span class="bold">oc-cn-ece</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e961" headers="d12826e804 ">
+                                 
+                                 <p>Email Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e961 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_email</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e973" headers="d12826e804 ">
+                                 
+                                 <p>Enterprise Application Integration Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e973 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_eai</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e985" headers="d12826e804 ">
+                                 
+                                 <p>Enterprise Application Integration Java Server</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e985 d12826e809 ">
+                                 
+                                 <p><span class="bold">eai_js</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e997" headers="d12826e804 ">
+                                 
+                                 <p>Invoice Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e997 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_invoice</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1009" headers="d12826e804 ">
+                                 
+                                 <p>Invoice Formatter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1009 d12826e809 ">
+                                 
+                                 <p><span class="bold">formatter</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1021" headers="d12826e804 ">
+                                 
+                                 <p>Kafka Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1021 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_kafka</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1033" headers="d12826e804 ">
+                                 
+                                 <p>LDAP Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1033 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_ldap</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1045" headers="d12826e804 ">
+                                 
+                                 <p>Oracle Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1045 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_oracle</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1057" headers="d12826e804 ">
+                                 
+                                 <p>Paymentech Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1057 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_fusa</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1069" headers="d12826e804 ">
+                                 
+                                 <p>Paymentech Simulator</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1069 d12826e809 ">
+                                 
+                                 <p><span class="bold">answer</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1082" headers="d12826e804 ">
+                                 
+                                 <p>Performance Libraries</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1082 d12826e809 ">
+                                 
+                                 <p><span class="bold">perflib</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1094" headers="d12826e804 ">
+                                 
+                                 <p>Pipeline Configuration Center </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1094 d12826e809 ">
+                                 
+                                 <p><span class="bold">pcc</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1106" headers="d12826e804 ">
+                                 
+                                 <p>Pricing Design Center</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1106 d12826e809 ">
+                                 
+                                 <p><span class="bold">pdc</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1118" headers="d12826e804 ">
+                                 
+                                 <p>Pricing Design Center REST Services Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1118 d12826e809 ">
+                                 
+                                 <p><span class="bold">pdcrsm</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1130" headers="d12826e804 ">
+                                 
+                                 <p>Provisioning Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1130 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_prov_telco</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1142" headers="d12826e804 ">
+                                 
+                                 <p>Rated Event Loader</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1142 d12826e809 ">
+                                 
+                                 <p><span class="bold">rel_daemon</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1154" headers="d12826e804 ">
+                                 
+                                 <p>Rated Event Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1154 d12826e809 ">
+                                 
+                                 <p><span class="bold">rem</span>
+                                    
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1167" headers="d12826e804 ">
+                                 
+                                 <p>Real-Time Pipeline</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1167 d12826e809 ">
+                                 
+                                 <p><span class="bold">realtimepipe</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1179" headers="d12826e804 ">
+                                 
+                                 <p>Roaming Manager </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1179 d12826e809 ">
+                                 
+                                 <p><span class="bold">roam_pipeline</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1191" headers="d12826e804 ">
+                                 
+                                 <p>Vertex Data Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1191 d12826e809 ">
+                                 
+                                 <p><span class="bold">dm_vertex</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1203" headers="d12826e804 ">
+                                 
+                                 <p>Webhook</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1203 d12826e809 ">
+                                 
+                                 <p><span class="bold">webhook</span></p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="50%" id="d12826e1216" headers="d12826e804 ">
+                                 
+                                 <p>Web Services Manager</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d12826e1216 d12826e809 ">
+                                 <p><span class="bold">brm_wsm_wls</span></p><span class="bold">brm_wsm_wl_init</span></td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F" name="GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F"></a><h3 id="BRMNV-GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F" class="sect3">Downloading BRM Images from Oracle
+        Software Delivery Website</h3>
+               <div>
+                  <p>To download BRM cloud native images, such as the Billing Care image, from the
+            Oracle Software Delivery website:</p>
+                  <ol id="GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__OL_YYZ_X1F_WYB">
+                     <li>
+                        
+                        <p>Go to <a href="https://edelivery.oracle.com" target="_blank">https://edelivery.oracle.com</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Sign in to the Oracle Software Delivery website using an Oracle account.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Search for and select <span class="bold">Oracle Communications Billing and Revenue
+                        Management Cloud Native Deployment Option 15.0.</span><span class="italic">x</span><span class="bold">.0.0</span> and
+                    then click <span class="bold">Continue</span>. 
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Select the following and then click <span class="bold">Continue</span>: 
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__UL_PRY_XV4_JZB">
+                           <li>
+                              
+                              <p>Oracle Communications Billing and Revenue Management Cloud
+                            Native Deployment Option 15.0.<span class="italic">x</span>.0.0-CN
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Pricing Design Center Cloud Native
+                            Deployment Option 15.0.<span class="italic">x</span>.0.0-CN
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle Communications Elastic Charging Engine Cloud Native
+                            Deployment Option 15.0.<span class="italic">x</span>.0.0-CN
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Accept the Oracle standard terms and restrictions and then click
+                    <span class="bold">Continue</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Select the packages listed in <a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__TABLE_FFN_VR3_WPB" title="This table lists the images that you can download.">Table 5-3</a> and then click <span class="bold">Download</span>.
+                        </p>
+                        
+                        <p>Each package is downloaded to a separate Zip file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Extract the package files listed in <a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__TABLE_FFN_VR3_WPB" title="This table lists the images that you can download.">Table 5-3</a> from each Zip file. 
+                        </p>
+                        
+                        <div class="tblformal" id="GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__TABLE_FFN_VR3_WPB">
+                           <p class="titleintable">Table 5-3 BRM Cloud Native Packages
+                        and Package Files</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="BRM Cloud Native Packages&#xA;                        and Package Files" summary="This table lists the images that you can download." frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="60%" id="d12826e1352">
+                                    BRM Package Name
+                                </th>
+                                    <th align="left" valign="bottom" width="40%" id="d12826e1357">
+                                    Package File Name
+                                </th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1364" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Batch
+                                        Controller</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1364 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-batch-controller-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1384" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Batch
+                                        Pipeline</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1384 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-batch-pipeline-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span>.<span class="bold">tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1405" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Billing
+                                        Care</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1405 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-billingcare-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1421" headers="d12826e1352 ">Oracle Communications Cloud Native Billing Care
+                                    REST API</td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1421 d12826e1357 "><span class="bold">oc-cn-bcws-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1431" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native BRM
+                                        Applications</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1431 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-apps-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1447" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native BRM REST
+                                        Services Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1447 d12826e1357 "><span class="bold">oc-cn-brm-rest-services-manager-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1460" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native BRM SDK</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1460 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-sdk-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1476" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Business
+                                        Operations Center</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1476 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-boc-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1492" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Connection
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1492 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-cm-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1508" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Database
+                                        Upgrade</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1508 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-upgrade-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1524" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Elastic
+                                        Charging Engine Cloud Native Deployment Option</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1524 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-ece-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1541" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Email Data
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1541 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-email-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1557" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Enterprise
+                                        Application Integration Data Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1557 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-eai-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1577" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Enterprise
+                                        Application Integration Java Server</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1577 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-eai-js-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1597" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Fusa Data
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1597 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-fusa-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1613" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Fusa
+                                        Simulator</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1613 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-fusa-simulator-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1629" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Invoice Data
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1629 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-invoice-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1645" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Invoice
+                                        Formatter</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1645 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-invoice-formatter-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1665" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Kafka Data
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1665 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-kafka-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1681" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native LDAP Data
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1681 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-ldap-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1697" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Oracle
+                                        Database Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1697 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-oracle-15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1715" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Performance
+                                        Profiling Toolkit</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1715 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-perflib-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1732" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Pipeline
+                                        Configuration Center </p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1732 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-pcc-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1748" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Pricing Design
+                                        Center</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1748 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-pdc-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                       <p><span class="bold">oc-cn-pdc-rsm-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar</span></p>
+                                       
+                                       <p><span class="bold">oc-cn-pdc-rsm-jars-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="bold">.tar.gz</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1788" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Provisioning
+                                        Data Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1788 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-prov-telco-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1804" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Rated Event
+                                        Loader</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1804 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-rel-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1820" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Rated Event
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1820 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-rem-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span>
+                                          
+                                       </p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1837" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Real-Time
+                                        Pipeline</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1837 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-realtime-pipeline<span class="italic">-</span>15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1856" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Roaming
+                                        Manager </p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1856 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-roam-pipeline-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1872" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Vertex Data
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1872 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-dm-vertex-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1888" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Webhook</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1888 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-webhook-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="60%" id="d12826e1904" headers="d12826e1352 ">
+                                       
+                                       <p>Oracle Communications Cloud Native Web Services
+                                        Manager</p>
+                                       
+                                    </td>
+                                    <td align="left" valign="top" width="40%" headers="d12826e1904 d12826e1357 ">
+                                       
+                                       <p><span class="bold">oc-cn-brm-wsm-wls-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                       <p><span class="bold">oc-cn-brm-wsm-wl-init-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tar</span></p>
+                                       
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Load each package file as an image into the Podman system using the
+                    following command:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman load --input</span> <span class="italic">fileName</span></pre>
+                        <p>where <span class="italic">fileName</span> is the package file name listed in <a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__TABLE_FFN_VR3_WPB" title="This table lists the images that you can download.">Table 5-3</a>.
+                        </p>
+                        
+                        <p>For example, to load the Kafka DM image in the Podman system, enter
+                    this command:</p>
+                        <pre class="oac_no_warn" dir="ltr">podman load --input oc-cn-brm-dm-kafka-15.0.<span class="italic">x</span>.0.0.tar</pre>
+                        </li>
+                  </ol>
+                  <p>If you use an internal registry to access images from different Kubernetes
+            nodes, push the images from your local system to the registry server. For example, if
+            the registry is identified by <span class="italic">RepoHost</span>:<span class="italic">RepoPort</span>, you'd push the Kafka DM
+            image to the registry using the Podman CLI like this:
+                  </p>
+                  <ol id="GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F__OL_GSD_QN2_T3B">
+                     <li>
+                        
+                        <p>Tag the Kafka DM image with the registry server:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman tag dm-kafka:15.0.</span><span class="italic">x</span><span class="bold">.0.0</span><span class="italic"> RepoHost</span><span class="bold">:</span><span class="italic">RepoPort</span><span class="bold">/dm-kafka:15.0.</span><span class="italic">x</span><span class="bold">.0.0</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Push the Kafka DM image to the registry server:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman push </span><span class="italic">RepoHost</span><span class="bold">:</span><span class="italic">RepoPort</span><span class="bold">/dm-kafka:15.0.</span><span class="italic">x</span><span class="bold">.0.0</span></pre>
+                        </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243" name="GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243"></a><h3 id="BRMNV-GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243" class="sect3">Pulling WebLogic Images for PDC,
+        Billing Care, Billing Care REST API, and Business Operations Center</h3>
+               <div>
+                  <p>If you use PDC, Billing Care, Billing Care REST API, or Business Operations
+            Center, pull the Oracle WebLogic image from the Oracle Container Registry into your
+            private repository. </p>
+                  <p>To load the Oracle WebLogic image into your private repository:</p>
+                  <ol id="GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243__OL_Y2F_KN2_T3B">
+                     <li>
+                        
+                        <p>In a web browser, go to <a href="https://container-registry.oracle.com" target="_blank">https://container-registry.oracle.com</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Sign in to the Oracle Container Registry using an Oracle account.</p>
+                        
+                        <div class="infoboxnote" id="GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243__GUID-443035B7-536C-438E-96FB-A5307E75C698">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>To pull images for licensed software on the Oracle Container
+                        Registry, you must have an Oracle account. You can create an Oracle account
+                        at <a href="https://profile.oracle.com/myprofile/account/create-account.jspx" target="_blank">https://profile.oracle.com/myprofile/account/create-account.jspx</a>.
+                           </p>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Click the <span class="bold">Middleware</span> container, and then click the
+                        <span class="bold">fmw-infrastructure_cpu</span> CPU repository.
+                        </p>
+                        
+                        <p>The repository page appears.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Accept the Oracle terms and restrictions by clicking <span class="bold">Continue</span>
+                    and, on the next page, clicking <span class="bold">Accept</span>.
+                        </p>
+                        
+                        <p>If successful, you will see something similar to this:</p>
+                        <br><div class="imageleft"><img class="imageleft" id="GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243__IMAGE_ARL_QSK_WYB" height="233" width="237" src="img/repo-cpu-success.gif" alt="Description of repo-cpu-success.gif follows" title="Description of repo-cpu-success.gif follows" longdesc="img_text/repo-cpu-success.html"><br><a href="img_text/repo-cpu-success.html">Description of the illustration repo-cpu-success.gif</a></div><br>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>On the host system, log in to the Oracle Container Registry using
+                    the Podman CLI: </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman login container-registry.oracle.com</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>When prompted for a user name and password, enter your Oracle
+                    credentials.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Pull the WebLogic image into your local system using the following
+                    command:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman pull container-registry.oracle.com/middleware/fmw-infrastructure_cpu:12.2.1.4-jdk8-ol8</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Tag the image with the registry server using the following command,
+                    where <span class="italic">RepoHost</span> and <span class="italic">RepoPort</span> are the host and port of your private
+                    repository:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman tag container-registry.oracle.com/middleware/fmw-infrastructure_cpu:12.2.1.4-jdk8-ol8 </span><span class="italic">RepoHost</span><span class="bold">:</span><span class="italic">RepoPort</span><span class="bold">/middleware/fmw-infrastructure_cpu:12.2.1.</span><span class="italic">x</span><span class="bold">-jdk8-ol8</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Push the image to the registry server using the following command,
+                    where <span class="italic">RepoHost</span> and <span class="italic">RepoPort</span> are the host and port of your private
+                    repository:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">podman push </span><span class="italic">RepoHost</span><span class="bold">:</span><span class="italic">RepoPort</span><span class="bold">/middleware/fmw-infrastructure_cpu:12.2.1.4-jdk8-ol8</span></pre>
+                        </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

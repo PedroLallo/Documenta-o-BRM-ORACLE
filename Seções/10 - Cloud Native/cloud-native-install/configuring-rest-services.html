@@ -1,0 +1,2152 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Configuring REST Services">
+      <meta name="abstract" content="Learn how to integrate external applications with your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using the BRM and PDC REST services.">
+      <meta name="description" content="Learn how to integrate external applications with your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using the BRM and PDC REST services.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-152D74AC-D865-461B-B2CE-45E1FD3C4F54">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to integrate external applications with your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using the BRM and PDC REST services.">
+      <meta name="description" content="Learn how to integrate external applications with your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using the BRM and PDC REST services.">
+      <title>Configuring REST Services</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Deployment Guide">
+      <meta property="og:description" content="Learn how to integrate external applications with your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using the BRM and PDC REST services.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Deployment Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-deployment-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:31-07:00">
+      <meta name="dcterms.title" content="Cloud Native Deployment Guide">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86189-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-brm-server-cloud-native.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-brm-client-services.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNV">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Configuring REST Services","description":"Learn how to integrate external applications with your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using the BRM and PDC REST services.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-brm-server-cloud-native.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-brm-client-services.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-152D74AC-D865-461B-B2CE-45E1FD3C4F54" name="GUID-152D74AC-D865-461B-B2CE-45E1FD3C4F54"></a>
+         
+         <h2 id="BRMNV-GUID-152D74AC-D865-461B-B2CE-45E1FD3C4F54" class="sect2"><span class="enumeration_chapter">8 </span>Configuring REST Services
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to integrate external applications with your Oracle
+        Communications Billing and Revenue Management (BRM) cloud native environment by using the
+        BRM and PDC REST services.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-152D74AC-D865-461B-B2CE-45E1FD3C4F54__UL_MKP_4YT_HLB">
+                  <li>
+                     
+                     <p><a href="configuring-rest-services.html#GUID-05068A52-A95A-4546-AFDF-7D7489D48A71">Configuring BRM REST Services Manager</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-rest-services.html#GUID-D41C7166-6CF8-4847-A9C9-BCA5EACBBEBE" title="If you are using PDC REST Services Manager, you must configure the mappings of BRM event names to the values your enterprise product catalog sends in the priceType property of the ProductOfferingPrice element of the TMF620 payload.">Configuring PDC REST Services Manager</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-05068A52-A95A-4546-AFDF-7D7489D48A71" name="GUID-05068A52-A95A-4546-AFDF-7D7489D48A71"></a><h3 id="BRMNV-GUID-05068A52-A95A-4546-AFDF-7D7489D48A71" class="sect3">Configuring BRM REST Services
+                Manager</h3>
+               <div>
+                  <p>You use BRM REST Services Manager to integrate an external customer experience
+                        application with BRM. This allows you to manage billing and rating in BRM
+                        and then view your customers' account balances and bills in your external
+                        client. For more information, see <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=brm-rest-services-manager-api" target="_blank">REST Services Manager API for
+                                        Billing and Revenue Management</a></span>.
+                  </p>
+                  <p>To configure BRM REST Services Manager in BRM cloud native:</p>
+                  <ol id="GUID-05068A52-A95A-4546-AFDF-7D7489D48A71__OL_OMG_SGL_X3B">
+                     <li>
+                        
+                        <p>Generate an SSL certificate. See <span class="q">"<a href="configuring-rest-services.html#GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD">Generating an SSL Certificate for BRM REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Optionally, configure the BRM REST Services Manager
+                                        SDK. See <span class="q">"<a href="configuring-rest-services.html#GUID-876E3BB6-ECE5-486A-9FC8-0481F4D91E01">Configuring the SDK (Optional)</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure the HTTPS port for Oracle Unified
+                                        Directory. See <span class="q">"<a href="configuring-rest-services.html#GUID-9971477B-8217-413A-BEE1-D76466161EC1">Configuring the Oracle Unified Directory HTTPS Port</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>If BRM and REST Services Manager are located in
+                                        separate clusters, connect BRM REST Services Manager to BRM.
+                                        See <span class="q">"<a href="configuring-rest-services.html#GUID-F4F82EA4-260D-4CC2-9117-166E9FD5B7F7">Connecting to a Separate BRM Cluster</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Override the BRM REST Services Manager-specific keys
+                                        in the <span class="bold">values.yaml</span> file. See <span class="q">"<a href="configuring-rest-services.html#GUID-05539259-A15D-4F67-B37A-D321E02CA174">Adding BRM REST Services Manager Keys</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD" name="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD"></a><h4 id="BRMNV-GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD" class="sect4">Generating an SSL Certificate for
+        BRM REST Services Manager</h4>
+                  <div>
+                     <p id="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD__P_IXY_QDY_ZNB">The following shows the steps for generating a sample SSL
+            certificate:</p>
+                     <ol id="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD__OL_ZZB_F1Y_KMB">
+                        <li id="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD__LI_GZQ_2RX_FZB">
+                           
+                           <p>Create a directory named <span class="bold">rsm_keystore</span> under the
+                        <span class="bold">oc-cn-helm-chart/rsm</span> directory.
+                           </p>
+                           
+                        </li>
+                        <li id="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD__LI_LRZ_42Y_ZNB">
+                           
+                           <p>Generate an SSL certificate. For example:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">openssl req -x509 -newkey rsa:4096 -keyout openSSLKey.pem -out cert.pem -days 365 -nodes</span></pre>
+                           </li>
+                        <li id="GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD__LI_PLH_P2Y_ZNB">
+                           
+                           <p>Generate a <span class="bold">PKCS</span><span class="bold">12</span> KeyStore file. For example, this
+                    creates a KeyStore file named <span class="bold">keystore.p12</span>:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">openssl pkcs12 -export -out keyStore.p12 -inkey openSSLKey.pem -in cert.pem</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Copy your SSL certificate file to the
+                        <span class="bold">oc-cn-helm-chart/rsm/rsm_keystore</span> directory.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-876E3BB6-ECE5-486A-9FC8-0481F4D91E01" name="GUID-876E3BB6-ECE5-486A-9FC8-0481F4D91E01"></a><h4 id="BRMNV-GUID-876E3BB6-ECE5-486A-9FC8-0481F4D91E01" class="sect4">Configuring the SDK
+        (Optional)</h4>
+                  <div>
+                     <p>To integrate the SDK with BRM REST Services Manager, generate an SDK image
+            as follows:</p>
+                     <ol id="GUID-876E3BB6-ECE5-486A-9FC8-0481F4D91E01__OL_WYW_X1Y_KMB">
+                        <li>
+                           
+                           <p>Copy your extended SDK JAR
+                        <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0/oc-cn-docker-files/ocrsm/brm_rest_services_manager/SDK/libs</span>
+                    to the<span class="bold">
+                        oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0/oc-cn-docker-files/ocrsm/brm_rest_services_manager/SDK</span>
+                    directory.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-876E3BB6-ECE5-486A-9FC8-0481F4D91E01__GUID-B0980B43-E7C8-4D35-BA88-95E86A5C5526">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>The SDK JAR can be used directly from
+                            <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0/oc-cn-docker-files/ocrsm/brm_rest_services_manager/SDK/libs</span>
+                        if no changes are required. If you need to make further customizations,
+                        follow the instructions in <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=brm-rest-services-manager-api" target="_blank">REST Services Manager API for Billing
+                                and Revenue Management</a></span> and then copy the updated SDK JAR
+                        to the
+                            <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0/oc-cn-docker-files/ocrsm/brm_rest_services_manager/SDK</span>
+                        directory.
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set the
+                        <span class="bold">ocrsm.rsm.configEnv.rsmExtensionJar</span> key to the name of your extended
+                    SDK JAR file, such as <span class="bold">BRMRESTExtension.jar</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Go to the
+                        <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0/oc-cn-docker-files/ocrsm/brm_rest_services_manager/SDK</span>
+                    directory. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Build the Podman image by running this command:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">podman build --format docker --tag imagerepo/brm-rest-services-manager-extension:1</span> .</pre>
+                           </li>
+                        <li>
+                           
+                           <p>Push the SDK image to the repository by running this command:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">podman login --username </span><span class="italic">user</span><span class="bold"> --password </span><span class="italic">password</span><span class="bold"> imagerepo  
+podman push imagerepo/brm-rest-services-manager-extension:1</span> </pre>
+                           </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-9971477B-8217-413A-BEE1-D76466161EC1" name="GUID-9971477B-8217-413A-BEE1-D76466161EC1"></a><h4 id="BRMNV-GUID-9971477B-8217-413A-BEE1-D76466161EC1" class="sect4">Configuring the Oracle Unified
+        Directory HTTPS Port</h4>
+                  <div>
+                     <p>If an HTTPS port is used for Oracle Unified Directory, do the following:</p>
+                     <ol id="GUID-9971477B-8217-413A-BEE1-D76466161EC1__OL_VMG_HHG_MMB">
+                        <li>
+                           
+                           <p>Create a directory named <span class="bold">rsm_oud_keystore</span> under the
+                        <span class="bold">oc-cn-helm-chart</span><span class="bold">/rsm</span> directory.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy the Oracle Unified Directory certificate to the
+                        <span class="bold">oc-cn-helm-chart</span><span class="bold">/rsm</span>/<span class="bold">rsm_oud_keystore</span> directory.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-F4F82EA4-260D-4CC2-9117-166E9FD5B7F7" name="GUID-F4F82EA4-260D-4CC2-9117-166E9FD5B7F7"></a><h4 id="BRMNV-GUID-F4F82EA4-260D-4CC2-9117-166E9FD5B7F7" class="sect4">Connecting to a Separate BRM
+        Cluster</h4>
+                  <div>
+                     <p>If BRM is located in a separate cluster from BRM REST Services Manager, do the
+            following to connect BRM REST Services Manager to BRM:</p>
+                     <ol id="GUID-F4F82EA4-260D-4CC2-9117-166E9FD5B7F7__OL_SWT_DXN_V4B">
+                        <li>
+                           
+                           <p>Open the <span class="bold">configmap_env_brmrsm.yaml</span> file in a text editor.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set <span class="bold">BRM_HOST_NAME</span> to the host name of the cluster on which BRM
+                    is located. The default value is <span class="bold">cm</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save and close the file.</p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-05539259-A15D-4F67-B37A-D321E02CA174" name="GUID-05539259-A15D-4F67-B37A-D321E02CA174"></a><h4 id="BRMNV-GUID-05539259-A15D-4F67-B37A-D321E02CA174" class="sect4">Adding BRM REST Services Manager
+        Keys</h4>
+                  <div>
+                     <p><a href="configuring-rest-services.html#GUID-05539259-A15D-4F67-B37A-D321E02CA174__TABLE_SKT_22Y_KMB" title="This table lists the BRM REST Services Manager keys that should be edited in the override-values.yaml file.">Table 8-1</a> lists the keys that directly impact BRM REST Services Manager. Add these keys to your
+                <span class="bold">override-values.yaml</span> file with the same path hierarchy.
+                     </p>
+                     <div class="infobox-caution" id="GUID-05539259-A15D-4F67-B37A-D321E02CA174__GUID-7F3E7C64-2ADC-48CD-BBA7-D157A12F18B7">
+                        <p class="notep1">Caution:</p>
+                        
+                        <p>Keys with the path <span class="bold">ocrsm.rsm.secretVal</span> hold sensitive data. Handle
+                them carefully with controlled access to the override file containing their values.
+                Encode all of these values in Base64. See "<a href="https://kubernetes.io/docs/concepts/configuration/secret/" target="_blank">Secrets</a>" in <span class="italic">Kubernetes Concepts</span>.
+                        </p>
+                        
+                     </div>
+                     <div class="tblformal" id="GUID-05539259-A15D-4F67-B37A-D321E02CA174__TABLE_SKT_22Y_KMB">
+                        <p class="titleintable">Table 8-1 BRM REST Services Manager Keys</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="BRM REST Services Manager Keys" summary="This table lists the BRM REST Services Manager keys that should be edited in the&#xA;                    override-values.yaml file." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="20%" id="d43302e437">
+                            Key
+                        </th>
+                                 <th align="left" valign="bottom" width="20%" id="d43302e442">
+                            Path in Values.yaml File
+                        </th>
+                                 <th align="left" valign="bottom" width="60%" id="d43302e447">
+                            Description
+                        </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e454" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">isEnabled</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e454 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e454 d43302e447 ">
+                                    
+                                    <p>The flag to indicate if BRM REST Services Manager should
+                                be deployed with BRM cloud native.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e472" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">imageName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e472 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.deployment</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e472 d43302e447 ">
+                                    
+                                    <p>The name of the BRM REST Services Manager image, such as
+                                    <span class="bold">oracle/brm-rest-services-manager</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e493" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">imageTag</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e493 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.deployment</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e493 d43302e447 ">
+                                    
+                                    <p>The tag associated with the image, such as
+                                15.0.0.0.0.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e511" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">imageName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e511 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.deployment.sdk </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e511 d43302e447 ">
+                                    
+                                    <p>The name of the BRM REST Services Manager SDK image, such as
+                                    <span class="bold">brm-rest-services-manager-extension</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e532" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">imageTag</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e532 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.deployment.sdk</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e532 d43302e447 ">
+                                    
+                                    <p>The tag associated with the BRM Services Manager SDK image, such as
+                                    <span class="bold">1</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e553" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">httpPort</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e553 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e553 d43302e447 ">
+                                    
+                                    <p>The HTTP port in the container on which to deploy BRM REST Services
+                                Manager.</p>
+                                    
+                                    <p><span class="bold">Note</span>: Set this to a port number from 30000 through 32767 that
+                                is not in use.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e576" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">httpsPort</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e576 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e576 d43302e447 ">
+                                    
+                                    <p>The HTTPS port in the container on which to deploy BRM REST Services
+                                Manager.</p>
+                                    
+                                    <p><span class="bold">Note</span>: Set this to a port number from 30000 through 32767 that
+                                is not in use.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e599" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">tlsVersions</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e599 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e599 d43302e447 ">
+                                    
+                                    <p>(Release 15.0.1 or later) The list of TLS versions to support for
+                                connection with the WebLogic domain. List the version numbers in
+                                order, from lowest to highest, separated by a comma. For example:
+                                    <span class="bold">TLSv1.2, TLSv1.3</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e620" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">rsmCertificateFileName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e620 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e620 d43302e447 ">
+                                    
+                                    <p>The SSL certificate file name for BRM REST Services Manager.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e638" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">baseURL</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e638 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e638 d43302e447 ">
+                                    
+                                    <p>The base URL with resource details to return in the
+                                response of BRM REST Services Manager requests. </p>
+                                    
+                                    <p><span class="bold">Note:</span> After deployment, you can update this value by editing
+                                your <span class="bold">override-values.yaml</span> file and then doing a Helm
+                                upgrade.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e664" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">brmLogin</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e664 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e664 d43302e447 ">
+                                    
+                                    <p>The user name of the service with permission to access
+                                BRM, such as <span class="bold">rsm.0.0.0.1</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e686" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">brmServiceType</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e686 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e686 d43302e447 ">
+                                    
+                                    <p>The BRM service type, such as <span class="bold">/service/admin_client</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e707" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">brmServicePoidId</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e707 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e707 d43302e447 ">
+                                    
+                                    <p>The BRM service POID, such as <span class="bold">1</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e728" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">brmSSLWalletFileName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e728 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e728 d43302e447 ">
+                                    
+                                    <p>The BRM SSL wallet file name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e746" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">rsmExtensionJar</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e746 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e746 d43302e447 ">
+                                    
+                                    <p>The file name of the BRM REST Service Manager SDK JAR, such as
+                                    <span class="bold">BRMRESTExtension.jar</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e767" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">bipURL</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e767 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e767 d43302e447 ">
+                                    
+                                    <p>The Oracle Analytics Publisher URL.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e785" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">bipUserId</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e785 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e785 d43302e447 ">
+                                    
+                                    <p>The Oracle Analytics Publisher user ID.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e803" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">securityEnabled</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e803 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e803 d43302e447 ">
+                                    
+                                    <p>The flag to indicate if token-based authentication is enabled for BRM
+                                REST Services Manager.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e821" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">idcsURI</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e821 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.idcs</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e821 d43302e447 ">
+                                    
+                                    <p>The Oracle Identity Cloud Service (IDCS) URL.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e839" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">clientID</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e839 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.idcs</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e839 d43302e447 ">
+                                    
+                                    <p>The IDCS client ID.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e857" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">proxyHost</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e857 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.idcs</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e857 d43302e447 ">
+                                    
+                                    <p>The IDCS proxy host.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e875" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">scopeAudience</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e875 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.idcs</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e875 d43302e447 ">
+                                    
+                                    <p>The primary audience configured in IDCS.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e894" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">audience</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e894 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.idcs</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e894 d43302e447 ">
+                                    
+                                    <p>The secondary audience configured in IDCS. If a secondary audience is
+                                not configured, enter the primary audience.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e912" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">domainName </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e912 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e912 d43302e447 ">
+                                    
+                                    <p>The Oracle Access Manager domain name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e930" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">audience </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e930 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e930 d43302e447 ">
+                                    
+                                    <p>The Oracle Access Manager OAuth server name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e948" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">endpointURL </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e948 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e948 d43302e447 ">
+                                    
+                                    <p>The Oracle Access Manager OAuth token endpoint URL.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e966" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudHostName </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e966 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e966 d43302e447 ">
+                                    
+                                    <p>The Oracle Unified Directory host name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e984" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudRootUserDN </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e984 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e984 d43302e447 ">
+                                    
+                                    <p>The Oracle Unified Directory root user domain name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1002" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudHttpPort </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1002 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1002 d43302e447 ">
+                                    
+                                    <p>The Oracle Unified Directory HTTP port.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1020" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudHttpsPort </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1020 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1020 d43302e447 ">
+                                    
+                                    <p>The Oracle Unified Directory HTTPS port.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1038" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudUserBaseDN </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1038 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1038 d43302e447 ">
+                                    
+                                    <p>The Oracle Unified Directory user domain name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1056" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudGroupDN </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1056 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv.oam </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1056 d43302e447 ">
+                                    
+                                    <p>The Oracle Unified Directory group domain name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1074" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">logLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1074 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1074 d43302e447 ">
+                                    
+                                    <p>The application log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>,
+                                <span class="bold">INFO</span>, <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>,
+                                <span class="bold">FINEST</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1115" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">helidonSecurityLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1115 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1115 d43302e447 ">
+                                    
+                                    <p>The security log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>, <span class="bold">INFO</span>,
+                                    <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or <span class="bold">FINEST</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1155" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">helidonWebServerLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1155 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1155 d43302e447 ">
+                                    
+                                    <p>The server log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>, <span class="bold">INFO</span>,
+                                    <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or <span class="bold">FINEST</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1195" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">helidonConfigLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1195 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1195 d43302e447 ">
+                                    
+                                    <p>The Helidon configuration log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>,
+                                    <span class="bold">INFO</span>, <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or
+                                    <span class="bold">FINEST</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1235" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">helidonMicroProfileLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1235 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1235 d43302e447 ">Helidon MP log level <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>, <span class="bold">INFO</span>,
+                                <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or <span class="bold">FINEST</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1272" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">helidonCommonLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1272 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1272 d43302e447 ">
+                                    
+                                    <p>The Helidon common log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>,
+                                    <span class="bold">INFO</span>, <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or
+                                    <span class="bold">FINEST</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1312" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">nettyServerLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1312 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1312 d43302e447 ">The embedded netty server log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>,
+                                <span class="bold">INFO</span>, <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or
+                                <span class="bold">FINEST</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1349" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">jerseyLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1349 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1349 d43302e447 ">The jersey log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>, <span class="bold">INFO</span>,
+                                <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or <span class="bold">FINEST</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1386" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">jbossWeldLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1386 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1386 d43302e447 ">The Helidon JBossWeld log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>,
+                                <span class="bold">INFO</span>, <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or
+                                <span class="bold">FINEST</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1423" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">auditLogLevel</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1423 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.configEnv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1423 d43302e447 ">The audit log level: <span class="bold">SEVERE</span>, <span class="bold">WARNING</span>, <span class="bold">INFO</span>,
+                                <span class="bold">CONFIG</span>, <span class="bold">FINE</span>, <span class="bold">FINER</span>, or <span class="bold">FINEST</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1460" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">rsmCertificatePassword</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1460 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.secretVal</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1460 d43302e447 ">The Base64-encoded certificate password for BRM REST Services
+                            Manager.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1475" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">brmInfranetWalletPassword</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1475 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.secretVal</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1475 d43302e447 ">
+                                    
+                                    <p>The Base64-encoded wallet password. You can use any
+                                password.</p>
+                                    
+                                    <p>This password will be used to store the Oracle Analytics
+                                Publisher and Infranet connections in the wallet and can be used to
+                                access the same.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1497" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">bipPassword</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1497 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.secretVal</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1497 d43302e447 ">
+                                    
+                                    <p>The Base64-encoded Oracle Analytics Publisher
+                                password.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1515" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">clientSecret</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1515 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.secretVal</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1515 d43302e447 ">
+                                    
+                                    <p>The Base64-encoded IDCS client secret.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1533" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudCertificateAlias</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1533 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.secretVal</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1533 d43302e447 ">
+                                    
+                                    <p>The certificate alias is any unique name that is
+                                Base64-encoded for JDK KeyStore. This key is required for Oracle
+                                Unified Directory HTTPS protocols.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1551" headers="d43302e437 ">
+                                    
+                                    <p><span class="bold">oudRootUserPassword </span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1551 d43302e442 ">
+                                    
+                                    <p><span class="bold">ocrsm.rsm.secretVal</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1551 d43302e447 ">
+                                    
+                                    <p>The Base64-encoded Oracle Unified Directory root
+                                password.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <p>You can use the following commands to encode and decode passwords in Base64 format:</p>
+                     <ul style="list-style-type: disc;" id="GUID-05539259-A15D-4F67-B37A-D321E02CA174__UL_VKT_22Y_KMB">
+                        <li>
+                           
+                           <p>To encode strings in Linux:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">echo -n '</span><span class="italic">password</span><span class="bold">' | base64</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>To decode strings in Linux:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">echo '</span><span class="italic">encoded_password</span><span class="bold">' | base64 --decode</span></pre>
+                           </li>
+                     </ul>
+                  </div>
+                  <div class="sect4"><a id="GUID-EA231523-4606-4B49-AEA7-7A564112E30C" name="GUID-EA231523-4606-4B49-AEA7-7A564112E30C"></a><h5 id="BRMNV-GUID-EA231523-4606-4B49-AEA7-7A564112E30C" class="sect5">Sample override-values for IDCS
+        Security Type</h5>
+                     <div>
+                        <p>This shows sample content in the <span class="bold">override-values.yaml</span> for BRM REST
+            Services Manager when the security type is Oracle Identity Cloud Service (IDCS):
+                        </p><pre class="oac_no_warn" dir="ltr">ocrsm:
+    rsm:
+        configEnv:
+           securityEnabled: true
+           bipUrl: http://xxxxxxx:xxxxx/xmlpserver/services/PublicReportService_v11
+           bipUserId: weblogic
+           baseURL: xxxxx.xxx.xxxxx.xxx
+           idcs:
+                idcsURI: "https://xxxxx.xxxx.xxxxx.xxxxx.xxxx"
+                clientID: xxxxxx
+                scopeAudience: "https://xxxxx:xxxxx:xxxx:xxxxx::"
+                audience: "https://xxxxx:xxx:xxxxx:xxxxx::"
+           rsmExtensionJar: brm-rest-extension.jar
+           rsmCertificateFileName: keyStore.p12
+        secretVal:
+           rsmCertificatePassword: xxxxxx
+           brmInfranetWalletPassword: xxxxxx
+           bipPassword: xxxxxx
+           clientSecret: xxxxxx</pre></div>
+                  </div>
+                  <div class="sect4"><a id="GUID-A6A05080-6304-4AD1-B27F-09F0C674B863" name="GUID-A6A05080-6304-4AD1-B27F-09F0C674B863"></a><h5 id="BRMNV-GUID-A6A05080-6304-4AD1-B27F-09F0C674B863" class="sect5">Sample override-values.yaml for
+        OAM Security Type</h5>
+                     <div>
+                        <p>This shows sample content in the <span class="bold">override-values.yaml</span> for BRM REST
+            Services Manager when the security type is Oracle Access Manager:
+                        </p><pre class="oac_no_warn" dir="ltr">ocrsm:
+    rsm:
+        configEnv:
+           securityEnabled: true
+           bipUrl: http://xxxxxx:xxxxxx/xmlpserver/services/PublicReportService_v11
+           bipUserId: weblogic
+           securityType: OAM
+           baseURL: xxxxx.xxx.xxxxx.xxx
+           oam:
+                domainName: TMFOAuthOIDCDomain
+                audience: TMFResourceServer
+                endpointURL: "http://xxxx.xxxx.xxxx.xxx:14100/oauth2/rest/token/info"
+                oudHostName: xxxx.xxxx.xxxx.xxx
+                oudRootUserDN: cn=MyRootUser
+                oudHttpPort: 9090
+                oudUserBaseDN: ou=people,dc=tmf,dc=com
+                oudGroupDN: ou=Groups,dc=tmf,dc=com
+           rsmExtensionJar: brm-rest-extension.jar
+           rsmCertificateFileName: keyStore.p12
+        secretVal:
+           rsmCertificatePassword: xxxxx
+           brmInfranetWalletPassword: xxxxx
+           bipPassword: xxxxx
+           oudRootUserPassword: xxxxx</pre></div>
+                  </div>
+                  <div class="sect4"><a id="GUID-E443C60B-020F-4254-B33D-8F06D37B7311" name="GUID-E443C60B-020F-4254-B33D-8F06D37B7311"></a><h5 id="BRMNV-GUID-E443C60B-020F-4254-B33D-8F06D37B7311" class="sect5">Sample BRM RSM override-values for
+        Separate BRM Cluster</h5>
+                     <div>
+                        <p>This shows sample content in the <span class="bold">override-values.yaml</span> for BRM REST
+            Services Manager when BRM is deployed in a separate cluster:
+                        </p>
+                        <div class="infoboxnote" id="GUID-E443C60B-020F-4254-B33D-8F06D37B7311__GUID-BA4CA1C0-E277-400F-8420-8A601525BCDD">
+                           <p class="notep1">Note:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-E443C60B-020F-4254-B33D-8F06D37B7311__UL_FRL_VDN_V4B">
+                              <li>
+                                 
+                                 <p>Pass the values for <span class="bold">idcsURI</span>, <span class="bold">scopeAudience</span>,
+                            <span class="bold">audience</span>, and OAM <span class="bold">endpointURL</span> in quotes when the URL ends
+                        with characters such as colon colon (<span class="bold">::</span>).
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Ensure that you provide the hostname for connecting to the BRM cluster in the
+                            <span class="bold">configmap_env_brmrsm.yaml</span> file. See <span class="q">"<a href="configuring-rest-services.html#GUID-F4F82EA4-260D-4CC2-9117-166E9FD5B7F7">Connecting to a Separate BRM Cluster</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </div><pre class="oac_no_warn" dir="ltr">ocbrm:
+    brm_root_pass: xxxxx
+    isSSLEnabled: true
+	
+ocrsm:
+    rsm:
+        configEnv:
+           securityEnabled: true
+           bipUrl: http://xxxxx:xxxx/xmlpserver/services/PublicReportService_v11
+           bipUserId: weblogic
+           baseURL: xxxxx.xxx.xxxxx.xxx
+           idcs:
+                idcsURI: "https://xxxxx.xxxx.xxxxx.xxxxx.xxxx"
+                clientID: xxxx
+                scopeAudience: "https://xxxxx:xxxxx:xxxx:xxxxx::"
+                audience: "https://xxxxx:xxx:xxxxx:xxxxx::"
+           rsmExtensionJar: brm-rest-extension.jar
+           rsmCertificateFileName: keyStore.p12
+        secretVal:
+           rsmCertificatePassword: xxxxx
+           brmInfranetWalletPassword: xxxxx
+           bipPassword: xxxxx
+           clientSecret: xxxxx</pre></div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D41C7166-6CF8-4847-A9C9-BCA5EACBBEBE" name="GUID-D41C7166-6CF8-4847-A9C9-BCA5EACBBEBE"></a><h3 id="BRMNV-GUID-D41C7166-6CF8-4847-A9C9-BCA5EACBBEBE" class="sect3">Configuring PDC REST Services
+                Manager</h3>
+               <div>
+                  <p>You use PDC REST Services Manager to integrate an enterprise product catalog,
+                        such as Oracle Digital Experience for Communications Launch Experience, with
+                        PDC. This enables you to create a variety of product offerings in your
+                        enterprise product catalog and then have all of the rating and billing
+                        performed by PDC and BRM. For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMRS-GUID-6683CBDC-2E56-41A3-9A6F-E0E2E1417C6C" target="_blank">About PDC REST Services
+                                        Manager</a>"</span> in <span class="italic">PDC REST Services Manager
+                                Integration Guide</span>.
+                  </p>
+                  <p>To configure PDC REST Services Manager in BRM cloud native:</p>
+                  <ol id="GUID-D41C7166-6CF8-4847-A9C9-BCA5EACBBEBE__OL_OMG_SGL_X3B">
+                     <li>
+                        
+                        <p>Override the PDC REST Services Manager-specific keys in the
+                                                <span class="bold">values.yaml</span> file. See <span class="q">"<a href="configuring-rest-services.html#GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D">Adding PDC REST Services Manager Keys</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure OAuth authentication:</p>
+                        
+                        <ol type="a" id="GUID-D41C7166-6CF8-4847-A9C9-BCA5EACBBEBE__OL_J1T_Z1L_NSB">
+                           <li>
+                              
+                              <p>If you are using Oracle Access Management for
+                                                  OAuth, create an identity domain, resource server,
+                                                  and OAuth client for PDC REST Services Manager in
+                                                  Oracle Access Management as described in <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMSG-GUID-4AF62036-041A-4D10-A43F-770138A6DBC5" target="_blank">Setting Up OAuth for PDC REST Services Manager
+                                                  with Oracle Access Management</a>"</span> in <span class="italic">BRM
+                                                  Security Guide</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Configure the keys in the
+                                                  <span class="bold">override-values.yaml</span> file for OAuth with
+                                                  either Oracle Identity Cloud Service or Oracle
+                                                  Access Management as described in <span class="q">"<a href="configuring-rest-services.html#GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2">Configuring OAuth Authentication in PDC REST Services Manager</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure outbound communication to the enterprise product
+                                        catalog. See <span class="q">"<a href="configuring-rest-services.html#GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF">Configuring Requests to the Enterprise Product Catalog</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable TLS encryption in PDC REST Services Manager
+                                        to secure the communications it receives from your
+                                        enterprise product catalog. See <span class="q">"<a href="configuring-rest-services.html#GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64">Enabling TLS in PDC REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable the T3S protocol in PDC REST Services Manager to secure
+                                        its communications to PDC. See <span class="q">"<a href="configuring-rest-services.html#GUID-D4C67D98-396E-464B-946D-1591D09D1DEB">Enabling T3S in PDC REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Map TMF620 priceType values to BRM events to ensure that PDC REST
+                                        Services Manager triggers the correct charging events for
+                                        your pricing components. See <span class="q">"<a href="configuring-rest-services.html#GUID-D09988E0-6548-4FE7-9E10-3F8A52FFF415" title="If you are using PDC REST Services Manager, you must configure the mappings of BRM event names to the values your enterprise product catalog sends in the priceType property of the ProductOfferingPrice element of the TMF620 payload.">Configuring Mapping of TMF620 priceType to BRM Events</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D" name="GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D"></a><h4 id="BRMNV-GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D" class="sect4">Adding PDC REST Services Manager
+        Keys</h4>
+                  <div>
+                     <p><a href="configuring-rest-services.html#GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D__TABLE_TZC_TWN_1NB" title="This table lists the PDC REST Services Manager keys to edit in the override-values.yaml file.">Table 8-2</a> lists the keys that directly impact PDC REST Services Manager. Add these keys to your
+                <span class="bold">override-values.yaml</span> file with the same path hierarchy.
+                     </p>
+                     <div class="infobox-caution" id="GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D__GUID-7F3E7C64-2ADC-48CD-BBA7-D157A12F18B7">
+                        <p class="notep1">Caution:</p>
+                        
+                        <p>Keys with the path <span class="bold">ocpdcrsm.secretValue</span> hold sensitive data. Handle
+                them carefully with controlled access to the override file containing their values.
+                Encode all of these values in Base64. See "<a href="https://kubernetes.io/docs/concepts/configuration/secret/" target="_blank">Secrets</a>" in <span class="italic">Kubernetes Concepts</span>.
+                        </p>
+                        
+                     </div>
+                     <div class="tblformal" id="GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D__TABLE_TZC_TWN_1NB">
+                        <p class="titleintable">Table 8-2 PDC REST Services Manager
+                Keys</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="PDC REST Services Manager&#xA;                Keys" summary="This table lists the PDC REST Services Manager keys to edit in the&#xA;                    override-values.yaml file." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="20%" id="d43302e1874">Key</th>
+                                 <th align="left" valign="bottom" width="20%" id="d43302e1876">Path in Values.yaml File</th>
+                                 <th align="left" valign="bottom" width="60%" id="d43302e1878">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1882" headers="d43302e1874 "><span class="bold">isEnabled</span></td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1882 d43302e1876 "><span class="bold">ocpdcrsm.labels</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1882 d43302e1878 ">Whether to enable and deploy PDC REST Services Manager
+                            with BRM cloud native:
+                                    <ul style="list-style-type: disc;" id="GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D__UL_OHG_FYN_1NB">
+                                       <li><span class="bold">true</span>: Enables and deploys PDC REST Services
+                                    Manager.
+                                       </li>
+                                       <li><span class="bold">false</span>: Does not deploy PDC REST Services
+                                    Manager. This is the default. 
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1900" headers="d43302e1874 "><span class="bold">imageName</span></td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1900 d43302e1876 "><span class="bold">ocpdcrsm.deployment</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1900 d43302e1878 ">The name of the PDC REST Services Manager image, such as
+                                <span class="bold">oracle/pdcrsm</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1912" headers="d43302e1874 "><span class="bold">imageTag</span></td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1912 d43302e1876 "><span class="bold">ocpdcrsm.deployment</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1912 d43302e1878 ">The tag associated with the image.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1921" headers="d43302e1874 "><span class="bold">rsmListenerPort</span></td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1921 d43302e1876 "><span class="bold">ocpdcrsm.configEnv</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1921 d43302e1878 ">The HTTPS port number assigned to listen for API
+                            requests from the enterprise product catalog.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1930" headers="d43302e1874 ">
+                                    
+                                    <p><span class="bold">baseUrl</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1930 d43302e1876 "><span class="bold">ocpdcrsm.configEnv</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1930 d43302e1878 ">
+                                    
+                                    <p>The base URL with resource details to return in the response of PDC
+                                REST Services Manager requests. </p>
+                                    
+                                    <p><span class="bold">Note:</span> After deployment, you can update this value by editing
+                                your <span class="bold">override-values.yaml</span> file and then doing a Helm upgrade.
+                            
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1953" headers="d43302e1874 "><span class="bold">securityEnabled</span></td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1953 d43302e1876 "><span class="bold">ocpdcrsm.configEnv</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1953 d43302e1878 ">Whether to enable token-based authentication for PDC
+                            REST Services Manager.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d43302e1962" headers="d43302e1874 "><span class="bold">securityType</span></td>
+                                 <td align="left" valign="top" width="20%" headers="d43302e1962 d43302e1876 "><span class="bold">ocpdcrsm.configEnv</span></td>
+                                 <td align="left" valign="top" width="60%" headers="d43302e1962 d43302e1878 ">Which OAuth provider to use for token-based
+                            authentication. Set this to <span class="bold">oam</span> for Oracle Access Management or
+                                <span class="bold">idcs</span> for Oracle Identity Cloud Service.
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-6ED30D7B-6627-42F5-8714-1C50498A5C6D__GUID-2460308C-DC53-4427-A14B-D5B7B883B474">Sample PDC REST Services Manager
+                override-values.yaml Entries</p>
+                        
+                        
+                        <p>The following shows sample content in the <span class="bold">override-values.yaml</span>
+                for PDC REST Services Manager, when Oracle Access Management is used for OAuth
+                authentication:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr">ocpdcrsm:
+    labels:
+        name: "pdc-rsm"
+        version: "15.0.0.0.0"
+        isEnabled: true
+    deployment:
+        deadlineSeconds: 60
+        revisionHistLimit: 10
+        imageName: "oracle/pdcrsm"
+        imageTag: ":15.0.0.0.0"
+        imagePullPolicy: IfNotPresent
+    configEnv:
+        name: "pdcrsm-configmap-env"
+        rsmListenerPort:
+        baseURL: xxxxx.xxx.xxxxx.xxx
+        securityEnabled: true
+        securityType: oam
+        oam:
+            domainName: PDCRSMDomain
+            audience: PDCRSMResourceServer
+            endpointURL: http://<span class="italic">oam_host</span>:<span class="italic">oam_port</span>/oauth2/rest/token
+            introspectendpointuri: http://<span class="italic">oam_host</span>:<span class="italic">oam_port</span>/oauth2/rest/token/info
+            scopeaudience: http://<span class="italic">oam_host</span>:<span class="italic">oam_port</span>/
+            authorizationendpointuri: http://<span class="italic">oam_host</span>:<span class="italic">oam_port</span>/oauth2/authorize
+            proxyhost: http://proxyhost:proxyport/
+            frontenduri: http://<span class="italic">oam_host</span>:<span class="italic">oam_port</span>
+    secretValue:
+        name: "pdcrsm-secret-env"
+    service:
+        name: "pdcrsm"
+        type: "NodePort"
+        nodePort: 31000</pre>
+                        </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2" name="GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2"></a><h4 id="BRMNV-GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2" class="sect4">Configuring OAuth Authentication
+        in PDC REST Services Manager</h4>
+                  <div>
+                     <p>PDC REST Services Manager uses the OAuth 2.0 protocol to authenticate an
+            enterprise product catalog's identity and to authorize the enterprise product catalog to
+            access the PDC REST Services Manager API. It does this by validating an OAuth access
+            token that is passed in the header of every HTTP/HTTPS request to the PDC REST Services
+            Manager API.</p>
+                     <p>To configure OAuth authentication in PDC REST Services Manager:</p>
+                     <ol id="GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2__OL_X41_VG1_ZMB">
+                        <li>Add these keys to your <span class="bold">override-values.yaml</span> file for
+                    <span class="bold">oc-cn-helm-chart</span>:
+                           <ul style="list-style-type: disc;" id="GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2__UL_LQR_KXK_NSB">
+                              <li>If you are using Oracle Identity Cloud Service (IDCS) for OAuth:
+                                 <ul style="list-style-type: disc;" id="GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2__UL_RQD_MHP_1NB">
+                                    <li><span class="bold">ocpdcrsm.configEnv.isInboundOauthEnabled</span>: Set
+                                this to <span class="bold">true</span> to enable OAuth authentication.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthUri</span>: Set this to
+                                the base URL of your Oracle Identity Cloud Service (IDCS) instance
+                                in this
+                                format:<pre class="oac_no_warn" dir="ltr">https://idcs-<span class="italic">TenantID</span>.identity.oraclecloud.com</pre></li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthClientId</span>: Set this
+                                to the client ID of your confidential application.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.secretValue.inboundOauthClientSecret</span>:
+                                Set this to the Base64-encrypted client secret obtained from your
+                                IDCS application.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthFrontendUri</span>: Set
+                                this to the base URL of your confidential application when run, such
+                                as http://myapp.example.com:8080.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthAudience</span>: Set this
+                                to the primary audience as provisioned for the PDC REST Services
+                                Manager application in IDCS.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthProxyHost</span>: Set
+                                this to the host name of your proxy server, if required.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthPubEventScope</span>:
+                                Set this to the name of the scope for accessing the TMF620 Publish
+                                Event endpoint for inbound OAuth authentication, such as
+                                    <span class="bold">pubevent</span>.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.inboundOauthMetricsScope</span>: Set
+                                this to the name of the scope for accessing the metrics endpoint for
+                                inbound OAuth authentication, such as <span class="bold">metrics</span>.
+                                    </li>
+                                 </ul>
+                              </li>
+                              <li>If you are using Oracle Access Management for OAuth: 
+                                 <ul style="list-style-type: disc;" id="GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2__UL_MPL_NXK_NSB">
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.domainName</span>: Set this to the name of
+                                the OAuth identity domain created in Oracle Access Management for
+                                PDC REST Services Manager.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.audience</span>: Set this to the name of the
+                                OAuth resource server created in Oracle Access Management for PDC
+                                REST Services Manager.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.endpointURL</span>: Set this to the URL for
+                                requesting an OAuth token from Oracle Access Management.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.introspectendpointuri</span>: Set
+                                this to the URL for validating an OAuth token from Oracle Access
+                                Management.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.scopeaudience</span>: Set this
+                                to the primary audience for PDC REST Services Manager in the Oracle
+                                Access Management resource, used for error handling. This is the
+                                same as <span class="bold">ocpdcrsm.configEnv.oam.frontenduri</span>, ending with
+                                    <span class="bold">/</span>. 
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.authorizationendpointuri</span>: The URL for
+                                authorizing role-based access. PDC REST Services Manager does not
+                                support role-based access, so this will not be used.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.proxyhost</span>: Set this to the URL for
+                                your Oracle Access Management proxy server, if needed.
+                                    </li>
+                                    <li><span class="bold">ocpdcrsm.configEnv.oam.frontenduri</span>:  Set this to the URL for
+                                of the OAuth client created in Oracle Access Management for PDC REST
+                                Services Manager.
+                                    </li>
+                                 </ul>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                           </li>
+                        <li>Restart the PDC REST Services Manager pods. If downtime is not a
+                concern, both pods can be deleted and re-created by running the following command.
+                Otherwise, delete one pod at a time, waiting for its replacement pod to become
+                "Running" before deleting the next
+                one.<pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl -n </span><span class="italic">BrmNameSpace</span><span class="bold"> delete pods --selector=app.kubernetes.io/name=pdcrsm</span></pre></li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF" name="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF"></a><h4 id="BRMNV-GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF" class="sect4">Configuring Requests to the
+        Enterprise Product Catalog</h4>
+                  <div>
+                     <p>PDC REST Services Manager sends requests to the enterprise product catalog when
+            calling the enterprise product catalog's REST API and when publishing acknowledgment
+            notifications.</p>
+                     <p>To configure PDC REST Services Manager to send requests to the enterprise
+            product catalog:</p>
+                     <ol id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__OL_HJY_QDZ_ZMB">
+                        <li>
+                           
+                           <p>Open the <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Edit the keys in the file based on the type of authentication
+                    required by your enterprise product catalog:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__UL_OJZ_M2Z_ZMB">
+                              <li>
+                                 
+                                 <p>For OAuth 2.0 authentication, edit the keys in <a href="configuring-rest-services.html#GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__TABLE_AVW_YDN_CNB" title="This table describes the keys that must be configured when the authentication type is OAuth 2.0.">Table 8-3</a>.
+                                 </p>
+                                 
+                                 <div class="tblformal" id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__TABLE_AVW_YDN_CNB">
+                                    <p class="titleintable">Table 8-3 OAuth 2.0 Keys</p>
+                                    <table cellpadding="4" cellspacing="0" class="Formal" title="OAuth 2.0 Keys" summary="This table describes the keys that must be configured&#xA;                                when the authentication type is OAuth 2.0." frame="hsides" border="1" rules="rows">
+                                       <thead>
+                                          <tr align="left" valign="top">
+                                             <th align="left" valign="bottom" width="20%" id="d43302e2238">
+                                            Key
+                                        </th>
+                                             <th align="left" valign="bottom" width="30%" id="d43302e2243">
+                                            Path in Values.yaml file
+                                        </th>
+                                             <th align="left" valign="bottom" width="50%" id="d43302e2248">
+                                            Description
+                                        </th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2255" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">tokenEndpoint</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2255 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.configEnv.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2255 d43302e2248 ">
+                                                
+                                                <p>The endpoint used to retrieve a token
+                                                from.</p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2273" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">clientId</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2273 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.configEnv.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2273 d43302e2248 ">
+                                                
+                                                <p>The client ID used to authenticate the
+                                                request from PDC REST Services Manager.</p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2291" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">username</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2291 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.configEnv.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2291 d43302e2248 ">
+                                                
+                                                <p>The user name required for accessing the
+                                                enterprise product catalog. </p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2309" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">scope</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2309 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.configEnv.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2309 d43302e2248 ">
+                                                
+                                                <p>The scopes required by the enterprise
+                                                product catalog.</p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2327" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">grantType</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2327 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.configEnv.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2327 d43302e2248 ">
+                                                
+                                                <p>The grant type to be used for the OAuth
+                                                flow: <span class="bold">client_credentials</span> or
+                                                <span class="bold">password</span>.
+                                                </p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2351" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">clientsecret</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2351 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.secretValue.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2351 d43302e2248 ">
+                                                
+                                                <p>The encrypted client secret used to authenticate the
+                                                request from PDC REST Services Manager.</p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2369" headers="d43302e2238 ">
+                                                
+                                                <p><span class="bold">password</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2369 d43302e2243 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.secretValue.httpClients.security.oauth2</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2369 d43302e2248 ">
+                                                
+                                                <p>The encrypted password required for
+                                                accessing the enterprise product catalog. </p>
+                                                
+                                             </td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>For basic authentication, edit the keys in <a href="configuring-rest-services.html#GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__TABLE_RJ2_SLB_ZMB" title="This table describes the keys that must be configured when the authentication type is basic.">Table 8-4</a>.
+                                 </p>
+                                 
+                                 <div class="tblformal" id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__TABLE_RJ2_SLB_ZMB">
+                                    <p class="titleintable">Table 8-4 basicAuth
+                                Keys</p>
+                                    <table cellpadding="4" cellspacing="0" class="Formal" title="basicAuth&#xA;                                Keys" summary="This table describes the keys that must be configured&#xA;                                when the authentication type is basic." frame="hsides" border="1" rules="rows">
+                                       <thead>
+                                          <tr align="left" valign="top">
+                                             <th align="left" valign="bottom" width="20%" id="d43302e2408">
+                                            Key
+                                        </th>
+                                             <th align="left" valign="bottom" width="30%" id="d43302e2413">
+                                            Path in Values.yaml file
+                                        </th>
+                                             <th align="left" valign="bottom" width="50%" id="d43302e2418">Description</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2422" headers="d43302e2408 ">
+                                                
+                                                <p><span class="bold">username</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2422 d43302e2413 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.configEnv.httpClients.security.basicAuth</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2422 d43302e2418 ">
+                                                
+                                                <p>The user name required for accessing the
+                                                enterprise product catalog. </p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="20%" id="d43302e2440" headers="d43302e2408 ">
+                                                
+                                                <p><span class="bold">password</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="30%" headers="d43302e2440 d43302e2413 ">
+                                                
+                                                <p><span class="bold">ocpdcrsm.secretValue.httpClients.security.basicAuth</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="50%" headers="d43302e2440 d43302e2418 ">The password required for accessing the
+                                            enterprise product catalog.</td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Restart the PDC REST Services Manager pods. If downtime is not a
+                    concern, both pods can be deleted and re-created by running the following
+                    command. Otherwise, delete one pod at a time, waiting for its replacement pod to
+                    have a "Running" status before deleting the next one.</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl --namespace </span><span class="italic">BrmNameSpace</span><span class="bold"> delete pods --selector=app.kubernetes.io/name=pdcrsm</span></pre>
+                           </li>
+                     </ol>
+                     <p>The following shows an example configuration for OAuth 2.0
+            authentication.</p>
+                     <div class="infoboxnote" id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__GUID-A09F2948-ADFC-4C3F-B832-6C6B70D20175">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>All <span class="bold">urlRegex</span> values in the file must be properly escaped with
+                    <span class="bold">\\</span>. The characters that must be escaped are: <span class="bold">\.[]{}()&lt;&gt;*+-=!?
+                    ^$|</span>.
+                        </p>
+                        
+                     </div><pre class="oac_no_warn" dir="ltr">configEnv:
+    httpClients:
+        - urlRegex: "http://<span class="italic">hostname</span>:<span class="italic">port</span>/mobile/custom/catalogManagement/.*"
+          security:
+              oauth2:
+                  tokenEndpoint: "https://<span class="italic">idcs_hostname</span>/oauth2/v1/token"
+                  clientId: "fcb3443f6c504ed789ba38a78341b88a"
+                  username: "user"
+                  scope: "https://<span class="italic">hostname</span>urn:opc:resource:consumer::all"
+                  grantType: "password"
+secretValue:
+    httpClients:
+        - urlRegex: "http://<span class="italic">hostname</span>:<span class="italic">port</span>/mobile/custom/catalogManagement/.*"
+          security:
+              oauth2:
+                  clientSecret: <span class="italic">client_secret</span>
+                  password: <span class="italic">password</span></pre><p>The following shows an example configuration for Basic authentication:</p>
+                     <div class="infoboxnote" id="GUID-4759D5C4-02D6-43F1-802C-A084C4F5D3CF__GUID-3FCC7DF2-7C09-4B57-ABE9-28FB5C8A19FB">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>All <span class="bold">urlRegex</span> values in the file must be properly escaped with
+                    <span class="bold">\\</span>. The characters that must be escaped are: <span class="bold">\.[]{}()&lt;&gt;*+-=!?
+                    ^$|</span>.
+                        </p>
+                        
+                     </div><pre class="oac_no_warn" dir="ltr">configEnv:
+    httpClients:
+        - urlRegex: "http://<span class="italic">hostname</span>:<span class="italic">port</span>/mobile/custom/PublishingAPI.*"
+          security:
+              basicAuth:
+                 username: eccUser
+secretValue:
+    httpClients:
+        - urlRegex: "http://<span class="italic">hostname</span>:<span class="italic">port</span>/mobile/custom/PublishingAPI.*"
+          security:
+              basicAuth:
+                  password: <span class="italic">password</span></pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64" name="GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64"></a><h4 id="BRMNV-GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64" class="sect4">Enabling TLS in PDC REST Services
+        Manager</h4>
+                  <div>
+                     <p>You can enable TLS encryption in PDC REST Services Manager to secure the
+            communications it receives from your enterprise product catalog.</p>
+                     <p>To enable TLS in PDC REST Services Manager:</p>
+                     <ol id="GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64__OL_WN5_V1B_ZMB">
+                        <li>
+                           
+                           <p>Generate a self-signed SSL certificate:</p>
+                           
+                           <ol type="a" id="GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64__OL_HJ2_J4X_JBC">
+                              <li>
+                                 
+                                 <p>Create a directory for storing your SSL certificate that is accessible by
+                            the BRM Helm chart, such as <span class="bold">oc-cn-helm-chart/rsm_cert</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Generate an SSL certificate. For example, this creates a certificate file
+                            named <span class="bold">cert.pem</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">openssl req -x509 -newkey rsa:4096 -keyout openSSLKey.pem -out cert.pem -days 365 -nodes</span></pre>
+                                 </li>
+                              <li>
+                                 
+                                 <p>Generate a PKCS12 KeyStore file. For example, this creates a KeyStore
+                            file named <span class="bold">keystore.p12</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">openssl pkcs12 -export -out keyStore.p12 -inkey openSSLKey.pem -in cert.pem</span></pre>
+                                 </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Add these keys to your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-helm-chart</span>:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64__UL_YT4_YW1_ZMB">
+                              <li>
+                                 
+                                 <p><span class="bold">security.tlsVersions</span>: Set this to the list of TLS versions
+                            supported by PDC REST Services Manager, such as <span class="bold">TLSv1.2,TLSv1.3</span>.
+                            This is the default global value for PDC REST Services Manager.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdcrsm.configEnv.isTlsEnabled</span>: Set this to <span class="bold">true</span> to enable
+                            TLS encryption for PDC REST Services Manager.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdcrsm.configEnv.tlsVersions</span>: Set this to the list
+                            of supported TLS versions, such as <span class="bold">TLSv1.2,TLSv1.3</span>. 
+                                 </p>
+                                 
+                                 <div class="infoboxnote" id="GUID-C558D052-84E7-489F-9750-4CEA7F6D6B64__GUID-85878DCE-1DC2-4492-9340-7A27630ADE71">
+                                    <p class="notep1">Note:</p>
+                                    
+                                    <p>Set this key if you want to override the value set it
+                                    <span class="bold">security.tlsVersions</span> for communication with PDC or an
+                                enterprise product catalog.
+                                    </p>
+                                    
+                                 </div>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdcrsm.configEnv.tlsCertificatePath</span>: Set this to
+                            the path of the TLS certificate bundle relative to this Helm chart, such
+                            as <span class="bold">rsm_cert/keyStore.p12</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdcrsm.secretValue.tlsCertificatePassphrase</span>: Set
+                            this to the Base64-encrypted passphrase for the TLS certificate.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span><span class="italic"> BrmNameSpace</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>To apply the changes, re-create any previously existing PDC REST
+                    Services Manager pods:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl --namespace </span><span class="italic">BrmNameSpace</span><span class="bold"> delete pods --selector=app.kubernetes.io/name=pdcrsm</span></pre>
+                           </li>
+                     </ol>
+                     <p>After you enable TLS, connect to PDC REST Services Manager services using HTTPS only.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D4C67D98-396E-464B-946D-1591D09D1DEB" name="GUID-D4C67D98-396E-464B-946D-1591D09D1DEB"></a><h4 id="BRMNV-GUID-D4C67D98-396E-464B-946D-1591D09D1DEB" class="sect4">Enabling T3S in PDC REST Services
+        Manager</h4>
+                  <div>
+                     <p>Enable the T3S protocol in PDC REST Services Manager to secure its
+            communications to PDC.</p>
+                     <p>To enable T3S in PDC REST Services Manager:</p>
+                     <ol id="GUID-D4C67D98-396E-464B-946D-1591D09D1DEB__OL_X41_VG1_ZMB">
+                        <li>
+                           
+                           <p>Add these keys to your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-helm-chart</span>:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-D4C67D98-396E-464B-946D-1591D09D1DEB__UL_HN1_1BP_1NB">
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdcrsm.configEnv.useT3s</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdcrsm.configEnv.jksTrustStorePath</span>: Set this to the path of the
+                            JKS TrustStore for the PDC T3S connection, such as
+                                <span class="bold">rsm/truststore.jks</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>To apply the changes, re-create any previously existing PDC REST
+                    Services Manager pods:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl --namespace </span><span class="italic">BrmNameSpace</span><span class="bold"> delete pods --selector=app.kubernetes.io/name=pdcrsm</span></pre>
+                           </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D09988E0-6548-4FE7-9E10-3F8A52FFF415" name="GUID-D09988E0-6548-4FE7-9E10-3F8A52FFF415"></a><h4 id="BRMNV-GUID-D09988E0-6548-4FE7-9E10-3F8A52FFF415" class="sect4">Configuring Mapping of TMF620
+        priceType to BRM Events</h4>
+                  <div>
+                     <p>If you are using PDC REST Services Manager, you must configure the
+        mappings of BRM event names to the values your enterprise product catalog sends in the
+            <span class="bold">priceType</span> property of the <span class="bold">ProductOfferingPrice</span> element of the TMF620
+        payload.
+                     </p>
+                     <p>The mappings are configured in <span class="bold">configmap_pdcrsm_appeventCfg.yaml</span>. You
+            can add mappings as needed for your deployment or use the default mappings provided at
+            installation. 
+                     </p>
+                     <p>To add or edit mappings:</p>
+                     <ol id="GUID-D09988E0-6548-4FE7-9E10-3F8A52FFF415__OL_AYL_FQM_CQB">
+                        <li>
+                           
+                           <p>Open the <span class="bold">configmap_pdcrsm_appeventCfg.yaml</span> file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Edit the existing mappings, or use them as templates to add new ones. Use the
+                    following format:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="italic">pricetype</span> : "<span class="italic">eventname</span>" </pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-D09988E0-6548-4FE7-9E10-3F8A52FFF415__UL_H2M_4QM_CQB">
+                              <li>
+                                 
+                                 <p><span class="italic">pricetype</span> is the value sent in the <span class="bold">priceType</span> property of
+                            the <span class="bold">ProductOfferingPrice</span> element of the TMF620 payload.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">eventname</span> is the name of the BRM event the price type should be
+                            mapped to.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For example, the default mappings for one-time fees and usage events
+                    are:</p>
+                           <pre class="oac_no_warn" dir="ltr">ONE_TIME : "EventBillingProductFeePurchase"
+ONE_TIME_PRICE_PLAN : "EventBillingProductFeePurchase"
+USAGE : "EventSession"
+USAGE_PRICE_PLAN : "EventSession"</pre>
+                           </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Restart the PDC REST Services Manager pods. If downtime is not a
+                    concern, both pods can be deleted and re-created by running the following
+                    command. Otherwise, delete one pod at a time, waiting for its replacement pod to
+                    become "Running" before deleting the next one.</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl --namespace </span><span class="italic">BrmNameSpace</span><span class="bold"> delete pods --selector=app.kubernetes.io/name=pdcrsm</span></pre>
+                           </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

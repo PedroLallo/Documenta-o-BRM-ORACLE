@@ -1,0 +1,516 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Setting Up Payment Installments">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-34B07441-D270-4C83-9770-15B6C869CFE7">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>Setting Up Payment Installments</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Configuring and Collecting Payments ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring and Collecting Payments">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-and-collecting-payments.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T14:12:07-07:00">
+      <meta name="dcterms.title" content="Configuring and Collecting Payments ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86229-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-payment-methods1.html" title="Previous" type="text/html">
+      <link rel="next" href="customizing-payment-applications1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PAYMENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Setting Up Payment Installments","datePublished":"2024-02-09 06:02:16 GMT","dateModified":"2024-09-11 21:15:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-payment-methods1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="customizing-payment-applications1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Configuring and Collecting Payments </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Setting Up Payment Installments</li>
+            </ol>
+            <a id="GUID-34B07441-D270-4C83-9770-15B6C869CFE7" name="GUID-34B07441-D270-4C83-9770-15B6C869CFE7"></a>
+            
+            <h2 id="BRMPY-GUID-34B07441-D270-4C83-9770-15B6C869CFE7" class="sect2"><span class="enumeration_chapter">14 </span>Setting Up Payment Installments
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to set up your customers to pay their bills in installments in
+            Oracle Communications Billing and Revenue Management (BRM).</p>
+               <p> Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="setting-payment-installments1.html#GUID-1F453B92-ADAD-481E-8770-0DDF4D6FA62F">About Installments</a></li>
+                  <li><a href="setting-payment-installments1.html#GUID-C85E4E00-6DA0-463E-B818-03F943992F64">Setting Up Installments on Your System</a></li>
+                  <li><a href="setting-payment-installments1.html#GUID-3FD6AFB5-77B6-4700-9F50-7A3653767CF7">Applying Installment Charges</a></li>
+                  <li><a href="setting-payment-installments1.html#GUID-9B9A3C8E-2E55-4033-BEBA-BCAB85B6BB86">Updating an Installment Status</a></li>
+                  <li><a href="setting-payment-installments1.html#GUID-2FEA4E60-B9F0-4037-BF84-8AB08D5B04A3">Customizing Installments</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-1F453B92-ADAD-481E-8770-0DDF4D6FA62F" name="GUID-1F453B92-ADAD-481E-8770-0DDF4D6FA62F"></a><h3 id="BRMPY-GUID-1F453B92-ADAD-481E-8770-0DDF4D6FA62F" class="sect3">About Installments</h3>
+               <div>
+                  <p>Your customers can pay the amount they owe in multiple installments over
+            time. The amount your customer owes can be divided into equal or non-equal individual
+            installments. For example, a $1,200 bill could be split equally into six monthly
+            individual installments of $200 or unequally into one $600 installment and two monthly
+            installments of $300.</p>
+               </div>
+               <div class="sect3"><a id="GUID-77DECDB6-6F78-47A9-A8E5-AF3CEC767FEF" name="GUID-77DECDB6-6F78-47A9-A8E5-AF3CEC767FEF"></a><h4 id="BRMPY-GUID-77DECDB6-6F78-47A9-A8E5-AF3CEC767FEF" class="sect4">About Defining the Terms for an Installment Plan</h4>
+                  <div>
+                     <p> You define the terms for each installment plan your company offers by
+            creating an installment specification. An installment specification defines the minimum
+            amount for an individual installment, the types of customers and bills eligible for the
+            installment plan, its validity dates, and the number of unequal individual installments
+            allowed. For example, an installment specification could specify the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p>The minimum amount for an individual installment is $100.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Only customers from California (or a specific area) who owe more
+                    than $1000 are eligible for an installment plan.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The installment plan is valid for a certain period, such as from
+                    January through June.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Up to two unequal individual installments are allowed but must
+                    be scheduled at least 20 days apart.</p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-07A0DF46-97C3-4C55-A684-EC643F223587" name="GUID-07A0DF46-97C3-4C55-A684-EC643F223587"></a><h4 id="BRMPY-GUID-07A0DF46-97C3-4C55-A684-EC643F223587" class="sect4">About Creating Installments for
+        Customers</h4>
+                  <div>
+                     <p> An installment schedule is an agreement of payment between you and your
+            customer. The customer agrees to pay the due amount in installments at certain
+            intervals. Based on the number of installments, the due amount is divided into
+            appropriate individual installment amounts.</p>
+                     <p>The installment schedule is created on the bill or bill items using an
+            installment specification.</p>
+                     <p>By default, the total amount owed for the installment schedule is divided
+            equally into the specified number of monthly installment payments. However, the CSRs can
+            manually adjust the installment’s effective date and amount owed for the individual
+            installments. By default, the current date is considered the effective date for the
+            first installment. The due date is calculated based on the interval specified in the
+            customer’s payment agreement. The installment charge is billed immediately or is billed
+            in the next billing cycle.</p>
+                     <div class="infoboxnote" id="GUID-07A0DF46-97C3-4C55-A684-EC643F223587__GUID-CB5BBE44-26FA-444A-8B8D-7629874A363E">
+                        <p class="notep1">Note:</p>If the individual
+            installment amounts are changed, ensure that the total installment amount of the
+            installment schedule is equal to the total amount owed. For example, if the bill amount
+            is $1000, you create an installment schedule of $200 X 5 installments. The customer can
+            decide to pay $500 in one installment, $200 in the next, $100 in the next, and $200 in
+            the last installment. BRM allows this as long as the final bill amount adds up to $1000.
+            However, you will get an error if the installment amounts do not add up to the final
+            bill amount.
+                     </div>
+                     <p>The following scenarios explain how the installment schedule can be
+            created:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p>A customer purchases a device for $1,200 and wants to pay the amount
+                    in installments. The customer creates an installment schedule to pay for the
+                    amount owed in 12 equal individual installments of $100 per month.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>A customer has a bill amount of $2,400 and wants to pay the bill
+                    amount in non-equal installments. Based on the eligibility criteria, the
+                    customer can pay $1200 as the initial payment amount and then pay the remaining
+                    $1200 amount in 3 equal installments of $400 each.</p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D4A0DFFA-DA5F-4561-A319-B9112AF58EEF" name="GUID-D4A0DFFA-DA5F-4561-A319-B9112AF58EEF"></a><h4 id="BRMPY-GUID-D4A0DFFA-DA5F-4561-A319-B9112AF58EEF" class="sect4">About Installment Status</h4>
+                  <div>
+                     <p>When your customer creates an installment schedule, Billing Care creates an
+            installment schedule and an individual installment for each scheduled installment
+            payment. For example, if a customer creates an installment schedule with three
+            installment payments, Billing Care creates one installment schedule and three individual
+            installments.</p>
+                     <p> Billing Care indicates the status of an installment schedule with the
+            following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p><span class="bold">Open:</span> The customer has created an installment schedule and
+                    owes a balance.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Broken:</span> The customer missed all of the installment payments.
+                    That is, all individual installments have a <span class="bold">Broken</span> status.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Canceled:</span> The installment schedule is canceled.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Finished:</span> The customer has paid off the full amount.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p> Billing Care indicates the status of an individual installment with the
+            following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p><span class="bold">Open:</span> The individual installment has been scheduled and not
+                    charged.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Charged:</span> The installment charge has been added to the
+                    customer’s bill.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Broken:</span> The customer missed paying an installment payment.
+                    The customer’s bill is sent to collections.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Paid:</span> The individual installment is paid in full.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Canceled:</span> The individual installment is canceled.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-A2908208-0280-4EFB-AD40-D65DF27F2652" name="GUID-A2908208-0280-4EFB-AD40-D65DF27F2652"></a><h4 id="BRMPY-GUID-A2908208-0280-4EFB-AD40-D65DF27F2652" class="sect4">About Partial Installment Payments</h4>
+                  <div>
+                     <p> When a customer pays a partial installment amount, the individual installment
+                remains in <span class="bold">Charged</span> status and the customer still owes the remaining balance
+                by the due date. If the payment for the individual installment is not paid in full
+                by the due date, the individual installment status is changed to <span class="bold">Broken</span>.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-2D38A5FD-6DF9-4D74-B8F1-FAA72B661EF0" name="GUID-2D38A5FD-6DF9-4D74-B8F1-FAA72B661EF0"></a><h4 id="BRMPY-GUID-2D38A5FD-6DF9-4D74-B8F1-FAA72B661EF0" class="sect4">About Missed Installment Payments</h4>
+                  <div>
+                     <p> When a customer misses paying an installment payment by the due date, the
+            individual installment status changes to <span class="bold">Broken</span>. If it is the last installment,
+            the overall installment schedule status also changes to <span class="bold">Broken</span>. If the payment is
+            not made, the collection process takes care of the next steps as per the defined
+            rules.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-C97584AE-94C1-44E5-A518-021B7A619AF8" name="GUID-C97584AE-94C1-44E5-A518-021B7A619AF8"></a><h4 id="BRMPY-GUID-C97584AE-94C1-44E5-A518-021B7A619AF8" class="sect4">About Canceling an Installment
+        Schedule</h4>
+                  <div>
+                     <p>If a customer decides to pay any remaining amount for the installment in one
+            shot, CSRs can cancel the remaining installments. CSRs can cancel any installment
+            schedule with <span class="bold">Open</span> status. When an installment schedule is canceled, the
+                <span class="bold">pin_installment_status_change</span> utility changes the status of the installment
+            schedule from <span class="bold">Open</span> to <span class="bold">Canceled</span>. The utility also changes the status of all
+                <span class="bold">Open</span> individual installments to <span class="bold">Canceled</span>. However, the status of any
+                <span class="bold">Charged</span> or <span class="bold">Paid</span> individual installments is not changed and the
+            customer still owes the amount from <span class="bold">Charged</span> individual installments by their
+            original due date. BRM automatically applies the remaining balance from all the
+                <span class="bold">Canceled</span> individual installments to the customer’s bill in progress as a
+            one-time charge.
+                     </p>
+                     <p>For example, a customer has a bill due amount with 6 installment payments.
+            After paying a few (or none) of the installments, the customer decides to cancel the
+            remaining installments by paying the remaining due amount in full. When a customer
+            raises such a request, the CSR can cancel the installment schedule and the installment
+            status is changed to <span class="bold">Canceled</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-C97584AE-94C1-44E5-A518-021B7A619AF8__GUID-E406CD10-5539-45E0-9862-890E3B9ADABF">
+                        <p class="notep1">Note:</p>CSRs can only cancel the
+            installments that are in <span class="bold">Open</span> status.
+                     </div>
+                     <p> The following table shows an example where a customer has an open
+            installment schedule with four individual installments. If the customer decides to
+            cancel the installment schedule on April 10, the status of the installment schedule is
+            changed to <span class="bold">Canceled</span>, and the status of the individual installments are changed as
+            shown in <a href="setting-payment-installments1.html#GUID-C97584AE-94C1-44E5-A518-021B7A619AF8__GUID-44FE160E-59D8-4FC2-ABC4-7EE5B2190E31" title="Table providing a sample of installment statues.">Table 14-1</a>.
+                     </p>
+                     <div class="tblformal" id="GUID-C97584AE-94C1-44E5-A518-021B7A619AF8__GUID-44FE160E-59D8-4FC2-ABC4-7EE5B2190E31">
+                        <p class="titleintable">Table 14-1 Sample Individual Installment
+                Status</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Sample Individual Installment&#xA;                Status" summary="Table providing a sample of installment statues." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="16%" id="d13627e343">
+                                    <span class="bold">Installment Number</span>
+                                    
+                                 </th>
+                                 <th align="left" valign="bottom" width="23%" id="d13627e348">
+                                    <span class="bold">Effective Date</span>
+                                    
+                                 </th>
+                                 <th align="left" valign="bottom" width="14%" id="d13627e353">
+                                    <span class="bold">Billing Due Date</span>
+                                    
+                                 </th>
+                                 <th align="left" valign="bottom" width="17%" id="d13627e358">
+                                    <span class="bold">Amount Owed</span>
+                                    
+                                 </th>
+                                 <th align="left" valign="bottom" width="21%" id="d13627e363">
+                                    <span class="bold">Status Before Cancellation</span>
+                                    
+                                 </th>
+                                 <th align="left" valign="bottom" width="18%" id="d13627e368">
+                                    <span class="bold">Status After Cancellation</span>
+                                    
+                                 </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d13627e375" headers="d13627e343 ">1</td>
+                                 <td align="left" valign="top" width="23%" headers="d13627e375 d13627e348 ">March 1</td>
+                                 <td align="left" valign="top" width="14%" headers="d13627e375 d13627e353 ">March 15</td>
+                                 <td align="left" valign="top" width="17%" headers="d13627e375 d13627e358 ">$100</td>
+                                 <td align="left" valign="top" width="21%" headers="d13627e375 d13627e363 ">Paid</td>
+                                 <td align="left" valign="top" width="18%" headers="d13627e375 d13627e368 ">Paid</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d13627e388" headers="d13627e343 ">2</td>
+                                 <td align="left" valign="top" width="23%" headers="d13627e388 d13627e348 ">April 1</td>
+                                 <td align="left" valign="top" width="14%" headers="d13627e388 d13627e353 ">April 15</td>
+                                 <td align="left" valign="top" width="17%" headers="d13627e388 d13627e358 ">$100</td>
+                                 <td align="left" valign="top" width="21%" headers="d13627e388 d13627e363 ">Charged</td>
+                                 <td align="left" valign="top" width="18%" headers="d13627e388 d13627e368 ">Charged</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d13627e401" headers="d13627e343 ">3</td>
+                                 <td align="left" valign="top" width="23%" headers="d13627e401 d13627e348 ">May 1</td>
+                                 <td align="left" valign="top" width="14%" headers="d13627e401 d13627e353 ">May 15</td>
+                                 <td align="left" valign="top" width="17%" headers="d13627e401 d13627e358 ">$100</td>
+                                 <td align="left" valign="top" width="21%" headers="d13627e401 d13627e363 ">Open</td>
+                                 <td align="left" valign="top" width="18%" headers="d13627e401 d13627e368 ">Canceled</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d13627e414" headers="d13627e343 ">4</td>
+                                 <td align="left" valign="top" width="23%" headers="d13627e414 d13627e348 ">June 1</td>
+                                 <td align="left" valign="top" width="14%" headers="d13627e414 d13627e353 ">June 15</td>
+                                 <td align="left" valign="top" width="17%" headers="d13627e414 d13627e358 ">$100</td>
+                                 <td align="left" valign="top" width="21%" headers="d13627e414 d13627e363 ">Open</td>
+                                 <td align="left" valign="top" width="18%" headers="d13627e414 d13627e368 ">Canceled</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p> In this case, the customer is still required to pay the second installment
+            of $100 by April 15th. BRM adds a $200 charge for the canceled installments to the
+            customer’s bill in progress.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-C85E4E00-6DA0-463E-B818-03F943992F64" name="GUID-C85E4E00-6DA0-463E-B818-03F943992F64"></a><h3 id="BRMPY-GUID-C85E4E00-6DA0-463E-B818-03F943992F64" class="sect3">Setting Up Installments on Your
+        System</h3>
+               <div>
+                  <p>To set up BRM to support installments, do the following:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Create installment specifications in Billing Care. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-5D2FBBDC-1B25-4B39-9B2D-D3D7A12D1B7B" target="_blank">Installments</a>"</span> in <span class="italic">Billing
+                        Care Online Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create nightly cron jobs to run the following utilities:</p>
+                        
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              
+                              <p><span class="bold">pin_installments</span>
+                                 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="setting-payment-installments1.html#GUID-3FD6AFB5-77B6-4700-9F50-7A3653767CF7">Applying Installment Charges</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">pin_installment_status_change</span>
+                                 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="setting-payment-installments1.html#GUID-9B9A3C8E-2E55-4033-BEBA-BCAB85B6BB86">Updating an Installment Status</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>You can run the <span class="bold">pin_gen_notifications</span> utility to generate
+                    reminder messages for your customers a specified amount of time before their
+                    installment payment is due or their installment plan ends. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMCU-GUID-30FF77A1-7281-49A8-AF70-211B761D3483" target="_blank">Sending Messages to Customers
+                            through External Notification Applications</a>"</span> in <span class="italic">BRM Managing
+                        Customers</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Perform any customization to the installment process by using the
+                    policy opcodes. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-77B9E47A-063F-4C10-85A2-8F5738B299C3" target="_blank">Installment Opcode Workflows</a>"</span>
+                    in <span class="italic">BRM Opcode Guide</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create an installment schedule in Billing Care for customers who
+                    want to pay a bill in installments. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-8199D990-1E8E-4385-BD99-4C32E849B7D1" target="_blank">Creating an Installment
+                        Schedule</a>"</span> in <span class="italic">Billing Care Online Help</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-3FD6AFB5-77B6-4700-9F50-7A3653767CF7" name="GUID-3FD6AFB5-77B6-4700-9F50-7A3653767CF7"></a><h3 id="BRMPY-GUID-3FD6AFB5-77B6-4700-9F50-7A3653767CF7" class="sect3">Applying Installment Charges</h3>
+               <div>
+                  <p> The <span class="bold">pin_installments</span> utility applies the charges for an individual
+            installment to your customer’s bills on the specified effective date. If the installment
+            flag is set to <span class="bold">Bill Now Bill</span>, billing is triggered immediately. If that flag is
+            not set, the installment charges are applied to the next regular bill.
+                  </p>
+                  <p> For example, a customer’s installment due date is April 1st. On the
+            scheduled date, <span class="bold">pin_installments</span> changes the installment status from <span class="bold">Open</span>
+            to <span class="bold">Charged</span>.
+                  </p>
+                  <p> Example for the utility command:</p><pre class="pre codeblock"><code><span class="bold">pin_installments -verbose</span></code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-9B9A3C8E-2E55-4033-BEBA-BCAB85B6BB86" name="GUID-9B9A3C8E-2E55-4033-BEBA-BCAB85B6BB86"></a><h3 id="BRMPY-GUID-9B9A3C8E-2E55-4033-BEBA-BCAB85B6BB86" class="sect3">Updating an Installment Status</h3>
+               <div>
+                  <p> The <span class="bold">pin_installment_status_change</span> utility changes the status of the
+            individual installment of your customer’s bills, on the specified effective date. 
+                  </p>
+                  <p>When the payment is not received by the installment due date or when a
+            customer makes only a partial payment of the bill amount,
+                <span class="bold">pin_installment_status_change</span> changes the installment status from
+                <span class="bold">Charged</span> to <span class="bold">Broken</span>. The customer’s billing profile is sent to
+            collections management to take any further actions.
+                  </p>
+                  <p><span class="bold">pin_installment_status_change</span> changes the status of an open
+            installment to <span class="bold">Canceled</span>. Any remaining installment amount is included in the next
+            bill.
+                  </p>
+                  <p>When all the installments are made and no more payments due, the utility
+            changes the installment status to <span class="bold">Finished</span>.
+                  </p>
+                  <p>Once the installment status is changed from <span class="bold">Open</span> to <span class="bold">Charged</span>,
+                <span class="bold">pin_installment_status_change</span> changes the status to <span class="bold">Broken</span>,
+                <span class="bold">Canceled</span>, or <span class="bold">Paid</span>.
+                  </p>
+                  <p>Example for the utility command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_installment_status_change -verbose</span></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-2FEA4E60-B9F0-4037-BF84-8AB08D5B04A3" name="GUID-2FEA4E60-B9F0-4037-BF84-8AB08D5B04A3"></a><h3 id="BRMPY-GUID-2FEA4E60-B9F0-4037-BF84-8AB08D5B04A3" class="sect3">Customizing Installments</h3>
+               <div>
+                  <p> You can customize installments in the following ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p>Prepare the installment schedule specifications by using the
+                    PCM_OP_INSTALLMENT_POL_PREP_SCHEDULE_SPEC policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate the installment schedule specifications by using the
+                    PCM_OP_INSTALLMENT_POL_VALID_SCHEDULE_SPEC policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate the installment by using the
+                    PCM_OP_INSTALLMENT_POL_VALID_INSTALLMENT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Prepare the installment by using the PCM_OP_INSTALLMENT_POL_PREP_
+                    INSTALLMENT policy opcode.</p>
+                        
+                     </li>
+                  </ul>
+                  <p> For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-77B9E47A-063F-4C10-85A2-8F5738B299C3" target="_blank">Installment Opcode Workflows</a>"</span> in <span class="italic">BRM Opcode
+                Guide</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

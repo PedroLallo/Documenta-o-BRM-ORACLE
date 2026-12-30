@@ -1,0 +1,877 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Using the PDC Web Service">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Pricing Design Center (PDC) Web Service.">
+      <meta name="description" content="Learn how to use the Oracle Communications Pricing Design Center (PDC) Web Service.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-E8FEED56-2952-4588-B17B-2740B0E1F9C0">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Pricing Design Center (PDC) Web Service.">
+      <meta name="description" content="Learn how to use the Oracle Communications Pricing Design Center (PDC) Web Service.">
+      <title>Using the PDC Web Service</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="PDC Creating Product Offerings">
+      <meta property="og:description" content="Learn how to use the Oracle Communications Pricing Design Center (PDC) Web Service.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="PDC Creating Product Offerings">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="pdc-creating-product-offerings.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:55:37-07:00">
+      <meta name="dcterms.title" content="PDC Creating Product Offerings">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86230-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="enabling-charging-custom-events1.html" title="Previous" type="text/html">
+      <link rel="next" href="working-profiles1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PDC-PRODUCT-OFFERINGS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Using the PDC Web Service","description":"Learn how to use the Oracle Communications Pricing Design Center (PDC) Web Service.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="enabling-charging-custom-events1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="working-profiles1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-E8FEED56-2952-4588-B17B-2740B0E1F9C0" name="GUID-E8FEED56-2952-4588-B17B-2740B0E1F9C0"></a><a id="BRMPR1547"></a><a id="BRMPR1547"></a>
+         
+         <h2 id="BRMPR-GUID-E8FEED56-2952-4588-B17B-2740B0E1F9C0" class="sect2"><span class="enumeration_chapter">34 </span>Using the PDC Web Service
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use the Oracle Communications Pricing Design Center (PDC) Web
+        Service.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="using-pdc-web-service2.html#GUID-31605E59-084D-4FA4-A726-A24BF478BC42">About the PDC Web Service API</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-pdc-web-service2.html#GUID-467539F2-240C-4F69-9BB6-8766EA266EAB">About Using the PDC Web Service</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-pdc-web-service2.html#GUID-32629536-E040-4A96-97C3-7568897E16B7">Creating and Modifying Pricing Components</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-pdc-web-service2.html#GUID-9E657A2C-64B6-478C-AD8B-15971AE88FD8">Exporting Components</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMPR1548"></a><a id="BRMPR1548"></a><div class="props_rev_3"><a id="GUID-31605E59-084D-4FA4-A726-A24BF478BC42" name="GUID-31605E59-084D-4FA4-A726-A24BF478BC42"></a><h3 id="BRMPR-GUID-31605E59-084D-4FA4-A726-A24BF478BC42" class="sect3">About the PDC Web Service API</h3>
+               <div>
+                  <p>The PDC Web service application programming interface (API) allows other
+            Oracle applications as well as third-party applications to interact with PDC. Use the
+            PDC Web service API to: </p>
+                  <ul style="list-style-type: disc;" id="GUID-31605E59-084D-4FA4-A726-A24BF478BC42__UL_CXQ_QN5_CQB">
+                     <li>Create, modify, and export pricing components.</li>
+                     <li>
+                        
+                        <p>Create, modify, and export setup components.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create and export metadata and custom data.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>To use the PDC Web service API, the external application must call the PDC
+            Web service API through a custom client application. You can use any language that
+            supports Web services to access the API, for example, Java.</p>
+               </div>
+            </div><a id="BRMPR1549"></a><a id="BRMPR1549"></a><div class="sect2"><a id="GUID-467539F2-240C-4F69-9BB6-8766EA266EAB" name="GUID-467539F2-240C-4F69-9BB6-8766EA266EAB"></a><h3 id="BRMPR-GUID-467539F2-240C-4F69-9BB6-8766EA266EAB" class="sect3">About Using the PDC Web Service</h3>
+               <div>
+                  <p>To use the PDC Web service, you must:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Ensure that the SSL port for the WebLogic Server domain is enabled. See "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCIN-GUID-00651237-A49E-4B35-B08F-0418F8C497C3" target="_blank">Configuring SSL for the WebLogic Server Domain</a>" in
+                        <span class="italic">PDC Installation Guide</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Ensure that the following system properties are set in
+                    WebLogic Server:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>weblogic.security.TrustKeyStore</p>
+                           </li>
+                           <li>
+                              <p>weblogic.security.CustomTrustKeyStoreFileName</p>
+                           </li>
+                           <li>
+                              <p>weblogic.security.CustomTrustKeyStorePassPhrase</p>
+                           </li>
+                           <li>
+                              <p>weblogic.security.CustomTrustKeyStoreType</p>
+                           </li>
+                        </ul>
+                        <p>See the discussion about setting the system properties in the
+                    WebLogic Server Administration Console Help for more information.</p>
+                     </li>
+                     <li>
+                        <p>Ensure that the following BindingProvider properties are
+                    set in WebLogic Server:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>BindingProvider.USERNAME_PROPERTY</p>
+                           </li>
+                           <li>
+                              <p>BindingProvider.PASSWORD_PROPERTY</p>
+                           </li>
+                        </ul>
+                        <p>See the discussion about setting the BindingProvider properties
+                    in the WebLogic Server Administration Console Help for more
+                information.</p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMPR1731"></a><a id="BRMPR1731"></a><div class="props_rev_3"><a id="GUID-32629536-E040-4A96-97C3-7568897E16B7" name="GUID-32629536-E040-4A96-97C3-7568897E16B7"></a><h3 id="BRMPR-GUID-32629536-E040-4A96-97C3-7568897E16B7" class="sect3">Creating and Modifying Pricing
+        Components</h3>
+               <div>
+                  <p>To create or modify components with the PDC Web service:</p>
+                  <ul style="list-style-type: disc;" id="GUID-32629536-E040-4A96-97C3-7568897E16B7__UL_GRS_321_DQB">
+                     <li>
+                        
+                        <p>Create the XML file containing the components. See <span class="q">"<a href="using-pdc-web-service2.html#GUID-0206EB62-5F4C-44DA-96C0-8040515C60EA">About Creating the XML Files</a>"</span> for more information.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Use the PDC Web service to create or modify the components defined
+                    in the XML file. The PDC APIs are exposed as Web service operations through the
+                        <span class="bold">PricingGateway.wsdl</span> file. This file defines the Web service that can
+                    be called as well as the attributes required to call a specific operation.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>You can use the PDC Web services for the tasks shown in <a href="using-pdc-web-service2.html#GUID-32629536-E040-4A96-97C3-7568897E16B7__TABLE_VHG_BL1_DQB" title="This table lists tasks you can do related to creating and modifying PDC components and the operation you use for each one.">Table 34-1</a>.
+                  </p>
+                  <div class="tblformal" id="GUID-32629536-E040-4A96-97C3-7568897E16B7__TABLE_VHG_BL1_DQB">
+                     <p class="titleintable">Table 34-1 Create and Modify
+                Components</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Create and Modify&#xA;                Components" summary="This table lists tasks you can do related to creating and modifying&#xA;                PDC components and the operation you use for each one." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d90390e187">Task</th>
+                              <th align="left" valign="bottom" width="0%" id="d90390e189">Operation</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e193" headers="d90390e187 ">Create pricing components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e193 d90390e189 "><a href="using-pdc-web-service2.html#GUID-62F3ECC8-7B9E-4AE6-858C-A3F3562AEB27">CreatePricing</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e199" headers="d90390e187 ">Modify promoted pricing components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e199 d90390e189 "><a href="using-pdc-web-service2.html#GUID-EE5DF839-C80D-4B16-890B-F554BD962884">ModifyPricing</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e205" headers="d90390e187 ">Create pricing components and publish the components to
+                            the Oracle Communications Billing and Revenue Management (BRM)
+                            database.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e205 d90390e189 "><a href="using-pdc-web-service2.html#GUID-02E5A264-A00F-4213-9567-153C7935EE4E">CreatePricingAndSubmit</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e211" headers="d90390e187 ">Modify promoted pricing components and publish the
+                            components to the BRM database. </td>
+                              <td align="left" valign="top" width="0%" headers="d90390e211 d90390e189 "><a href="using-pdc-web-service2.html#GUID-8E2FCBED-4566-4929-86BD-34CCAB21F1B4">ModifyPricingAndSubmit</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e217" headers="d90390e187 ">Create setup components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e217 d90390e189 "><a href="using-pdc-web-service2.html#GUID-06ECAC97-8367-4F31-94B9-4C4C82246A81">createBusinessConfig</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e223" headers="d90390e187 ">Create setup components and publish the setup components
+                            to a billing system such as BRM.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e223 d90390e189 "><a href="using-pdc-web-service2.html#GUID-C15A73D6-28DC-4D3C-BA9D-1B2A061261E8">createBusinessConfigAndSubmit</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e229" headers="d90390e187 ">Modify setup components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e229 d90390e189 "><a href="using-pdc-web-service2.html#GUID-C1FEF469-08FE-4F6B-93F2-5680DE62AFB0">modifyBusinessConfig</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e235" headers="d90390e187 ">Modify setup components and publish the setup components
+                            to a billing system such as BRM.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e235 d90390e189 "><a href="using-pdc-web-service2.html#GUID-FE1E0EEE-25A5-4B69-BD2F-B4A8808E22F6">modifyBusinessConfigAndSubmit</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e241" headers="d90390e187 ">Create metadata.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e241 d90390e189 "><a href="using-pdc-web-service2.html#GUID-71EA52B5-B42B-4B10-BEAF-023819E3D404">createMetadata</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e247" headers="d90390e187 ">Create custom data.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e247 d90390e189 "><a href="using-pdc-web-service2.html#GUID-8E09FB66-D20F-4DA5-9DF2-6093495BA31C">createCustomFields</a></td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div><a id="BRMPR1730"></a><a id="BRMPR1730"></a><div class="props_rev_3"><a id="GUID-0206EB62-5F4C-44DA-96C0-8040515C60EA" name="GUID-0206EB62-5F4C-44DA-96C0-8040515C60EA"></a><h4 id="BRMPR-GUID-0206EB62-5F4C-44DA-96C0-8040515C60EA" class="sect4">About Creating the XML Files</h4>
+                  <div>
+                     <p>You need to create an XML file containing the components you want to use.
+            You can create:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>One consolidated XML file containing all the components</p>
+                        </li>
+                        <li>
+                           <p>Separate XML files for each type of component (for example, charge offers, discount
+                    offers, packages, and so on)</p>
+                        </li>
+                     </ul>
+                     <p>The XML files that you create must conform to the format detailed in the XSD
+            files for pricing components.</p>
+                     <p>The PDC Web service uses the <span class="bold">PricingGateway.xsd</span> file for creating or
+            modifying components in PDC. The XSD files describe the structure of the XML document.
+            The XML file you create must comply with the structure defined in the XSD. The
+                <span class="bold">PricingGateway.xsd</span> file is available at:
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">http://</span><span class="italic">hostName</span><span class="bold">:</span><span class="italic">sslPortNumber</span><span class="bold">/pdc/PricingGatewayPort?xsd=1</span>
+</pre><p>where:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="italic">hostName</span> is the host name of the machine on
+                    which PDC is deployed.
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="italic">sslPortNumber</span> is the SSL port number of the
+                    domain on which PDC is deployed.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-82F26F20-A46B-4F42-9CDF-C7469287647E" name="GUID-82F26F20-A46B-4F42-9CDF-C7469287647E"></a><h4 id="BRMPR-GUID-82F26F20-A46B-4F42-9CDF-C7469287647E" class="sect4">Sample Code to Call the PDC Web
+        Service</h4>
+                  <div>
+                     <p>Use the following sample code to call the PDC Web service:</p><pre class="oac_no_warn" dir="ltr">PricingGatewayPortType pricingGatewayPortType =(PricingGatewayPortType)Service.getPort(new QName("urn:PricingGateWay","PricingGatewayPort"),
+PricingGatewayPortType.class);
+
+Map&lt;String, Object&gt; rc = ((BindingProvider)pricingGatewayPortType).getRequestContext();
+rc. put(BindingProvider.ENDPOINT_ADDRESS_PROPERTY, http://<span class="italic">hostName</span>:<span class="italic">sslPortNumber</span>/pdc/PricingGatewayPort?WSDL));
+rc.put(BindingProvider.USERNAME_PROPERTY,<span class="italic">pdcUserName</span>);
+rc.put(BindingProvider.PASSWORD_PROPERTY,<span class="italic">pdcUserPassword</span>);
+
+UserContextType userContext = new UserContextType();
+userContext.setUserid(<span class="italic">"pdcUserName</span>");
+
+PricingInputXMLType pricingInputXMLType = new PricingInputXMLType();
+pricingInputXMLType.setUserContext(userContext);
+ByteArrayOutputStream bs = new ByteArrayOutputStream();
+ZipOutputStream out = new ZipOutputStream(bs);
+        FileInputStream fl = null;
+        try {
+            fl = new FileInputStream(new File(<span class="italic">pricing.xml</span>));
+            // Set the compression ratio
+            out.setLevel(Deflater.BEST_COMPRESSION);
+            ZipEntry ze = new ZipEntry(<span class="italic">PDC</span>);
+            out.putNextEntry(ze);
+            byte[] data = new byte[BUFFER_SIZE];            int count = 0;
+            BufferedInputStream in = new BufferedInputStream(fl);
+            while ((count = in.read(data, 0, BUFFER_SIZE)) != -1){
+                out.write(data, 0, count);
+            }
+        } catch (Exception e) {
+            throw e;
+        } finally {
+            if (fl != null) {
+                fl.close();
+            }
+            if (bs != null) {
+                bs.flush();
+            }
+            if (out != null) {
+                out.flush();
+                out.close();
+            }
+        }
+        byte[] bytesToRet = null;
+        if (bs != null) {
+            bytesToRet = bs.toByteArray();
+        }
+pricingInputXMLType.setXmlBinaryString(bytesToRet);
+
+PDCResponseType pDCResponseType = pricingGatewayPortType.<span class="italic">createPricingAndSubmit</span>(pricingInputXMLType);</pre></div>
+               </div><a id="BRMPR1554"></a><a id="BRMPR1553"></a><a id="BRMPR1554"></a><a id="BRMPR1553"></a><div class="sect3"><a id="GUID-62F3ECC8-7B9E-4AE6-858C-A3F3562AEB27" name="GUID-62F3ECC8-7B9E-4AE6-858C-A3F3562AEB27"></a><h4 id="BRMPR-GUID-62F3ECC8-7B9E-4AE6-858C-A3F3562AEB27" class="sect4">CreatePricing</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules for each type of pricing component. If the validation is successful, it retrieves the data from the XML file and creates the pricing components in PDC.
+                     </p>
+                     <p>The <span class="bold">CreatePricing</span> operation does not publish the pricing components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-62F3ECC8-7B9E-4AE6-858C-A3F3562AEB27__GUID-F036857A-F147-4376-BBD2-A8E23718D11F">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType createPricing(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div><a id="BRMPR1556"></a><a id="BRMPR1555"></a><a id="BRMPR1556"></a><a id="BRMPR1555"></a><div class="sect3"><a id="GUID-EE5DF839-C80D-4B16-890B-F554BD962884" name="GUID-EE5DF839-C80D-4B16-890B-F554BD962884"></a><h4 id="BRMPR-GUID-EE5DF839-C80D-4B16-890B-F554BD962884" class="sect4">ModifyPricing</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules for each type of pricing component. If the validation is successful, it retrieves the data from the XML file and updates the existing pricing components in PDC.
+                     </p>
+                     <p>The <span class="bold">ModifyPricing</span> operation does not publish the pricing components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-EE5DF839-C80D-4B16-890B-F554BD962884__GUID-85DF0F93-D7E0-43EF-AFF3-146DA5362617">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType modifyPricing(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div><a id="BRMPR1558"></a><a id="BRMPR1557"></a><a id="BRMPR1558"></a><a id="BRMPR1557"></a><div class="sect3"><a id="GUID-02E5A264-A00F-4213-9567-153C7935EE4E" name="GUID-02E5A264-A00F-4213-9567-153C7935EE4E"></a><h4 id="BRMPR-GUID-02E5A264-A00F-4213-9567-153C7935EE4E" class="sect4">CreatePricingAndSubmit</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules for each type of pricing component. If the validation is successful, it retrieves the data from the XML file, creates the pricing components in PDC, and publishes the pricing components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-02E5A264-A00F-4213-9567-153C7935EE4E__GUID-41086816-D0C4-4BCB-BA9A-5FBB3846A760">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType createPricingAndSubmit(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div><a id="BRMPR1560"></a><a id="BRMPR1559"></a><a id="BRMPR1560"></a><a id="BRMPR1559"></a><div class="sect3"><a id="GUID-8E2FCBED-4566-4929-86BD-34CCAB21F1B4" name="GUID-8E2FCBED-4566-4929-86BD-34CCAB21F1B4"></a><h4 id="BRMPR-GUID-8E2FCBED-4566-4929-86BD-34CCAB21F1B4" class="sect4">ModifyPricingAndSubmit</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules for each type of pricing component. If the validation is successful, it retrieves the data from the XML file, updates the existing pricing components in PDC, and publishes the pricing components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-8E2FCBED-4566-4929-86BD-34CCAB21F1B4__GUID-029B3EA9-6F15-4B7B-9448-8591F6A949C8">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType modifyPricingAndSubmit(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-06ECAC97-8367-4F31-94B9-4C4C82246A81" name="GUID-06ECAC97-8367-4F31-94B9-4C4C82246A81"></a><h4 id="BRMPR-GUID-06ECAC97-8367-4F31-94B9-4C4C82246A81" class="sect4">createBusinessConfig</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules
+            for each type of business config component. If the validation is successful, it
+            retrieves the data from the XML file and creates business config components in PDC.
+                     </p>
+                     <p>The <span class="bold">createBusinessConfig</span> operation does not publish the business
+            config components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-06ECAC97-8367-4F31-94B9-4C4C82246A81__GUID-3EB60225-782F-4098-A575-186D1C5D8445">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType createBusinessConfig(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-C15A73D6-28DC-4D3C-BA9D-1B2A061261E8" name="GUID-C15A73D6-28DC-4D3C-BA9D-1B2A061261E8"></a><h4 id="BRMPR-GUID-C15A73D6-28DC-4D3C-BA9D-1B2A061261E8" class="sect4">createBusinessConfigAndSubmit</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules
+            for each type of business config component. If the validation is successful, it
+            retrieves the data from the XML file, creates business config components in PDC, and
+            publishes the business config components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-C15A73D6-28DC-4D3C-BA9D-1B2A061261E8__GUID-693722D1-395E-4323-BE02-65124A1E0EE5">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType createBusinessConfigAndSubmit(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-C1FEF469-08FE-4F6B-93F2-5680DE62AFB0" name="GUID-C1FEF469-08FE-4F6B-93F2-5680DE62AFB0"></a><h4 id="BRMPR-GUID-C1FEF469-08FE-4F6B-93F2-5680DE62AFB0" class="sect4">modifyBusinessConfig</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules
+            for each type of business config component. If the validation is successful, it
+            retrieves the data from the XML file and updates the existing business config components
+            in PDC.
+                     </p>
+                     <p>The <span class="bold">modifyBusinessConfig</span> operation does not publish the business
+            config components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-C1FEF469-08FE-4F6B-93F2-5680DE62AFB0__GUID-5ABEA13B-C7DC-41EB-A6DC-AC0E2C94CDD1">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType modifyBusinessConfig(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-FE1E0EEE-25A5-4B69-BD2F-B4A8808E22F6" name="GUID-FE1E0EEE-25A5-4B69-BD2F-B4A8808E22F6"></a><h4 id="BRMPR-GUID-FE1E0EEE-25A5-4B69-BD2F-B4A8808E22F6" class="sect4">modifyBusinessConfigAndSubmit</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules
+            for each type of business config component. If the validation is successful, it
+            retrieves the data from the XML file and updates the existing business config components
+            in PDC, and publishes the business config components to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-FE1E0EEE-25A5-4B69-BD2F-B4A8808E22F6__GUID-EED05B8E-588B-468A-B69F-85314217AE27">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType modifyBusinessConfigAndSubmit(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-71EA52B5-B42B-4B10-BEAF-023819E3D404" name="GUID-71EA52B5-B42B-4B10-BEAF-023819E3D404"></a><h4 id="BRMPR-GUID-71EA52B5-B42B-4B10-BEAF-023819E3D404" class="sect4">createMetadata</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules
+            for each type of metadata component. If the validation is successful, it retrieves the
+            data from the XML file and creates metadata components in PDC.
+                     </p>
+                     <p>The <span class="bold">createMetadata</span> operation does not publish the metadata components
+            to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-71EA52B5-B42B-4B10-BEAF-023819E3D404__GUID-83C49D2D-E9B5-4720-A857-0DE3A62AF495">Syntax:</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType createMetadata(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-8E09FB66-D20F-4DA5-9DF2-6093495BA31C" name="GUID-8E09FB66-D20F-4DA5-9DF2-6093495BA31C"></a><h4 id="BRMPR-GUID-8E09FB66-D20F-4DA5-9DF2-6093495BA31C" class="sect4">createCustomFields</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">PricingGateway.xsd</span> file and the rules
+            for each type of custom fields. If the validation is successful, it retrieves the data
+            from the XML file and creates custom fields in PDC.
+                     </p>
+                     <p>The <span class="bold">createCustomFields</span> operation does not publish the custom fields
+            to the BRM database.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-8E09FB66-D20F-4DA5-9DF2-6093495BA31C__GUID-6B401749-4C6C-4B95-9A74-BFE81D7A6DC7">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.PDCResponseType createCustomFields(oracle.communications.brm.pdc.server.service.types.PricingInputXMLType param) throws oracle.communications.brm.pdc.server.service.PricingExceptionResponse;</pre></div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9E657A2C-64B6-478C-AD8B-15971AE88FD8" name="GUID-9E657A2C-64B6-478C-AD8B-15971AE88FD8"></a><h3 id="BRMPR-GUID-9E657A2C-64B6-478C-AD8B-15971AE88FD8" class="sect3">Exporting Components</h3>
+               <div>
+                  <p>You can use the PDC Web services for the tasks shown in <a href="using-pdc-web-service2.html#GUID-9E657A2C-64B6-478C-AD8B-15971AE88FD8__TABLE_E1J_PJ1_DQB" title="This table lists tasks related to exporting PDC components and the operation you use for each one.">Table 34-2</a>.
+                  </p>
+                  <div class="tblformal" id="GUID-9E657A2C-64B6-478C-AD8B-15971AE88FD8__TABLE_E1J_PJ1_DQB">
+                     <p class="titleintable">Table 34-2 Export Tasks</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Export Tasks" summary="This table lists tasks related to exporting PDC components and the&#xA;                operation you use for each one." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d90390e689">Task</th>
+                              <th align="left" valign="bottom" width="0%" id="d90390e691">Operation</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e695" headers="d90390e689 ">Export pricing components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e695 d90390e691 "><a href="using-pdc-web-service2.html#GUID-56B667E5-355F-4951-A51D-365B3D09896A">getPricingObjects</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e701" headers="d90390e689 ">Export setup components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e701 d90390e691 "><a href="using-pdc-web-service2.html#GUID-1DCADA5D-74F5-4084-8B91-F4F7F1B361AA">getBusinessConfigObjects</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e707" headers="d90390e689 ">Export metadata components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e707 d90390e691 "><a href="using-pdc-web-service2.html#GUID-B4F164C2-EFD2-44BE-AB7F-8A35A934112B">getMetadataObjects</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e713" headers="d90390e689 ">Export BRM components.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e713 d90390e691 "><a href="using-pdc-web-service2.html#GUID-7CC8B47B-413D-439D-A651-35975B7EE7CE">getBRMObjects</a></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d90390e719" headers="d90390e689 ">Export custom fields.</td>
+                              <td align="left" valign="top" width="0%" headers="d90390e719 d90390e691 "><a href="using-pdc-web-service2.html#GUID-432DE26C-507F-4115-85A4-F8EAB0F45DB7">getCustomFields</a></td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>PDC Web services use the <span class="bold">RetrieveInputXMLType</span> object as input for
+            exporting the PDC components. You can create the <span class="bold">RetrieveInputXMLType</span> object.
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p> Using the Setter Method. See <span class="q">"<a href="using-pdc-web-service2.html#GUID-65D392B5-CDD2-435F-9D69-B49EA5068A34">Creating RetrieveInputXMLType Object Using Setter Method</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p> Using the XML. See <span class="q">"<a href="using-pdc-web-service2.html#GUID-8E4C2CCA-659E-41E3-B180-FE096D322B72">Creating RetrieveInputXMLType Object Using XML</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-65D392B5-CDD2-435F-9D69-B49EA5068A34" name="GUID-65D392B5-CDD2-435F-9D69-B49EA5068A34"></a><h4 id="BRMPR-GUID-65D392B5-CDD2-435F-9D69-B49EA5068A34" class="sect4">Creating RetrieveInputXMLType Object Using Setter Method</h4>
+                  <div>
+                     <p>You can create the <span class="bold">RetrieveInputXMLType</span> object using setter methods (for example, pojos) with the required parameters to export components from PDC system.
+                     </p>
+                     <p>For example, to export pricing components you can create the object as follows:</p><pre class="oac_no_warn" dir="ltr">getPricingObjects() {
+ RetrieveResponseType response = new RetrieveResponseType();
+ RetrieveInputXMLType request = new RetrieveInputXMLType();
+ ObjectType objectType = new ObjectType();
+ WSPricingObject pricingObject = new WSPricingObject();
+ pricingObject.getPricingObjectType().add(WSPricingObjectType.ALTERATION_EXCLUSION);
+ objectType.setPricingObject(pricingObject);
+ request.setObjectType(objectType);
+ request.setAllReferences(false);
+ request.setIncludeFailedObjects(false);
+ request.setObsolete(false);
+ request.setReferences(false);
+ UserContextType userContext = new UserContextType();
+ userContext.setUserid("pdcuser");
+ request.setUserContext(userContext);
+ response = pricingGatewayPortType.getPricingObjects(request);
+ return response;
+}
+</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-8E4C2CCA-659E-41E3-B180-FE096D322B72" name="GUID-8E4C2CCA-659E-41E3-B180-FE096D322B72"></a><h4 id="BRMPR-GUID-8E4C2CCA-659E-41E3-B180-FE096D322B72" class="sect4">Creating RetrieveInputXMLType Object Using XML</h4>
+                  <div>
+                     <p>The PDC Web services use the <span class="bold">RetrievePricingGateway.xsd</span> file for exporting components from PDC. The XSD file describes the structure of the XML file. The XML file you create must comply with the structure defined in the XSD. The <span class="bold">RetrievePricingGateway.xsd</span> file is available at:
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">http://</span><span class="italic">hostName</span><span class="bold">:</span><span class="italic">sslPortNumber</span><span class="bold">/pdc/PricingGatewayPort?xsd=2</span>
+</pre><p>where:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="italic">hostName</span> is the host name of the machine on which PDC is deployed.
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="italic">sslPortNumber</span> is the SSL port number of the domain on which PDC is deployed.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>You need to manually set the required parameters in the XML file for indicating the objects that you want to export from the PDC system. The <span class="bold">RetrieveInputXMLType</span> object is then created by parsing this XML.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-A06C45F1-AA91-4CE5-982F-D29B8352D0D5" name="GUID-A06C45F1-AA91-4CE5-982F-D29B8352D0D5"></a><h4 id="BRMPR-GUID-A06C45F1-AA91-4CE5-982F-D29B8352D0D5" class="sect4">Parameters for Exporting PDC
+        Components</h4>
+                  <div>
+                     <p><a href="using-pdc-web-service2.html#GUID-A06C45F1-AA91-4CE5-982F-D29B8352D0D5__CIHBEBFF" title="This table describes the input parameters.">Table 34-3</a>  describes the parameters used for exporting PDC components.
+                     </p>
+                     <div class="tblformal" id="GUID-A06C45F1-AA91-4CE5-982F-D29B8352D0D5__CIHBEBFF">
+                        <p class="titleintable">Table 34-3 Parameters for Exporting PDC
+                Components</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Parameters for Exporting PDC&#xA;                Components" summary="This table describes the input parameters." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="31%" id="d90390e856">
+                            Parameter
+                        </th>
+                                 <th align="left" valign="bottom" width="69%" id="d90390e861">
+                            Description
+                        </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e868" headers="d90390e856 ">
+                                    
+                                    <p>objectType</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e868 d90390e861 ">
+                                    
+                                    <p>Specifies the object type to export. </p>
+                                    
+                                    <p>The valid values are <span class="bold">pricingObject</span>,
+                                    <span class="bold">businessConfigObject</span>, <span class="bold">brmObject</span>, and
+                                    <span class="bold">metadataObject</span>.
+                                    </p>
+                                    
+                                    <p>You can specify the pricing object type for exporting.
+                                For example, ALTERATION_RATE_PLAN, USC_MAP and so on. If pricing
+                                object type is not specified, all the pricing components are
+                                considered for exporting. This parameter is also applicable for
+                                setup components, metadata, and cross-reference data.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e897" headers="d90390e856 ">
+                                    
+                                    <p>references</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e897 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data including
+                                references.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e908" headers="d90390e856 ">
+                                    
+                                    <p>allReferences</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e908 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data including all
+                                references. This is applicable only when exporting pricing
+                                objects.</p>
+                                    
+                                    <p>When <span class="bold">allReferences</span> is set to <span class="bold">true</span> for
+                                pricing objects, the response is written separately into
+                                    <span class="bold">pricingObjectResponse</span>, <span class="bold">configObjectResponse</span>, and
+                                    <span class="bold">metadataObjectResponse</span> fields. If the export
+                                    <span class="bold">allReferences</span> is not set for pricing objects, the pricing
+                                object responses are written into <span class="bold">response</span> field.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e944" headers="d90390e856 ">
+                                    
+                                    <p>obsolete</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e944 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export obsolete data.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e955" headers="d90390e856 ">
+                                    
+                                    <p>includeFailedObjects</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e955 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data including failed
+                                objects.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e966" headers="d90390e856 ">
+                                    
+                                    <p>modifiedAfterDate</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e966 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data based on modified
+                                date.</p>
+                                    
+                                    <p><span class="bold">ModifiedAfterDate</span> supports the following
+                                formats:
+                                    </p>
+                                    
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          
+                                          <p>
+                                             <span class="italic">yyyy-mm-dd </span></p>
+                                          
+                                          <p>Example: 2010-01-05</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>
+                                             <span class="italic">yyyy-mm-dd'T'hh:mm:ss</span>
+                                             
+                                          </p>
+                                          
+                                          <p>Example: 2010-01-05T23:59:59</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>
+                                             <span class="italic">yyyy-mm-dd'T'hh:mm:ssz</span>
+                                             
+                                          </p>
+                                          
+                                          <p>Example: 2010-01-05T19:05:09GMT+05:30</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e1016" headers="d90390e856 ">
+                                    
+                                    <p>modifiedByUser</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e1016 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data based on the user who
+                                modified the data.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e1027" headers="d90390e856 ">
+                                    
+                                    <p>objectName</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e1027 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data based on object
+                                name.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e1038" headers="d90390e856 ">
+                                    
+                                    <p>UserContext</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e1038 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data for a specific user.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d90390e1049" headers="d90390e856 ">
+                                    
+                                    <p>productSpecName</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d90390e1049 d90390e861 ">
+                                    
+                                    <p>Specifies whether to export data based on product
+                                specification.</p>
+                                    
+                                    <p>This is applicable only when exporting pricing
+                                components.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-20FE15DD-FD33-40DE-9F64-FA5B05E07609" name="GUID-20FE15DD-FD33-40DE-9F64-FA5B05E07609"></a><h4 id="BRMPR-GUID-20FE15DD-FD33-40DE-9F64-FA5B05E07609" class="sect4">Web Service Response</h4>
+                  <div>
+                     <p>The PDC Web service operation first validates the input XML by comparing the XML
+   fields and its values against the values in the <span class="bold">RetrievePricingGateway.xsd</span> file. If the
+   validation is successful, it retrieves the objects from PDC and returns the data in
+    <span class="bold">RetrieveResponseType</span> object.
+                     </p>
+                     <p>Here is the structure of the <span class="bold">RetrieveResponseType</span> object:
+                     </p><pre class="oac_no_warn" dir="ltr">&lt;xsd:complexType name="RetrieveResponseType"&gt;
+ &lt;xsd:annotation&gt;
+  &lt;xsd:documentation&gt;Get Object Webservice Response&lt;/xsd:documentation&gt;
+ &lt;/xsd:annotation&gt;
+ &lt;xsd:sequence&gt;
+  &lt;xsd:element name="status" type="xsd:string"/&gt;
+  &lt;xsd:element name="errors" type="xsd:string" maxOccurs="unbounded" minOccurs="0"/&gt;
+  &lt;xsd:element name="response" type="xsd:base64Binary"/&gt;
+  &lt;xsd:element name="pricingObjectResponse" type="xsd:base64Binary"/&gt;
+  &lt;xsd:element name="configObjectResponse" type="xsd:base64Binary"/&gt;
+  &lt;xsd:element name="metadataObjectResponse" type="xsd:base64Binary"/&gt;
+ &lt;/xsd:sequence&gt;
+&lt;/xsd:complexType&gt;</pre><p>The <span class="bold">RetrieveResponseType</span> object contains the status of operation and the
+   exported object fields in the XML binary format based on the input provided in
+    <span class="bold">RetrieveInputXml</span> file. The status field value is either SUCCEEDED or FAILED. The
+    <span class="bold">RetrieveResponseType</span> object also capture errors occurred during the operation.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-6F0168DF-E81A-4F2F-B067-226BE31C9112" name="GUID-6F0168DF-E81A-4F2F-B067-226BE31C9112"></a><h4 id="BRMPR-GUID-6F0168DF-E81A-4F2F-B067-226BE31C9112" class="sect4">Processing the Response from Export/GET API</h4>
+                  <div>
+                     <p>When an export or GET operation is successful, you receive a response with the requested object data. You get the response as follows:</p><pre class="oac_no_warn" dir="ltr">response = pricingGatewayPortType.getPricingObjects(request);</pre><p>You can process the response object by using the following code in your
+            application:</p><pre class="oac_no_warn" dir="ltr">processResponse(RetrieveResponseType response) {
+byte[] zippedBinaryStr = response.getResponse();
+for (int i = 0; i &lt; response.getErrors().size(); i++) {
+  System.out.println("Cause : \n" + response.getErrors().get(i)+ "\n");
+}
+String status = response.getStatus(); //status values can be either SUCCEEDED or FAILED
+}
+</pre><p>Optionally, you can convert the response into the XML format by using the following code in your application:</p><pre class="oac_no_warn" dir="ltr">private static void writeToFile(byte[] zippedBinaryStr, String <span class="italic">filename</span>) throws Exception {
+        try {
+            FileOutputStream fpStream = new FileOutputStream(<span class="italic">filename</span>);
+            BufferedOutputStream bufferedStream = new BufferedOutputStream(fpStream);
+            extractZippedContentAndWriteXMLStream(zippedBinaryStr, bufferedStream);
+            bufferedStream.flush();
+            bufferedStream.close();
+            fpStream.flush();
+            fpStream.close();
+        } catch (IOException e) {
+            System.out.println("Exception caught when writing data to file");
+            throw e;
+        }
+    }
+   private static void extractZippedContentAndWriteXMLStream(byte[] binaryXMLString,
+BufferedOutputStream bufferedFileStream) throws Exception {
+        try (ByteArrayInputStream byteStrm = new ByteArrayInputStream(binaryXMLString);
+             ZipInputStream in = new ZipInputStream((byteStrm))) {
+             ZipEntry entry = in.getNextEntry();
+            //Transfer bytes from the ZIP file to the output file
+            if (entry != null &amp;&amp; in.available() &gt; 0) {
+                byte[] buf = new byte[BUFFER_SIZE];
+                int len = in.read(buf);
+                while (len &gt; 0) {
+                     bufferedFileStream.write(buf, 0, len);
+                    len = in.read(buf);
+                }
+                bufferedFileStream.flush();
+            }
+        } catch (Exception e) {
+            throw e;
+        }
+    }
+</pre><p>where <span class="italic">filename</span> is the path to the XML file for storing the output.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-56B667E5-355F-4951-A51D-365B3D09896A" name="GUID-56B667E5-355F-4951-A51D-365B3D09896A"></a><h4 id="BRMPR-GUID-56B667E5-355F-4951-A51D-365B3D09896A" class="sect4">getPricingObjects</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">RetrievePricingGateway.xsd</span> file. If
+            the validation is successful, it retrieves the pricing objects from PDC and returns the
+            data in <span class="bold">RetrieveResponseType</span> object.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-56B667E5-355F-4951-A51D-365B3D09896A__GUID-6D806552-6F75-433D-86BD-8F81E1EE697D">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.RetrieveResponseType getPricingObjects(oracle.communications.brm.pdc.server.service.types.RetrieveInputXMLType param) throws Exception;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-B4F164C2-EFD2-44BE-AB7F-8A35A934112B" name="GUID-B4F164C2-EFD2-44BE-AB7F-8A35A934112B"></a><h4 id="BRMPR-GUID-B4F164C2-EFD2-44BE-AB7F-8A35A934112B" class="sect4">getMetadataObjects</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">RetrievePricingGateway.xsd</span> file. If
+            the validation is successful, it retrieves the metadata object from PDC and returns the
+            data in <span class="bold">RetrieveResponseType</span> object.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-B4F164C2-EFD2-44BE-AB7F-8A35A934112B__GUID-989EC487-AA24-4026-AAC4-F72A789D4B9C">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.RetrieveResponseType getMetadataObjects(oracle.communications.brm.pdc.server.service.types.RetrieveInputXMLType param) throws Exception;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-432DE26C-507F-4115-85A4-F8EAB0F45DB7" name="GUID-432DE26C-507F-4115-85A4-F8EAB0F45DB7"></a><h4 id="BRMPR-GUID-432DE26C-507F-4115-85A4-F8EAB0F45DB7" class="sect4">getCustomFields</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">RetrievePricingGateway.xsd</span> file. If
+            the validation is successful, it retrieves the custom fields from PDC and returns the
+            data in <span class="bold">RetrieveResponseType</span> object.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-432DE26C-507F-4115-85A4-F8EAB0F45DB7__GUID-D9B9B2CF-F7A8-4462-8A1E-BE72E2620E45">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.RetrieveResponseType getCustomFields(oracle.communications.brm.pdc.server.service.types.RetrieveInputXMLType param) throws Exception;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-1DCADA5D-74F5-4084-8B91-F4F7F1B361AA" name="GUID-1DCADA5D-74F5-4084-8B91-F4F7F1B361AA"></a><h4 id="BRMPR-GUID-1DCADA5D-74F5-4084-8B91-F4F7F1B361AA" class="sect4">getBusinessConfigObjects</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">RetrievePricingGateway.xsd</span> file. If
+            the validation is successful, it retrieves the business config from PDC and returns the
+            data in <span class="bold">RetrieveResponseType</span> object.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-1DCADA5D-74F5-4084-8B91-F4F7F1B361AA__GUID-9D7D52D6-87BD-45A1-9204-C46847510B6A">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.RetrieveResponseType getBusinessConfigObjects(oracle.communications.brm.pdc.server.service.types.RetrieveInputXMLType param) throws Exception;</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-7CC8B47B-413D-439D-A651-35975B7EE7CE" name="GUID-7CC8B47B-413D-439D-A651-35975B7EE7CE"></a><h4 id="BRMPR-GUID-7CC8B47B-413D-439D-A651-35975B7EE7CE" class="sect4">getBRMObjects</h4>
+                  <div>
+                     <p>This Web service operation validates the input XML by comparing the XML
+            fields and values against the values in the <span class="bold">RetrievePricingGateway.xsd</span> file. If
+            the validation is successful, it retrieves the BRM object from PDC and returns the data
+            in <span class="bold">RetrieveResponseType</span> object.
+                     </p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-7CC8B47B-413D-439D-A651-35975B7EE7CE__GUID-2F5ABC44-CE6A-44CE-A6AD-57AD8CD20D2A">Syntax</p>
+                     </div><pre class="oac_no_warn" dir="ltr">public oracle.communications.brm.pdc.server.service.types.RetrieveResponseType getBRMObjects(oracle.communications.brm.pdc.server.service.types.RetrieveInputXMLType param) throws Exception;</pre></div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

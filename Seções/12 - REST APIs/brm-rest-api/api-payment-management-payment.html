@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>REST Services Manager API for Billing and Revenue Management - Payment REST Endpoints</title>
+		<link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+		<meta name="dcterms.dateCopyrighted" content="2020, 2024">
+		<meta name="dcterms.category" content="industries">
+		<meta name="dcterms.identifier" content="F86187-02">
+		
+		
+		<link rel="stylesheet" href="/sp_common/rest-template/ohc-rest-template/css/rest.css">
+        <script>
+            document.write('<style type="text/css">');
+            document.write('body > .noscript, body > .noscript ~ * { opacity: 0; }');
+            document.write('</style>');
+        </script>
+        <script data-main="/sp_common/rest-template/ohc-rest-template/js/rest-config" src="/sp_common/rest-template/requirejs/require.js"></script>
+        <script>
+            if(window.require === undefined) {
+                document.write('<script data-main="sp_common/rest-template/ohc-rest-template/js/rest-config" src="sp_common/rest-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/rest-template/ohc-rest-template/css/rest.css" rel="stylesheet">');
+            }
+        </script>
+			
+
+        <meta name="description" content="The BRM REST Services Manager API supports the following: TMF 666: Account Management API Retrieves billing cycle specifications (bill units and bill unit infos in BRM).">
+        <meta property="og:site_name" content="Oracle Help Center">
+        <meta property="og:title" content="REST Services Manager API for Billing and Revenue Management">
+        <meta property="og:description" content="The BRM REST Services Manager API supports the following: TMF 666: Account Management API Retrieves billing cycle specifications (bill units and bill unit infos in BRM).">
+        <meta name="generator" content="Oracle REST API Publisher 1.4.0">
+		<meta name="date" content="2024-06-06 14:24:12 UTC">
+        <link rel="shortcut icon" href="/sp_common/rest-template/ohc-common/img/favicon.ico">
+        <meta name="application-name" content="REST Services Manager API for Billing and Revenue Management">
+        <link type="application/swagger+json" title="OpenAPI 3.0" href="openapi.json" rel="alternate">
+        <link rel="prev" href="op-createfulfillbilling-post.html" title="Previous" type="text/html">
+        <link rel="next" href="op-payment-post.html" title="Next" type="text/html">
+    
+    <meta name="dcterms.created" content="2024-06-06T14:29:19+00:00">
+    <meta name="dcterms.title" content="REST Services Manager API for Billing and Revenue Management">
+    <meta name="dcterms.isVersionOf" content="BRM-REST-API">
+    <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+    <meta name="dcterms.release" content="15.0">
+  <script id="ssot-metadata" type="application/json"> {"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}} </script>
+    <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"REST Services Manager API for Billing and Revenue Management - Payment REST Endpoints","description":"The BRM REST Services Manager API supports the following: TMF 666: Account Management API Retrieves billing cycle specifications (bill units and bill unit infos in BRM).","datePublished":"2023-10-31 03:50:57 GMT","dateModified":"2024-06-06 14:29:19 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+    <body>
+        <div class="noscript alert alert-danger text-center" role="alert">
+            <a class="pull-left" href="op-createfulfillbilling-post.html"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+            <a class="pull-right" href="op-payment-post.html">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+            <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        </div>
+        <article>
+            <header>
+                <ol class="breadcrumb">
+                    <li><a href="index.html">REST Services Manager API for Billing and Revenue Management</a></li>
+                    <li>Tasks</li>
+                    
+                      
+                      <li>
+                          
+                          Payment Management
+                          
+                      </li>
+                      
+                    
+                      
+                    
+                </ol>
+                
+                
+				   <p class="draftsubtitle"></p>
+				
+                
+                    <h2>Payment REST Endpoints</h2>
+                
+            </header>
+
+            <div class="clearfix">
+                <form class="form-inline endpoints pull-left">
+                    <label for="sortby" class="control-label">Sort by</label>
+
+                    <div id="sortby" class="btn-group" data-toggle="buttons">
+                        <label class="btn btn-primary active">
+                            <input type="radio" name="sort-radio" value="summary" autocomplete="off" checked> Task
+                        </label>
+                        <label class="btn btn-primary">
+                            <input type="radio" name="sort-radio" value="path" autocomplete="off"> Path
+                        </label>
+                        <label class="btn btn-primary">
+                            <input type="radio" name="sort-radio" value="method" autocomplete="off"> Method
+                        </label>
+                    </div>
+                </form>
+            </div>
+
+            <section>
+
+<div class="tab-content">
+<div role="tabpanel" class="tab-pane fade in active" id="summary-sort">
+<div class="panel panel-default">
+<div class="panel-heading">
+    
+        Payment Management/Payment
+    
+</div>
+<div class="panel-body">
+<div>Use for managing payments.</div>
+<dl class="list-group schema-properties">
+<dt>
+    <a href="op-payment-post.html">
+    
+        Create a Payment
+    
+</a>
+</dt><dd><div>Method: <span class="l-post">post</span></div><div>Path: <code>/payment</code></div></dd>
+<dt>
+    <a href="op-paymentallocation-post.html">
+    
+        Create a Payment Allocation for a Bill
+    
+</a>
+</dt><dd><div>Method: <span class="l-post">post</span></div><div>Path: <code>/paymentAllocation</code></div></dd>
+<dt>
+    <a href="op-payment-id-get.html">
+    
+        Get a Payment by ID
+    
+</a>
+</dt><dd><div>Method: <span class="l-get">get</span></div><div>Path: <code>/payment/{id}</code></div></dd>
+<dt>
+    <a href="op-payment-get.html">
+    
+        Get Payments
+    
+</a>
+</dt><dd><div>Method: <span class="l-get">get</span></div><div>Path: <code>/payment</code></div></dd>
+
+</dl>
+</div>
+</div>
+</div>
+<div role="tabpanel" class="tab-pane fade" id="path-sort"></div>
+<div role="tabpanel" class="tab-pane fade" id="method-sort"></div>
+</div>
+            </section>
+        </article>
+    </body>
+</html>

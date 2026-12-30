@@ -1,0 +1,230 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Tracing BRM REST Services Manager Cloud Native">
+      <meta name="abstract" content="Learn how to use Zipkin to trace the flow of API calls made to BRM REST Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud native system.">
+      <meta name="description" content="Learn how to use Zipkin to trace the flow of API calls made to BRM REST Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud native system.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-05A309C1-C786-4566-9D2C-41F3CBDED3A6">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use Zipkin to trace the flow of API calls made to BRM REST Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud native system.">
+      <meta name="description" content="Learn how to use Zipkin to trace the flow of API calls made to BRM REST Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud native system.">
+      <title>Tracing BRM REST Services Manager Cloud Native</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to use Zipkin to trace the flow of API calls made to BRM REST Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud native system.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-brm-rest-services-manager-cloud-native2.html" title="Previous" type="text/html">
+      <link rel="next" href="tracing-opcode-processes.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Tracing BRM REST Services Manager Cloud Native","description":"Learn how to use Zipkin to trace the flow of API calls made to BRM REST Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud native system.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-brm-rest-services-manager-cloud-native2.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="tracing-opcode-processes.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-05A309C1-C786-4566-9D2C-41F3CBDED3A6" name="GUID-05A309C1-C786-4566-9D2C-41F3CBDED3A6"></a>
+         
+         <h2 id="BRMNS-GUID-05A309C1-C786-4566-9D2C-41F3CBDED3A6" class="sect2"><span class="enumeration_chapter">15 </span>Tracing BRM REST Services Manager
+        Cloud Native
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use Zipkin to trace the flow of API calls made to BRM REST
+        Services Manager in your Oracle Communications Billing and Revenue Management (BRM) cloud
+        native system.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-05A309C1-C786-4566-9D2C-41F3CBDED3A6__UL_EMC_MT4_CVB">
+                  <li>
+                     
+                     <p><a href="tracing-brm-rest-services-manager-cloud-native.html#GUID-15EFB2F9-8649-4B6A-B6F7-EA4DB983F2AF">About BRM REST Services Manager Tracing</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="tracing-brm-rest-services-manager-cloud-native.html#GUID-433FE1A0-9530-4458-A916-CA2EA81F1AF4">Securing Communication with Zipkin</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="tracing-brm-rest-services-manager-cloud-native.html#GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB">Enabling Tracing in BRM REST Services Manager</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-15EFB2F9-8649-4B6A-B6F7-EA4DB983F2AF" name="GUID-15EFB2F9-8649-4B6A-B6F7-EA4DB983F2AF"></a><h3 id="BRMNS-GUID-15EFB2F9-8649-4B6A-B6F7-EA4DB983F2AF" class="sect3">About BRM REST Services Manager
+        Tracing</h3>
+               <div>
+                  <p>You can trace the flow of REST API calls made to BRM REST Services Manager using
+            Zipkin, an open-source tracing system. For more information, see the Zipkin website:
+                <a href="https://zipkin.io/" target="_blank">https://zipkin.io/</a>.
+                  </p>
+                  <p>To set up tracing in BRM REST Services Manager cloud native:</p>
+                  <ol id="GUID-15EFB2F9-8649-4B6A-B6F7-EA4DB983F2AF__OL_AHK_WYN_CVB">
+                     <li>
+                        
+                        <p>Install Zipkin. See the Zipkin Quickstart documentation: <a href="https://zipkin.io/pages/quickstart.html" target="_blank">https://zipkin.io/pages/quickstart.html</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>(Optional) Secure communication between BRM REST Services Manager and Zipkin. See
+                            <span class="q">"<a href="tracing-brm-rest-services-manager-cloud-native.html#GUID-433FE1A0-9530-4458-A916-CA2EA81F1AF4">Securing Communication with Zipkin</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable Zipkin tracing in BRM REST Services Manager cloud native. See <span class="q">"<a href="tracing-brm-rest-services-manager-cloud-native.html#GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB">Enabling Tracing in BRM REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+                  <p>Afterward, you can start tracing the flow of API calls to BRM REST Services
+            Manager using the Zipkin UI or Zipkin API.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-433FE1A0-9530-4458-A916-CA2EA81F1AF4" name="GUID-433FE1A0-9530-4458-A916-CA2EA81F1AF4"></a><h3 id="BRMNS-GUID-433FE1A0-9530-4458-A916-CA2EA81F1AF4" class="sect3">Securing Communication with
+        Zipkin</h3>
+               <div>
+                  <div class="section">To use secure communication with Zipkin: </div>
+                  <ol>
+                     <li><span>Create a client TrustStore that BRM REST Services Manager can use to connect to
+                    Zipkin.</span></li>
+                     <li><span>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set the
+                    following keys:</span><ul id="GUID-433FE1A0-9530-4458-A916-CA2EA81F1AF4__CHOICES_CHP_CYN_CVB">
+                           <li>
+                              
+                              <p><span class="bold">ocrsm.rsm.configEnv.trustStoreFileName</span>: The file name
+                            of the BRM REST Services Manager SSL certificate.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocrsm.rsm.secretVal.trustStorePassword</span>: The
+                            TrustStore password in Base64 format.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB" name="GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB"></a><h3 id="BRMNS-GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB" class="sect3">Enabling Tracing in BRM REST
+        Services Manager</h3>
+               <div>
+                  <div class="section">By default, tracing is disabled in BRM REST Services Manager cloud native. To
+            enable tracing with Zipkin:</div>
+                  <ol>
+                     <li class="stepexpand"><span>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set the
+                    following keys under <span class="bold">ocrsm.rsm.configEnv</span>:</span><ul id="GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB__CHOICES_CHP_CYN_CVB">
+                           <li>
+                              
+                              <p><span class="bold">isTracingEnabled</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">zipkinHostName</span>: Set this to the host name of the
+                            server on which Zipkin is running.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">zipkinPort</span>: Set this to the port number for
+                            Zipkin.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">zipkinProtocol</span>: Set this to <span class="bold">HTTP</span> or
+                                <span class="bold">HTTPS</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="stepexpand"><span>Deploy or redeploy the BRM Helm release by running the <span class="bold">helm install</span>
+                    command:</span><div>
+                           <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart &#x2013;-values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-A2A9A407-CC57-4776-9BAA-ADA4598EEDCB__UL_I4H_HKK_ZPB">
+                              <li>
+                                 
+                                 <p><span class="italic">BrmReleaseName</span> is the release name for
+                                    <span class="bold">oc-cn-helm-chart</span> and is used to track this installation
+                                instance.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">OverrideValuesFile</span> is the file name and path to
+                                your <span class="bold">override-values.yaml</span> file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">BrmNameSpace</span> is the namespace in which to create
+                                BRM Kubernetes objects for the BRM Helm chart.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </div>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

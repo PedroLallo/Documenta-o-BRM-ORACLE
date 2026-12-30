@@ -1,0 +1,1037 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Synchronizing Pricing Setup Components">
+      <meta name="abstract" content="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">
+      <meta name="description" content="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-01B07B03-9785-4D29-82DB-2901144D6953">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">
+      <meta name="description" content="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">
+      <title>Synchronizing Pricing Setup Components</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="PDC Creating Product Offerings">
+      <meta property="og:description" content="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="PDC Creating Product Offerings">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="pdc-creating-product-offerings.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:55:37-07:00">
+      <meta name="dcterms.title" content="PDC Creating Product Offerings">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86230-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="creating-pricing-setup-components1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-deliverables2.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PDC-PRODUCT-OFFERINGS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Synchronizing Pricing Setup Components","description":"Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="creating-pricing-setup-components1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-deliverables2.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-01B07B03-9785-4D29-82DB-2901144D6953" name="GUID-01B07B03-9785-4D29-82DB-2901144D6953"></a><a id="BRMPR1643"></a><a id="BRMPR1643"></a>
+         
+         <h2 id="BRMPR-GUID-01B07B03-9785-4D29-82DB-2901144D6953" class="sect2"><span class="enumeration_chapter">3 </span>Synchronizing Pricing Setup Components
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to synchronize Oracle Communications Billing and Revenue
+        Management (BRM) setup components, such as services and events, with Pricing Design Center
+        (PDC) by using the <span class="bold">SyncPDC</span> utility.
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-01B07B03-9785-4D29-82DB-2901144D6953__UL_QGV_NCX_DNB">
+                  <li>
+                     
+                     <p><a href="synchronizing-pricing-setup-components1.html#GUID-3EE02F3B-815C-456D-B260-7E330E6BB07C">About Synchronizing Setup Components</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="synchronizing-pricing-setup-components1.html#GUID-A7A5E3C4-2812-43CB-B464-6CD4B9190003">About the SyncPDC Utility</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="synchronizing-pricing-setup-components1.html#GUID-474CD938-0D25-4E06-A904-093A679A0129">Changing Display Names</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMPR1644"></a><a id="BRMPR1644"></a><div class="props_rev_3"><a id="GUID-3EE02F3B-815C-456D-B260-7E330E6BB07C" name="GUID-3EE02F3B-815C-456D-B260-7E330E6BB07C"></a><h3 id="BRMPR-GUID-3EE02F3B-815C-456D-B260-7E330E6BB07C" class="sect3">About Synchronizing Setup Components</h3>
+               <div>
+                  <p>When configuring a new PDC system, you use the <span class="bold">SyncPDC</span> utility to synchronize
+            the setup components defined in the billing and rating system with PDC. See <span class="q">"<a href="creating-pricing-setup-components1.html#GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE">Configuring Setup Components</a>"</span> for more information.
+                  </p>
+                  <div class="infoboxnote" id="GUID-3EE02F3B-815C-456D-B260-7E330E6BB07C__GUID-B1FA857A-CE1A-48D8-8B8F-DFF80F86066F">
+                     <p class="notep1">Note:</p>
+                     <p>Ensure that /<span class="bold">event</span>/<span class="bold">realtimeDiscount</span> does not exist in BRM during synchronization.
+                     </p>
+                  </div>
+                  <p><span class="bold">SyncPDC</span> synchronizes the following setup components:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>Account definitions</li>
+                     <li>Business profiles</li>
+                     <li>Event definitions</li>
+                     <li>General ledger (G/L) IDs</li>
+                     <li>Profile definitions</li>
+                     <li>Provisioning tags</li>
+                     <li>Service definitions</li>
+                     <li>Tax suppliers</li>
+                  </ul>
+                  <p>After these setup components are synchronized with PDC, you perform any
+            modifications in the system in which they were initially defined and then
+            resynchronized. </p>
+                  <p><span class="bold">SyncPDC</span> synchronizes only the changes from the previous synchronization. It generates reports for the components that it synchronizes. See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D">Generating Synchronization Reports</a>"</span> for more information.
+                  </p>
+                  <div class="infoboxnote" id="GUID-3EE02F3B-815C-456D-B260-7E330E6BB07C__GUID-3B46C196-FB03-4EED-8640-4E51450F3B88">
+                     <p class="notep1">Note:</p>After synchronizing these setup components using SyncPDC, you cannot
+                                    delete them from PDC or BRM.
+                  </div>
+                  <p>When synchronizing setup components, <span class="bold">SyncPDC</span> creates display names in PDC for the corresponding data objects and their fields. For example, it creates the <span class="bold">GsmTelephony</span> PDC name for the <span class="bold">/service/gsm/telephony</span> service name in BRM. You can change the PDC display name in PDC. For example, you can change <span class="bold">EventTelcoGsmVoice</span> to <span class="bold">Voice Call</span>. If you later run <span class="bold">SyncPDC</span> to resynchronize this event, it retains the name change. See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-474CD938-0D25-4E06-A904-093A679A0129">Changing Display Names</a>"</span> for more information about updating PDC display names.
+                  </p>
+                  <p>If you delete a setup component (or any of its fields) from the billing or rating system, you must manually remove the corresponding PDC component (or its fields) from the PDC database. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-15045E19-C85F-46C4-A30E-3B6B4096476E">Deleting Setup Components</a>"</span> for more information.
+                  </p>
+               </div>
+            </div><a id="BRMPR1645"></a><a id="BRMPR1645"></a><div class="props_rev_3"><a id="GUID-A7A5E3C4-2812-43CB-B464-6CD4B9190003" name="GUID-A7A5E3C4-2812-43CB-B464-6CD4B9190003"></a><h3 id="BRMPR-GUID-A7A5E3C4-2812-43CB-B464-6CD4B9190003" class="sect3">About the SyncPDC Utility</h3>
+               <div>
+                  <p>The <span class="bold">SyncPDC</span> utility runs as a server process in the background, continuously
+            checking for data to synchronize from BRM or the rating system with PDC. You can
+            schedule it to run immediately, at a specified time, or regularly at a specified time.
+            At any given time, you can stop the synchronization by stopping <span class="bold">SyncPDC</span>. See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-5C0F71C4-2218-4AB8-89A6-C708E1A73720">Stopping SyncPDC</a>"</span> for more information.
+                  </p>
+               </div><a id="BRMPR1646"></a><a id="BRMPR1646"></a><div class="props_rev_3"><a id="GUID-268A2C68-E849-4D86-9186-6E77C3D2ECCC" name="GUID-268A2C68-E849-4D86-9186-6E77C3D2ECCC"></a><h4 id="BRMPR-GUID-268A2C68-E849-4D86-9186-6E77C3D2ECCC" class="sect4">Prerequisites for Running SyncPDC</h4>
+                  <div>
+                     <p>Before you run <span class="bold">SyncPDC</span>, do the following:
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Start the transformation engines for the rating systems. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA-GUID-039FC7F7-37A3-4219-B8CC-A225A15AFC53" target="_blank">Starting the Transformation
+                            Engines</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Include the <span class="italic">PDC_home</span><span class="bold">/apps/bin</span> directory in your PATH environment variable, where <span class="italic">PDC_home</span> is the directory in which you installed the PDC software. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Configure the
+                        <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span>
+                    file. See <a href="synchronizing-pricing-setup-components1.html#GUID-A93705B7-1276-4D97-A079-C048B91F38AE__CEGJHEII" title="This table describes the elements in the SyncPDCConfigration.xml XML file.">Table 3-1</a> for more information.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>To run <span class="bold">SyncPDC</span>, you must have <span class="bold">Pricing Design Admin</span> role privileges.
+                     </p>
+                  </div>
+               </div><a id="BRMPR1648"></a><a id="BRMPR1647"></a><a id="BRMPR1648"></a><a id="BRMPR1647"></a><div class="sect3"><a id="GUID-A93705B7-1276-4D97-A079-C048B91F38AE" name="GUID-A93705B7-1276-4D97-A079-C048B91F38AE"></a><h4 id="BRMPR-GUID-A93705B7-1276-4D97-A079-C048B91F38AE" class="sect4">About Configuring SyncPDC</h4>
+                  <div>
+                     <p><span class="bold">SyncPDC</span> uses the <span class="bold">SyncPDCConfiguration.xml</span> file, which contains
+            configuration settings for <span class="bold">SyncPDC</span> as well as connection information for Oracle
+            WebLogic Server Administration, the PDC server, and the cross-reference database. This
+            file is generated during PDC installation and is located in the
+                <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc</span> directory. By default, this
+            file contains the values that you provide during BRM Integration Pack installation. You
+            can change the default values by updating this file. 
+                     </p>
+                     <p>To update <span class="bold">SyncPDCConfiguration.xml</span>:
+                     </p>
+                     <ol id="GUID-A93705B7-1276-4D97-A079-C048B91F38AE__OL_WLR_ZBH_KNB">
+                        <li>
+                           
+                           <p>Open the
+                        <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span>
+                    file in a text editor or an XML editor.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Edit the file. See <a href="synchronizing-pricing-setup-components1.html#GUID-A93705B7-1276-4D97-A079-C048B91F38AE__CEGJHEII" title="This table describes the elements in the SyncPDCConfigration.xml XML file.">Table 3-1</a> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save and close the file.</p>
+                           
+                        </li>
+                     </ol>
+                     <p><a href="synchronizing-pricing-setup-components1.html#GUID-A93705B7-1276-4D97-A079-C048B91F38AE__CEGJHEII" title="This table describes the elements in the SyncPDCConfigration.xml XML file.">Table 3-1</a> lists the elements in <span class="bold">SyncPDCConfiguration.xml</span>, the usage of each element, and a description of how to specify each element based on the default version of the file. 
+                     </p>
+                     <div class="tblformalwide" id="GUID-A93705B7-1276-4D97-A079-C048B91F38AE__CEGJHEII">
+                        <p class="titleintable">Table 3-1 Elements in the SyncPDCConfiguration.xml File</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Elements in the SyncPDCConfiguration.xml File" summary="This table describes the elements in the SyncPDCConfigration.xml XML file." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="19%" id="d7748e321">Element</th>
+                                 <th align="left" valign="bottom" width="38%" id="d7748e324">Syntax</th>
+                                 <th align="left" valign="bottom" width="43%" id="d7748e327">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e332" headers="d7748e321 ">
+                                    <p>Configuration</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e332 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;Configuration&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e332 d7748e327 ">
+                                    <p>The root element of <span class="bold">SyncPDCConfiguration.xml</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e345" headers="d7748e321 ">
+                                    <p>walletConfiguration</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e345 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;walletConfiguration&gt;
+&nbsp;&nbsp;&lt;pdcWalletLocation&gt;<span class="italic">BRMIntegrationPackWallet</span>&lt;/pdcWalletLocation&gt;
+&lt;/walletConfiguration&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e345 d7748e327 ">
+                                    <p>Specifies the Oracle wallet that stores the sensitive information, such as database passwords, where <span class="italic">BRMIntegrationPackWallet</span> is the complete path to the Oracle wallet in BRM Integration Pack.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e361" headers="d7748e321 ">
+                                    <p>xrefDatabase</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e361 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;xrefDatabase&gt;
+&nbsp;&nbsp;&lt;connectionInfo&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;login&gt;<span class="italic">CrossRefUserName</span>&lt;/login&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;hostName&gt;<span class="italic">CrossRefHostName</span>&lt;/hostName&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;port&gt;<span class="italic">CrossRefPort</span>&lt;/port&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;serviceName&gt;<span class="italic">CrossRefServiceName</span>&lt;/serviceName&gt;
+&nbsp;&nbsp;&lt;/connectionInfo&gt;
+&lt;/xrefDatabase&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e361 d7748e327 ">
+                                    <p>Contains details about the cross-reference database, where:</p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">CrossRefUserName</span> specifies the cross-reference database user name
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">CrossRefHostName</span> specifies the IP address or the host name of the computer on which the cross-reference database is configured
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">CrossRefPort</span> specifies the port number assigned to the cross-reference database
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">CrossRefServiceName</span> specifies the name of the cross-reference database service
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e404" headers="d7748e321 ">
+                                    <p>pricingServer</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e404 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;pricingServer&gt;
+&nbsp;&nbsp;&lt;connectionInfo&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;hostName&gt;<span class="italic">PricingServerHostName</span>&lt;/hostName&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;port&gt;<span class="italic">PricingServerPort</span>&lt;/port&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;adminUser&gt;<span class="italic">AdminUserName</span>&lt;/adminUser&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pdcUser&gt;<span class="italic">PDCUser</span>&lt;/pdcUser&gt;
+&nbsp;&nbsp;&lt;/connectionInfo&gt;
+&lt;/pricingServer&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e404 d7748e327 ">
+                                    <p>Contains details about the PDC server, where: </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">PricingServerHostName</span> specifies the IP address or the host name of the computer on which PDC is deployed
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">PricingServerPort</span> specifies the port number of the domain on which PDC is deployed
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">AdminUserName</span> specifies the user name of the PDC server administrator 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">PDCUser</span> specifies the PDC user name
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e447" headers="d7748e321 ">
+                                    <p>transformationHome</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e447 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;transformationHome&gt;<span class="italic">TransformationHome</span>&lt;/transformationHome&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e447 d7748e327 ">
+                                    <p>Specifies the path to the directory that stores the transformation process IDs, where <span class="italic">TransformationHome</span> is the complete path to the directory.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e463" headers="d7748e321 ">
+                                    <p>syncPDCLogFileLocation</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e463 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;syncPDCLogFileLocation&gt;<span class="italic">SyncPDCLogFile</span>&lt;/syncPDCLogFileLocation&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e463 d7748e327 ">
+                                    <p>Specifies the path to the directory that stores <span class="bold">SyncPDC</span> log files, where <span class="italic">SyncPDCLogFile</span> is the complete path and the name of the log file.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e482" headers="d7748e321 ">
+                                    <p>brand</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e482 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;brand&gt;<span class="italic">BrandOption</span>&lt;/brand&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e482 d7748e327 ">
+                                    <p>Specifies whether PDC supports branding, where <span class="italic">BrandOption</span> is <span class="bold">enabled</span>
+                                or <span class="bold">disabled</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e504" headers="d7748e321 ">
+                                    <p>pdcSSL</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e504 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;pdcSSL&gt;<span class="italic">SSLOption</span>&lt;/pdcSSL&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e504 d7748e327 ">
+                                    <p>Specifies whether the PDC server supports SSL, where <span class="italic">SSLOption</span> is:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">enabled</span> to specify that PDC supports SSL. If SSL is enabled, <span class="bold">SyncPDC</span> uses the <span class="bold">t3s://</span><span class="italic">Host</span><span class="bold">:</span><span class="italic">Port</span> URL to access PDC
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">disabled</span> to specify that PDC does not support SSL. If SSL is disabled, <span class="bold">SyncPDC</span> uses the <span class="bold">t3://</span><span class="italic">Host</span><span class="bold">:</span><span class="italic">Port</span> URL to access PDC
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e555" headers="d7748e321 ">
+                                    <p>retryInfo</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e555 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;retryInfo&gt;
+&nbsp;&nbsp;&lt;retryInterval&gt;<span class="italic">RetryInterval</span>&lt;/retryInterval&gt;
+&nbsp;&nbsp;&lt;maxRetries&gt;<span class="italic">MaxRetries</span>&lt;/maxRetries&gt;
+&lt;/retryInfo&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e555 d7748e327 ">
+                                    <p>Contains the information about when and how many times <span class="bold">SyncPDC</span> should retry the synchronization process if it fails initially, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">RetryInterval</span> specifies the interval in seconds after which <span class="bold">SyncPDC</span> again tries to synchronize the data that was not previously synchronized
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">MaxRetries</span> specifies the maximum number of retries
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e588" headers="d7748e321 ">
+                                    <p>ECESync</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e588 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;ECESync&gt;<span class="italic">ECESyncOption</span>&lt;/ECESync&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e588 d7748e327 ">
+                                    <p>Specifies to synchronize BRM data with PDC, where <span class="italic">ECESyncOption</span> is:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">true</span> to synchronize BRM data with PDC to use Oracle Communications Elastic
+                                        Charging Engine (ECE) for usage rating
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">false</span> to synchronize BRM data with PDC to use real-time and batch rating
+                                        engines for usage rating
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e615" headers="d7748e321 ">
+                                    <p>pdcXML</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e615 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;pdcXML&gt;<span class="italic">PDCData</span>&lt;/pdcXML&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e615 d7748e327 ">
+                                    <p>Specifies the path to the directory where <span class="bold">SyncPDC</span> creates the XML files containing the extracted data in PDC format, where <span class="italic">PDCData</span> is the complete path to the directory.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e635" headers="d7748e321 ">
+                                    <p>reportFileLocation</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e635 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;reportFileLocation&gt;<span class="italic">ReportLocation</span>&lt;/reportFileLocation&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e635 d7748e327 ">
+                                    <p>Specifies the path to the directory where <span class="bold">SyncPDC</span> stores the report of the synchronization process, where <span class="italic">ReportLocation</span> is the complete path to the directory.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e654" headers="d7748e321 ">
+                                    <p>brmExtractedXML</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e654 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;brmExtractedXML&gt;<span class="italic">BRMData</span>
+&lt;/brmExtractedXML&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e654 d7748e327 ">
+                                    <p>Specifies the path to the directory where <span class="bold">SyncPDC</span> creates the XML files containing the data extracted from the BRM database, where <span class="italic">BRMData</span> is the complete path to the directory.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e673" headers="d7748e321 ">
+                                    <p>pdcExtractedXML</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e673 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;pdcExtractedXML&gt;<span class="italic">PDCData</span>
+&lt;/pdcExtractedXML&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e673 d7748e327 ">
+                                    <p>Specifies the path to the directory where <span class="bold">SyncPDC</span> creates the XML files containing the data extracted from the PDC database, where <span class="italic">PDCData</span> is the complete path to the directory.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e692" headers="d7748e321 ">
+                                    <p>archiveFileLocation</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e692 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;archiveFileLocation&gt;<span class="italic">ArchiveFile</span>&lt;/archiveFileLocation&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e692 d7748e327 ">
+                                    <p>Specifies the path to the directory where a successfully processed file is archived, where <span class="italic">ArchiveFile</span> is the complete path to the directory. No archive file is created if there is no change from the previous synchronization.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e708" headers="d7748e321 ">
+                                    <p>skipBREMigration</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e708 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;skipBREMigration&gt;<span class="italic">SkipOption</span>&lt;/skipBREMigration&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e708 d7748e327 ">
+                                    <p>Specifies whether to skip synchronization of pipeline configuration data, where
+                                    <span class="italic">SkipOption</span> is either <span class="bold">true</span> or <span class="bold">false</span>. 
+                                    </p>
+                                    
+                                    <p>This element is ignored when ECE is enabled in your PDC
+                                system, where the <span class="bold">ECESync</span> option is set to <span class="bold">true</span>. 
+                                    </p>
+                                    
+                                    <p>The default value is <span class="bold">false</span> when you use PDC with
+                                Realtime Rating and Batch Rating Engines.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e745" headers="d7748e321 ">
+                                    <p>fieldSelection</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e745 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;fieldSelection&gt;
+&lt;targetEngine&gt;<span class="italic">TargetRatingEngine</span>&lt;/targetEngine&gt;
+&lt;eventFields&gt;
+&lt;eventName&gt;<span class="italic">EventName</span>&lt;/eventName&gt;
+&lt;fullyQualifiedName&gt;<span class="italic">EventFieldName</span>&lt;/fullyQualifiedName&gt;
+&lt;/eventFields&gt;
+&lt;/fieldSelection&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e745 d7748e327 ">
+                                    <p>Contains the information about the target rating engine and the BRM event fields provided as input to the target rating engine for usage rating.</p>
+                                    <p><span class="bold">&lt;targetEngine&gt; </span>element specifies the target rating engine used for usage rating, where: <span class="italic">TargetRatingEngine</span> is one of the following:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">Convergent Charging</span>. Specifies that ECE is used for usage rating.
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Realtime Charging</span>. Specifies that the real-time rating engine is used for usage rating.
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Batch Charging</span>. Specifies that the batch rating engine is used for usage rating.
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p><span class="bold">&lt;eventFields&gt;</span> element specifies the fields that are provided as input to <span class="italic">TargetRatingEngine</span>, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">EventName</span> specifies the class name of the BRM event; for example,/event.
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">EventFieldName</span> specifies the fully qualified name of the BRM event field that is provided as input to <span class="italic">TargetRatingEngine</span>; for example, PIN_FLD_NAME.
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p><span class="bold">Note: </span>Each <span class="bold">&lt;fieldSelection&gt;</span> element can have multiple <span class="bold">&lt;eventFields&gt;</span> elements but only one <span class="bold">&lt;targetEngine&gt;</span> element. To support multiple target rating engines, add the <span class="bold">&lt;fieldSelection&gt;</span> element for each target rating engine.
+                                    </p>
+                                    <p>Similarly, each <span class="bold">&lt;eventFields&gt;</span> element can have multiple <span class="bold">&lt;fullyQualifiedName&gt;</span> elements but only one <span class="bold">&lt;eventName&gt; </span>element. To rate multiple events, add the <span class="bold">&lt;eventFields&gt; </span>element for each event.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e838" headers="d7748e321 ">
+                                    <p>syncPDCBREConfig</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e838 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;syncPDCBREConfig&gt;
+&nbsp;&lt;containerDesc&gt;
+&nbsp;&nbsp;&lt;param&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;paramname&gt;<span class="italic">ParamName</span>&lt;/paramname&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;paramvalue&gt;<span class="italic">ParamValue</span>&lt;/paramvalue&gt;
+&nbsp;&nbsp;&lt;/param&gt;
+&nbsp;&lt;/containerDesc&gt;
+&nbsp;&lt;eventExtension&gt;
+&nbsp;&nbsp;&lt;param&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;paramname&gt;<span class="italic">BRMBatchRatingEventName</span>&lt;/paramname&gt;
+&lt;paramvalue&gt;<span class="italic">EventExtensionBlockName</span>&lt;/paramvalue&gt;
+&nbsp;&nbsp;&lt;/param&gt;
+&nbsp;&lt;/eventExtension&gt;
+&nbsp;&lt;serviceExtension&gt;
+&nbsp;&nbsp;&lt;param&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;paramname&gt;<span class="italic">BRMServiceName</span>&lt;/paramname&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;paramvalue&gt;<span class="italic">ServiceExtensionBlockName</span>&lt;/paramvalue&gt;
+&nbsp;&nbsp;&lt;/param&gt;
+&nbsp;&lt;/serviceExtension&gt;
+&lt;/syncPDCBREConfig&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e838 d7748e327 ">
+                                    <p>Contains the information about EDR container description data and delayed events and services for batch rating engine. </p>
+                                    <p>The <span class="bold">&lt;containerDesc&gt;</span> element specifies the EDR container description data that is used by the batch rating engine, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">ParamName</span> specifies the field name that defines the EDR container description name 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">ParamValue</span> specifies the value of <span class="italic">ParamName</span>. The EDR container description data that matched <span class="italic">ParamValue</span> is used as the base to synchronize EDR fields for events and services
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p>The <span class="bold">&lt;eventExtension&gt;</span> element specifies the mapping of a delayed event to the extension block name used in the batch rating engine, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">BRMBatchRatingEventName</span> specifies the delayed event name
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">EventExtensionBlockName</span> specifies the extension block name to which the delayed event is mapped
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p>Add <span class="bold">&lt;param&gt;</span> elements to the <span class="bold">&lt;eventExtension&gt;</span> elements for each <span class="italic">BRMBatchRatingEventName</span> and <span class="italic">EventExtensionBlockName</span> to include. 
+                                    </p>
+                                    <p>The <span class="bold">&lt;serviceExtension&gt;</span> element specifies the mapping of a BRM service to the extension block name used in the batch rating engine, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">BRMServiceName</span> specifies the BRM service name
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">ServiceExtensionBlockName</span> specifies the extension block name to which the BRM service is mapped
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p>Add <span class="bold">&lt;param&gt;</span> elements to the <span class="bold">&lt;serviceExtension&gt;</span> elements for each <span class="italic">BRMServiceName</span> and <span class="italic">ServiceExtensionBlockName</span> to include.
+                                    </p>
+                                    <p>For more information about the EDR container description, see the BRM documentation.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="19%" id="d7748e951" headers="d7748e321 ">
+                                    <p>scheduling</p>
+                                 </td>
+                                 <td align="left" valign="top" width="38%" headers="d7748e951 d7748e324 "><pre class="oac_no_warn" dir="ltr">&lt;scheduling&gt;
+&nbsp;&nbsp;&lt;runOnStartup&gt;<span class="italic">StartupOption</span>&lt;/runOnStartup&gt;
+&nbsp;&nbsp;&lt;startAt&gt;<span class="italic">StartTime</span>&lt;/startAt&gt;
+&nbsp;&nbsp;&lt;interval&gt;<span class="italic">Interval</span>&lt;/interval&gt;
+&lt;/scheduling&gt;</pre></td>
+                                 <td align="left" valign="top" width="43%" headers="d7748e951 d7748e327 ">
+                                    <p>Contains the scheduling configurations for <span class="bold">SyncPDC</span>.
+                                    </p>
+                                    <p>If the <span class="bold">&lt;scheduling&gt;</span> element is not present or its child elements are
+                                not defined correctly, <span class="bold">SyncPDC</span> runs immediately only
+                                once.
+                                    </p>
+                                    <p><span class="italic">StartupOption</span> specifies whether <span class="bold">SyncPDC</span> should run immediately:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">true</span> specifies that <span class="bold">SyncPDC</span> runs immediately in addition to the scheduled time
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">false</span> specifies that <span class="bold">SyncPDC</span> does not run immediately but at the scheduled time
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p><span class="italic">StartTime</span> specifies the time in <span class="italic">HH</span><span class="bold">:</span><span class="italic">MM</span> format when you want <span class="bold">SyncPDC</span> to start, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">HH</span> specifies hours between 00 and 23
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">MM</span> specifies minutes between 00 and 59
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p><span class="italic">Interval</span> specifies the frequency in <span class="italic">N</span><span class="bold">:</span><span class="italic">A</span> format at which you want to run <span class="bold">SyncPDC</span>, where:
+                                    </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="italic">N </span>is an integer
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="italic">A</span> is <span class="bold">D</span> for days, <span class="bold">H</span> for hours, or <span class="bold">M</span> for minutes
+                                          </p>
+                                       </li>
+                                    </ul>
+                                    <p>For example, to run <span class="bold">SyncPDC</span> every two days, enter:
+                                    </p><pre class="oac_no_warn" dir="ltr">&lt;interval&gt;2:D&lt;/interval&gt;</pre><p><span class="bold">Note:</span> <span class="bold">24:H</span> is not same as <span class="bold">1:D</span> due to daylight saving time.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div><a id="BRMPR1650"></a><a id="BRMPR1650"></a><div class="sect3"><a id="GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8" name="GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8"></a><h4 id="BRMPR-GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8" class="sect4">Running SyncPDC</h4>
+                  <div>
+                     <p>To run <span class="bold">SyncPDC</span>:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Ensure that transformation engines are running. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA-GUID-039FC7F7-37A3-4219-B8CC-A225A15AFC53" target="_blank">Starting the Transformation Engines</a>"</span> in <span class="italic">BRM
+            System Administrator's Guide</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Go to the <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Enter the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">startSyncPDC</span></pre><p>The <span class="bold">Enter Wallet Password</span> prompt appears.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Enter the BRM Integration Pack wallet password.</p>
+                           <p>A series of messages appears on the command prompt that indicate the synchronization status.</p>
+                           <p>For example:</p><pre class="oac_no_warn" dir="ltr">Clean up work item SYNC_EVENT...
+Work item SYNC_EVENT started (item 1 of 8).
+  Processing EXTRACT work action...
+  Work action EXTRACT completed.
+  Processing ANALYZE work action...
+  Work action ANALYZE completed.
+  Processing TRANSFORM work action...
+  Work action TRANSFORM completed.
+Processing LOAD work action...
+  Work action LOAD completed.
+Work item SYNC_EVENT completed.</pre><p>After the synchronization is complete, check the synchronization report available in the directory defined in the <span class="bold">&lt;reportFileLocation&gt;</span> element of the <span class="bold">SyncPDCConfiguration.xml </span>file.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPR1651"></a><a id="BRMPR1651"></a><div class="sect3"><a id="GUID-D3704F29-07A5-446B-A5D7-7CAC304FDE1E" name="GUID-D3704F29-07A5-446B-A5D7-7CAC304FDE1E"></a><h4 id="BRMPR-GUID-D3704F29-07A5-446B-A5D7-7CAC304FDE1E" class="sect4">Scheduling Synchronization </h4>
+                  <div>
+                     <p>You can schedule the data synchronization from BRM or rating systems with PDC by:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><a href="synchronizing-pricing-setup-components1.html#GUID-3AC15AC7-C28F-4A59-B2C9-2EEAA1D1C1F8">Running SyncPDC Immediately</a></p>
+                        </li>
+                        <li>
+                           <p><a href="synchronizing-pricing-setup-components1.html#GUID-7B430479-CCBA-42E8-8EB0-80369E70A662">Running SyncPDC at a Scheduled Time</a></p>
+                        </li>
+                        <li>
+                           <p><a href="synchronizing-pricing-setup-components1.html#GUID-74A0F126-70D4-46CD-901B-E90AE87F9359">Running SyncPDC Immediately and at a Scheduled Time</a></p>
+                        </li>
+                        <li>
+                           <p><a href="synchronizing-pricing-setup-components1.html#GUID-72DAAECD-EE7D-4F6E-B0E3-F2130D63A09F">Running SyncPDC at Recurring Scheduled Time</a></p>
+                        </li>
+                     </ul>
+                  </div><a id="BRMPR1652"></a><a id="BRMPR1652"></a><div class="props_rev_3"><a id="GUID-3AC15AC7-C28F-4A59-B2C9-2EEAA1D1C1F8" name="GUID-3AC15AC7-C28F-4A59-B2C9-2EEAA1D1C1F8"></a><h5 id="BRMPR-GUID-3AC15AC7-C28F-4A59-B2C9-2EEAA1D1C1F8" class="sect5">Running SyncPDC Immediately</h5>
+                     <div>
+                        <p>To run <span class="bold">SyncPDC</span> immediately instead of waiting for the next scheduled run time:
+                        </p>
+                        <ol>
+                           <li>
+                              <p>Open the <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span> file in a text editor or an XML editor.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;runOnStartup&gt;</span> element to <span class="bold">true</span>:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;runOnStartup&gt;true&lt;/runOnStartup&gt;</span>
+</pre></li>
+                           <li>
+                              <p>Save and close the file.</p>
+                           </li>
+                           <li>
+                              <p>(Optional) If <span class="bold">SyncPDC</span> is already running in the background, stop it. 
+                              </p>
+                              <p>See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-5C0F71C4-2218-4AB8-89A6-C708E1A73720">Stopping SyncPDC</a>"</span> for more information.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Run <span class="bold">SyncPDC</span>. See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>"</span> for more information.
+                              </p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div><a id="BRMPR1653"></a><a id="BRMPR1653"></a><div class="props_rev_3"><a id="GUID-7B430479-CCBA-42E8-8EB0-80369E70A662" name="GUID-7B430479-CCBA-42E8-8EB0-80369E70A662"></a><h5 id="BRMPR-GUID-7B430479-CCBA-42E8-8EB0-80369E70A662" class="sect5">Running SyncPDC at a Scheduled Time</h5>
+                     <div>
+                        <p>To run <span class="bold">SyncPDC</span> at a schedule time:
+                        </p>
+                        <ol>
+                           <li>
+                              <p>Open the <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span> file in a text editor or an XML editor.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;runOnStartup&gt;</span> element to <span class="bold">false</span>:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;runOnStartup&gt;false&lt;/runOnStartup&gt;</span>
+</pre></li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;startAt&gt;</span> element to the start time:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;startAt&gt;</span><span class="italic">HH:MM</span><span class="bold">&lt;/startAt&gt;</span>
+</pre><p>where:</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p><span class="italic">HH</span> specifies hours between 00 and 23
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">MM</span> specifies minutes between 00 and 59
+                                    </p>
+                                 </li>
+                              </ul>
+                              <p>For example, to run <span class="bold">SyncPDC</span> at 11:50 pm, enter:
+                              </p><pre class="oac_no_warn" dir="ltr">&lt;startAt&gt;23:50&lt;/startAt&gt;
+</pre></li>
+                           <li>
+                              <p>Save and close the file.</p>
+                           </li>
+                           <li>
+                              <p>Run <span class="bold">SyncPDC</span>.
+                              </p>
+                              <p>See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>"</span> for more information.
+                              </p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div><a id="BRMPR1654"></a><a id="BRMPR1654"></a><div class="props_rev_3"><a id="GUID-74A0F126-70D4-46CD-901B-E90AE87F9359" name="GUID-74A0F126-70D4-46CD-901B-E90AE87F9359"></a><h5 id="BRMPR-GUID-74A0F126-70D4-46CD-901B-E90AE87F9359" class="sect5">Running SyncPDC Immediately and at a Scheduled Time</h5>
+                     <div>
+                        <p>To run <span class="bold">SyncPDC</span> immediately and at a schedule time:
+                        </p>
+                        <ol>
+                           <li>
+                              <p>Open the <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span> file in a text editor or an XML editor.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;runOnStartup&gt;</span> element to <span class="bold">true</span>:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;runOnStartup&gt;true&lt;/runOnStartup&gt;</span>
+</pre></li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;startAt&gt;</span> element to the start time:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;startAt&gt;</span><span class="italic">HH:MM</span><span class="bold">&lt;/startAt&gt;</span>
+</pre><p>where:</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p><span class="italic">HH</span> specifies hours between 00 and 23
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">MM</span> specifies minutes between 00 and 59
+                                    </p>
+                                 </li>
+                              </ul>
+                              <p>For example, to run <span class="bold">SyncPDC </span>immediately and at 11:50 pm, enter:
+                              </p><pre class="oac_no_warn" dir="ltr">&lt;runOnStartup&gt;true&lt;/runOnStartup&gt;
+&lt;startAt&gt;23:50&lt;/startAt&gt;
+</pre></li>
+                           <li>
+                              <p>Save and close the file.</p>
+                           </li>
+                           <li>
+                              <p>Run <span class="bold">SyncPDC</span>.
+                              </p>
+                              <p>See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>"</span> for more information.
+                              </p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div><a id="BRMPR1655"></a><a id="BRMPR1655"></a><div class="props_rev_3"><a id="GUID-72DAAECD-EE7D-4F6E-B0E3-F2130D63A09F" name="GUID-72DAAECD-EE7D-4F6E-B0E3-F2130D63A09F"></a><h5 id="BRMPR-GUID-72DAAECD-EE7D-4F6E-B0E3-F2130D63A09F" class="sect5">Running SyncPDC at Recurring Scheduled Time</h5>
+                     <div>
+                        <p>To run <span class="bold">SyncPDC</span> at recurring scheduled time:
+                        </p>
+                        <ol>
+                           <li>
+                              <p>Open the <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span> file in a text editor or an XML editor.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;runOnStartup&gt;</span> element to <span class="bold">false</span>:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;runOnStartup&gt;false&lt;/runOnStartup&gt;</span></pre></li>
+                           <li>
+                              <p>Set the <span class="bold">&lt;startAt&gt;</span> element to the start time:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;startAt&gt;</span><span class="italic">HH:MM</span><span class="bold">&lt;/startAt&gt;</span></pre><p>where:</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p><span class="italic">HH</span> specifies hours between 00 and 23
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">MM</span> specifies minutes between 00 and 59
+                                    </p>
+                                 </li>
+                              </ul>
+                           </li>
+                           <li>
+                              <p>Specify the <span class="bold">&lt;interval&gt;</span> element as follows:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;interval&gt;</span><span class="italic">N:A</span><span class="bold">&lt;/interval&gt;</span></pre><p>where:</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p><span class="italic">N</span> is an integer
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">A</span> is <span class="bold">D</span> for days, <span class="bold">H</span> for hours, or <span class="bold">M</span> for minutes
+                                    </p>
+                                 </li>
+                              </ul>
+                              <p>For example, to run <span class="bold">SyncPDC</span> at 11:50 pm every day, enter:
+                              </p><pre class="oac_no_warn" dir="ltr">&lt;runOnStartup&gt;false&lt;/runOnStartup&gt;
+&lt;startAt&gt;23:50&lt;/startAt&gt;
+&lt;interval&gt;1:D&lt;/interval&gt;</pre></li>
+                           <li>
+                              <p>Save and close the file.</p>
+                           </li>
+                           <li>
+                              <p>Run <span class="bold">SyncPDC</span>.
+                              </p>
+                              <p>See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>"</span> for more information.
+                              </p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div><a id="BRMPR1656"></a><a id="BRMPR1656"></a><div class="props_rev_3"><a id="GUID-02B4DD57-BBBC-48CF-A297-D7FF575A2441" name="GUID-02B4DD57-BBBC-48CF-A297-D7FF575A2441"></a><h4 id="BRMPR-GUID-02B4DD57-BBBC-48CF-A297-D7FF575A2441" class="sect4">Synchronizing BRM Data with PDC to Use ECE for Usage Rating</h4>
+                  <div>
+                     <p>To synchronize BRM data with PDC to use ECE for usage rating:</p>
+                     <ol>
+                        <li>
+                           <p>Open the <span class="italic">BRM_Integration_Pack_Home</span><span class="bold">/apps/syncpdc/SyncPDCConfiguration.xml</span> file in a text editor or an XML editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Set the <span class="bold">&lt;ECESync&gt;</span> element to <span class="bold">true</span>:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;ECESync&gt;true&lt;/ECESync&gt;</span>
+</pre></li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Run <span class="bold">SyncPDC</span>.
+                           </p>
+                           <p>See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>"</span> for more information.
+                           </p>
+                        </li>
+                     </ol>
+                     <div class="infoboxnote" id="GUID-02B4DD57-BBBC-48CF-A297-D7FF575A2441__GUID-1C3D6E26-03DB-4646-8E09-EF959C6A318F">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>While synchronizing multiple events for the same service in the Pipeline
+                Manager, the<span class="bold"> IFW_REF_MAP</span> table may not get synchronized to PDC. This happens
+                if there are inconsistencies between the primary key constraint of the
+                    <span class="bold">IFW_REF_MAP</span> table and <span class="bold">LoadIfwConfig.xsd</span> configuration file.
+                    <span class="bold">SyncPDC</span> throws an error message indicating that the event is not
+                configured as a rating event in BRM. 
+                        </p>
+                        
+                        <p>To include multiple event mappings for the same service, you modify the
+                    <span class="bold">IFW_REF_MAP </span>table's primary key constraint to include the <span class="bold">REF_PARAM
+                </span>column with <span class="bold">ID</span> and <span class="bold">REF_OBJ</span>.<span class="bold"> </span></p>
+                        
+                        <p>Modify the <span class="bold">LoadIfwConfig.xsd </span>file to ensure the
+                    <span class="bold">IFW_REF_MAP_PrimaryKey_1</span> constraint in the <span class="bold">LoadIfwConfig.xsd</span> file
+                is the same as the primary key constraint in the <span class="bold">IFW_REF_MAP</span> table. To
+                reflect these changes:
+                        </p>
+                        
+                        <ol id="GUID-02B4DD57-BBBC-48CF-A297-D7FF575A2441__OL_BJV_2VB_R1C">
+                           <li>Go to the <span class="italic">Pipeline_home</span>/<span class="bold">tools/XmlLoader</span>
+                    directory.
+                           </li>
+                           <li>Create a copy of the <span class="bold">LoadIfwConfig.xsd</span> file. 
+                           </li>
+                           <li>
+                              
+                              <p>Modify the <span class="bold">LoadIfwConfig.xsd</span> file to add the
+                            <span class="bold">REF_PARAM</span> element:
+                              </p>
+                              <pre class="pre codeblock"><code>&lt;xs:element name="IFW_REF_MAP" type="TableType_IFW_REF_MAP" minOccurs="0" maxOccurs="unbounded"&gt;
+&lt;xs:key name="IFW_REF_MAP_PrimaryKey_1"&gt;
+&lt;xs:selector xpath="IFW_REF_MAP"/&gt;
+&lt;xs:field xpath="@ID"/&gt;
+&lt;xs:field xpath="@REF_OBJ"/&gt;
+&lt;xs:field xpath="@REF_PARAM"/&gt;
+&lt;/xs:key&gt;
+&lt;/xs:element&gt;</code></pre>
+                              </li>
+                           <li>Run the SyncPDC utility. See "<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>" for more information.
+                           </li>
+                        </ol>
+                        
+                     </div>
+                  </div>
+               </div><a id="BRMPR1657"></a><a id="BRMPR1657"></a><div class="sect3"><a id="GUID-5C0F71C4-2218-4AB8-89A6-C708E1A73720" name="GUID-5C0F71C4-2218-4AB8-89A6-C708E1A73720"></a><h4 id="BRMPR-GUID-5C0F71C4-2218-4AB8-89A6-C708E1A73720" class="sect4">Stopping SyncPDC</h4>
+                  <div>
+                     <p>You can stop <span class="bold">SyncPDC</span> at any time. If you stop <span class="bold">SyncPDC</span> while it is synchronizing data, it finishes the synchronization before stopping. 
+                     </p>
+                     <p>To stop <span class="bold">SyncPDC</span>, enter the following command: 
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">stopSyncPDC</span>
+</pre><p>A series of messages appears, indicating progress.</p>
+                     <p>For example:</p><pre class="oac_no_warn" dir="ltr">Previous process id :4381
+Killing child processes ...
+Killing process ...
+Cleaning temporary files ... 
+[1]  + Killed</pre></div>
+               </div><a id="BRMPR1659"></a><a id="BRMPR1660"></a><a id="BRMPR1658"></a><a id="BRMPR1659"></a><a id="BRMPR1660"></a><a id="BRMPR1658"></a><div class="props_rev_3"><a id="GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D" name="GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D"></a><h4 id="BRMPR-GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D" class="sect4">Generating Synchronization Reports</h4>
+                  <div>
+                     <p><span class="bold">SyncPDC </span>generates reports for the components that it synchronizes. If there are no changes from the previous synchronization, <span class="bold">SyncPDC</span> does not create a report.
+                     </p>
+                     <p>You specify the location of the <span class="bold">SyncPDC</span> report in the <span class="bold">&lt;reportFileLocation&gt;</span> element of the <span class="bold">SyncPDCConfiguration.xml</span> file.
+                     </p>
+                     <p>When synchronizing data from BRM with PDC, the <span class="bold">SyncPDC</span> report lists the object type for each setup component that is synchronized. It lists the PDC display name and the corresponding BRM or rating system name for each of the setup component objects. It also provides the total number of object types for each setup component that are synchronized.
+                     </p>
+                     <p><a href="synchronizing-pricing-setup-components1.html#GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D__BHCFBCEB">Figure 3-1</a> shows a sample <span class="bold">SyncPDC</span> report for BRM data.
+                     </p>
+                     <div class="figure" id="GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D__BHCFBCEB">
+                        <p class="titleinfigure">Figure 3-1 Sample SyncPDC Report for BRM Data</p><img height="516" width="972" src="img/usr_syncpdc_report.gif" alt="Description of Figure 3-1 follows" title="Description of Figure 3-1 follows" longdesc="img_text/usr_syncpdc_report.html"><br><a href="img_text/usr_syncpdc_report.html">Description of "Figure 3-1 Sample SyncPDC Report for BRM Data"</a></div>
+                     <p>When synchronizing data from ECE with PDC, the <span class="bold">SyncPDC</span> report provides the status of loading the XML files containing ECE data.
+                     </p>
+                     <p><a href="synchronizing-pricing-setup-components1.html#GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D__BHCBDDGI">Figure 3-2</a> shows a sample <span class="bold">SyncPDC</span> report for ECE data.
+                     </p>
+                     <div class="figure" id="GUID-AA52471A-813F-4823-BCFF-5B61B492FF1D__BHCBDDGI">
+                        <p class="titleinfigure">Figure 3-2 Sample SyncPDC Report for ECE Data</p><img height="276" width="224" src="img/usr_syncpdc_ecereport.gif" alt="Description of Figure 3-2 follows" title="Description of Figure 3-2 follows" longdesc="img_text/usr_syncpdc_ecereport.html"><br><a href="img_text/usr_syncpdc_ecereport.html">Description of "Figure 3-2 Sample SyncPDC Report for ECE Data"</a></div>
+                  </div>
+               </div><a id="BRMPR1661"></a><a id="BRMPR1661"></a><div class="props_rev_3"><a id="GUID-00D79EE8-192B-46F6-957A-A226E24E0330" name="GUID-00D79EE8-192B-46F6-957A-A226E24E0330"></a><h4 id="BRMPR-GUID-00D79EE8-192B-46F6-957A-A226E24E0330" class="sect4">Handling Synchronization Failures</h4>
+                  <div>
+                     <p>The most common reasons for a synchronization failure are as follows:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The billing or rating system is down</p>
+                        </li>
+                        <li>
+                           <p>After billing or rating system data was modified, the billing or rating system was not restarted. Hence, no data is available for synchronization with PDC</p>
+                        </li>
+                        <li>
+                           <p>The PDC system is down</p>
+                        </li>
+                        <li>
+                           <p>The transformation engines are down</p>
+                        </li>
+                        <li>
+                           <p>The transformation engines failed to process the PDC data and update the cross-reference database</p>
+                        </li>
+                        <li>
+                           <p>The billing or rating system database or the PDC database is down</p>
+                        </li>
+                     </ul>
+                  </div><a id="BRMPR1662"></a><a id="BRMPR1662"></a><div class="props_rev_3"><a id="GUID-2F0BFBAD-F4C5-46CD-9194-24776E5DAAAA" name="GUID-2F0BFBAD-F4C5-46CD-9194-24776E5DAAAA"></a><h5 id="BRMPR-GUID-2F0BFBAD-F4C5-46CD-9194-24776E5DAAAA" class="sect5">Reprocessing a Failed Synchronization</h5>
+                     <div>
+                        <p>To reprocess a failed synchronization:</p>
+                        <ol>
+                           <li>
+                              <p>Identify and fix the cause of the synchronization failure.</p>
+                              <p>For information about synchronization failures, check the <span class="bold">SyncPDC</span> log file located in the directory specified in the<span class="bold"> &lt;syncPDCLogFileLocation&gt;</span> element of the <span class="bold">SyncPDCConfiguration.xml</span> file. 
+                              </p>
+                           </li>
+                           <li>
+                              <p>Run <span class="bold">SyncPDC</span>.
+                              </p>
+                              <p>See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-59A7E1A3-7F55-4280-B1D3-894D9CEEF7F8">Running SyncPDC</a>"</span> for more information.
+                              </p>
+                              <p><span class="bold">SyncPDC</span> synchronizes the data that failed to synchronize earlier and ignores the data that was already synchronized.
+                              </p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPR1663"></a><a id="BRMPR1663"></a><div class="sect2"><a id="GUID-474CD938-0D25-4E06-A904-093A679A0129" name="GUID-474CD938-0D25-4E06-A904-093A679A0129"></a><h3 id="BRMPR-GUID-474CD938-0D25-4E06-A904-093A679A0129" class="sect3">Changing Display Names</h3>
+               <div>
+                  <p>When synchronizing setup components, <span class="bold">SyncPDC</span> creates display names in PDC for the corresponding data objects and their fields. You can change the default display names that <span class="bold">SyncPDC</span> creates. 
+                  </p>
+                  <p>To change the display name of a setup component:</p>
+                  <ol>
+                     <li>
+                        <p>Export the setup component to an XML file by using the <span class="bold">ImportExportPricing</span> utility. 
+                        </p>
+                        <p>See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211">Exporting Pricing and Setup Components from PDC</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Open the XML file in a text editor or an XML editor.</p>
+                     </li>
+                     <li>
+                        <p>Change the display name of the setup component in the XML file.</p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Import the updated XML file to PDC by using <span class="bold">ImportExportPricing</span>.
+                        </p>
+                        <p>See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8C5367A9-1149-4051-BD77-5F338AE38143">Importing Pricing and Setup Components</a>"</span> for more information.
+                        </p>
+                        <p>If you later run <span class="bold">SyncPDC</span> to synchronize any changes from the billing or rating system with PDC, <span class="bold">SyncPDC</span> retains the updated component name.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

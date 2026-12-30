@@ -1,0 +1,1968 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Managing a BRM Cloud Native Multischema System">
+      <meta name="abstract" content="Learn how to perform basic tasks, such as migrating accounts, adding schemas, or setting a schema's status, in an Oracle Communications Billing and Revenue Management (BRM) cloud native multischema system.">
+      <meta name="description" content="Learn how to perform basic tasks, such as migrating accounts, adding schemas, or setting a schema's status, in an Oracle Communications Billing and Revenue Management (BRM) cloud native multischema system.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-9B4BF482-A585-4260-A05A-CC880805E7CB">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to perform basic tasks, such as migrating accounts, adding schemas, or setting a schema's status, in an Oracle Communications Billing and Revenue Management (BRM) cloud native multischema system.">
+      <meta name="description" content="Learn how to perform basic tasks, such as migrating accounts, adding schemas, or setting a schema's status, in an Oracle Communications Billing and Revenue Management (BRM) cloud native multischema system.">
+      <title>Managing a BRM Cloud Native Multischema System</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to perform basic tasks, such as migrating accounts, adding schemas, or setting a schema's status, in an Oracle Communications Billing and Revenue Management (BRM) cloud native multischema system.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="improving-performance-brm-cloud-native1.html" title="Previous" type="text/html">
+      <link rel="next" href="migrating-legacy-data-brm-cloud-native.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Managing a BRM Cloud Native Multischema System","description":"Learn how to perform basic tasks, such as migrating accounts, adding schemas, or setting a schema's status, in an Oracle Communications Billing and Revenue Management (BRM) cloud native multischema system.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="improving-performance-brm-cloud-native1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="migrating-legacy-data-brm-cloud-native.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-9B4BF482-A585-4260-A05A-CC880805E7CB" name="GUID-9B4BF482-A585-4260-A05A-CC880805E7CB"></a>
+         
+         <h2 id="BRMNS-GUID-9B4BF482-A585-4260-A05A-CC880805E7CB" class="sect2"><span class="enumeration_chapter">8 </span>Managing a BRM Cloud Native
+        Multischema System
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to perform basic tasks, such as migrating accounts, adding schemas,
+        or setting a schema's status, in an Oracle Communications Billing and Revenue Management
+        (BRM) cloud native multischema system.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-9B4BF482-A585-4260-A05A-CC880805E7CB__UL_APJ_WXZ_GPB">
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E">Running Billing Against a Specified Schema</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588">Adding Schemas to a Multischema System</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-0BD30DC4-98A1-4397-A835-9C874514353E">Migrating Accounts from One Schema to Another</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7">Migrating Accounts Using Custom Search Criteria</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690">Modifying Database Schema Priorities</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4">Modifying Database Schema Status</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-brm-cloud-native-multischema-system.html#GUID-00B809E9-ACAC-480D-A162-845FE53DCC1D">Synchronizing /uniqueness Objects Between Schemas</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E" name="GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E"></a><h3 id="BRMNS-GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E" class="sect3">Running Billing Against a
+        Specified Schema</h3>
+               <div>
+                  <p>You generate bills for your customers' accounts by running the
+                <span class="bold">pin_bill_accts</span> utility through the brm-apps job. By default, the utility runs
+            against all schemas in your database, but you can configure BRM cloud native to run the
+            utility against a specific schema. For more information about generating bills, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMBL-GUID-41EB5B57-5DA8-4A8D-9F18-18FF3AE866AD" target="_blank">Billing Accounts By Using the
+                    pin_bill_accts Utility</a>"</span> in <span class="italic">BRM Configuring and Running
+            Billing</span>.
+                  </p>
+                  <p>To run billing against a particular database schema using the brm-apps
+            job:</p>
+                  <ol id="GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E__OL_CLV_D2Q_WNB">
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for
+                    <span class="bold">oc-cn-helm-chart</span>, set these keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E__UL_RHW_TCY_GPB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.brm_apps.job.isEnabled</span>: Set this to
+                            <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.brm_apps.job.isMultiSchema</span>: Set this to
+                                <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Update the <span class="bold">oc-cn-helm-chart/brmapps_scripts/loadme.sh</span> script
+                    to run <span class="bold">pin_bill_accts</span> commands on the specified schema:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">if [ "${DB_NUMBER}" = "0.0.0.</span><span class="italic">x</span><span class="bold">" ]; then</span>
+<span class="bold">cd /oms/apps/pin_billd; pin_bill_accts &#x2013;verbose
+exit 0;</span></code></pre>
+                        <p>where <span class="italic">x</span> is the schema number.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update your Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-E0AC9CAC-C64F-4C0A-B925-8AC11E40BA2E__UL_W44_Q5N_VPB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-helm-chart</span> and is used to track this installation
+                            instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>The <span class="bold">pin_bill_accts</span> utility generates bills for the accounts in the
+                    specified schema.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588" name="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588"></a><h3 id="BRMNS-GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588" class="sect3">Adding Schemas to a Multischema
+        System</h3>
+               <div>
+                  <p>To add one or more schemas to your existing BRM cloud native multischema system:</p>
+                  <ol id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__OL_J15_K45_HNB">
+                     <li>
+                        
+                        <p>Initialize the new secondary schemas in your BRM database.</p>
+                        
+                        <ol type="a" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__OL_FDC_4KP_FPB">
+                           <li>
+                              
+                              <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-init-db-helm.chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set the <span class="bold">ocbrm.db.skipPrimary</span> key to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>For each existing secondary schema in your system, set the
+                                <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span><span class="bold">.deploy</span> key to
+                                <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>For each new schema, add an
+                                <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span> block, where <span class="italic">N</span>
+                            is <span class="bold">3</span> for the third secondary schema, <span class="bold">4</span> for the next
+                            secondary schema, and so on.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the new <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span>
+                            block, set these keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_PKJ_PWP_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">deploy</span>: Set this to <span class="bold">true</span> to deploy this
+                                    secondary schema.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">host</span>: Set this to the hostname of the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">port</span>: Set this to the port number for the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">service</span>: Set this to the service name for the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schemauser</span>: Set this to the schema user
+                                    name.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schemapass</span>: Set this to the schema
+                                    password.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schematablespace</span>: Set this to the name of the
+                                    schema tablespace, such as pin01.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">indextablespace</span>: Set this to the name of the
+                                    index tablespace, such as pinx01.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>This shows sample <span class="bold">override-values.yaml</span> entries for adding a third
+                            secondary schema to an existing multischema system.
+                              </p>
+                              <pre class="pre codeblock"><code>ocbrm:
+   isAmt: true
+   db:
+      skipPrimary: true
+      multiSchemas:    
+         secondary1:
+            deploy: false
+            schemauser: pin02    
+            schemapass: <span class="italic">password</span>    
+            schematablespace: pin02   
+            indextablespace: pinx02
+         secondary2:  
+            deploy: false  
+            schemauser: pin03   
+            schemapass: <span class="italic">password</span>   
+            schematablespace: pin03
+            indextablespace: pinx03
+         secondary3:  
+            deploy: true  
+            schemauser: pin04   
+            schemapass: <span class="italic">password</span>   
+            schematablespace: pin04
+            indextablespace: pinx04</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Save and close your <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm install</span> command for
+                                <span class="bold">oc-cn-init-db-helm-chart</span>.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">InitDbReleaseName</span> <span class="bold">oc-cn-init-db-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">InitDbNameSpace</span></code></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_FGG_KFG_HPB">
+                                 <li>
+                                    
+                                    <p><span class="italic">InitDbReleaseName</span> is the release name for
+                                        <span class="bold">oc-cn-init-db-helm-chart</span> and is used to track this
+                                    installation instance.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">OverrideValuesFile</span> is the path to a YAML file that overrides the default configurations in the <span class="bold">values.yaml</span> file for <span class="bold">oc-cn-init-db-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">InitDbNameSpace</span> is the namespace for
+                                        <span class="bold">oc-cn-init-db-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Specify the details for connecting the BRM server to your new
+                    secondary schemas.</p>
+                        
+                        <ol type="a" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__OL_CPL_YDW_KNB">
+                           <li>
+                              
+                              <p>Open your <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Enable account migration by setting the <span class="bold">ocbrm.isAmt</span> key to
+                                <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set the <span class="bold">ocbrm.db.skipPrimary</span> key to <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>For each secondary schema you are adding to your system, add
+                            an <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span> block, where <span class="italic">N</span>
+                            is <span class="bold">3</span> for the third secondary schema, <span class="bold">4</span> for the next
+                            secondary schema, and so on.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In each <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span>
+                            block, set the following keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_OZ2_HVS_GPB">
+                                 <li>
+                                    
+                                    <p><span class="bold">deploy</span>: Set this to <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">host</span>: Set this to the hostname of the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">port</span>: Set this to the port number for the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">service</span>: Set this to the service name for the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schemauser</span>: Set this to the schema user
+                                    name.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schemapass</span>: Set this to the schema
+                                    password.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schematablespace</span>: Set this to the name of the
+                                    schema tablespace, such as pin01.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">indextablespace</span>: Set this to the name of the
+                                    index tablespace, such as pinx01.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>This shows sample <span class="bold">override-values.yaml</span> entries for
+                            adding a third secondary schema to an existing multischema system.
+                              </p>
+                              <pre class="pre codeblock"><code>ocbrm:
+   isAmt: true
+   db:
+      skipPrimary: false
+      multiSchemas:    
+         secondary1:
+            deploy: true
+            schemauser: pin02    
+            schemapass: <span class="italic">password</span>    
+            schematablespace: pin02   
+            indextablespace: pinx02
+         secondary2:  
+            deploy: true  
+            schemauser: pin03   
+            schemapass: <span class="italic">password</span>   
+            schematablespace: pin03
+            indextablespace: pinx03
+         secondary3:  
+            deploy: true  
+            schemauser: pin04   
+            schemapass: <span class="italic">password</span>   
+            schematablespace: pin04
+            indextablespace: pinx04</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm install</span> command from the
+                                <span class="bold">helmcharts</span> directory:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_M4Z_P2W_KNB">
+                                 <li>
+                                    
+                                    <p><span class="italic">BrmReleaseName</span> is the release name for
+                                        <span class="bold">oc-cn-helm-chart</span> and is used to track this
+                                    installation instance. It must be different from the one used
+                                    for <span class="bold">oc-cn-init-db-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">BrmNameSpace</span> is the namespace in which to
+                                    create BRM Kubernetes objects for the BRM Helm chart.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">OverrideValuesFile</span> is the path to a YAML file
+                                    that overrides the default configurations in the
+                                        <span class="bold">values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>The BRM Helm chart deploys new dm-oracle, amt, and
+                            rel-dameon pods, Rated Event (RE) Loader PVCs, services, ConfigMaps, and
+                            secrets. It also updates their corresponding schema entries in the
+                            primary CM and Oracle DM and deploys multiple containers for the
+                            batch-wireless-pipe pod.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set each database schema's status and priority. BRM cloud native
+                    assigns accounts to an open schema with the highest priority.</p>
+                        
+                        <ol type="a" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__OL_TVR_F3W_KNB">
+                           <li>
+                              
+                              <p>Open the <span class="bold">configmap_pin_conf_testnap.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Under the <span class="bold">config_dist.conf</span> section, add the following
+                            entries for each new secondary schema:
+                              </p>
+                              <pre class="pre codeblock"><code>DB_NO = "<span class="italic">schema_number</span>" ;             # database config. block
+PRIORITY = <span class="italic">priority</span> ;
+MAX_ACCOUNT_SIZE = 100000 ;
+STATUS = "<span class="italic">status</span>" ;
+SCHEMA_NAME = "pin111x" ;</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Set the <span class="bold">STATUS</span> and <span class="bold">PRIORITY</span> entries for each
+                            new secondary schema:
+                              </p>
+                              <pre class="pre codeblock"><code>DB_NO = "0.0.0.1" ;             # Primary schema configuration block
+PRIORITY = <span class="italic">priority</span>;
+MAX_ACCOUNT_SIZE = 100000 ;
+STATUS = "<span class="italic">status</span>" ;
+SCHEMA_NAME = "pin112x" ;
+  
+DB_NO = "0.0.0.2" ;             # Secondary schema configuration block
+PRIORITY = <span class="italic">priority</span>;
+MAX_ACCOUNT_SIZE = 50000 ;
+STATUS = "<span class="italic">status</span>" ;
+SCHEMA_NAME = "pin113x" ;</code></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_TMG_NRP_FPB">
+                                 <li>
+                                    
+                                    <p><span class="italic">priority</span> is a number representing the
+                                    schema's priority, with the highest number having the most
+                                    priority. For example, 5 indicates a greater priority than a
+                                    value of 1. For more information, see <span class="q">"<a href="managing-brm-cloud-native-multischema-system.html#GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690">Modifying Database Schema Priorities</a>"</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">status</span> specifies whether the schema is
+                                        <span class="bold">open</span>, <span class="bold">closed</span>, or <span class="bold">unavailable</span>. For more
+                                    information, see <span class="q">"<a href="managing-brm-cloud-native-multischema-system.html#GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4">Modifying Database Schema Status</a>"</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set up the configurator job to run the
+                                <span class="bold">load_config_dist</span> utility by adding the following lines to the
+                                <span class="bold">oc-cn-helm-chart/config_scripts/loadme.sh</span> script:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">#!/bin/sh
+ 
+cp /oms/config_dist.conf /oms/sys/test/config_dist.conf
+cd /oms/sys/test ; load_config_dist
+exit 0</span>;</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>In the <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>, set this key:
+                              </p>
+                              
+                              <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                            <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm upgrade</span> command to update the Helm
+                            release:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>The distribution information is loaded into the primary
+                            schema.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update these keys in the <span class="bold">override-values.yaml</span> file
+                            for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_DQB_NJW_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment
+                                    the existing value by 1.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                        <span class="bold">false</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">oc-cn-helm-chart</span> release again:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>The CM is restarted.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Reset BRM POID sequences as part of the brm-apps job.</p>
+                        
+                        <ol type="a" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__OL_LQP_SKW_KNB">
+                           <li>
+                              
+                              <p>Add these lines to the
+                                <span class="bold">oc-cn-helm-chart/brmapps_scripts/loadme.sh</span> script:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">#!/bin/sh 
+
+java -cp $ORACLE_HOME/lib/ojdbc8.jar:$PIN_HOME/jars/pin_reset_seq.jar:$PIN_HOME/jars/pcm.jar:$PIN_HOME/jars/oraclepki.jar PinResetSeq /oms/pin_confs2/pin_reset_seq.properties 
+exit 0</span>;</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>In your <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>, set these keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_RHW_TCY_GPB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.brm_apps.job.isEnabled</span>: Set this to
+                                        <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.brm_apps.job.isMultiSchema</span>: Set this to
+                                        <span class="bold">false</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">oc-cn-helm-chart</span> release:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set up the configuration job to run the <span class="bold">load_pin_uniqueness</span>
+                    utility. 
+                        </p>
+                        
+                        <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMSA-GUID-03398A89-1096-45C0-A524-C1852BBB8D8C" target="_blank">Synchronizing the Database
+                            Schema /uniqueness Objects</a>"</span> in <span class="italic">BRM System Administrator's
+                        Guide</span> for more information about the utility.
+                        </p>
+                        
+                        <ol type="a" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__OL_N5B_DMW_KNB">
+                           <li>
+                              
+                              <p>Add the following lines to the
+                                <span class="bold">oc-cn-helm-chart/config_scripts/loadme.sh</span> script:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">#!/bin/sh 
+
+cd /oms/sys/test ; load_pin_uniqueness
+exit 0</span>;</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>In the <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>, set this key:
+                              </p>
+                              
+                              <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                            <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">oc-cn-helm-chart</span> release:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>The <span class="bold">/uniqueness</span> objects are synchronized between the
+                            schemas.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update these keys in the <span class="bold">override-values.yaml</span> file
+                            for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_O5B_DMW_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment
+                                    the existing value by 1.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                        <span class="bold">false</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">oc-cn-helm-chart</span> release again:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>The CM is restarted.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure the account-router Pipeline Manager to route CDRs to
+                    pipelines based on the database schema POID. To do so, edit the ConfigMap file
+                        <span class="bold">configmap_acc_router_reg.yaml</span>. 
+                        </p>
+                        
+                        <p>Based on the configuration, the account router Pipeline Manager does
+                    the following:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588__UL_YXQ_3HP_RNB">
+                           <li>
+                              
+                              <p>Moves input files to the <span class="bold">data</span> PVC directory. The
+                            input file names have a <span class="bold">router</span> prefix and an <span class="bold">.edr</span>
+                            suffix.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Moves the rated output files to the input of the Rating
+                            pipeline.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Replicates the Rating pipeline based on the multischema
+                            entry. The Range function is used to replicate the rating pipeline. </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Moves the output files from the Rating pipeline to the
+                                <span class="bold">outputcdr</span> PVC directory.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E" name="GUID-0BD30DC4-98A1-4397-A835-9C874514353E"></a><h3 id="BRMNS-GUID-0BD30DC4-98A1-4397-A835-9C874514353E" class="sect3">Migrating Accounts from One Schema
+        to Another</h3>
+               <div>
+                  <p>You migrate accounts from one schema to another in the same database by
+            configuring the account search configuration file and then running the <span class="bold">pin_amt</span>
+            utility through the brm-apps job. For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMMS-GUID-B7FAF46A-D75C-4CDA-898C-BB3F739776BB" target="_blank">Understanding Account Migration</a>"</span> in
+                <span class="italic">BRM Moving Accounts between Database Schemas</span>.
+                  </p>
+                  <p>To migrate accounts from one schema to another:</p>
+                  <ol id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__OL_JRG_14W_KNB">
+                     <li>
+                        
+                        <p>Enable Account Migration Manager in your BRM database by setting the
+                        <span class="bold">ocbrm.isAmt</span> key to your <span class="bold">override-values.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>,
+                    set these keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__UL_O4H_5XR_GPB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.brm_apps.job.isEnabled</span>: Set this to
+                            <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.brm_apps.job.isMultiSchema</span>: Set this to
+                                <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.isAmt</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Update the <span class="bold">oc-cn-helm-chart/brmapps_scripts/loadme.sh</span> script
+                    to run <span class="bold">pin_amt</span> commands:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">cd /oms/apps/amt; pin_amt -s /oms/apps/amt/account_search.cfg</span><span class="bold">
+exit 0;</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In the <span class="bold">configmap_infranet_properties_brm_apps.yaml</span> file, do
+                    this:
+                        </p>
+                        
+                        <ol type="a" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__OL_YJR_JPR_GPB">
+                           <li>
+                              
+                              <p>Under the <span class="bold">Infranet.properties</span> section, set the
+                                <span class="bold">controller_1_hold_period</span> key to the amount of time, in
+                            minutes, that the AMM Controller waits before migrating accounts. This
+                            provides time for your pipelines to flush any EDRs targeted for accounts
+                            in the migration job. The default is <span class="bold">120</span>.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">controller_1_hold_period=</span><span class="italic">Value</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Under the <span class="bold">account_search.cfg</span> section, specify the
+                            account search criteria by editing the parameters in <a href="managing-brm-cloud-native-multischema-system.html#GUID-0BD30DC4-98A1-4397-A835-9C874514353E__TABLE_XK5_XRR_GPB" title="This table lists entries in the account search configuration file.">Table 8-1</a>.
+                              </p>
+                              
+                              <div class="tblformalwide" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__TABLE_XK5_XRR_GPB">
+                                 <p class="titleintable">Table 8-1 Account Search
+                                Parameters</p>
+                                 <table cellpadding="4" cellspacing="0" class="FormalWide" title="Account Search&#xA;                                Parameters" summary="This table lists entries in the account search&#xA;                                configuration file." width="90%" frame="hsides" border="1" rules="rows">
+                                    <thead>
+                                       <tr align="left" valign="top">
+                                          <th align="left" valign="bottom" width="20%" id="d8596e1335">
+                                            Parameter
+                                        </th>
+                                          <th align="left" valign="bottom" width="60%" id="d8596e1340">
+                                            Description
+                                        </th>
+                                          <th align="left" valign="bottom" width="20%" id="d8596e1345">
+                                            Required
+                                        </th>
+                                       </tr>
+                                    </thead>
+                                    <tbody>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1352" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">src_database</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1352 d8596e1340 ">
+                                             
+                                             <p>Specifies the source schema, which is the
+                                                schema from which you are migrating accounts. The
+                                                default is <span class="bold">0.0.0.1</span>. 
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1352 d8596e1345 ">
+                                             
+                                             <p>YES</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1372" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">dest_database</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1372 d8596e1340 ">
+                                             
+                                             <p>Specifies the destination schema, which
+                                                is the schema to which you are migrating accounts.
+                                                The default is <span class="bold">0.0.0.2</span>. 
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1372 d8596e1345 ">
+                                             
+                                             <p>YES</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1392" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">batch_size</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1392 d8596e1340 ">
+                                             
+                                             <p>Specifies the number of accounts in each
+                                                batch. You can specify any amount from 1 through
+                                                1,000. However, set this to an integer between 50
+                                                and 100 for optimal performance. The default is
+                                                  <span class="bold">100</span>.
+                                             </p>
+                                             
+                                             <p><span class="bold">Important:</span>
+                                                
+                                             </p>
+                                             
+                                             <ul style="list-style-type: disc;" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__UL_TVD_XRR_GPB">
+                                                <li>
+                                                   
+                                                   <p>Using a batch size of more than 50
+                                                  accounts does not improve performance.</p>
+                                                   
+                                                </li>
+                                                <li>
+                                                   
+                                                   <p>If you set this to a number
+                                                  greater than 100, you must increase the size of
+                                                  your Oracle rollback segments.</p>
+                                                   
+                                                </li>
+                                             </ul>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1392 d8596e1345 ">
+                                             
+                                             <p>YES</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1429" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">start_creation_date</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1429 d8596e1340 ">
+                                             
+                                             <p>Use this parameter to migrate accounts
+                                                that were created in a specific date range. AMM
+                                                migrates accounts created between midnight
+                                                (00:00:00) on the start date and 23:59:59 on the end
+                                                date. For example, to migrate accounts created after
+                                                midnight on August 1, 2030, enter
+                                                <span class="bold">08/01/2030</span>.
+                                             </p>
+                                             
+                                             <p><span class="bold">Important:</span> If you set this
+                                                parameter, you must also set the
+                                                  <span class="bold">end_creation_date</span> parameter.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1429 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1457" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">end_creation_date</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1457 d8596e1340 ">
+                                             
+                                             <p>Use this parameter to migrate accounts
+                                                that were created in a specific date range. AMM
+                                                migrates accounts created between midnight
+                                                (00:00:00) on the start date and 23:59:59 on the end
+                                                date. For example, to migrate accounts created on or
+                                                before 11:59:59&nbsp;p.m. on August 10, 2030, enter
+                                                  <span class="bold">08/10/2030</span>.
+                                             </p>
+                                             
+                                             <p><span class="bold">Important:</span> If you set this
+                                                parameter, you must also set the
+                                                  <span class="bold">start_creation_date</span> parameter.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1457 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1485" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">product_name</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1485 d8596e1340 ">
+                                             
+                                             <p>Migrates accounts that purchased the
+                                                specified charge offer. For example, <span class="bold">Offer 1b -
+                                                  Email Account</span>.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1485 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1505" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">account_status</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1505 d8596e1340 ">
+                                             
+                                             <p>Migrates accounts based on the specified
+                                                account status:</p>
+                                             
+                                             <ul style="list-style-type: disc;" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__UL_SVD_XRR_GPB">
+                                                <li>
+                                                   
+                                                   <p><span class="bold">Active</span>: Migrates only
+                                                  active accounts. This is the default.
+                                                   </p>
+                                                   
+                                                </li>
+                                                <li>
+                                                   
+                                                   <p><span class="bold">Inactive</span>: Migrates only
+                                                  inactive accounts.
+                                                   </p>
+                                                   
+                                                </li>
+                                                <li>
+                                                   
+                                                   <p><span class="bold">Closed</span>: Migrates only
+                                                  closed accounts.
+                                                   </p>
+                                                   
+                                                </li>
+                                             </ul>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1505 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1545" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">bill_day_of_month</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1545 d8596e1340 ">
+                                             
+                                             <p>Migrates accounts that have the
+                                                specified billing day of the month (DOM). You can
+                                                specify any number from 1 through 31. For example,
+                                                enter <span class="bold">4</span> to migrate all accounts that are
+                                                billed on the 4th of the month.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1545 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1565" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">max_accounts</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1565 d8596e1340 ">
+                                             
+                                             <p>Specifies the maximum number of accounts to move in a
+                                                job. The default is <span class="bold">200</span>.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1565 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1585" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">poid_list</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1585 d8596e1340 ">
+                                             
+                                             <p>Migrates accounts based on the POID. Use
+                                                comma separators, for example, <span class="bold">22860, 22861,
+                                                  22862</span>. Limit the number of accounts to 1,000
+                                                or less.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1585 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1605" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">migration_mode</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1605 d8596e1340 ">
+                                             
+                                             <p>Specifies whether to migrate account
+                                                groups. When AMM finds an account that belongs to a
+                                                hierarchical account, charge sharing group, or
+                                                discount sharing group, AMM migrates all accounts
+                                                related to that account.</p>
+                                             
+                                             <ul style="list-style-type: disc;" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__UL_RVD_XRR_GPB">
+                                                <li>
+                                                   
+                                                   <p><span class="bold">IncludeAccountGroup</span>
+                                                  specifies to migrate accounts groups.
+                                                   </p>
+                                                   
+                                                </li>
+                                                <li>
+                                                   
+                                                   <p><span class="bold">ExcludeAccountGroup
+                                                  </span>specifies to exclude account groups from
+                                                  migrations. This is the default.
+                                                   </p>
+                                                   
+                                                </li>
+                                             </ul>
+                                             
+                                             <p><span class="bold">Important:</span> If you set this
+                                                parameter, you must also set the
+                                                  <span class="bold">max_group_size</span> parameter.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1605 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1647" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">max_group_size</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1647 d8596e1340 ">
+                                             
+                                             <p>Specifies the maximum size of an account
+                                                group that AMM can migrate. If an account group
+                                                exceeds the maximum number of accounts, AMM excludes
+                                                the account group from the job. The default is
+                                                  <span class="bold">100</span>.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1647 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="20%" id="d8596e1667" headers="d8596e1335 ">
+                                             
+                                             <p><span class="bold">cross_schema_group</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="60%" headers="d8596e1667 d8596e1340 ">
+                                             
+                                             <p>Specifies whether <span class="bold">pin_amt</span> migrates accounts
+                                                that belong to a cross-schema sharing group. A
+                                                cross-schema sharing group has members in multiple
+                                                database schemas.
+                                             </p>
+                                             
+                                             <ul style="list-style-type: disc;" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__UL_NRT_35F_GXB">
+                                                <li>
+                                                   
+                                                   <p><span class="bold">Enabled</span>: Does not migrate account
+                                                  members of a cross-schema sharing group.
+                                                   </p>
+                                                   
+                                                </li>
+                                                <li>
+                                                   
+                                                   <p><span class="bold">Disabled</span>: Migrates account members of a
+                                                  cross-schema sharing group. This is the
+                                                  default.
+                                                   </p>
+                                                   
+                                                </li>
+                                             </ul>
+                                             
+                                             <p><span class="bold">Note:</span> When this parameter is enabled, AMM
+                                                performs validation for an account and only its
+                                                immediate child account. You should perform extra
+                                                validation to ensure accounts picked up by AMM are
+                                                not part of a cross-schema sharing group.
+                                             </p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" width="20%" headers="d8596e1667 d8596e1345 ">
+                                             
+                                             <p>no</p>
+                                             
+                                          </td>
+                                       </tr>
+                                    </tbody>
+                                 </table>
+                              </div>
+                              
+                              <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMMS1104" target="_blank">Creating the Account Search Configuration
+                                    File</a>"</span> in <span class="italic">BRM Moving Accounts between Database
+                                Schemas</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-0BD30DC4-98A1-4397-A835-9C874514353E__UL_BC3_D4K_ZPB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name for <span class="bold">oc-cn-helm-chart</span> and
+                            is used to track this installation instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>The accounts meeting your search criteria are migrated from the source schema to
+                    the destination schema.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Verify the brm-apps and controller log files.</p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7" name="GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7"></a><h3 id="BRMNS-GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7" class="sect3">Migrating Accounts Using Custom
+        Search Criteria</h3>
+               <div>
+                  <p>Account Migration Manager (AMM) allows you to migrate accounts from one
+            schema to another using custom search criteria. For example, you can create custom
+            criteria for finding and migrating accounts for customers living in a specific American
+            state or belonging to a particular service provider.</p>
+                  <p>To migrate accounts using custom search criteria:</p>
+                  <ol id="GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7__OL_JRG_14W_KNB">
+                     <li>
+                        
+                        <p>Enable Account Migration Manager in your BRM database by setting
+                        <span class="bold">ocbrm.isAmt</span> to <span class="bold">true</span> in your <span class="bold">override-values.yaml</span>
+                    file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>,
+                    set these keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7__UL_O4H_5XR_GPB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.brm_apps.job.isEnabled</span>: Set this to
+                            <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.brm_apps.job.isMultiSchema</span>: Set this to
+                                <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.isAmt</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Update the <span class="bold">oc-cn-helm-chart/brmapps_scripts/loadme.sh</span> script
+                    to run <span class="bold">pin_amt</span> commands:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">cd /oms/apps/amt; pin_amt -s /oms/apps/amt/account_search.cfg</span><span class="bold">
+exit 0;</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Open the <span class="bold">configmap_infranet_properties_brm_apps.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Under the <span class="bold">Infranet.properties</span> section, set the
+                        <span class="bold">controller_1_hold_period</span> key to the amount of time, in minutes, that
+                    the AMM Controller waits before migrating accounts. This provides time for your
+                    pipelines to flush any EDRs targeted for accounts in the migration job. The
+                    default is <span class="bold">120</span>.
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">controller_1_hold_period=</span><span class="italic">Value</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Under the <span class="bold">custom_account_search.properties</span> section, add SQL
+                    fragments for your search criteria using this syntax:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="italic">criteria_name</span><span class="bold">=AND</span> <span class="italic">SQL_condition</span> <span class="bold">\n</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7__UL_HMY_TWZ_GPB">
+                           <li>
+                              
+                              <p><span class="italic">criteria_name</span> is the name of your selection
+                            criteria.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">SQL_condition</span> is a valid SQL condition that searches a
+                            BRM table and references one or more search variables, as shown below.
+                            Surround search variables with curly braces “<span class="bold">{ }</span>" and ensure they
+                            match an entry under the <span class="bold">account_search.cfg</span> section.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="italic">condition_text</span> <span class="bold">'{</span><span class="italic">SearchVariable</span><span class="bold">}'</span>...</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p><span class="italic">SearchVariable</span> must use a unique name and not match
+                            one of the BRM-defined search variable names under the
+                                <span class="bold">account_search.cfg</span> section.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For example, this SQL fragment enables AMM to search for accounts in
+                    a particular state. AMM searches the ACCOUNT_NAME_INFO_T table for objects with
+                    the <span class="bold">state</span> field set to a specified value.
+                        </p>
+                        <pre class="pre codeblock"><code># select accounts based on state
+cust_acct_search_account_state_constraint=\
+AND EXISTS \n\
+(SELECT an.obj_id0 FROM account_nameinfo_t an \n\
+WHERE an.obj_id0 = a.poid_id0 and an.state = '<span class="bold">{account_state}</span>') \n</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Under the <span class="bold">account_search.cfg</span> section, add your
+                        <span class="italic">SearchVariable</span> entry set to the appropriate value.
+                        </p>
+                        
+                        <p>For example:</p>
+                        <pre class="pre codeblock"><code># - Migrates accounts located in a specific state. Valid values
+# are California and Oregon.
+account_state=California</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Under the <span class="bold">account_search.cfg</span> section, specify the source and
+                    destination schema as well as any additional account search criteria by editing
+                    the parameters in <a href="managing-brm-cloud-native-multischema-system.html#GUID-0BD30DC4-98A1-4397-A835-9C874514353E__TABLE_XK5_XRR_GPB" title="This table lists entries in the account search configuration file.">Table 8-1</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Save and close the
+                        <span class="bold">configmap_infranet_properties_brm_apps.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>For each custom search variable, create a corresponding Java
+                    implementation of the <span class="bold">Conversion</span> interface.
+                        </p>
+                        
+                        <ol type="a" id="GUID-F3E1D55F-3F71-453A-B176-D35580EBB1F7__OL_BMP_SB1_HPB">
+                           <li>
+                              
+                              <p>Run the appropriate profile script for your shell. This
+                            script sets your CLASSPATH and PATH environment variables to the
+                            appropriate values. </p>
+                              
+                              <p>For example, for the c shell:</p>
+                              <pre class="pre codeblock"><code><span class="bold">cd</span> <span class="italic">BRM_home</span><span class="bold">/apps/amt</span>
+<span class="bold">source profile.csh</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Create a class that implements the <span class="bold">Conversion</span>
+                            interface.
+                              </p>
+                              
+                              <p>The following sample class, <span class="bold">account_state.class</span>,
+                            allows users to search for accounts from California or Oregon.
+                              </p>
+                              <pre class="pre codeblock"><code>package com.portal.amt;
+public class account_state implements Conversion {
+&nbsp;&nbsp;public String convert(String stateName) throws ConversionException {
+&nbsp;&nbsp;&nbsp;&nbsp;String stateCode = null;
+&nbsp;&nbsp;&nbsp;&nbsp;if(stateName.equals("California")) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stateCode = "CA";
+&nbsp;&nbsp;&nbsp;&nbsp;} else if(stateName.equals("Oregon")) {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;stateCode = "OR";
+&nbsp;&nbsp;&nbsp;&nbsp;} else {
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;throw new 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ConversionException("Error: account_state " + stateName + " unknown.");
+&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;&nbsp;&nbsp;return(stateCode);
+&nbsp;&nbsp;}
+}</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Save and compile your <span class="italic">SearchVariable</span><span class="bold">.java</span>
+                            source file in the <span class="italic">BRM_home</span><span class="bold">/apps/amt/com/portal/amt</span>
+                            directory.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">cd</span> <span class="italic">BRM_home</span><span class="bold">/apps/amt/com/portal/amt</span>
+<span class="bold">javac </span><span class="italic">SearchVariable</span><span class="bold">.java</span></code></pre>
+                              <p>This creates a <span class="italic">SearchVariable</span><span class="bold">.class</span> file in the
+                            same directory.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>The accounts meeting your custom search criteria are migrated from
+                    the source schema to the destination schema.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Verify the brm-apps and controller log files.</p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690" name="GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690"></a><h3 id="BRMNS-GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690" class="sect3">Modifying Database Schema Priorities</h3>
+               <div>
+                  <p>Database schema priority determines when customer accounts are created in a
+            particular schema relative to other schemas. Multidatabase Manager assigns accounts to
+            an open schema with the highest priority.</p>
+                  <p>If all schemas have the same priority, Multidatabase Manager chooses an open schema at random in which to create the account. This distributes accounts evenly across all schemas. However, BRM locates accounts as follows:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>All accounts with nonpaying child units in the same schema as their paying parent bill units</p>
+                     </li>
+                     <li>
+                        <p>All sponsored accounts are in the same schema as their sponsoring accounts</p>
+                     </li>
+                  </ul>
+                  <p>To limit the number of accounts in your primary database schema, set your
+            primary database schema to a <span class="italic">lower</span> priority than the secondary database schemas.
+            Accounts will be created in the secondary database schemas when possible.
+                  </p>
+                  <p>You set each schema's priority by editing the
+                <span class="bold">configmap_pin_conf_testnap.yaml</span> file and then running the
+                <span class="bold">load_config_dist</span> utility through the configurator job.
+                  </p>
+                  <div class="infoboxnote" id="GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690__GUID-D03F95AF-EC2B-4CB7-94F6-29AE9340249E">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>The <span class="bold">load_config_dist</span> utility overwrites all distributions already
+                in the database. When adding or updating distributions, be aware that you cannot
+                load only new and changed distributions. 
+                     </p>
+                  </div>
+                  <p>To modify database schema priorities:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Open the <span class="bold">configmap_pin_conf_testnap.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Under <span class="bold">config_dist.conf</span>, set the <span class="bold">PRIORITY</span> entries to the
+                    schema's priority with the highest number having the most priority. For example,
+                    5 indicates a greater priority than a value of 1. 
+                        </p>
+                        
+                        <p>In this example, BRM cloud native would create accounts on schema
+                    0.0.0.2 because it has the highest priority setting of all open schemas.</p>
+                        <pre class="oac_no_warn" dir="ltr">DB_NO = "0.0.0.1" ;             # 1st database config. block
+PRIORITY = <span class="bold">1</span> ;
+MAX_ACCOUNT_SIZE = 100000 ;
+STATUS = "OPEN" ;
+SCHEMA_NAME = "<span class="italic">schema_name</span>"
+&nbsp;&nbsp;
+DB_NO = "0.0.0.2" ;             # 2nd database config. block
+PRIORITY = <span class="bold">3</span>;
+MAX_ACCOUNT_SIZE = 50000 ;
+STATUS = "OPEN" ;
+SCHEMA_NAME = "<span class="italic">schema_name</span>"
+&nbsp;&nbsp;
+DB_NO = "0.0.0.3" ;             # 3rd database config. block
+PRIORITY = <span class="bold">5</span>; 
+MAX_ACCOUNT_SIZE = 50000 ; 
+STATUS = "CLOSED" ; 
+SCHEMA_NAME = "<span class="italic">schema_name</span>"</pre>
+                        </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        
+                        <p>Set up the configurator job to run the <span class="bold">load_config_dist</span>
+                    utility by adding the following lines to the
+                        <span class="bold">oc-cn-helm-chart/config_scripts/loadme.sh</span> script:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">#!/bin/sh
+ 
+#cp /oms/config_dist.conf /oms/sys/test/config_dist.conf
+cd /oms/sys/test ; load_config_dist
+exit 0</span>;</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set the
+                        <span class="bold">ocbrm.config_jobs.run_apps</span> key to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>The distribution information is loaded into the primary schema.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Restart the CM.</p>
+                        
+                        <ol type="a" id="GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690__OL_BCH_KBY_GPB">
+                           <li>
+                              
+                              <p>Update these keys in the <span class="bold">override-values.yaml</span> file
+                            for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-503CCF02-96DA-4F1A-828E-5A8EECD79690__UL_DQB_NJW_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment
+                                    the existing value by 1
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                        <span class="bold">false</span></p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the Helm release again:</p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>The CM is restarted.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4" name="GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4"></a><h3 id="BRMNS-GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4" class="sect3">Modifying Database Schema Status</h3>
+               <div>
+                  <p>Database schema status determines whether a schema is available for account
+            creation. You can set schemas to the following statuses:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Open:</span> Open schemas are available for account creation.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Closed:</span> Closed schemas are not used for account creation under most
+                    circumstances. Accounts are created in a closed schema only if a sponsoring
+                    account belongs to that schema or if all schemas are closed. If all schemas are
+                    closed, Multidatabase Manager chooses a closed schema at random in which to
+                    create accounts. It continues creating accounts in that schema until a schema
+                    becomes open. To limit the number of accounts created in a schema, you can
+                    manually change the schema's status to closed or have Multidatabase Manager
+                    automatically switch it to closed when the schema reaches a predefined
+                    limit.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Unavailable:</span> Unavailable schemas are not used for account creation unless the schema contains an account's parent or sponsoring account.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>You set each schema's status by editing the <span class="bold">configmap_pin_conf_testnap.yaml</span> file
+            and then running the <span class="bold">load_config_dist</span> utility through the configurator job.
+                  </p>
+                  <div class="infoboxnote" id="GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4__GUID-D03F95AF-EC2B-4CB7-94F6-29AE9340249E">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>The <span class="bold">load_config_dist</span> utility overwrites all distributions already
+                in the database. When adding or updating distributions, be aware that you cannot
+                load only new and changed distributions. 
+                     </p>
+                     
+                  </div>
+                  <p>To modify a schema's status:</p>
+                  <ol id="GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4__OL_E3R_XPS_GPB">
+                     <li>
+                        
+                        <p>Open the <span class="bold">configmap_pin_conf_testnap.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Under <span class="bold">config_dist.conf</span>, set the value of each schema's
+                        <span class="bold">STATUS</span> entry to <span class="bold">OPEN</span>, <span class="bold">CLOSED</span>, or <span class="bold">UNAVAILABLE</span>.
+                    For example:
+                        </p>
+                        <pre class="pre codeblock"><code>DB_NO = "0.0.0.1" ;             # 1st database config. block
+PRIORITY = 1 ;
+MAX_ACCOUNT_SIZE = 100000 ;
+STATUS = "<span class="bold">OPEN</span>" ;
+SCHEMA_NAME = "<span class="italic">schema_name</span>" ;
+&nbsp;&nbsp;
+DB_NO = "0.0.0.2" ;             # 2nd database config. block
+PRIORITY = 3;
+MAX_ACCOUNT_SIZE = 50000 ;
+STATUS = "<span class="bold">OPEN</span>" ;
+SCHEMA_NAME = "<span class="italic">schema_name</span>" ;</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set up the configurator job to run the <span class="bold">load_config_dist</span>
+                    utility by adding the following lines to the
+                        <span class="bold">oc-cn-helm-chart/config_scripts/loadme.sh</span> script:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">#!/bin/sh
+ 
+#cp /oms/config_dist.conf /oms/sys/test/config_dist.conf
+cd /oms/sys/test ; load_config_dist
+exit 0</span>;</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set the
+                        <span class="bold">ocbrm.config_jobs.run_apps</span> key to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>The distribution information is loaded into the primary schema.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Restart the CM.</p>
+                        
+                        <ol type="a" id="GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4__OL_D1V_2BY_GPB">
+                           <li>
+                              
+                              <p>Update these keys in the <span class="bold">override-values.yaml</span> file
+                            for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-C860B63B-9E0F-46AD-85A1-F8329EB8D2E4__UL_DQB_NJW_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment
+                                    the existing value by 1
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                        <span class="bold">false</span></p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the Helm release again:</p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-00B809E9-ACAC-480D-A162-845FE53DCC1D" name="GUID-00B809E9-ACAC-480D-A162-845FE53DCC1D"></a><h3 id="BRMNS-GUID-00B809E9-ACAC-480D-A162-845FE53DCC1D" class="sect3">Synchronizing /uniqueness Objects Between
+        Schemas</h3>
+               <div>
+                  <p>In a multischema environment, BRM cloud native uses the <span class="bold">/uniqueness</span> object to
+            locate subscribers. It contains a cache of services and must stay synchronized with the
+            service cache in the primary schema. During normal multischema operations, the
+                <span class="bold">/uniqueness</span> objects in the primary and secondary database schemas are updated
+            automatically. 
+                  </p>
+                  <p>To determine whether the <span class="bold">/uniqueness</span> object in a secondary database
+            schema is out of synchronization, use <span class="bold">sqlplus</span> to compare the entries in the
+                <span class="bold">uniqueness_t</span> database table with those in the <span class="bold">service_t</span> database
+            table. There should be a one-to-one relationship. 
+                  </p>
+                  <p>If the database tables are not synchronized, run the <span class="bold">load_pin_uniqueness</span>
+            utility through the configurator job. This utility updates the <span class="bold">/uniqueness</span> object
+            with the current service data.
+                  </p>
+                  <p>To synchronize <span class="bold">/uniqueness</span> objects between database schemas:
+                  </p>
+                  <ol>
+                     <li>
+                        
+                        <p>Set up the configurator job to run the <span class="bold">load_pin_uniqueness</span>
+                    utility by adding the following lines to the
+                        <span class="bold">oc-cn-helm-chart/config_scripts/loadme.sh</span> script:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">#!/bin/sh 
+
+cd /oms/sys/test ; load_pin_uniqueness
+exit 0;</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set the
+                        <span class="bold">ocbrm.config_jobs.run_apps</span> key to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>The <span class="bold">load_pin_uniqueness</span> utility is run.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Restart the CM.</p>
+                        
+                        <ol type="a" id="GUID-00B809E9-ACAC-480D-A162-845FE53DCC1D__OL_KTB_T1Y_GPB">
+                           <li>
+                              
+                              <p>Update these keys in the <span class="bold">override-values.yaml</span> file
+                            for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-00B809E9-ACAC-480D-A162-845FE53DCC1D__UL_DQB_NJW_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment
+                                    the existing value by 1
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                        <span class="bold">false</span></p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the Helm release again:</p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>The CM is restarted.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        <p>Verify that the <span class="bold">/uniqueness</span> object was loaded by using one of the following to display the <span class="bold">/uniqueness</span> object: 
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Object Browser. </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">robj</span> command with the <span class="bold">testnap</span> utility.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

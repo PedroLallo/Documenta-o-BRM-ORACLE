@@ -1,0 +1,777 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Configuring Vertex Manager">
+      <meta name="abstract" content="In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.">
+      <meta name="description" content="In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.">
+      <meta name="DC.Publisher" content="June2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-902A2C3C-68C2-4285-8571-0730D7289B22">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.">
+      <meta name="description" content="In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.">
+      <title>Configuring Vertex Manager</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Calculating Taxes">
+      <meta property="og:description" content="In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Calculating Taxes">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="calculating-taxes.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-06-10T02:35:27-07:00">
+      <meta name="dcterms.title" content=" Calculating Taxes">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86217-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-tax-calculation-options1.html" title="Previous" type="text/html">
+      <link rel="next" href="tax-calculation-utilities1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="TAXES">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Configuring Vertex Manager","description":"In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.","datePublished":"2024-02-09 05:45:16 GMT","dateModified":"2024-06-10 09:39:16 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-tax-calculation-options1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="tax-calculation-utilities1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Calculating Taxes</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Configuring Vertex Manager</li>
+            </ol>
+            <a id="GUID-902A2C3C-68C2-4285-8571-0730D7289B22" name="GUID-902A2C3C-68C2-4285-8571-0730D7289B22"></a><a id="BRMTX182"></a><a id="BRMTX182"></a>
+            
+            <h2 id="BRMTX-GUID-902A2C3C-68C2-4285-8571-0730D7289B22" class="sect2"><span class="enumeration_chapter">7 </span>Configuring Vertex Manager
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>In Oracle Communications Billing and Revenue Management (BRM), you can
+        configure Vertex Manager to calculate taxes.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="configuring-vertex-manager1.html#GUID-6F32423C-EEC6-484F-86D2-9C871CB32088">About Implementing Vertex Tax Calculation</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-vertex-manager1.html#GUID-C9EB2DC3-7DEC-4685-B98E-DA6C9F41679D">Installing the Vertex Software</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-vertex-manager1.html#GUID-C054496F-F569-4871-9083-C28F7E75396A">Configuring the Sales Tax Q Series Shared Libraries</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-vertex-manager1.html#GUID-5A55AC2E-A83D-4782-983A-0F97B4E72E08">Configuring the Communications Tax Q Series Shared Libraries</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-vertex-manager1.html#GUID-7C441402-3643-4042-B06E-347506F459C9">Configuring the Vertex DM for Sales Tax Q Series</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-vertex-manager1.html#GUID-E52E9C65-A9FF-4AB5-9D75-36AE87A3BCD9">Configuring the Vertex DM for Communications Tax Q Series</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-vertex-manager1.html#GUID-17C5CFCF-08E6-436F-BC25-87CB9D6F73AF">Configuring the CM for Vertex Tax Calculation</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-vertex-manager1.html#GUID-D2DB0AE1-586B-4202-AE29-A3B145342501">Verifying That Taxes Are Being Calculated</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMTX183"></a><a id="BRMTX183"></a><div class="sect2"><a id="GUID-6F32423C-EEC6-484F-86D2-9C871CB32088" name="GUID-6F32423C-EEC6-484F-86D2-9C871CB32088"></a><h3 id="BRMTX-GUID-6F32423C-EEC6-484F-86D2-9C871CB32088" class="sect3">About Implementing Vertex Tax Calculation</h3>
+               <div>
+                  <p>Vertex Manager connects BRM with the Vertex tax calculation database, which
+            maintains current tax rates for various tax jurisdictions. Using Vertex, you can
+            simplify how taxes are calculated and use the latest tax rates.</p>
+                  <p>To calculate taxes using Vertex, you install BRM Vertex Manager and then run the
+            Vertex Data Manager.</p>
+                  <div class="infoboxnote" id="GUID-6F32423C-EEC6-484F-86D2-9C871CB32088__GUID-8C3DA32D-1495-487C-8BD7-8C4D468D965E">
+                     <p class="notep1">Note:</p>
+                     <p>BRM audits tax calculation data, but does not support the Vertex auditing features.</p>
+                  </div>
+               </div>
+            </div><a id="BRMTX185"></a><a id="BRMTX185"></a><div class="sect2"><a id="GUID-C9EB2DC3-7DEC-4685-B98E-DA6C9F41679D" name="GUID-C9EB2DC3-7DEC-4685-B98E-DA6C9F41679D"></a><h3 id="BRMTX-GUID-C9EB2DC3-7DEC-4685-B98E-DA6C9F41679D" class="sect3">Installing the Vertex Software</h3>
+               <div>
+                  <p>You install BRM Vertex Manager when you install BRM.</p>
+                  <p>Install the Vertex Sales Tax Q Series and Communications Tax Q Series software on the same machine as the Vertex Data Manager (DM). The Vertex software must be installed, configured, and tested as indicated in the Vertex documentation before any attempt is made to configure the Vertex DM.</p>
+                  <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=BRMCM-GUID-745C52E4-C503-4444-A5DE-DB9D051457F6" target="_blank">"Additional BRM Software
+                                Requirements"</a> in the <span class="italic">BRM Compatibility Matrix</span> for
+                        information on supported versions of the Vertex software.
+                  </p>
+                  <p>See the Vertex documentation for installation instructions. You can install either package or both.</p>
+                  <div class="infoboxnote" id="GUID-C9EB2DC3-7DEC-4685-B98E-DA6C9F41679D__GUID-4F71B472-A9D0-456B-A1F6-B51C06EFDF95">
+                     <p class="notep1">Note:</p>
+                     <p>The Sales Tax Q Series and Communications Tax Q Series database can reside in the same tablespace as the BRM database, but it is recommended that you create a new tablespace for it.</p>
+                  </div>
+                  <p>Write down the values you entered for the following when you installed the Vertex
+            Sales Tax Q Series software:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Data Source For Register Database</p>
+                     </li>
+                     <li>
+                        <p>Server Name For Register Database</p>
+                     </li>
+                     <li>
+                        <p>User ID For Register Database</p>
+                     </li>
+                     <li>
+                        <p>Password For Register Database</p>
+                     </li>
+                  </ul>
+                  <p>These values are used later when you configure the <span class="bold">pin.conf</span> entries.
+                  </p>
+               </div>
+            </div><a id="BRMTX186"></a><a id="BRMTX186"></a><div class="sect2"><a id="GUID-C054496F-F569-4871-9083-C28F7E75396A" name="GUID-C054496F-F569-4871-9083-C28F7E75396A"></a><h3 id="BRMTX-GUID-C054496F-F569-4871-9083-C28F7E75396A" class="sect3">Configuring the Sales Tax Q Series Shared Libraries</h3>
+               <div>
+                  <p>Ensure the following libraries are in the <span class="variable" translate="no">BRM_home</span><span class="bold">/lib</span> directory or in your <span class="bold">$LD_LIBRARY_PATH</span>. These
+            are shared libraries that come with the Sales Tax Q Series software.
+                  </p>
+                  <p>Use files with the extension <span class="bold">.so</span> for Linux:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">libvst</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libloc</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libqutil</span></p>
+                     </li>
+                  </ul>
+                  <p>For more information about using Vertex toolkits, see the Vertex documentation.</p>
+               </div><a id="BRMTX285"></a><a id="BRMTX284"></a><a id="BRMTX285"></a><a id="BRMTX284"></a><div class="props_rev_3"><a id="GUID-245527C0-0A9E-491D-8B50-83F215E25037" name="GUID-245527C0-0A9E-491D-8B50-83F215E25037"></a><h4 id="BRMTX-GUID-245527C0-0A9E-491D-8B50-83F215E25037" class="sect4">Specifying Storage Manager Shared Library for Sales Tax Q Series</h4>
+                  <div>
+                     <p>To configure the Vertex DM for Sales Tax Q Series, edit the <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span> entries in <a href="configuring-vertex-manager1.html#GUID-245527C0-0A9E-491D-8B50-83F215E25037__CHDJDIIC" title="This table lists the pin.conf entries used to configure the Vertex DM for Sales Tax Q Series">Table 7-1</a>.
+                     </p>
+                     <div class="tblformal" id="GUID-245527C0-0A9E-491D-8B50-83F215E25037__CHDJDIIC">
+                        <p class="titleintable">Table 7-1 pin.conf Entries for Vertex DM (Sales Tax Q Series)</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="pin.conf Entries for Vertex DM (Sales Tax Q Series)" summary="This table lists the pin.conf entries used to configure the Vertex DM for Sales Tax Q Series" width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="31%" id="d8897e232">Entry</th>
+                                 <th align="left" valign="bottom" width="69%" id="d8897e235">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e240" headers="d8897e232 ">
+                                    <p><span class="bold">quantumdb_source</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e240 d8897e235 ">
+                                    <p>The schema where the STQ tables reside.</p>
+                                    <p><span class="bold">Note:</span> This parameter is required if the default tablespace for the user name and password parameters is not the same as the one that contains the STQ tables. 
+                                    </p>
+                                    <p>For Indexed Sequential Access Method (ISAM) databases, this parameter specifies the ISAM data file directory.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e254" headers="d8897e232 ">
+                                    <p><span class="bold">quantumdb_server</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e254 d8897e235 ">
+                                    <p>The network identifier for the database on the server. </p>
+                                    <p>For ISAM databases, this parameter should be commented out.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e264" headers="d8897e232 ">
+                                    <p><span class="bold">quantumdb_user</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e264 d8897e235 ">
+                                    <p>A valid Oracle user login name. </p>
+                                    <p>For ISAM databases, this parameter should be commented out.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e274" headers="d8897e232 ">
+                                    <p><span class="bold">quantumdb_passwd</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e274 d8897e235 ">
+                                    <p>The user password.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e282" headers="d8897e232 ">
+                                    <p><span class="bold">quantum_sm_obj</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e282 d8897e235 ">
+                                    
+                                    <p>The Storage Manager shared library
+                                                  that the DM uses to interact with a particular
+                                                  version of the Vertex STQ system. For example, use
+                                                  <span class="bold">dm_vertex_stq100</span> to interact with STQ
+                                                  v10.0.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p>To specify the appropriate Storage Manager shared library, set the value for
+                <span class="bold">quantum_sm_obj</span> entry in the <span class="bold">pin.conf</span> file for Vertex DM to the
+            particular version of Vertex STQ that you intend to use:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Open the Vertex DM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span>).
+                           </p>
+                        </li>
+                        <li>
+                           <p>Locate the <span class="bold">quantum_sm_obj</span> entry displayed in the following format in the file:
+                           </p><pre class="oac_no_warn" dir="ltr">- dm_vertex quantum_sm_obj ./dm_vertex_stq<span class="italic"><code class="codeph">Version</code></span>${LIBRARYEXTENSION}</pre><p>where <span class="variable" translate="no">Version</span> represents the STQ version, such as
+                    100 for STQ 10.0.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Stop and restart the Vertex DM. </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMTX315"></a><a id="BRMTX315"></a><div class="sect2"><a id="GUID-5A55AC2E-A83D-4782-983A-0F97B4E72E08" name="GUID-5A55AC2E-A83D-4782-983A-0F97B4E72E08"></a><h3 id="BRMTX-GUID-5A55AC2E-A83D-4782-983A-0F97B4E72E08" class="sect3">Configuring the Communications Tax Q Series Shared Libraries </h3>
+               <div>
+                  <p>Ensure the following libraries are in the <span class="variable" translate="no">BRM_home</span><span class="bold">/lib</span> directory or in your
+                                                <span class="bold">$LD_LIBRARY_PATH</span>. These shared libraries come
+                                    with the Vertex Communications Tax Q Series software.
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">libadm.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libcch.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libcfg.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libcli.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libctq.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libctz.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libdbcper.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libgeo.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libhsh.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libobj.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libreg.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">librpt.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">librte.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libutl.so</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">libxmlparse.so</span></p>
+                     </li>
+                  </ul>
+               </div><a id="BRMTX287"></a><a id="BRMTX286"></a><a id="BRMTX287"></a><a id="BRMTX286"></a><div class="props_rev_3"><a id="GUID-EC7C5592-E5C1-4BD1-BA6E-CF2086CA7767" name="GUID-EC7C5592-E5C1-4BD1-BA6E-CF2086CA7767"></a><h4 id="BRMTX-GUID-EC7C5592-E5C1-4BD1-BA6E-CF2086CA7767" class="sect4">Specifying Storage Manager Shared Library for Communications Tax Q Series</h4>
+                  <div>
+                     <p><a href="configuring-vertex-manager1.html#GUID-EC7C5592-E5C1-4BD1-BA6E-CF2086CA7767__CHDDECHB" title="This table lists the pin.conf entries used to configure the Vertex DM for Sales Tax Q Series">Table 7-2</a> lists the <span class="bold">pin.conf</span> entries in the <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span> file used to configure the
+      Vertex DM for Communications Tax Q Series.
+                     </p>
+                     <div class="tblformal" id="GUID-EC7C5592-E5C1-4BD1-BA6E-CF2086CA7767__CHDDECHB">
+                        <p class="titleintable">Table 7-2 pin.conf Entries for Vertex DM (Communications Tax Q Series)</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="pin.conf Entries for Vertex DM (Communications Tax Q Series)" summary="This table lists the pin.conf entries used to configure the Vertex DM for&#xA;        Sales Tax Q Series" width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="31%" id="d8897e472">Entry</th>
+                                 <th align="left" valign="bottom" width="69%" id="d8897e475">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e480" headers="d8897e472 ">
+                                    <p><span class="bold">commtax_config_path</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e480 d8897e475 ">
+                                    <p>The location of the Communications Tax Q Series configuration file
+                  (<span class="bold">ctqcfg.xml</span>). 
+                                    </p>
+                                    <p>The default location is <span class="italic">CTQ_home</span><span class="bold">/vertex/cfg</span>, where <span class="variable" translate="no">CTQ_home</span> is the directory where you installed the Vertex software.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e501" headers="d8897e472 ">
+                                    <p><span class="bold">commtax_config_name</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e501 d8897e475 ">
+                                    <p>The Communications Tax Q Series configuration name.</p>
+                                    <p>This name must match the configuration defined in the <span class="bold">ctqcfg.xml </span>file that is used with BRM. 
+                                    </p>
+                                    <p>See the Vertex documentation for more information about defining configurations.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="31%" id="d8897e516" headers="d8897e472 ">
+                                    <p><span class="bold">commtax_sm_obj</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="69%" headers="d8897e516 d8897e475 ">
+                                    
+                                    <p>The Storage Manager shared library that the DM uses to interact with a
+                particular version of the Vertex CTQ system. To use CTQ 3.02, specify
+                  <span class="bold">dm_vertex_ctq302</span>
+                                       
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p>To specify the appropriate Storage Manager shared library, set the value for
+        <span class="bold">commtax_sm_obj</span> entry in the <span class="bold">pin.conf</span> file for Vertex DM to the particular
+      version of Vertex CTQ that you intend to use:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Open the Vertex DM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span>).
+                           </p>
+                        </li>
+                        <li>
+                           <p>Locate the <span class="bold">commtax_sm_obj</span> entry displayed in the following format in the file:
+                           </p><pre class="oac_no_warn" dir="ltr">dm_vertex commtax_sm_obj ./dm_vertex_ctq<span class="italic"><code class="codeph">Version</code></span>${LIBRARYEXTENSION}</pre><p>where <span class="variable" translate="no">Version</span> represents the CTQ version, such as 302
+          for CTQ 3.02.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Stop and restart the Vertex DM. </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMTX193"></a><a id="BRMTX193"></a><div class="sect2"><a id="GUID-7C441402-3643-4042-B06E-347506F459C9" name="GUID-7C441402-3643-4042-B06E-347506F459C9"></a><h3 id="BRMTX-GUID-7C441402-3643-4042-B06E-347506F459C9" class="sect3">Configuring the Vertex DM for Sales Tax Q Series</h3>
+               <div>
+                  <p>To configure the Vertex DM for Sales Tax Q Series, you specify the required
+                <span class="bold">pin.conf</span> entries in the <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span> file:
+                  </p>
+                  <ol>
+                     <li>
+                        
+                        <p>Add the QuantumDB password to the BRM client wallet using
+                        <span class="bold">pin_config_editor</span>: 
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">pin_config_editor -setconf -wallet</span> wallet/client <span class="bold">-parameter dm_vertex.quantumdb_passwd -pwd</span>
+Enter the value: 
+Enter Password for the wallet: 
+Setting the entry dm_vertex.quantumdb_passwd is SUCCESSFUL</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Open the Vertex DM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span>).
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Change the following entries according to the instructions in the
+                    file:</p>
+                        <pre class="oac_no_warn" dir="ltr">- dm_vertex quantumdb_source <span class="variable" translate="no">tablespace_for_Sales_Tax_C_Series_tables</span>
+- dm_vertex quantumdb_server <span class="variable" translate="no">database_name</span>
+- dm_vertex quantumdb_user <span class="variable" translate="no">database_user</span>
+<span class="bold">#</span>- dm_vertex quantumdb_passwd <span class="variable" translate="no">database_user_password</span></pre>
+                        <div class="infoboxnote" id="GUID-7C441402-3643-4042-B06E-347506F459C9__GUID-A4868A41-1FE5-4A63-BA65-8BB023BCA03D">
+                           <p class="notep1">Note:</p>If you choose to keep your passwords in <span class="bold">pin.conf</span> file rather than
+                    wallet, Uncomment the following entry according to the instructions in the
+                    file:<pre class="oac_no_warn" dir="ltr"><span class="bold">#</span>- dm_vertex <span class="italic">quantumdb_</span><span class="italic">passwd database_user_password</span></pre></div>
+                        
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              
+                              <p>The values for <span class="bold">quantumdb_source</span>,
+                                <span class="bold">quantumdb_server</span>, <span class="bold">quantumdb_user</span>, and
+                                <span class="bold">quantumdb_passwd</span> are the same values used when you installed
+                            the Sales Tax Q Series software. See <span class="q">"<a href="configuring-vertex-manager1.html#GUID-C9EB2DC3-7DEC-4685-B98E-DA6C9F41679D">Installing the Vertex Software</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">quantumdb_source</span> is required if the default tablespace
+                            for the user ID and password parameters is not the same tablespace that
+                            contains the Sales Tax Q Series tables.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-7C441402-3643-4042-B06E-347506F459C9__GUID-E54C43AD-13FE-4D84-AC3C-016794C2BACA">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>If the Vertex Sales Tax Q Series installation uses an
+                                ISAM database:</p>
+                                 
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       
+                                       <p><span class="bold">quantumdb_source</span> should point to the ISAM
+                                        data file directory (as opposed to the Oracle data source).
+                                    
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">quantumdb_server</span>, <span class="bold">quantumdb_user</span>,
+                                        and <span class="bold">quantumdb_passwd</span> should be commented out.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">dm_n_fe</span> and <span class="bold">dm_n_be</span> should be set
+                                        to <span class="bold">1</span> to prevent multithreading. The ISAM version of
+                                        Vertex does not support multithreading.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </div>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Stop and restart the Vertex DM. </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMTX316"></a><a id="BRMTX316"></a><div class="sect2"><a id="GUID-E52E9C65-A9FF-4AB5-9D75-36AE87A3BCD9" name="GUID-E52E9C65-A9FF-4AB5-9D75-36AE87A3BCD9"></a><h3 id="BRMTX-GUID-E52E9C65-A9FF-4AB5-9D75-36AE87A3BCD9" class="sect3">Configuring the Vertex DM for Communications Tax Q Series</h3>
+               <div>
+                  <p>To configure the Vertex DM for Communications Tax Q Series:</p>
+                  <ol>
+                     <li>
+                        <p>Open the Vertex DM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Specify the path to the Communications Tax Q Series configuration file in the <span class="bold">commtax_config_path</span> entry. 
+                        </p>
+                        <p>The following entry specifies the default path:</p><pre class="oac_no_warn" dir="ltr">- dm_vertex commtax_config_path <span class="italic"><code class="codeph">CTQ_home</code></span><span class="bold">/vertex/cfg</span></pre></li>
+                     <li>
+                        
+                        <p>Specify the Communications Tax Q Series configuration name in the
+                        <span class="bold">commtax_config_name</span> entry. 
+                        </p>
+                        
+                        <p>For example:</p>
+                        <pre class="oac_no_warn" dir="ltr">- dm_vertex commtax_config_name <span class="bold">CTQ_Test</span></pre>
+                        </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the Vertex DM. </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMTX197"></a><a id="BRMTX197"></a><div class="sect2"><a id="GUID-17C5CFCF-08E6-436F-BC25-87CB9D6F73AF" name="GUID-17C5CFCF-08E6-436F-BC25-87CB9D6F73AF"></a><h3 id="BRMTX-GUID-17C5CFCF-08E6-436F-BC25-87CB9D6F73AF" class="sect3">Configuring the CM for Vertex Tax Calculation</h3>
+               <div>
+                  <p>Configure CM for Vertex calculation by completing these tasks:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><a href="configuring-vertex-manager1.html#GUID-63E3D864-DCD3-4ECD-851D-220B66D123AD">Specifying Vertex DM Connection Entries in CM Configuration File</a></p>
+                     </li>
+                     <li>
+                        <p><a href="configuring-vertex-manager1.html#GUID-2FF740FC-C736-4D8B-9C89-3368CBB3145B">Specifying whether to Validate ZIP Codes</a></p>
+                     </li>
+                     <li>
+                        <p><a href="configuring-vertex-manager1.html#GUID-4393F721-1469-40FA-ADA2-49DF7B7E9EF7">Itemizing or Summarizing Taxes for Each Jurisdiction Level</a></p>
+                     </li>
+                  </ul>
+               </div><a id="BRMTX198"></a><a id="BRMTX198"></a><div class="sect3"><a id="GUID-63E3D864-DCD3-4ECD-851D-220B66D123AD" name="GUID-63E3D864-DCD3-4ECD-851D-220B66D123AD"></a><h4 id="BRMTX-GUID-63E3D864-DCD3-4ECD-851D-220B66D123AD" class="sect4">Specifying Vertex DM Connection Entries in CM Configuration File</h4>
+                  <div>
+                     <p>When you install BRM, you specify connection entries. You must change these entries
+            if you change the Vertex database number, the hostname, or the port number of the Vertex
+            DM.</p>
+                     <p>To specify the Vertex DM connection entry in the CM configuration file:</p>
+                     <ol>
+                        <li>
+                           <p>Open the CM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>).
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the <span class="bold">dm_pointer</span> entry.
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">- cm</span>  <span class="bold">dm_pointer</span>  <span class="variable" translate="no">database</span>  <span class="bold">ip</span>  <span class="variable" translate="no">hostname</span>  <span class="variable" translate="no">port</span></pre><p>where:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="italic">database</span> identifies the Data Manager, such as 0.0.8.1.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="italic">hostname</span> is the IP address or hostname of the computer on which the DM is
+                            installed.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="italic">port</span> is the port number of the DM service.
+                                 </p>
+                              </li>
+                           </ul>
+                           <div class="infoboxnote" id="GUID-63E3D864-DCD3-4ECD-851D-220B66D123AD__GUID-BFA1A252-E063-48AA-871D-87F0771F2BB6">
+                              <p class="notep1">Note:</p>
+                              <p>The database number, hostname, and port number must match the values in the Vertex
+                        DM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_vertex/pin.conf</span>).
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Edit the <span class="bold">vertex_db</span> entry:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">- fm_rate</span>  <span class="bold">vertex_db</span>  <span class="variable" translate="no">database</span>  <span class="bold">/_tax_db</span>  <span class="bold">0</span></pre><p>where <span class="italic">database </span>is the database number specified in the Vertex DM configuration file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                     </ol>
+                     <p>You don't need to restart the CM to enable these entries.</p>
+                  </div>
+               </div><a id="BRMTX199"></a><a id="BRMTX199"></a><div class="sect3"><a id="GUID-2FF740FC-C736-4D8B-9C89-3368CBB3145B" name="GUID-2FF740FC-C736-4D8B-9C89-3368CBB3145B"></a><h4 id="BRMTX-GUID-2FF740FC-C736-4D8B-9C89-3368CBB3145B" class="sect4">Specifying whether to Validate ZIP Codes</h4>
+                  <div>
+                     <p>If there is an error in an account's ZIP code, Sales Tax Q Series returns a tax
+                                    amount of 0. If you set up Sales Tax Q Series to validate ZIP
+                                    codes at account creation, you ensure that taxes are calculated
+                                    correctly. This option specifies that Sales Tax Q Series checks
+                                    the city, state, and ZIP code when an account is created. If the
+                                    ZIP code is invalid, account creation cannot be completed.</p>
+                     <div class="infoboxnote" id="GUID-2FF740FC-C736-4D8B-9C89-3368CBB3145B__GUID-CE5947B4-8FF6-4108-9586-B9E8E777F852">
+                        <p class="notep1">Note:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Communications Tax Q Series does not validate addresses and always returns a valid result.</p>
+                           </li>
+                           <li>
+                              <p>If you enable this option, the Vertex DM must be running when customers create accounts. If the connection to Vertex is offline, you can change this option to skip validating ZIP codes. This allows customers to create accounts.</p>
+                           </li>
+                        </ul>
+                     </div>
+                     <p>To specify whether to validate ZIP codes:</p>
+                     <ol>
+                        <li>
+                           <p>Open the CM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>).
+                           </p>
+                        </li>
+                        <li>
+                           <p>Change the <span class="bold">tax_valid</span> entry:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>To enable ZIP code validation, enter <span class="bold">3</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>To disable ZIP code validation, enter <span class="bold">0</span>. This is the default setting.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                     </ol>
+                     <p>You don't need to restart the CM to enable this entry.</p>
+                  </div>
+               </div><a id="BRMTX290"></a><a id="BRMTX204"></a><a id="BRMTX290"></a><a id="BRMTX204"></a><div class="sect3"><a id="GUID-4393F721-1469-40FA-ADA2-49DF7B7E9EF7" name="GUID-4393F721-1469-40FA-ADA2-49DF7B7E9EF7"></a><h4 id="BRMTX-GUID-4393F721-1469-40FA-ADA2-49DF7B7E9EF7" class="sect4">Itemizing or Summarizing Taxes for Each Jurisdiction Level</h4>
+                  <div>
+                     <p>You can show the details of the tax types returned by Communications Tax Q Series for
+                                    each tax jurisdiction level. These details can be mapped to a
+                                    general ledger (G/L) ID and be shown on the invoice.</p>
+                     <p>Some of the Vertex CTQ codes are different from the internal BRM jurisdiction codes
+                                                  to which they are mapped. <a href="configuring-vertex-manager1.html#GUID-4393F721-1469-40FA-ADA2-49DF7B7E9EF7__CHDEIEID" title="This table lists the old and new mapping of the Vertex CTQ jurisdiction codes to the internal BRM jurisdiction codes.">Table 7-3</a> lists
+                                                  the Vertex-to-BRM mappings whose codes differ.
+                     </p>
+                     <div class="tblformal" id="GUID-4393F721-1469-40FA-ADA2-49DF7B7E9EF7__CHDEIEID">
+                        <p class="titleintable">Table 7-3 Numbering Differences in Vertex-to-BRM Jurisdiction Code Mapping</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Numbering Differences in Vertex-to-BRM Jurisdiction Code Mapping" summary="This table lists the old and new mapping of the Vertex CTQ jurisdiction codes to the internal BRM jurisdiction codes." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="45%" id="d8897e1053">Jurisdiction</th>
+                                 <th align="left" valign="bottom" width="30%" id="d8897e1056">Vertex Code</th>
+                                 <th align="left" valign="bottom" width="25%" id="d8897e1059">BRM Code</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="45%" id="d8897e1064" headers="d8897e1053 ">
+                                    <p>Other Municipality</p>
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d8897e1064 d8897e1056 ">
+                                    <p>6</p>
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d8897e1064 d8897e1059 ">
+                                    <p>12</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="45%" id="d8897e1074" headers="d8897e1053 ">
+                                    <p>County District</p>
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d8897e1074 d8897e1056 ">
+                                    <p>7</p>
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d8897e1074 d8897e1059 ">
+                                    <p>10</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="45%" id="d8897e1084" headers="d8897e1053 ">
+                                    <p>City District</p>
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d8897e1084 d8897e1056 ">
+                                    <p>9</p>
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d8897e1084 d8897e1059 ">
+                                    <p>11</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p>To itemize the taxes for each jurisdiction:</p>
+                     <ol>
+                        <li>
+                           <p>Open the CM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>).
+                           </p>
+                        </li>
+                        <li>
+                           <p>Add the following entry:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">- fm_rate tax_return_juris itemize</span></pre><p>To summarize the taxes, change the entry to <span class="bold">summarize</span> instead of <span class="bold">itemize</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Stop and restart the CM. </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMTX211"></a><a id="BRMTX211"></a><div class="sect2"><a id="GUID-D2DB0AE1-586B-4202-AE29-A3B145342501" name="GUID-D2DB0AE1-586B-4202-AE29-A3B145342501"></a><h3 id="BRMTX-GUID-D2DB0AE1-586B-4202-AE29-A3B145342501" class="sect3">Verifying That Taxes Are Being Calculated</h3>
+               <div>
+                  <p>After you have installed and configured the Vertex software, you can run the following test to verify that the Vertex software is calculating taxes. </p>
+                  <ol>
+                     <li>
+                        <p>Create a text file named <span class="bold">T502_40</span> with the following contents:
+                        </p><pre class="oac_no_warn" dir="ltr">0 PIN_FLD_POID                    POID [0] 0.0.0.1 /account 1 1
+0 PIN_FLD_END_T                 TSTAMP [0] (938224941) Fri Sep 24 19:02:21 1999
+0 PIN_FLD_ACCOUNT_NO               STR [0] "ROOT"
+0 PIN_FLD_CURRENCY                 INT [0] 840
+0 PIN_FLD_CURRENCY_NAME            STR [0] "USD"
+0 PIN_FLD_TAXES                  ARRAY [0] allocated 20, used 10
+1     PIN_FLD_TAX_CODE             STR [0] "installVertex"
+1     PIN_FLD_AMOUNT_TAXED     DECIMAL [0] 20
+1     PIN_FLD_GL_ID                INT [0] 0
+1     PIN_FLD_SHIP_TO              STR [0] "Cupertino;CA;95014;US;[408572,2,1]"
+1     PIN_FLD_SHIP_FROM            STR [0] "Denver; CO; 80205;US;[303279,2,1]"
+1     PIN_FLD_ORDER_ORIGIN         STR [0] ""
+1     PIN_FLD_ORDER_ACCEPT         STR [0] ""
+1     PIN_FLD_INTERNATIONAL_IND    INT [0] 1
+1     PIN_FLD_LOCATION_MODE       ENUM [0] 2
+1     PIN_FLD_ELAPSED_TIME      TSTAMP [0] (249)
+0 PIN_FLD_VAT_CERT                 STR [0] ""
+0 PIN_FLD_INCORPORATED_FLAG       ENUM [0] 0
+0 PIN_FLD_RESIDENCE_FLAG          ENUM [0] 0
+0 PIN_FLD_REGULATED_FLAG          ENUM [0] </pre></li>
+                     <li>
+                        <p>Save the text file to the <span class="variable" translate="no">BRM_home</span><span class="bold">/setup/scripts</span> directory.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Start <span class="bold">dm_vertex</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Open the <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm.pinlog</span> file and
+                    verify that there are no errors.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Run <span class="bold">testnap</span> in the <span class="variable" translate="no">BRM_home</span><span class="bold">/setup/scripts</span> directory to verify that the taxes are being calculated:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">testnap
+r T502_40 1
+xop 502 0 1</span></pre><div class="infoboxnote" id="GUID-D2DB0AE1-586B-4202-AE29-A3B145342501__GUID-2CE670CF-0D4A-4AF2-A7AE-D2386593F97C">
+                           <p class="notep1">Note:</p>
+                           <p>502 is the opcode reference number for PIN_FLD_RATE_TAX_CALC.</p>
+                        </div>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

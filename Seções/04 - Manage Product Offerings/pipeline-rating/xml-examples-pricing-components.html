@@ -1,0 +1,2117 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="XML Examples of Creating Pricing Components">
+      <meta name="abstract" content="This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.">
+      <meta name="description" content="This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-C347E15A-A596-4B35-AD5E-D56520AA79F5">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.">
+      <meta name="description" content="This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.">
+      <title>XML Examples of Creating Pricing Components</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Configuring Pipeline Rating and Discounting ">
+      <meta property="og:description" content="This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring Pipeline Rating and Discounting">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-pipeline-rating-and-discounting.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:35:11-07:00">
+      <meta name="dcterms.title" content=" Configuring Pipeline Rating and Discounting ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86233-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="using-xml-pricing-interface-create-price-list1.html" title="Previous" type="text/html">
+      <link rel="next" href="real-time-rating-based-multiple-rums1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PIPELINE-RATING">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"XML Examples of Creating Pricing Components","description":"This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="using-xml-pricing-interface-create-price-list1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="real-time-rating-based-multiple-rums1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-C347E15A-A596-4B35-AD5E-D56520AA79F5" name="GUID-C347E15A-A596-4B35-AD5E-D56520AA79F5"></a>
+         
+         <h2 id="BRMPI-GUID-C347E15A-A596-4B35-AD5E-D56520AA79F5" class="sect2"><span class="enumeration_chapter">26 </span>XML Examples of Creating Pricing
+        Components
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter describes how to configure pricing components in Oracle
+        Communications Billing and Revenue Manager (BRM) by using an XML file and the
+            <span class="bold">loadpricelist</span> utility.
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-C347E15A-A596-4B35-AD5E-D56520AA79F5__UL_T1B_DXB_ZPB">
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-95A5ECCE-5997-44E9-A2AA-F61F42ABE7DB">Prorating Fees for Billing DOM Changes</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-010900E3-B2DA-4CEE-939D-510A52AAA12F">Setting Proration for Products in a Deal</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-B61468A3-000B-4CFD-8C99-FE880E95309B">Configuring Subscription Terms</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-939289F9-C675-423D-906C-490CDAE6194E">Setting Full Day Proration</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-A4142AFE-4943-48F0-BECC-572BF443F545">Adding Price Tags to Products and Discounts</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755">Allowing Customers to Exceed Their Credit Limit</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-A3DB314D-1ADF-499B-8DE4-A865CF1A4576">Transitioning Plans and Deals</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-A4F36090-4518-4913-B4A9-7E82A0916EE6">Configuring Add-On Products in Deals</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA" title="When creating deals in XML, you can specify what happens if customers purchase the same product or discount more than once. The additional product or discount can be purchased as a new subscription, as a replacement of the existing subscription, or as an extension of the existing subscription if the additional product is purchased within a specified grace period.">Purchasing the Same Product or Discount Multiple Times</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59" title="When creating products in XML, you can use the calendar_dom and cycle_fee_flags fields to align recurring charges and product validity to a specific day of the month instead of the customer's billing date.">Aligning Recurring Charges and Product Validity to a Specific Day of the Month</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-18B367A9-EBC6-4379-A9E1-2A5D928F6592" title="When creating products in XML, you can grant noncurrency balances in smaller portions on an incremental basis. For example, you could grant 30 Gigabytes with a one-month validity that is distributed as 1 Gigabyte per day.">Splitting Noncurrency Balances into Multiple Validity Periods</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-B71A3809-D4C8-4CAF-8295-A0F775A30B23">Setting Discount Validity Rounding</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF" title="When creating deals in XML, you can specify when the cycle should align for products if a customer suspends and then reactivates the deal.">Setting Product Cycle Alignment for Reactivated Deals</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-375278BE-C5B5-452F-9787-D7FC3B203B26">Activating Products in Plans and Deals on First Usage</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43" title="When creating products in XML, you can add rate plans with new date ranges to create new versions of the same product.">Using Date Ranges for Versioning</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D" title="When creating products, discounts, chargeshares, deals, and packages in XML, you can define product specification attributes to store information used by external applications, such as enterprise product catalogs, beyond what is provided in BRM.">Defining Product Specification Attributes for Pricing Components</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-2655F935-5BCA-49C7-B25C-C551B52876EA">Stop Rating Inactive, Canceled, or SuspendedActive Accounts</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19" title="When creating credit limits for plans in XML, you can use the following elements to set balance thresholds below which a customer is offered a loan:">Setting Loan Thresholds for Plans</a></p>
+                     
+                  </li>
+                  <li><a href="xml-examples-pricing-components.html#GUID-F6C481FA-87A4-445D-A56F-B1CFAC80258D">Enabling Dynamic Credit Floors in Plans</a></li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-1F536349-6673-4A23-979C-5E8C2282C60A">Creating Tax Selectors for Products</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="xml-examples-pricing-components.html#GUID-DD33CCBF-EB1A-4F58-9C80-963721174BAE">Creating Tax Exemption Selectors for Products</a></p>
+                     
+                  </li>
+               </ul>
+               <p>The following topics show examples of creating pricing components using XML
+            elements in your price list file.</p>
+            </div>
+            <div class="sect2"><a id="GUID-95A5ECCE-5997-44E9-A2AA-F61F42ABE7DB" name="GUID-95A5ECCE-5997-44E9-A2AA-F61F42ABE7DB"></a><h3 id="BRMPI-GUID-95A5ECCE-5997-44E9-A2AA-F61F42ABE7DB" class="sect3">Prorating Fees for Billing DOM
+        Changes</h3>
+               <div>
+                  <p>When configuring rates in XML, you can specify how to apply cycle fees when
+            customers change their billing day of the month (DOM) in the middle of their billing
+            cycle. For example, on June 15, a customer changes his billing DOM from the 10th to the
+            30th, generating a partial month. You can specify whether the June 10 through June 30
+            bill contains the entire monthly cycle fee, a prorated monthly cycle fee, or no monthly
+            cycle fee.</p>
+                  <p>To do so, set <span class="bold">proration_flag</span> in the <span class="bold">&lt;rate&gt;</span> element to one
+            of the following:
+                  </p>
+                  <div class="p">
+                     
+                     <ul style="list-style-type: disc;" id="GUID-95A5ECCE-5997-44E9-A2AA-F61F42ABE7DB__UL_UF5_JCN_2QB">
+                        <li>
+                           
+                           <p><span class="bold">full</span>: Applies the total cycle fees. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">prorate</span>: Prorates the cycle fees. This is the
+                        default.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">none</span>: Applies no cycle fees.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <p>The following sample XML entries specify to prorate cycle fees when customers
+            change their billing DOM during a billing cycle:</p><pre class="pre codeblock"><code>&lt;rate type="default" <span class="bold">proration_flag="prorate"</span>&gt;  
+   &lt;description&gt;$9.95 a month&lt;/description&gt;  
+   &lt;step_resource_id&gt;840&lt;/step_resource_id&gt;  
+   &lt;quantity_tier&gt;  
+      &lt;balance_impact scaled_unit="none" flag="sponsorable discountable proratable"&gt;  
+         &lt;resource_id&gt;840&lt;/resource_id&gt;  
+         &lt;glid&gt;102&lt;/glid&gt;  
+         &lt;fixed_amount&gt;10.0&lt;/fixed_amount&gt;  
+         &lt;scaled_amount&gt;0&lt;/scaled_amount&gt;  
+      &lt;/balance_impact&gt;  
+   &lt;/quantity_tier&gt;
+&lt;/rate&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-010900E3-B2DA-4CEE-939D-510A52AAA12F" name="GUID-010900E3-B2DA-4CEE-939D-510A52AAA12F"></a><h3 id="BRMPI-GUID-010900E3-B2DA-4CEE-939D-510A52AAA12F" class="sect3">Setting Proration for Products in
+        a Deal</h3>
+               <div>
+                  <p>When configuring deals in XML, you can specify how each product in the deal
+            calculates prorated cycle fees. For example, a deal could contain one product or
+            discount that prorates based on 30-day months and another that is based on the actual
+            number of days in the month.</p>
+                  <p>To set proration at the product level in your deals, set <span class="bold">flags</span> in the
+                <span class="bold">&lt;deal_product&gt;</span> element to one of the following:
+                  </p>
+                  <div class="p">
+                     
+                     <ul style="list-style-type: disc;" id="GUID-010900E3-B2DA-4CEE-939D-510A52AAA12F__UL_UF5_JCN_2QB">
+                        <li>
+                           
+                           <p><span class="bold">prorate_30_day</span>: Prorated cycle fees are calculated based
+                        on a 30-day month, regardless of the number of days in the billing cycle.
+                        For example, if a deal was owned for six days in a cycle, the prorated fee
+                        would be the cycle fee multiplied by 0.20 (6 ÷ 30). 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">prorate_days_in_month</span>: Prorated cycle fees are calculated
+                        based on the number of days in a particular month, such as 28 days in
+                        February, 31 days in March, and 30 days in April. For example, if a deal was
+                        owned for six days in March, the prorated fee would be the cycle fee
+                        multiplied by 0.19 (6 ÷ 31).
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">prorate_system</span>: Prorated cycle fees are calculated
+                        according to the system-wide setting in your CM <span class="bold">pin.conf</span> file. See
+                            "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMBL-GUID-F8DC9403-26B8-4B7D-A38C-16789B9B555E" target="_blank">Enabling 30-Day-Based Proration</a>"
+                        in <span class="italic">BRM Configuring and Running Billing</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <div class="infoboxnote" id="GUID-010900E3-B2DA-4CEE-939D-510A52AAA12F__GUID-8C37A346-B75C-42D4-9EBB-180223F03910">
+                     <p class="notep1">Note:</p>It is applicable only on products and
+            does not affect discounts as discounts are always relative to products and therefore not
+            subject to proration settings.
+                  </div>
+                  <p>The following sample XML entries create a deal named <span class="bold">Sample Deal</span> with
+            products <span class="bold">Product01</span> and <span class="bold">Product02</span>. <span class="bold">Product01</span> specifies to prorate
+            all of its cycle fees using a 30-day month, <span class="bold">Product02</span> specifies to prorate all of
+            its cycle fees based on the actual number of days in the month:
+                  </p><pre class="pre codeblock"><code>
+&lt;deal customization_flag="optional" ondemand_billing="no"&gt;
+   &lt;deal_name&gt;Sample Deal&lt;/deal_name&gt;
+   &lt;description&gt;My Sample Deal&lt;/description&gt;
+   &lt;permitted&gt;/service/ip&lt;/permitted&gt;
+   <span class="bold">&lt;deal_product </span><span class="bold">flags="prorate_30_day"&gt;</span>     
+      &lt;product_name&gt;Product01&lt;/product_name&gt;  
+      &lt;product_code&gt;My Sample Product&lt;/product_code&gt;    
+      &lt;quantity&gt;1.0&lt;/quantity&gt;    
+      &lt;purchase_discount&gt;0.0&lt;/purchase_discount&gt;  
+      &lt;cycle_discount&gt;0.0&lt;/cycle_discount&gt;
+      &lt;usage_discount&gt;0.0&lt;/usage_discount&gt;
+      &lt;purchase_mode&gt;0&lt;/purchase_mode&gt;
+   <span class="bold">&lt;deal_product </span><span class="bold">flags="<span class="bold">prorate_days_in_month</span>"&gt;</span>     
+      &lt;product_name&gt;Product01&lt;/product_name&gt;  
+      &lt;product_code&gt;Another Sample Product&lt;/product_code&gt;    
+      &lt;quantity&gt;1.0&lt;/quantity&gt;    
+      &lt;purchase_discount&gt;0.0&lt;/purchase_discount&gt;  
+      &lt;cycle_discount&gt;0.0&lt;/cycle_discount&gt;
+      &lt;usage_discount&gt;0.0&lt;/usage_discount&gt;
+      &lt;purchase_mode&gt;0&lt;/purchase_mode&gt;
+   &lt;/deal_product&gt;
+   </code></pre><p>You can modify the <span class="bold">flags</span> value by using the
+            PCM_OP_PRICE_SET_PRICE_LIST opcode. However, after customers subscribe to your deals,
+            further updates to <span class="bold">flags</span> do not affect any purchased products.
+                  </p>
+                  <p>You can override the <span class="bold">flags</span> value for a specific customer using the
+            PCM_OP_SUBSCRIPTION_PURCHASE_DEAL or PCM_OP_CUST_COMMIT_CUSTOMER opcode. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMOP-GUID-16CC302A-EDF6-459F-B973-316E85DDFB2B" target="_blank">Overriding Bundle Proration Settings
+                    at Customer Level</a>"</span> in <span class="italic">BRM Opcode Guide</span> for more
+            information.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-B61468A3-000B-4CFD-8C99-FE880E95309B" name="GUID-B61468A3-000B-4CFD-8C99-FE880E95309B"></a><h3 id="BRMPI-GUID-B61468A3-000B-4CFD-8C99-FE880E95309B" class="sect3">Configuring Subscription
+        Terms</h3>
+               <div>
+                  <p>Subscription terms specify a contract's commitment period, such as 1 month, 1 year, or 2
+            years. They also specify whether customers:</p>
+                  <ul style="list-style-type: disc;" id="GUID-B61468A3-000B-4CFD-8C99-FE880E95309B__UL_RXX_GWR_1BC">
+                     <li>
+                        
+                        <p>Can cancel their contract before the commitment period ends</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Are charged a penalty for canceling early, such as an early termination fee, the
+                    contract balance, or a subset of the contract balance</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Have a grace period, during which the penalty is waived</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Have their contracts renewed automatically when the commitment period ends</p>
+                        
+                     </li>
+                  </ul>
+                  <p>For example, a term might specify a 1-year commitment period, allow early cancellation
+            with a $250 early termination fee, and renew automatically with the same terms.</p>
+                  <p>When configuring subscription terms, you use the following XML elements:</p><pre class="pre codeblock"><code>&lt;subscription_terms penalty_options="contract_balance_and_used_contract_units"&gt;  
+   &lt;subscription_terms_name&gt;tempSubscriptionterms&lt;/subscription_terms_name&gt;  
+   &lt;subscription_terms_code&gt;tempSubscriptionterms&lt;/subscription_terms_code&gt;  
+   &lt;description&gt;tempSubscriptionterms&lt;/description&gt;  
+   &lt;renew_flags&gt;1&lt;/renew_flags&gt;  
+   &lt;early_termination_allowed&gt;1&lt;/early_termination_allowed&gt;  
+   &lt;termination_grace_length unit="month"&gt;1&lt;/termination_grace_length&gt;  
+   &lt;term_length unit="month"&gt;12&lt;/term_length&gt;  
+   &lt;auto_renew_subs_terms_code&gt;tempSubscriptionterms&lt;/auto_renew_subs_terms_code&gt;  
+   &lt;auto_renew_deal_code&gt;Deal - Subscription Term&lt;/auto_renew_deal_code&gt;  
+   &lt;auto_renew_plan_code&gt;Plan - Subscription Term&lt;/auto_renew_plan_code&gt;  
+   &lt;penalty_amount&gt;100&lt;/penalty_amount&gt;  
+   &lt;resource_id&gt;840&lt;/resource_id&gt;  
+   &lt;revenue_glid&gt;0&lt;/revenue_glid&gt;  
+   &lt;minimum_term_length unit="month"&gt;3&lt;/minimum_term_length&gt;
+&lt;/subscription_terms&gt;</code></pre><p><a href="xml-examples-pricing-components.html#GUID-B61468A3-000B-4CFD-8C99-FE880E95309B__TABLE_CFK_QMR_1BC" title="This table describes the XML elements">Table 26-1</a> describes the XML elements for configuring subscription terms.
+                  </p>
+                  <div class="tblformal" id="GUID-B61468A3-000B-4CFD-8C99-FE880E95309B__TABLE_CFK_QMR_1BC">
+                     <p class="titleintable">Table 26-1 Subscription Term Elements</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Subscription Term Elements" summary="This table describes the XML elements " frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="40%" id="d134542e407">XML Element Name</th>
+                              <th align="left" valign="bottom" width="60%" id="d134542e409">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e413" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">subscription_terms_name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e413 d134542e409 ">
+                                 
+                                 <p>The unique name of the term to create.</p>
+                                 
+                                 <p>Use the <span class="bold">penalty_options</span> flag to specify the type of penalty to
+                                apply:
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-B61468A3-000B-4CFD-8C99-FE880E95309B__UL_MJW_Q4R_1BC">
+                                    <li>
+                                       
+                                       <p><span class="bold">full_charge</span>: The fee is the full penalty amount.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">used_contract_units</span>: The fee is reduced in equal
+                                        amounts over the contract's term.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">contract_balance</span>: The fee is the balance remaining in
+                                        the customer's contract.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">contract_balance_and_full_charge</span>: (BRM 15.0.1 or
+                                        later) The fee is the balance remaining in the customer's
+                                        contract plus the full penalty amount.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">contract_balance_and_used_contract_units</span>: (BRM 15.0.1
+                                        or later) The fee is the balance remaining in the customer's
+                                        contract plus the prorated penalty fee.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e468" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">subscription_terms_code</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e468 d134542e409 ">
+                                 
+                                 <p>The unique code for the <span class="bold">/subscription_terms</span> object.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e483" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">description</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e483 d134542e409 ">
+                                 
+                                 <p>A short description of the subscription term.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e495" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">renew_flags</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e495 d134542e409 ">
+                                 
+                                 <p>A Boolean flag specifying whether to automatically renew the
+                                contract: true (<span class="bold">1</span>) or false (<span class="bold">0</span>).
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e513" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">early_termination_allowed</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e513 d134542e409 ">
+                                 
+                                 <p>A Boolean flag specifying whether customers are permitted to cancel
+                                their contract early (<span class="bold">1</span>) or not (<span class="bold">0</span>).
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e531" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">termination_grace_length</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e531 d134542e409 ">
+                                 
+                                 <p>The length of the grace period, during which the penalty fee is
+                                waived. </p>
+                                 
+                                 <p>Use the <span class="bold">unit</span> flag to specify the unit of the grace period:
+                                    <span class="bold">day</span>, <span class="bold">month</span>, <span class="bold">year</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e558" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">term_length</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e558 d134542e409 ">
+                                 
+                                 <p>The length of the commitment period. For example, for a 6-month
+                                commitment period, you would enter 6.</p>
+                                 
+                                 <p>Use the <span class="bold">unit</span> flag to specify the unit of the grace period:
+                                    <span class="bold">day</span>, <span class="bold">month</span>, <span class="bold">year</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e585" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">auto_renew_subs_terms_code</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e585 d134542e409 ">
+                                 
+                                 <p>The subscription term to use after a contract automatically
+                                renews.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e597" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">auto_renew_deal_code</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e597 d134542e409 ">
+                                 
+                                 <p>The <span class="bold">/deal</span> to use after a contract automatically renews. This
+                                element is required when <span class="bold">renew_flags</span> is set to <span class="bold">1</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e618" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">auto_renew_plan_code</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e618 d134542e409 ">
+                                 
+                                 <p>The <span class="bold">/plan</span> to use after a contract automatically renews. This
+                                element is required when <span class="bold">renew_flags</span> is set to <span class="bold">1</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e639" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">penalty_amount</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e639 d134542e409 ">
+                                 
+                                 <p>The amount of the early termination fee.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e652" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">resource_id</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e652 d134542e409 ">
+                                 
+                                 <p>The balance element numeric code for the penalty amount, such as 840
+                                for US Dollars. </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e664" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">revenue_glid</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e664 d134542e409 ">
+                                 
+                                 <p>The GLID to associate with the penalty amount. </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d134542e676" headers="d134542e407 ">
+                                 
+                                 <p><span class="bold">minimum_term_length</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d134542e676 d134542e409 ">(15.0.1 or later) The minimum length of a contract's term. If
+                            customers cancel their contract early, they must pay the balance of
+                            their contract up to the minimum length.
+                                 <p>Use the <span class="bold">unit</span> flag to
+                                specify the unit of the grace period: <span class="bold">day</span>, <span class="bold">month</span>,
+                                    <span class="bold">year</span>.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-939289F9-C675-423D-906C-490CDAE6194E" name="GUID-939289F9-C675-423D-906C-490CDAE6194E"></a><h3 id="BRMPI-GUID-939289F9-C675-423D-906C-490CDAE6194E" class="sect3">Setting Full Day
+        Proration</h3>
+               <div>
+                  <p>To configure full day proration in XML, you use the
+                &lt;<span class="bold">validityRounding</span>&gt; and &lt;<span class="bold">scaleRounding</span>&gt; elements.
+                  </p>
+                  <p>&lt;<span class="bold">validityRounding</span>&gt; specifies whether to start the charge offer's
+            validity period at the purchase time or midnight of the purchase day.
+                  </p>
+                  <p>Set the &lt;<span class="bold">validityRounding</span>&gt; element to one of the following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-939289F9-C675-423D-906C-490CDAE6194E__UL_W33_FXJ_SXB">
+                     <li>
+                        
+                        <p><span class="bold">OFF</span>: Starts at the time of purchase.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">ON</span>: Starts at midnight (00:00:00) of the day that the charge offer is
+                    purchased.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">NOT_SET</span>: Uses your company’s systemwide setting.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>&lt;<span class="bold">scaleRounding</span>&gt; specifies how to calculate the scale.
+                  </p>
+                  <div class="p">Set the &lt;<span class="bold">scaleRounding</span>&gt; element to one of the following: 
+                     <ul style="list-style-type: disc;" id="GUID-939289F9-C675-423D-906C-490CDAE6194E__UL_NKX_SXJ_SXB">
+                        <li>
+                           
+                           <p><span class="bold">ON</span>: Calculate it based on full days.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">OFF</span>: Calculate it based on the
+                            &lt;<span class="bold">validityRounding</span>&gt; setting.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">NOT_SET</span>: Use the systemwide setting in the CM pin.conf
+                        file.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+                  <p>The following sample XML entries specify to start the validity period at midnight on the
+            purchase day and charge for a full day on the first day of the billing cycle: </p><pre class="pre codeblock"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;price_list version="7.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="price_list.xsd"&gt;
+&lt;product date_range_type="EVENT_DATE" partial="no" type="subscription"&gt;
+    &lt;product_name&gt;MCF - $30&lt;/product_name&gt;
+    &lt;product_code&gt;MCF30&lt;/product_code&gt;
+    <span class="bold">&lt;offer_validity_rounding&gt;NOT_SET&lt;/offer_validity_rounding&gt;
+    &lt;scale_rounding&gt;OFF&lt;/scale_rounding&gt;</span>
+ &lt;/price_list&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-A4142AFE-4943-48F0-BECC-572BF443F545" name="GUID-A4142AFE-4943-48F0-BECC-572BF443F545"></a><h3 id="BRMPI-GUID-A4142AFE-4943-48F0-BECC-572BF443F545" class="sect3">Adding Price Tags to Products and
+        Discounts</h3>
+               <div>
+                  <p>You can use price tags to override prices of products and discounts at
+            purchase time. To do so, you add predefined price tags to the balance impacts in your
+            price list XML file.</p>
+                  <p>Price tags are defined in <span class="bold">/config/price_tags</span> objects. For example,
+            the following object defines two price tags with the same name that apply to different
+            currencies.
+                  </p><pre class="pre codeblock"><code>0 PIN_FLD_PRICE_TAGS  ARRAY [0]
+1         PIN_FLD_NAME           STR [0] "PRICETAG1"
+1         PIN_FLD_DESCR          STR [0] "Dollar Override"
+1         PIN_FLD_RULE_TYPE      STR [0] "ANY"                                                                  
+1         PIN_FLD_CONSTRAINTS    STR [0] ""
+1         PIN_FLD_RESOURCE_ID    INT [0] 840
+1         PIN_FLD_RESOURCE_UNIT ENUM [0] 0
+1         PIN_FLD_PERMITTED      STR [0] "/service/email; /service/ip"
+0 PIN_FLD_PRICE_TAGS  ARRAY [1]
+1         PIN_FLD_NAME           STR [0] "PRICETAG1"
+1         PIN_FLD_DESCR          STR [0] "Euro Override"
+1         PIN_FLD_RULE_TYPE      STR [0] "LIST"                                                                  
+1         PIN_FLD_CONSTRAINTS    STR [0] "5;10;15;20"
+1         PIN_FLD_RESOURCE_ID    INT [0] 978
+1         PIN_FLD_RESOURCE_UNIT ENUM [0] 0
+1         PIN_FLD_PERMITTED      STR [0] "/service/email; /service/ip"</code></pre><p>To add price tags to products or discounts, set the <span class="bold">&lt;price_tag&gt;</span>
+            element under the <span class="bold">&lt;balance_impact&gt;</span> element to the name of a price tag
+            configuration object.
+                  </p>
+                  <p>The following sample XML entries add the <span class="bold">PRICETAG1</span> price tag to the
+            balance impacts.
+                  </p><pre class="pre codeblock"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;price_list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="price_list.xsd" version="7.2"&gt;
+&lt;rate type="default" prorate_first="prorate" prorate_last="full" step_type="total_quantity_rated"&gt;  
+   &lt;description&gt;€10 a month&lt;/description&gt;  
+   &lt;step_resource_id&gt;978&lt;/step_resource_id&gt;  
+   &lt;quantity_tier&gt;    
+      &lt;balance_impact scaled_unit="none" flag="sponsorable discountable proratable"&gt;      
+         &lt;resource_id&gt;978&lt;/resource_id&gt;      
+         &lt;glid&gt;102&lt;/glid&gt;      
+         &lt;fixed_amount&gt;10.0&lt;/fixed_amount&gt;      
+         &lt;price_tag&gt;PRICETAG1&lt;/price_tag&gt;      
+      &lt;/balance_impact&gt;  
+   &lt;/quantity_tier&gt;
+&lt;/rate&gt;
+&lt;/price_list&gt;</code></pre><p>You can use the PCM_OP_SUBSCRIPTION_GET_PRICE_TAGS opcode to get the list of
+            price tags that are valid for a resource, unit of measure, service, or product. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMOP-GUID-9DD43D8D-388C-4A24-9505-82BF90B636B9" target="_blank">Getting Information about Price Tags</a>"</span>
+            in <span class="italic">BRM Opcode Guide</span> for more information about this opcode.
+                  </p>
+                  <p>When the price list is loaded into BRM, the price tag is validated by comparing values
+            for the following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-A4142AFE-4943-48F0-BECC-572BF443F545__UL_BCG_F2X_HZB">
+                     <li><span class="bold">&lt;price_tag&gt;</span> under the balance impact to the list of price tag
+                names in configuration objects.
+                     </li>
+                     <li><span class="bold">&lt;resource_id&gt;</span> under the balance impact to PIN_FLD_RESOURCE_ID
+                in configuration objects.
+                     </li>
+                     <li><span class="bold">scaled_unit</span> in the balance impact element to
+                PIN_FLD_RESOURCE_UNIT in the configuration object.
+                     </li>
+                     <li><span class="bold">&lt;permitted&gt;</span> under the product or discount (not shown in this
+                example) to PIN_FLD_PERMITTED in the confguration object.
+                     </li>
+                  </ul>
+                  <p>In this example, BRM would charge a default fixed amount of  €10. At
+            purchase time, you could chose from the values configured for the price tag
+            configuration object for CURRENCYPRICE that matches the resource ID 978 for the balance
+            impact. Possible values are 5, 10, 15, or 20. BRM stores the configured values price tag
+            in <span class="bold">/offering_override_values</span> objects.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755" name="GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755"></a><h3 id="BRMPI-GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755" class="sect3">Allowing Customers to Exceed
+        Their Credit Limit</h3>
+               <div>
+                  <p>When configuring rates in XML, you can specify what happens to subscriptions
+            when customers exceed their credit limits.</p>
+                  <p>To do so, set <span class="bold">type</span> in the <span class="bold">&lt;rate&gt;</span> element to one of the
+            following:
+                  </p>
+                  <div class="p">
+                     
+                     <ul style="list-style-type: disc;" id="GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755__UL_UF5_JCN_2QB">
+                        <li><span class="bold">normal</span>: Enforce the credit limit. The subscription succeeds,
+                    but customers stay within their credit limit. Prorate the subscription according
+                    to the available balance.
+                        </li>
+                        <li><span class="bold">default</span>: The subscription succeeds, and all available balance
+                    is used. The remaining amount is tracked as a negative account balance to be
+                    paid at the next top up for prepaid customers or current bill for postpaid
+                    customers.
+                        </li>
+                        <li><span class="bold">loan</span>: The subscription succeeds. If the customer is eligible
+                    for a loan, all available balance is used and a loan is granted for the
+                    remaining amount. If the customer is not eligible for a loan, the subscription
+                    fails. 
+                           <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMPY-GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC" target="_blank">About Loans</a>"</span> in <span class="italic">BRM
+                            Configuring and Collecting Payments</span> for more information about
+                        loans.
+                           </p>
+                        </li>
+                        <li><span class="bold">deduct_rental</span>: The subscription succeeds, and all available
+                    balance is used. The remaining amount is recorded as an outstanding amount to be
+                    paid at the next top up for prepaid customers or the current bill for postpaid
+                    customers.
+                        </li>
+                        <li><span class="bold">outstanding_amount</span>: The subscription succeeds without using
+                    the available balance. The entire amount is recorded as an outstanding amount to
+                    be paid at the next top up for prepaid customers or the current bill for
+                    postpaid customers. 
+                        </li>
+                        <li><span class="bold">rental_failure</span>: Enforce the credit limit. The subscription
+                    fails. After retrying the subscription the configured maximum number of times, a
+                    notification event is sent to an external system for further processing.
+                        </li>
+                        <li><span class="bold">auto_renew_cancel</span>: Enforce the credit limit. The
+                    subscription fails. After retrying the subscription the configured maximum
+                    number of times, a notification event is sent to an external system for further
+                    processing, and the subscription is canceled. It will not automatically renew
+                    the next cycle.
+                        </li>
+                        <li><span class="bold">skip_cycle</span>: The subscription succeeds without using the
+                    available balance. Services will still be available, but billing will be skipped
+                    for this cycle. During rating, all balance impacts are dropped, and the unrated
+                    quantity is set to 0. The cycle forward date is moved to the next cycle.
+                        </li>
+                        <li><span class="bold">minimum_amount</span>: The subscription succeeds if the customer's
+                    balance is at least a configured minimum amount. If they have enough balance for
+                    the full amount, the full amount is charged. If they have less than the full
+                    amount, but more than the minimum amount, the minimum amount is charged. If they
+                    have less than the minimum amount, the subscription fails, and the behavior is
+                    the same as for <span class="bold">rental_failure</span>.
+                           <p>For this option, you can
+                        also configure the following:</p>
+                           <ul style="list-style-type: disc;" id="GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755__UL_S45_KNL_LTB">
+                              <li>The minimum amount in the
+                                <span class="bold">&lt;minimum_scaled_amount&gt;</span> element. By default, this is
+                            set to <span class="bold">0</span>, which means the subscription fails if the balance is
+                            less than the total amount.
+                              </li>
+                              <li>Whether or not to prorate the service according to the
+                            minimum amount in the <span class="bold">prorate_quantity</span> flag of the
+                                <span class="bold">&lt;rate&gt;</span> element. By default, this is set to <span class="bold">yes</span>,
+                            and the service will be prorated. Set this to <span class="bold">no</span> to grant the
+                            full service for the minimum amount.
+                              </li>
+                           </ul>
+                           <p>This option is helpful if you want to offer your customers
+                        a small amount of their service, such as a few MB of data or minutes as an
+                        emergency stop-gap until they have enough balance to afford the full
+                        service.</p>
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <p>For the <span class="bold">rental_failure</span>, <span class="bold">auto_renew_cancel</span>, and
+                <span class="bold">minimum_amount</span> options, you can also configure the following when defining
+            the product:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755__UL_SR5_WKL_LTB">
+                     <li>The maximum number of times to retry the subscription before it fails.
+                Configure this in the <span class="bold">&lt;max_retry_count&gt;</span> element of the product. The
+                default is <span class="bold">0</span>, which sends the failure notification immediately without
+                retrying.
+                     </li>
+                     <li>The frequency of subsequent retries. Configure this in the charge
+                offer's <span class="bold">&lt;retry_unit&gt;</span> and <span class="bold">&lt;retry_offset&gt;</span> elements. The
+                values for <span class="bold">&lt;retry_unit&gt;</span> are:
+                        <ul style="list-style-type: disc;" id="GUID-ABEB53EA-90BF-4050-83E9-BF59E93BD755__UL_CN4_5WL_LTB">
+                           <li><span class="bold">1</span>: Seconds
+                           </li>
+                           <li><span class="bold">2</span>: Minutes
+                           </li>
+                           <li><span class="bold">3</span>: Hours
+                           </li>
+                           <li><span class="bold">4</span>: Days
+                           </li>
+                           <li><span class="bold">5</span>: Months
+                           </li>
+                           <li><span class="bold">6</span>: Years
+                           </li>
+                           <li><span class="bold">10</span>: Weeks
+                           </li>
+                        </ul>
+                        <p>The default for <span class="bold">&lt;retry_unit&gt;</span> is 4 and
+                        <span class="bold">&lt;retry_offset&gt;</span> is 1.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>The <span class="bold">/purchased_product</span> object stores the current number of retries for
+            the subscription in the PIN_FLD_RETRY_COUNT field and the date and time of the next
+            retry in the PIN_FLD_NEXT_RETRY_T field.
+                  </p>
+                  <p>If you do not configure the retry parameters at the offer level, the value for the
+                <span class="bold">max_retry_count</span> business parameter is used. By default, this is set to
+                <span class="bold">0</span>, which fails the subscription immediately without retrying. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMPR-GUID-24443D4A-57E5-4A04-8E03-37F5408337A2" target="_blank">Configuring the Maximum Number of Subscription
+                Retries</a>"</span> in <span class="italic">PDC Creating Product Offerings</span> for more information
+            about setting this parameter.
+                  </p>
+                  <p>The following XML rate and product example specifies charging a minimum
+            amount and prorate the service when customers exceed their credit limit. It also
+            specifies to retry failed subscriptions a maximum of 3 times, every 6 hours.</p><pre class="pre codeblock"><code>&lt;rate prorate_first="prorate" prorate_last="prorate" <span class="bold">prorate_quantity="yes"</span> step_type="total_quantity_rated" <span class="bold">type="minimum_amount"</span>&gt;
+  &lt;description&gt;Monthly Cycle Forward $12&lt;/description&gt;
+  &lt;step_resource_id&gt;0&lt;/step_resource_id&gt;
+  &lt;quantity_tier&gt;
+    &lt;balance_impact flag="proratable" scaled_unit="none"&gt;
+      &lt;resource_id&gt;840&lt;/resource_id&gt;
+      &lt;glid&gt;0&lt;/glid&gt;
+      &lt;fixed_amount&gt;2.0&lt;/fixed_amount&gt;
+      &lt;scaled_amount&gt;10.0&lt;/scaled_amount&gt;
+      <span class="bold">&lt;minimum_scaled_amount&gt;5.0&lt;/minimum_scaled_amount&gt;</span>
+    &lt;/balance_impact&gt;
+  &lt;/quantity_tier&gt;
+&lt;/rate&gt;
+...
+&lt;product date_range_type="EVENT_DATE" partial="no" type="subscription"&gt;
+    &lt;product_name&gt;MCF - $30&lt;/product_name&gt;
+    &lt;product_code&gt;MCF30&lt;/product_code&gt;
+    &lt;priority&gt;0.0&lt;/priority&gt;
+    &lt;description&gt;Monthly cycle forward charges.&lt;/description&gt;
+    &lt;permitted&gt;/service/ip&lt;/permitted&gt;
+    <span class="bold">&lt;max_retry_count&gt;3&lt;/max_retry_count&gt;
+    &lt;retry_offset&gt;6&lt;/retry_offset&gt;
+    &lt;retry_unit&gt;3&lt;/retry_unit&gt;</span>
+&lt;/product&gt;</code></pre><p>You can also use the <span class="bold">importexportpricing</span> utility or the
+            PCM_OP_PRICE_SET_PRICE_LIST opcode to update these values.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A3DB314D-1ADF-499B-8DE4-A865CF1A4576" name="GUID-A3DB314D-1ADF-499B-8DE4-A865CF1A4576"></a><h3 id="BRMPI-GUID-A3DB314D-1ADF-499B-8DE4-A865CF1A4576" class="sect3">Transitioning Plans and Deals </h3>
+               <div>
+                  <p>When configuring plan or deal transitions in XML, you can specify how to apply charges
+            when customers perform transitions in the middle of their billing cycle. To do so, set
+                <span class="bold">proration_flag</span> under the <span class="bold">&lt;transition&gt;</span> element to one of the
+            following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-A3DB314D-1ADF-499B-8DE4-A865CF1A4576__UL_HNN_3KN_QRB">
+                     <li>
+                        
+                        <p><span class="bold">force_prorate</span>: Prorates charges for both plans or both deals.
+                    This is the default.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">chg_full_from_svc</span>: Applies the full charges for the original
+                    plan or deal, and applies no charges for the new deal or plan.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">chg_full_to_svc</span>: Refunds the charges for the original plan or
+                    deal, and applies the full charges for the new plan or deal.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following sample XML configures BRM to prorate charges from both deals
+            when your customers transition from one deal to another in the middle of their billing
+            cycle:</p><pre class="pre codeblock"><code>&lt;transition fee_flag="3" service_type="/service/ip" type="1" <span class="bold">proration_flag="force_prorate"</span>&gt;
+   &lt;from type="/deal"&gt;Deal A&lt;/from&gt;
+   &lt;to type="/deal"&gt;deal_product_not_aligned_inadvance&lt;/to&gt;
+&lt;/transition&gt;            </code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-A4F36090-4518-4913-B4A9-7E82A0916EE6" name="GUID-A4F36090-4518-4913-B4A9-7E82A0916EE6"></a><h3 id="BRMPI-GUID-A4F36090-4518-4913-B4A9-7E82A0916EE6" class="sect3">Configuring Add-On Products in
+        Deals</h3>
+               <div>
+                  <p>When creating deals in XML, you can add base products and add-on products. All
+            products in deals are base products by default, which means they can be purchased
+            without any prerequisites. Add-on products require customers to own a valid base
+            product.</p>
+                  <p>You customize a product in a deal to be an add-on product by including the
+                <span class="bold">&lt;validity_align_mode&gt;</span> element under <span class="bold">&lt;deal_product&gt;</span>. The
+            add-on product's validity start date is the end date of a product that you specify. For
+            example, assume product A has a validity period from June 1 through June 15. If you
+            specify to align add-on product B's validity period with product A, product B's validity
+            start date would be June 15. 
+                  </p>
+                  <p>You specify the product on which to align an add-on product's validity dates
+            by setting the <span class="bold"><span class="bold">&lt;validity_align_mode&gt;</span></span> element to one of the
+            following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-A4F36090-4518-4913-B4A9-7E82A0916EE6__UL_HNN_3KN_QRB">
+                     <li>
+                        
+                        <p><span class="bold">base</span>: Aligns the validity dates with the specified base
+                    product. If set to <span class="bold">base</span>, you must also include these elements:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A4F36090-4518-4913-B4A9-7E82A0916EE6__UL_LYM_NNM_NVB">
+                           <li>
+                              
+                              <p><span class="bold">&lt;base_product_name&gt;</span> set to the name of the base
+                            charge offer on which to set validity dates.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">&lt;base_product_code&gt;</span> set to the code of the base
+                            charge offer on which to set validity dates.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">any_base_earliest</span>: Aligns the validity dates with the active
+                    base charge offer that expires first. 
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">any_base_latest</span>: Aligns the validity dates with the active base charge
+                    offer that expires last.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">any_earliest</span>: Aligns the validity dates with the active charge offer that
+                    expires first.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">any_latest</span>: Aligns the validity dates with the active charge offer that
+                    expires last.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following sample XML entries create a deal that includes an add-on
+            product with a validity date aligned with that of <span class="bold">BASE_PRODUCT_SMS</span>:
+                  </p><pre class="pre codeblock"><code>&lt;deal customization_flag="optional" ondemand_billing="no"&gt;          
+   &lt;deal_name&gt;Dealp1d1&lt;/deal_name&gt;          
+   &lt;description&gt;Dealp1d1&lt;/description&gt;          
+   &lt;permitted&gt;/service/ip&lt;/permitted&gt;          
+   &lt;deal_product status="active"&gt;                    
+      &lt;product_name&gt;p1&lt;/product_name&gt;                    
+      &lt;product_code&gt;p1&lt;/product_code&gt;                    
+      &lt;quantity&gt;1.0&lt;/quantity&gt;                    
+      &lt;purchase_start unit="month"&gt;5&lt;/purchase_start&gt;                    
+      &lt;purchase_discount&gt;0.0&lt;/purchase_discount&gt;                    
+      &lt;cycle_start unit="month"&gt;5&lt;/cycle_start&gt;                    
+      &lt;cycle_discount&gt;0.0&lt;/cycle_discount&gt;                    
+      &lt;usage_start unit="month"&gt;5&lt;/usage_start&gt;                    
+      &lt;usage_discount&gt;0.0&lt;/usage_discount&gt;                    
+      &lt;purchase_mode&gt;0&lt;/purchase_mode&gt;                    
+      <span class="bold">&lt;validity_align_mode&gt;base&lt;/validity_align_mode&gt; </span>                   
+      <span class="bold">&lt;base_product_name&gt;BASE_PRODUCT_SMS&lt;/base_product_name&gt;</span>                    
+      <span class="bold">&lt;base_product_code&gt;abcd-kfhg-sdjd-fgjk&lt;/base_product_code&gt;</span>          
+   &lt;/deal_product&gt;
+&lt;/deal&gt;</code></pre><p>You can also create or modify a deal with add-on products by using the
+            PCM_OP_PRICE_SET_PRICE_LIST opcode. However, after customers subscribe to your deals,
+            further updates to the product do not affect any purchased products.</p>
+                  <p>You can override the add-on product's validity dates for a specific customer
+            by using the PCM_OP_SUBSCRIPTION_PURCHASE_DEAL or PCM_OP_CUST_COMMIT_CUSTOMER opcode.
+            See "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMOP-GUID-3167D115-C7D1-46B0-9258-618161F1CF40" target="_blank">Overriding Add-On Product Validity Dates in a Bundle</a>" in
+                <span class="italic">BRM Opcode Guide</span> for more information.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA" name="GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA"></a><h3 id="BRMPI-GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA" class="sect3">Purchasing the Same Product or
+        Discount Multiple Times</h3>
+               <div>
+                  <p>When creating deals in XML, you can specify what happens if customers
+        purchase the same product or discount more than once. The additional product or discount can
+        be purchased as a new subscription, as a replacement of the existing subscription, or as an
+        extension of the existing subscription if the additional product is purchased within a
+        specified grace period.</p>
+                  <p>Set the value for the <span class="bold">&lt;purchase_mode&gt;</span> element under the
+                <span class="bold">&lt;deal_product&gt;</span> or <span class="bold">&lt;deal_discount&gt;</span> element to one of the
+            following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA__UL_N15_HKJ_5PB">
+                     <li>
+                        
+                        <p><span class="bold">0</span>: The additional product or discount is purchased as a new, unrelated
+                    subscription. The balance impacts and validity periods of the old and new
+                    subscription are completely independent. This is the default option.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">1</span>: The additional product or discount is purchased as an
+                    extension to the existing subscription if it is purchased within the specified
+                    grace period. The new resources are added to the existing balance group. The
+                    validity period for the resource is then set to either the old validity end date
+                    or the new validity end date, whichever is later. 
+                        </p>
+                        
+                        <p>For example, on June 1, a customer purchases a deal that grants 3GB
+                    of data, is valid for 7 days, and has a grace period of 4 days. On June 3, after
+                    using 1GB, they purchase the deal again. The new 3GB balance is added to the
+                    remaining balance, for a total remaining balance of 5GB. BRM compares the
+                    validity periods of the old and new product and sets the validity end date for
+                    the total balance to the later of the two end dates, June 10.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">2</span>: The additional product or discount is purchased as an
+                    extension to the existing subscription if it is purchased within the specified
+                    grace period. The new resources are added to the existing balance group. The
+                    validity period for the resource is then set by adding the new validity period
+                    to whatever remains of the old validity period.
+                        </p>
+                        
+                        <p>For example, on June 1, a customer purchases a deal that grants 3GB
+                    of data, is valid for 7 days, and has a grace period of 4 days. On June 3, after
+                    using 1GB, they purchase the deal again. The new 3GB balance is added to the
+                    remaining balance, for a total of 5GB. BRM adds the validity period of the new
+                    product to the old deal, and sets the validity end date for the total balance to
+                    June 15.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">3</span>: The additional product or discount replaces the existing subscription.
+                    The existing subscription is canceled, any configured proration is applied, and
+                    the new subscription is created, with all resources and validity periods set as
+                    though for a new purchase.
+                        </p>
+                        
+                        <p>For example, on June 1, a customer purchases a deal that grants 3GB
+                    of data and is valid for 7 days. On June 3, after using 1GB, they purchase the
+                    deal again. The old subscription is canceled, any remaining balance is prorated,
+                    and the new 3GB balance is created, with a validity end date of June 10.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">4</span>: The additional product or discount is purchased as an
+                    extension to the existing subscription if it is purchased within the specified
+                    grace period. The new resources are added to a new balance group. The new
+                    balance's validity period starts on the purchase date, and ends either on the
+                    old validity end date or the new validity end date, whichever is later.
+                        </p>
+                        
+                        <p>For example, on June 1, a customer purchases a deal that grants 3GB
+                    of data, is valid for 7 days, and has a grace period of 4 days. On June 3, after
+                    using 1GB, they purchase the deal again. The new 3GB balance is added to a new
+                    balance group, separate from the remaining 2GB in the old balance group. </p>
+                        
+                        <p>The new balance is valid starting from June 3. BRM calculates the
+                    validity end date by comparing the validity periods of the old and new balances
+                    and setting the validity end date for the new balance to the later of the two
+                    end dates, June 10. The old balance retains the original validity dates.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">5</span>: The additional product or discount is purchased as an
+                    extension to the existing subscription if it is purchased within the specified
+                    grace period. The new resources are added to a new balance group. The new
+                    balance's validity period starts on the end date for the old balance's validity
+                    and the end is set by adding any remaining validity from the old balance to the
+                    total validity of the new balance.
+                        </p>
+                        
+                        <p>For example, on June 1, a customer purchases a deal that grants 3GB
+                    of data, is valid for 7 days, and has a grace period of 4 days. On June 3, after
+                    using 1GB, they purchase the deal again. The new 3GB balance is added to a new
+                    balance group, separate from the remaining 2GB in the old balance group. </p>
+                        
+                        <p>The new balance is valid starting June 8. BRM calculates the new
+                    balance's validity end date by adding the validity period of the new balance to
+                    what remains of the old balance, and setting the validity end date for the new
+                    balance to June 15. The old balance retains the original validity dates.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>When you extend the existing product or discount by setting
+                <span class="bold">&lt;purchase_mode&gt;</span> to <span class="bold">1</span>. <span class="bold">2</span>, <span class="bold">4</span>, or <span class="bold">5</span>, you can
+            also include a grace period during which the additional product or discount must be
+            purchased to qualify for the extension. To do so, set the following elements:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA__UL_OQP_R2R_PRB">
+                     <li>
+                        
+                        <p><span class="bold">&lt;grace_period_offset&gt;</span>: Set this to the amount of time in the grace
+                    period. The default is <span class="bold">0</span>, which specifies a grace period that never
+                    ends.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">&lt;grace_period_unit&gt;</span>: Set this to the unit of the grace period: <span class="bold">0</span>
+                    (seconds), <span class="bold">1</span> (minutes), <span class="bold">2</span> (hours), or <span class="bold">3</span> (days). The default
+                    is <span class="bold">2</span> (days).
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following shows a sample of the XML for a product and a discount in a
+            deal with <span class="bold">purchase_mode</span> set. The sample product specifies to extend the existing
+            subscription and add the new and existing validity periods. The product is extended only
+            if the additional product is purchased within two days of the existing product's
+            expiration date.
+                  </p>
+                  <p>The sample discount specifies to replace the existing discount with the new discount.</p><pre class="pre codeblock"><code>&lt;deal customization_flag="optional" ondemand_billing="no"&gt;
+          &lt;deal_name&gt;IP Deal&lt;/deal_name&gt;
+          &lt;description&gt;IP deal with purchase mode&lt;/description&gt;
+          &lt;permitted&gt;/service/ip&lt;/permitted&gt;
+          &lt;deal_product status="active"&gt;
+                    &lt;product_name&gt;Extending Product&lt;/product_name&gt;
+                    &lt;product_code&gt;ExtendingProduct&lt;/product_code&gt;
+                    &lt;quantity&gt;1.0&lt;/quantity&gt;
+                    &lt;purchase_start unit="month"&gt;5&lt;/purchase_start&gt;
+                    &lt;purchase_discount&gt;0.0&lt;/purchase_discount&gt;
+                    &lt;cycle_start unit="month"&gt;5&lt;/cycle_start&gt;
+                    &lt;cycle_discount&gt;0.0&lt;/cycle_discount&gt;
+                    &lt;usage_start unit="month"&gt;5&lt;/usage_start&gt;
+                    &lt;usage_discount&gt;0.0&lt;/usage_discount&gt;
+                    <span class="bold">&lt;purchase_mode&gt;2&lt;/purchase_mode&gt;</span>
+                    <span class="bold">&lt;grace_period_offset&gt;2&lt;/grace_period_offset&gt;
+                    &lt;grace_period_unit&gt;3&lt;/grace_period_unit&gt;</span>
+                    &lt;renewal_mode&gt;1&lt;/renewal_mode&gt;
+          &lt;/deal_product&gt;
+          &lt;deal_discount status="active"&gt;
+                    &lt;discount_name&gt;Overwriting Discount&lt;/discount_name&gt;
+      		&lt;discount_code&gt;OverwritingDiscount&lt;/discount_code&gt;
+      		&lt;quantity&gt;1.0&lt;/quantity&gt;
+      		<span class="bold">&lt;purchase_mode&gt;3&lt;/purchase_mode&gt;</span>
+          &lt;/deal_discount&gt;
+&lt;/deal&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59" name="GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59"></a><h3 id="BRMPI-GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59" class="sect3">Aligning Recurring Charges and
+        Product Validity to a Specific Day of the Month</h3>
+               <div>
+                  <p>When creating products in XML, you can use the <span class="bold">calendar_dom</span> and
+            <span class="bold">cycle_fee_flags</span> fields to align recurring charges and product validity to a
+        specific day of the month instead of the customer's billing date.
+                  </p>
+                  <div class="p">You can determine when to align recurring charges and product validity as
+                follows:
+                     <ul style="list-style-type: disc;" id="GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59__UL_UF5_JCN_2QB">
+                        <li>To align recurring charges and product validity to a specific day of the month,
+                    set <span class="bold">calendar_dom</span> to an integer from 1-31 and set <span class="bold">cycle_fee_flags</span>
+                    to <span class="bold">1</span>.
+                        </li>
+                        <li>To align recurring charges and product validity to the billing date, set
+                        <span class="bold">calendar_dom</span> to <span class="bold">0</span>. The value of <span class="bold">cycle_fee_flags</span> is
+                    irrelevant in this scenario.
+                        </li>
+                        <li>To align recurring charges to the billing date but align product
+                    validity to a specific day of the month, set <span class="bold">calendar_dom</span> to an integer
+                    from 1-31 and set <span class="bold">cycle_fee_flags</span> to <span class="bold">0</span>.
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="infobox-caution" id="GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59__GUID-CAD11EA3-7ADD-4FA6-9ED4-3D29557C4F68">
+                     <p class="notep1">Caution:</p>You cannot change the
+                <span class="bold">calendar_dom</span> value for a product after it has been purchased. If you create a
+            new version of the product with a different value in <span class="bold">calendar_dom</span>, BRM does not
+            update the value in any purchased products and continues to use the value that was
+            configured for the initial purchase.
+                  </div>
+                  <p>For example, to align cycle rates and validity for a product to the 22nd day
+            of the month, the XML input file would include the following: </p><pre class="pre codeblock"><code>&lt;product type="subscription" partial="no" date_range_impact_type="INSTANTIATED_DATE"&gt;
+    &lt;product_name&gt;Product for a Specific Day of the Month&lt;/product_name&gt;
+    &lt;product_code&gt;5fac608f-ba2b-4e83-adc3-7563e349158f&lt;/product_code&gt;
+    &lt;priority&gt;1&lt;/priority&gt;
+    &lt;permitted&gt;/service/telco/gsm/telephony&lt;/permitted&gt;
+    &lt;event_rating_map tod_mode="start_time" timezone_mode="event" min_unit="none" incr_unit="none" rounding_rule="nearest" flag="not_rate_cancelled"&gt;
+        &lt;event_type&gt;/event/billing/product/fee/cycle/cycle_forward_monthly&lt;/event_type&gt;
+        &lt;rum_name&gt;Occurrence&lt;/rum_name&gt;
+        &lt;min_quantity&gt;0&lt;/min_quantity&gt;
+        &lt;incr_quantity&gt;1&lt;/incr_quantity&gt;
+        &lt;rate_plan_name&gt;Rate Plan for a Specific Day of the Month&lt;/rate_plan_name&gt;
+        &lt;rate_plan_code&gt;Occurrence-1bb17036-84ef-48be-9458-3b2922cf5276&lt;/rate_plan_code&gt;
+        &lt;rate_plan tax_when="never"&gt;
+            &lt;rate_plan_name&gt;Rate Plan for a Specific Day of the Month&lt;/rate_plan_name&gt;
+            &lt;rate_plan_code&gt;Occurrence-1bb17036-84ef-48be-9458-3b2922cf5276&lt;/rate_plan_code&gt;
+            &lt;currency_id&gt;840&lt;/currency_id&gt;
+            &lt;event_type&gt;/event/billing/product/fee/cycle/cycle_forward_monthly&lt;/event_type&gt;
+            &lt;advance_billing_offset&gt;0&lt;/advance_billing_offset&gt;
+            <span class="bold">&lt;cycle_fee_flags&gt;1&lt;/cycle_fee_flags&gt;</span>
+            &lt;rate_tier date_range_type="absolute"&gt;
+                &lt;rate_tier_name&gt;RateTier_0&lt;/rate_tier_name&gt;
+                &lt;priority&gt;100&lt;/priority&gt;
+                &lt;date_range relative_start_unit="none" relative_end_unit="none"&gt;
+                    
+                    ...
+
+                &lt;/date_range&gt;
+            &lt;/rate_tier&gt;
+            &lt;rate_tier date_range_type="absolute"&gt;
+                &lt;rate_tier_name&gt;RateTier_1&lt;/rate_tier_name&gt;
+                &lt;priority&gt;90&lt;/priority&gt;
+                &lt;date_range relative_start_unit="none" relative_end_unit="none"&gt;
+                    
+                    ...
+
+                &lt;/date_range&gt;
+            &lt;/rate_tier&gt;
+        &lt;/rate_plan&gt;
+    &lt;/event_rating_map&gt;
+    <span class="bold">&lt;calendar_dom&gt;22&lt;/calendar_dom&gt;</span>
+&lt;/product&gt;</code></pre><p>If a customer with a billing date of the 14th of the month purchased the product in this
+            example on January 18, their first cycle forward fee would be applied on January 18,
+            prorated to cover the period between January 18 and January 22 (the <span class="bold">calendar_dom</span>
+            date.) The next fee would be applied on January 22, at the full amount to cover the
+            period between January 22 and February 22. Bills would be generated on the 14th of each
+            month.
+                  </p>
+                  <p>However, if the value of <span class="bold">cycle_fee_flags</span> in the example above was <span class="bold">0</span>, the
+            first cycle forward fee would be applied on January 18, prorated to cover the period
+            between January 18 and February 14 (the billing date). The next fee would be applied on
+            February 14, at the full amount to cover the period between February 14 and March 14. In
+            the final month of the product's duration, it would only be valid until the 22nd of the
+            month (the <span class="bold">calendar_dom</span> date.) If the product was valid for three months, the
+            final fee would be prorated to cover the period from March 14 to March 22.
+                  </p>
+                  <div class="infoboxnote" id="GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59__GUID-A690B2C6-C9EF-4DD7-9E6E-50C0418E8741">
+                     <p class="notep1">Note:</p> For products in deals that are
+            suspended and then reactivated, you can specify that the cycle aligns with the
+            reactivation date rather than the original purchase date using the <span class="bold">renewal_mode</span>
+            element under the <span class="bold">deal_product</span> element. See <span class="q">"<a href="xml-examples-pricing-components.html#GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF" title="When creating deals in XML, you can specify when the cycle should align for products if a customer suspends and then reactivates the deal.">Setting Product Cycle Alignment for Reactivated Deals</a>"</span> for information about how <span class="bold">renewal_mode</span> interacts with
+                <span class="bold">calendar_dom</span> and <span class="bold">cycle_fee_flags</span>.
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-18B367A9-EBC6-4379-A9E1-2A5D928F6592" name="GUID-18B367A9-EBC6-4379-A9E1-2A5D928F6592"></a><h3 id="BRMPI-GUID-18B367A9-EBC6-4379-A9E1-2A5D928F6592" class="sect3">Splitting Noncurrency Balances
+        into Multiple Validity Periods</h3>
+               <div>
+                  <p>When creating products in XML, you can grant noncurrency balances in smaller
+        portions on an incremental basis. For example, you could grant 30 Gigabytes with a one-month
+        validity that is distributed as 1 Gigabyte per day.</p>
+                  <p>Set the <span class="bold">&lt;split_bucket&gt;</span> element under the <span class="bold">&lt;balance_impact&gt;</span> element as
+            follows:
+                  </p><pre class="pre codeblock"><code><span class="bold">&lt;split_bucket validity="</span><span class="italic">validityType</span><span class="bold">" unit="</span><span class="italic">unit</span><span class="bold">"&gt;</span><span class="italic">amount</span><span class="bold">&lt;/split_bucket&gt;</span></code></pre><p>where:</p>
+                  <ul style="list-style-type: disc;" id="GUID-18B367A9-EBC6-4379-A9E1-2A5D928F6592__UL_O1Z_WRR_PRB">
+                     <li>
+                        
+                        <p><span class="italic">validityType</span> is either <span class="bold">bucket</span> (the balance expires at the end of
+                    the incremental validity period) or <span class="bold">total</span> (the balance expires at the end
+                    of the total validity period).
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="italic">amount</span> and <span class="italic">unit</span> specify the length of each incremental
+                    validity period, such as five hours or two days.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>For example, to create an incremental validity period of four hours that has
+            its noncurrency resources expire at the end of the total validity period:</p><pre class="pre codeblock"><code>&lt;product&gt;    
+   &lt;event_rating_map&gt;        
+      &lt;rate_plan&gt;            
+         &lt;rate_tier&gt;                
+            &lt;rate&gt;                    
+               &lt;quantity_tier&gt;                        
+                  &lt;balance_impact scaled_unit="none" flag="discountable grantable sponsorable"&gt;                            
+                     &lt;resource_id&gt;100002&lt;/resource_id&gt;                            
+                     &lt;impact_category&gt;default&lt;/impact_category&gt;                            
+                     &lt;glid&gt;0&lt;/glid&gt;                            
+                     &lt;fixed_amount&gt;0.0&lt;/fixed_amount&gt;                            
+                     &lt;scaled_amount&gt;-233.0&lt;/scaled_amount&gt;                            
+                     <span class="bold">&lt;split_bucket validity="total" unit="hour"&gt;4&lt;/split_bucket&gt;</span>                        
+                  &lt;/balance_impact&gt;                   
+               &lt;/quantity_tier&gt;                
+            &lt;/rate&gt;            
+         &lt;/rate_tier&gt;        
+      &lt;/rate_plan&gt;    
+   &lt;/event_rating_map&gt;
+&lt;/product&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-B71A3809-D4C8-4CAF-8295-A0F775A30B23" name="GUID-B71A3809-D4C8-4CAF-8295-A0F775A30B23"></a><h3 id="BRMPI-GUID-B71A3809-D4C8-4CAF-8295-A0F775A30B23" class="sect3">Setting Discount Validity Rounding</h3>
+               <div>
+                  <p>When creating discounts in XML, you can specify whether a discount offer's validity
+            period starts when the discount is purchased (such as 15:00) or at midnight (00:00) of
+            the day it was purchased.</p>
+                  <div class="p">To do so, set the <span class="bold">&lt;discount_validity_rounding&gt;</span> element under the
+                <span class="bold">&lt;discount&gt;</span> element to one of the following:
+                     <ul style="list-style-type: disc;" id="GUID-B71A3809-D4C8-4CAF-8295-A0F775A30B23__UL_JSZ_R1S_ZZB">
+                        <li><span class="bold">OFF</span>: Sets the discount start time to the time of
+                    purchase.
+                        </li>
+                        <li><span class="bold">ON</span>: Sets the discount start time to midnight (00:00) of the
+                    day the discount is purchased.
+                        </li>
+                        <li><span class="bold">NOT_SET</span>: Uses the systemwide setting in the
+                        <span class="bold">/config/business_profile</span> object.
+                        </li>
+                     </ul>
+                  </div>
+                  <p>You can use the new options with the loadpricelist utility. The following XML
+            example specifies to start the discount validity period at midnight of the day the
+            discount offer is purchased:</p>
+                  <div class="p">
+                     <pre class="pre codeblock"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;price_list version="7.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="price_list.xsd"&gt;
+&lt;discount mode="parallel" type="subscription"&gt;
+&lt;discount_name&gt;Standard GSM Discount&lt;/discount_name&gt;
+&lt;discount_code&gt;Standard GSM Discount&lt;/discount_code&gt;
+&lt;priority&gt;0.0&lt;/priority&gt;
+&lt;permitted&gt;/service/telco/gsm/telephony&lt;/permitted&gt;
+&lt;discount_usage_validity discount_from_validity_flags="prorate" discount_partial_validity_flags="prorate" discount_to_validity_flags="prorate"&gt;&lt;/discount_usage_validity&gt;
+&lt;discount_cycle_validity discount_from_validity_flags="prorate" discount_partial_validity_flags="prorate" discount_to_validity_flags="prorate"&gt;&lt;/discount_cycle_validity&gt;
+&lt;discount_usage_map discount_flags="discount_inactivated" snowball_flag="yes"&gt;
+&lt;event_type&gt;/event/delayed/session/telco/gsm&lt;/event_type&gt;
+&lt;discount_model&gt;DMFMALL&lt;/discount_model&gt;
+&lt;/discount_usage_map&gt;
+&lt;discount_usage_map discount_flags="discount_inactivated" snowball_flag="yes"&gt;
+&lt;event_type&gt;/event/billing/product/fee/cycle/cycle_forward_monthly&lt;/event_type&gt;
+&lt;discount_model&gt;DM10%OFF&lt;/discount_model&gt;
+&lt;/discount_usage_map&gt;
+&lt;apply_mode&gt;0&lt;/apply_mode&gt;
+<span class="bold">&lt;discount_validity_rounding&gt;ON&lt;/discount_validity_rounding&gt;</span>
+&lt;/discount&gt;
+&lt;/price_list&gt;</code></pre>
+                     </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF" name="GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF"></a><h3 id="BRMPI-GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF" class="sect3">Setting Product Cycle Alignment
+        for Reactivated Deals</h3>
+               <div>
+                  <p>When creating deals in XML, you can specify when the cycle should align for
+        products if a customer suspends and then reactivates the deal. </p>
+                  <p>Set the value for the <span class="bold">renewal_mode</span> element under the
+                <span class="bold">deal_product</span> element to <span class="bold">1</span> or <span class="bold">0</span>. This setting is not valid for
+            discounts.
+                  </p>
+                  <p>If <span class="bold">renewal_mode</span> is set to <span class="bold">0</span>, then the cycle aligns as described
+            in <span class="q">"<a href="xml-examples-pricing-components.html#GUID-37909A22-7B0E-43D9-A6DC-DFCEFA2EFB59" title="When creating products in XML, you can use the calendar_dom and cycle_fee_flags fields to align recurring charges and product validity to a specific day of the month instead of the customer's billing date.">Aligning Recurring Charges and Product Validity to a Specific Day of the Month</a>"</span> for more information.
+                  </p>
+                  <p>If <span class="bold">renewal_mode</span> is set to <span class="bold">1</span>, the following scenarios are
+            possible:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF__UL_N15_HKJ_5PB">
+                     <li>When <span class="bold">cycle_fee_flags</span> under <span class="bold">rate_plan</span> is set to
+                    <span class="bold">1</span>:
+                        <ul style="list-style-type: disc;" id="GUID-DAB9FFED-0E75-4774-B8EC-168948D532CF__UL_U35_Z21_MRB">
+                           <li>If <span class="bold">calendar_dom</span> under <span class="bold">product</span> is not set, then
+                        the cycle aligns with the reactivation date.
+                           </li>
+                           <li>If <span class="bold">calendar_dom</span> is set, the cycle aligns with either
+                            <span class="bold">calendar_dom</span> or the reactivation date, whichever is later.
+                           </li>
+                        </ul>
+                     </li>
+                     <li>When <span class="bold">cycle_fee_flags</span> is set to <span class="bold">0</span>, the cycle aligns with
+                the billing date.
+                     </li>
+                  </ul>
+                  <p>For a sample of the XML for a product in a deal with <span class="bold">renewal_mode</span> set
+            to <span class="bold">1</span>, see <span class="q">"<a href="xml-examples-pricing-components.html#GUID-68D5A811-C3CD-4ECF-8959-16A37C0F97EA" title="When creating deals in XML, you can specify what happens if customers purchase the same product or discount more than once. The additional product or discount can be purchased as a new subscription, as a replacement of the existing subscription, or as an extension of the existing subscription if the additional product is purchased within a specified grace period.">Purchasing the Same Product or Discount Multiple Times</a>"</span> for more information.
+                  </p>
+                  <p>You can update the value of <span class="bold">renewal_mode</span> by using the PCM_OP_PRICE_SET_PRICE_LIST
+            opcode, but after customers subscribe to your deals, further updates to
+                <span class="bold">renewal_mode</span> have no effect on the purchased products.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-375278BE-C5B5-452F-9787-D7FC3B203B26" name="GUID-375278BE-C5B5-452F-9787-D7FC3B203B26"></a><h3 id="BRMPI-GUID-375278BE-C5B5-452F-9787-D7FC3B203B26" class="sect3">Activating Products in Plans and
+        Deals on First Usage</h3>
+               <div>
+                  <p>When creating plans or deals in XML, you can specify to activate all products
+            in a plan or deal when one of its products is activated on first usage. To do so, you
+            use the <span class="bold">first_usage</span> flag in the <span class="bold">&lt;deal&gt;</span> element (for deals) and in the
+                <span class="bold">&lt;plan&gt;</span> element (for plans).
+                  </p>
+                  <p>Set the <span class="bold">first_usage</span> flag to one of the following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-375278BE-C5B5-452F-9787-D7FC3B203B26__UL_HNN_3KN_QRB">
+                     <li>
+                        
+                        <p><span class="bold">yes</span>: Activates all products in a deal or plan upon the first
+                    usage of any of its products. 
+                        </p>
+                        
+                        <p>For example, assume a deal contains products A, B, and C. If the
+                    first service a customer uses is in product B, all three products (A, B, and C)
+                    are activated at that time. </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">no</span>: When one product in a deal or plan is activated on first
+                    usage, the other products in the plan or deal are not activated. 
+                        </p>
+                        
+                        <p>For example, assume a plan contains products A, B, and C. If the
+                    first service a customer uses is in product B, only product B is activated at
+                    that time. This is the default.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following shows an example of a plan with the <span class="bold">first_usage</span> flag
+            set:
+                  </p><pre class="pre codeblock"><code>&lt;plan ondemand_billing="no" <span class="bold">first_usage="yes"</span>&gt;    
+   &lt;plan_name&gt;Plan01&lt;/plan_name&gt;    
+   &lt;description&gt;Plan01&lt;/description&gt;    
+   &lt;service_deal&gt;        
+      &lt;service_name&gt;/service/ip&lt;/service_name&gt;        
+      &lt;deal_name&gt;Deal01&lt;/deal_name&gt;        
+      &lt;bal_info_index&gt;0&lt;/bal_info_index&gt;        
+      &lt;subscription_index&gt;0&lt;/subscription_index&gt;    
+   &lt;/service_deal&gt;
+&lt;/plan&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43" name="GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43"></a><h3 id="BRMPI-GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43" class="sect3">Using Date Ranges for
+        Versioning</h3>
+               <div>
+                  <p>When creating products in XML, you can add rate plans with new date ranges
+        to create new versions of the same product.</p>
+                  <p>You use the <span class="bold">date_range_type</span> attribute for the product to specify
+            whether existing subscriptions move to the new charge or continue with the old
+            charge.
+                  </p>
+                  <p>BRM determines which rate plan to apply based on the value of
+                <span class="bold">date_range_type</span> as follows:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43__UL_EBP_LVW_WPB">
+                     <li><span class="bold">EVENT_DATE</span>: The charge event date determines which rate plan is
+                applied. Any existing subscriptions will use the new rate plan after the existing
+                subscription's end date. This is the default behavior. 
+                     </li>
+                     <li><span class="bold">PURCHASE_DATE</span>: The original purchase date determines which rate
+                plan is applied. Any existing subscriptions will continue to use the old rate plan.
+                Any new subscriptions purchased within the new rate plan's date range will use the
+                new rate plan.
+                        <div class="infoboxnote" id="GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43__GUID-8108CCAC-CA25-45AE-8447-B731A272A04D">
+                           <p class="notep1">Note:</p>If a customer
+                    transfers their subscription as part of a service group transfer and
+                        <span class="bold">date_range_type</span> is set to <span class="bold">PURCHASE_DATE</span>, the rate plan will be
+                    determined based on the service transfer date, not the original purchase
+                    date.
+                        </div>
+                     </li>
+                     <li><span class="bold">INSTANTIATED_DATE</span>: The original service instantiation date
+                determines which rate plan is applied. Any existing subscriptions will continue to
+                use the old rate plan. Any new subscriptions instantiated during the new rate plan's
+                date range will use the new rate plan. This option is useful if your services often
+                have a long delay between purchase and instantiation date. It allows customers with
+                existing subscriptions to continue with the old rate plan, while those who purchase
+                under the old rate plan can take advantage of the new rate plan if it comes into
+                effect before their new service is available.
+                     </li>
+                  </ul>
+                  <p>The following shows an example of a product using <span class="bold">date_range_type</span>:
+                  </p><pre class="pre codeblock"><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;price_list version="7.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="price_list.xsd"&gt;
+    &lt;product partial="no" type="subscription" <span class="bold">date_range_type="EVENT_DATE"</span>&gt;
+        &lt;product_name&gt;prod1&lt;/product_name&gt;
+        &lt;product_code&gt;prod1&lt;/product_code&gt;
+            ...
+    &lt;/product&gt;
+&lt;/price_list&gt;</code></pre><p>The following examples describe how the value of <span class="bold">date_range_type</span>
+            affects the rate plan applied. In the examples, you have an existing product with a rate
+            plan that credits 1GB of free data every week. You add a new rate plan crediting 1.5GB,
+            set the end date of the old rate plan to June 10, and set the start date for the new
+            rate plan to June 11. Depending on the value of <span class="bold">date_range_type</span> for the product,
+            the following happens:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-EA0C7872-5FA4-41EC-98E4-6E4769286A43__UL_B1D_3XW_WPB">
+                     <li>If <span class="bold">dateRangeImpactType</span> is set to <span class="bold">EVENT_DATE</span>, all
+                subscriptions get 1GB until June 10 and 1.5GB thereafter.
+                     </li>
+                     <li>If <span class="bold">dateRangeImpactType</span> is set to <span class="bold">PURCHASE_DATE</span>,
+                subscriptions purchased before June 10 continue to get 1GB, even for events
+                occurring after June 10. Subscriptions purchased after June 10 get 1.5GB.
+                     </li>
+                     <li>If <span class="bold">dateRangeImpactType</span> is set to <span class="bold">INSTANTIATED_DATE</span>,
+                subscriptions instantiated before June 10 continue to get 1GB, even for events
+                occurring after June 10. Subscriptions instantiated after June 10 get 1.5GB, even if
+                they were purchased before.
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D" name="GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D"></a><h3 id="BRMPI-GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D" class="sect3">Defining Product Specification
+        Attributes for Pricing Components</h3>
+               <div>
+                  <p>When creating products, discounts, chargeshares, deals, and packages in XML,
+        you can define product specification attributes to store information used by external
+        applications, such as enterprise product catalogs, beyond what is provided in
+        BRM.</p>
+                  <p>You define product specification attributes in <span class="bold">attributes</span> elements
+            with nested <span class="bold">name</span> and <span class="bold">value</span> elements. The following examples show product
+            specification attributes for each pricing component:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D__UL_M15_WPB_ZPB">
+                     <li>Products:<pre class="pre codeblock"><code>&lt;product partial="no" type="subscription"&gt;
+	&lt;product_name&gt;Product with product specification attributes&lt;/product_name&gt;
+	&lt;product_code&gt;Product 1&lt;/product_code&gt;
+	&lt;priority&gt;0.0&lt;/priority&gt;
+	&lt;description&gt;cycle_forward_monthly&lt;/description&gt;
+	&lt;permitted&gt;/service/ip&lt;/permitted&gt;   
+	...
+	&lt;attributes&gt;
+		&lt;name&gt;Lifecycle Status&lt;/name&gt;
+		&lt;value&gt;Test&lt;/value&gt;
+	&lt;/attributes&gt;
+	&lt;attributes&gt;
+		&lt;name&gt;External Reference ID&lt;/name&gt;
+		&lt;value&gt;09876&lt;/value&gt;
+	&lt;/attributes&gt;
+	...
+&lt;/product&gt;</code></pre></li>
+                     <li>Discounts:<pre class="pre codeblock"><code>&lt;discount mode="parallel" type="subscription"&gt;
+        &lt;discount_name&gt;Discount with product specification attributes&lt;/discount_name&gt;
+        &lt;discount_code&gt;Discount 1&lt;/discount_code&gt;
+        &lt;priority&gt;0.0&lt;/priority&gt;
+        &lt;permitted&gt;/service/ip&lt;/permitted&gt;
+        ...
+	&lt;attributes&gt;
+                &lt;name&gt;Lifecycle Status&lt;/name&gt;
+                &lt;value&gt;Suspend&lt;/value&gt;
+        &lt;/attributes&gt;
+        &lt;attributes&gt;
+                &lt;name&gt;External Reference ID&lt;/name&gt;
+                &lt;value&gt;98645&lt;/value&gt;
+	&lt;/attributes&gt;
+	...   
+&lt;/discount&gt;</code></pre></li>
+                     <li>Chargeshares:<pre class="pre codeblock"><code>&lt;sponsorship&gt;
+        &lt;sponsorship_name&gt;Standard GSM Charge Share&lt;/sponsorship_name&gt;
+	...
+        &lt;attributes&gt;
+                &lt;name&gt;Lifecycle Status&lt;/name&gt;
+                &lt;value&gt;Retired&lt;/value&gt;
+        &lt;/attributes&gt;
+        &lt;attributes&gt;
+                &lt;name&gt;External Reference ID&lt;/name&gt;
+                &lt;value&gt;24601&lt;/value&gt;
+        &lt;/attributes&gt;
+	...
+&lt;/sponsorship&gt;</code></pre></li>
+                     <li>Deals:<pre class="pre codeblock"><code>&lt;deal customization_flag="optional" ondemand_billing="no"&gt;
+	&lt;deal_name&gt;Deal with product specification attributes&lt;/deal_name&gt;
+        &lt;permitted&gt;/service/ip&lt;/permitted&gt;
+        &lt;deal_product status="active"&gt;
+            &lt;product_name&gt;Product with product specification attributes&lt;/product_name&gt;
+            &lt;product_code&gt;Product 1&lt;/product_code&gt;
+            &lt;quantity&gt;1.0&lt;/quantity&gt;
+        &lt;/deal_product&gt;
+        &lt;deal_discount status="active"&gt;
+            &lt;discount_name&gt;Discount with product specification attributes&lt;/discount_name&gt;
+            &lt;discount_code&gt;Discount 1&lt;/discount_code&gt;
+            &lt;quantity&gt;1.0&lt;/quantity&gt;
+        &lt;/deal_discount&gt;
+	...
+        &lt;attributes&gt;
+                &lt;name&gt;Lifecycle Status&lt;/name&gt;
+                &lt;value&gt;Draft&lt;/value&gt;
+        &lt;/attributes&gt;
+        &lt;attributes&gt;
+                &lt;name&gt;External Reference ID&lt;/name&gt;
+                &lt;value&gt;8675309&lt;/value&gt;
+	&lt;/attributes&gt;
+	...
+&lt;/deal&gt;</code></pre></li>
+                     <li>Plans:<pre class="pre codeblock"><code>&lt;plan ondemand_billing="no"&gt;
+        &lt;plan_name&gt;Plan with product specification attributes&lt;/plan_name&gt;
+        &lt;service_deal&gt;
+            &lt;service_name&gt;/service/ip&lt;/service_name&gt;
+            &lt;deal_name&gt;Deal with product specification attributes&lt;/deal_name&gt;
+        &lt;/service_deal&gt;
+	...
+        &lt;attributes&gt;
+                &lt;name&gt;Lifecycle Status&lt;/name&gt;
+                &lt;value&gt;Release&lt;/value&gt;
+        &lt;/attributes&gt;
+        &lt;attributes&gt;
+                &lt;name&gt;External Reference ID&lt;/name&gt;
+                &lt;value&gt;011235813&lt;/value&gt;
+        &lt;/attributes&gt;
+	...
+&lt;/plan&gt;</code></pre></li>
+                  </ul>
+                  <p>Although BRM does not provide validation for these attributes by default,
+            you can configure validations in the PCM_OP_SUBSCRIPTION_POL_VALIDATE_OFFERING opcode.
+            See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMOP-GUID-167FD780-3490-440A-A556-5C851A77046F" target="_blank">Validating Extended Attributes</a>"</span> in
+                <span class="italic">BRM Opcode Guide</span>.
+                  </p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D__GUID-B4089383-A53A-4E16-9A13-AAD74631EDD3">Storing and Managing Product
+                Specification Attributes</p>
+                     
+                     
+                  </div>
+                  <p>When you import your pricing objects, product specification attributes are
+            stored in an <span class="bold">/offer_attribute_group</span> object. The POID for the
+                <span class="bold">/offer_attribute_group</span> object is stored in the <span class="bold">PIN_FLD_ATTRIBUTE_OBJ</span>
+            field of the pricing object. For example, the flist for a deal with product
+            specification attributes would contain the following:
+                  </p><pre class="pre codeblock"><code>0    PIN_FLD_POID    POID [0] 0.0.0.1 /deal 95359 0
+0    PIN_FLD_ATTRIBUTE_OBJ    POID [0] 0.0.0.1 /offer_attribute_group 96383 0</code></pre><p>You can use the loadpricelist utility to manage product specification
+            attributes as follows:</p>
+                  <ul style="list-style-type: disc;" id="GUID-1D0B7B9E-AF04-41DC-B084-0AC7A356953D__UL_GDS_2WC_ZPB">
+                     <li>Load a price list to add or modify product specification attributes.
+                The values in the <span class="bold">/offer_attribute_group</span> objects are updated, but the
+                    <span class="bold">PIN_FLD_ATTRIBUTE_OBJ</span> value for the pricing object remains the same.
+                     </li>
+                     <li>Load a price list to remove product specification attributes from a
+                pricing object. The attributes are removed from the <span class="bold">/offer_attribute_group</span>
+                object. If you remove all product specification attributes from a pricing object,
+                the value of <span class="bold">PIN_FLD_ATTRIBUTE_OBJ</span> is changed to a null value (<span class="bold">POID [0]
+                    0.0.0.0 0 0</span>), and the empty <span class="bold">/offer_attribute_group</span> object
+                remains.
+                     </li>
+                     <li>Download a price list that includes product specification attributes
+                from the database. The utility converts PIN_FLD_ATTRIBUTE_OBJ to <span class="bold">attributes</span>
+                elements with the appropriate <span class="bold">name</span> and <span class="bold">value</span> elements in the output
+                XML.
+                     </li>
+                     <li>Delete a pricing object from the database. Any associated
+                    <span class="bold">/offer_attribute_group</span> objects are also deleted.
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-2655F935-5BCA-49C7-B25C-C551B52876EA" name="GUID-2655F935-5BCA-49C7-B25C-C551B52876EA"></a><h3 id="BRMPI-GUID-2655F935-5BCA-49C7-B25C-C551B52876EA" class="sect3">Stop Rating Inactive, Canceled,
+        or SuspendedActive Accounts</h3>
+               <div>
+                  <p>When configuring cycle rates and purchase rates in XML, you can specify
+            whether BRM should continue charging or stop charging accounts that have the
+            following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-2655F935-5BCA-49C7-B25C-C551B52876EA__UL_QYR_TC5_XRB">
+                     <li>
+                        
+                        <p>An <span class="bold">Inactive</span> status
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>A <span class="bold">Cancelled</span> status
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>A <span class="bold">SuspendedActive</span> custom life cycle state
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-2655F935-5BCA-49C7-B25C-C551B52876EA__GUID-271B7319-5383-4F81-944C-5600573FF1AF">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>This option is valid only if your system includes a custom life
+                        cycle state named <span class="bold">SuspendedActive</span>. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMCU-GUID-8AE4432D-9164-455A-B04B-7691445094FB" target="_blank">Creating Custom Service
+                                Life Cycles</a>"</span> in <span class="italic">BRM Managing Customers</span>.
+                           </p>
+                           
+                        </div>
+                        
+                     </li>
+                  </ul>
+                  <p>For each cycle and purchase rate defined in your pricing XML file, set the
+                <span class="bold">&lt;event_rating_map&gt;</span>
+                     <span class="bold">flag</span> element to one of the following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-2655F935-5BCA-49C7-B25C-C551B52876EA__UL_RB2_FN1_4RB">
+                     <li>
+                        
+                        <p><span class="bold">not_rate_inactive</span>: Specifies not to apply charges to inactive
+                    accounts.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">not_rate_cancelled</span>: Specifies not to apply charges to
+                    canceled accounts.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">rate_lifecycle_suspend</span>: Specifies to continue applying charges
+                    to suspended accounts.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>For example, the following specifies to continue applying charges to
+            suspended accounts: </p><pre class="pre codeblock"><code>&lt;event_rating_map <span class="bold">flag="rate_lifecycle_suspend"</span> incr_unit="none" min_unit="none" rounding_rule="nearest" timezone_mode="event" tod_mode="start_time"&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19" name="GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19"></a><h3 id="BRMPI-GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19" class="sect3">Setting Loan Thresholds for
+        Plans</h3>
+               <div>
+                  <p>When creating credit limits for plans in XML, you can use the following
+        elements to set balance thresholds below which a customer is offered a loan:</p>
+                  <ul style="list-style-type: disc;" id="GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19__UL_CXS_HHG_QRB">
+                     <li><span class="bold">&lt;thresholds_loan&gt;</span>: When this percent of the balance is
+                consumed, the customer is offered a loan. The percentage must be in 5%
+                increments.
+                     </li>
+                     <li><span class="bold">&lt;thresholds_fixed_loan&gt;</span>: When the balance falls below this
+                fixed number, which must be greater than the credit floor and less than the credit
+                ceiling, the customer is offered a loan.
+                     </li>
+                  </ul>
+                  <p>You can set multiple thresholds within the elements, delimited by a space.</p>
+                  <p>When the customer subscribes to the plan, the thresholds are stored in the
+                <span class="bold">/config/credit_profile</span> object associated with their balance group. For more
+            information about loan thresholds and what happens when they are breached, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMPY-GUID-1CD0C9BE-C140-46AD-9AA1-A179AD0C72DD" target="_blank">About Loan Thresholds</a>"</span> in
+                <span class="italic">BRM Configuring and Collecting Payments</span>.
+                  </p>
+                  <p>The following sample XML entries specify several threshold elements. The
+                <span class="bold">&lt;thresholds_loan&gt;</span> and <span class="bold">&lt;thresholds_fixed_loan&gt;</span> elements are used
+            for offering loans and the <span class="bold">&lt;thresholds&gt;</span> and <span class="bold">&lt;thresholds_fixed&gt;</span>
+            elements are used for different notifications or automatic top-ups:
+                  </p><pre class="pre codeblock"><code>&lt;plan ondemand_billing="no"&gt;
+      &lt;plan_name&gt;Plan for Loan Thresholds&lt;/plan_name&gt;
+      &lt;plan_code&gt;123456&lt;/plan_code&gt;
+      &lt;description /&gt;
+      &lt;credit_limit&gt;
+         &lt;resource_id&gt;840&lt;/resource_id&gt;
+         &lt;limit&gt;100&lt;/limit&gt;
+         &lt;thresholds&gt;30 60 90&lt;/thresholds&gt;
+         &lt;thresholds_fixed&gt;25 50 75&lt;/thresholds_fixed&gt;
+         <span class="bold">&lt;thresholds_loan&gt;35 65 95&lt;/thresholds_loan&gt;
+         &lt;thresholds_fixed_loan&gt;20 60 80&lt;/thresholds_fixed_loan&gt;</span>
+         &lt;floor&gt;10&lt;/floor&gt;
+      &lt;/credit_limit&gt;
+      ...
+   &lt;/plan&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-F6C481FA-87A4-445D-A56F-B1CFAC80258D" name="GUID-F6C481FA-87A4-445D-A56F-B1CFAC80258D"></a><h3 id="BRMPI-GUID-F6C481FA-87A4-445D-A56F-B1CFAC80258D" class="sect3">Enabling Dynamic Credit Floors in
+        Plans</h3>
+               <div>
+                  <p>You can set BRM to generate a dynamic credit floor from the granted amounts
+            from the sub-balances that are valid for the current cycle for the resource (for
+            example, minutes). To do so, you use the <span class="bold">dynamic_floor</span> flag in the
+                <span class="bold">&lt;credit_limit&gt;</span> element.
+                  </p>
+                  <p>Set the <span class="bold">dynamic_floor</span> flag to one of the following:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-F6C481FA-87A4-445D-A56F-B1CFAC80258D__UL_HNN_3KN_QRB">
+                     <li>
+                        
+                        <p><span class="bold">1</span>: Sets the credit floor to be based on the granted amounts
+                    from the sub-balances that are valid for the current cycle for the resource (for
+                    example, minutes).
+                        </p>
+                        
+                        <p>For example, assume a customer has a usual monthly grant of 10GB of
+                    data, but for a single charge period has purchased a booster pack of 5 GB of
+                    data. The dynamic credit floor updates the credit floor to 15 GB for the current
+                    cycle, and then reverts to 10 GB at the start of the next cycle. </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">0</span>: Does not set a dynamic credit floor. In this case, the
+                    fixed credit floor will be used.  This is the default.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following shows an example of a plan with the <span class="bold">dynamic_floor</span> flag
+            set:
+                  </p><pre class="oac_no_warn" dir="ltr">&lt;plan ondemand_billing="no"&gt;
+    &lt;plan_name&gt;Plan for Loan Thresholds&lt;/plan_name&gt;
+    &lt;plan_code&gt;123456&lt;/plan_code&gt;
+    &lt;description /&gt;
+    &lt;credit_limit&gt;
+        &lt;resource_id&gt;840&lt;/resource_id&gt;
+        &lt;limit&gt;100.0&lt;/limit&gt;
+        &lt;thresholds&gt;50 60&lt;/thresholds&gt;
+        &lt;thresholds_fixed&gt;80&lt;/thresholds_fixed&gt;
+        &lt;thresholds_loan&gt;20 40&lt;/thresholds_loan&gt;
+        &lt;thresholds_fixed_loan&gt;40&lt;/thresholds_fixed_loan&gt;
+        &lt;floor&gt;0.0&lt;/floor&gt;
+        <span class="bold">&lt;dynamic_floor&gt;1&lt;/dynamic_floor&gt;</span>
+    &lt;/credit_limit&gt;      
+    ...
+ &lt;/plan&gt;</pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-1F536349-6673-4A23-979C-5E8C2282C60A" name="GUID-1F536349-6673-4A23-979C-5E8C2282C60A"></a><h3 id="BRMPI-GUID-1F536349-6673-4A23-979C-5E8C2282C60A" class="sect3">Creating Tax Selectors for
+        Products</h3>
+               <div>
+                  <p>You can create tax selectors for products so that defined tax codes can be
+            applied based on attributes in the <span class="bold">/account</span>, <span class="bold">/service</span>, <span class="bold">/event</span>, or
+                <span class="bold">/profile</span> objects. 
+                  </p>
+                  <p>To do so, you define the selector using the <span class="bold">&lt;tax_selector&gt;</span>
+            element and then set the name of the selector in the <span class="bold">&lt;tax_selector_name&gt;</span>
+            element under the <span class="bold">&lt;product&gt;</span> element. 
+                  </p>
+                  <p>The elements under the <span class="bold">&lt;tax_selector&gt;</span> element are:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-1F536349-6673-4A23-979C-5E8C2282C60A__UL_HNN_3KN_QRB">
+                     <li>
+                        
+                        <p><span class="bold">selector_name</span>: Text containing the name of the selector.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">selector_rules</span>: Container for a set of selection
+                    criteria.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">criteria</span>: The selection criteria for the tax code. This has
+                    an attribute, <span class="bold">operator</span>, which specifies the comparison type. It must be
+                    either <span class="bold">equal</span> or <span class="bold">in</span>. The operator is case-sensitive, and the
+                    default is <span class="bold">equal</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">object_class</span>: The name of the class containing the element to
+                    be compared.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">elem_name</span>: The specific child element of the object in the
+                        <span class="bold">&lt;object_class&gt;</span> element that contains the field to be compared.
+                    This can contain multiple layers, separated by periods, for example,
+                        <span class="bold">SUB_BAL_IMPACTS.SUB_BALANCES</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">field_name</span>: The name of the field containing the data to be
+                    compared.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">field_value</span>: The value that is to be compared with the
+                    contents of the field specified by <span class="bold">&lt;field_name&gt;</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">code</span>: The tax code that should be mapped if the comparison is
+                    successful.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following shows an example of <span class="bold">&lt;tax_selector&gt;</span>
+            configuration:
+                  </p><pre class="pre codeblock"><code>&lt;tax_selector&gt;
+  &lt;selector_name&gt;tax1&lt;/selector_name&gt;
+  &lt;selector_rules&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/account&lt;/object_class&gt;
+      &lt;elem_name&gt; PIN_FLD_NAMEINFO &lt;/elem_name&gt;
+      &lt;field_name&gt;PIN_FLD_CITY&lt;/field_name&gt;
+      &lt;field_value&gt;Bangalore&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/event&lt;/object_class&gt;
+      &lt;field_name&gt;PIN_FLD_NAME&lt;/field_name&gt;
+      &lt;field_value&gt;cycle_fwd&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;code&gt;VAT&lt;/code&gt;
+  &lt;/selector_rules&gt;
+  &lt;selector_rules&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/account&lt;/object_class&gt;
+      &lt;elem_name&gt; PIN_FLD_NAMEINFO &lt;/elem_name&gt;
+      &lt;field_name&gt;PIN_FLD_CITY&lt;/field_name&gt;
+      &lt;field_value&gt;VSKP&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;criteria operator="equal"&gt;
+       &lt;object_class&gt;/event&lt;/object_class&gt;
+       &lt;field_name&gt;PIN_FLD_NAME&lt;/field_name&gt;
+       &lt;field_value&gt;cycle_arrear&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;tax_code&gt;VAT1&lt;/tax_code&gt;
+  &lt;/selector_rules&gt;
+&lt;/tax_selector&gt;    </code></pre><p>Following is an example of a product configuration containing the
+                <span class="bold">&lt;tax_selector_name&gt;</span> element:
+                  </p><pre class="pre codeblock"><code>&lt;product date_range_type="EVENT_DATE" partial="no" type="subscription"&gt;
+. . .
+  &lt;event_rating_map incr_unit="none" min_unit="none" rounding_rule="nearest" timezone_mode="event" tod_mode="start_time"&gt;
+. . .
+    &lt;rate_plan advance_billing_unit="day" tax_when="now"&gt;
+      &lt;rate_plan_name&gt;charge2$-session&lt;/rate_plan_name&gt;
+      &lt;currency_id&gt;840&lt;/currency_id&gt;
+      &lt;event_type&gt;/event/session&lt;/event_type&gt;
+      <span class="bold">&lt;tax_selector_name&gt;tax1&lt;/tax_selector_name&gt;</span>
+      &lt;advance_billing_offset&gt;0&lt;/advance_billing_offset&gt;
+      &lt;cycle_fee_flags&gt;0&lt;/cycle_fee_flags&gt;
+. . .
+    &lt;/rate_plan&gt;
+. . .
+  &lt;/event_rating_map&gt;  
+&lt;/product&gt;</code></pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-DD33CCBF-EB1A-4F58-9C80-963721174BAE" name="GUID-DD33CCBF-EB1A-4F58-9C80-963721174BAE"></a><h3 id="BRMPI-GUID-DD33CCBF-EB1A-4F58-9C80-963721174BAE" class="sect3">Creating Tax Exemption Selectors
+        for Products</h3>
+               <div>
+                  <p>You can create tax exemption selectors for products so that defined tax
+            exemptions can be applied based on attributes in the <span class="bold">/account</span>, <span class="bold">/service</span>,
+                <span class="bold">/event</span>, or <span class="bold">/profile</span> objects.  For more information about tax
+            exemptions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMTX-GUID-7C3D78FD-4AAF-4541-8B79-E0E67E484F60" target="_blank">About Tax Exemptions</a>"</span> in <span class="italic">BRM
+                Calculating Taxes</span>.
+                  </p>
+                  <p>To do so, you define the selector using the
+                <span class="bold">&lt;tax_exemption_selector&gt;</span> element and then set the name of the selector
+            in the <span class="bold">&lt;selector_name&gt;</span> element under the <span class="bold">&lt;product&gt;</span> element. 
+                  </p>
+                  <p>The elements under the <span class="bold">&lt;tax_exemption_selector&gt;</span> element are:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-DD33CCBF-EB1A-4F58-9C80-963721174BAE__UL_HNN_3KN_QRB">
+                     <li>
+                        
+                        <p><span class="bold">selector_name</span>: Text containing the name of the selector.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">selector_rules</span>: Container for a set of selection
+                    criteria.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">criteria</span>: The selection criteria for the tax exemption. This
+                    has an attribute, <span class="bold">operator</span>, which specifies the comparison type. It must
+                    be either <span class="bold">equal</span> or <span class="bold">in</span>. The operator is case-sensitive, and the
+                    default is <span class="bold">equal</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">object_class</span>: The name of the class containing the element to
+                    be compared.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">elem_name</span>: The specific child element of the object in the
+                        <span class="bold">&lt;object_class&gt;</span> element that contains the field to be compared.
+                    This can contain multiple layers, separated by periods, for example,
+                        <span class="bold">SUB_BAL_IMPACTS.SUB_BALANCES</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">field_name</span>: The name of the field containing the data to be
+                    compared.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">field_value</span>: The value that is to be compared with the
+                    contents of the field specified by <span class="bold">&lt;field_name&gt;</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">code</span>: The exemption code that should be mapped if the
+                    comparison is successful.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>The following shows an example of  <span class="bold">&lt;tax_exemption_selector&gt;</span>
+            configuration:
+                  </p><pre class="pre codeblock"><code>&lt;tax_exemption_selector&gt;
+  &lt;selector_name&gt;tax_exempt&lt;/selector_name&gt;
+  &lt;selector_rules&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/account&lt;/object_class&gt;
+      &lt;elem_name&gt; PIN_FLD_NAMEINFO &lt;/elem_name&gt;
+      &lt;field_name&gt;PIN_FLD_CITY&lt;/field_name&gt;
+      &lt;field_value&gt;Bangalore&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/event&lt;/object_class&gt;
+      &lt;field_name&gt;PIN_FLD_NAME&lt;/field_name&gt;
+      &lt;field_value&gt;cycle_fwd&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;code&gt;student&lt;/code&gt;
+  &lt;/selector_rules&gt;
+  &lt;selector_rules&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/account&lt;/object_class&gt;
+      &lt;elem_name&gt; PIN_FLD_NAMEINFO &lt;/elem_name&gt;
+      &lt;field_name&gt;PIN_FLD_CITY&lt;/field_name&gt;
+      &lt;field_value&gt;VSKP&lt;/field_value&gt;
+    &lt;/criteria&gt;
+    &lt;criteria operator="equal"&gt;
+      &lt;object_class&gt;/event&lt;/object_class&gt;
+      &lt;field_name&gt;PIN_FLD_NAME&lt;/field_name&gt;
+      &lt;field_value&gt;cycle_arrear&lt;/field_value&gt;
+    &lt;/criteria&gt;  
+    &lt;code&gt;employee&lt;/code&gt;
+  &lt;/selector_rules&gt;
+&lt;/tax_exemption_selector&gt;</code></pre><p>Following is an example of a product configuration containing the
+                <span class="bold">&lt;selector_name&gt;</span> element:
+                  </p><pre class="pre codeblock"><code>&lt;product partial="no" type="subscription"&gt;
+  &lt;product_name&gt;tax_prod_RPS&lt;/product_name&gt;
+  &lt;product_code&gt;tax_prod_RPS&lt;/product_code&gt;
+  &lt;priority&gt;0.0&lt;/priority&gt;
+  &lt;description&gt;Sample product&lt;/description&gt;
+  &lt;permitted&gt;/service/ip&lt;/permitted&gt;
+  &lt;tax_supplier&gt;TS1&lt;/tax_supplier&gt;
+  <span class="bold">&lt;selector_name&gt;tax_exempt&lt;/selector_name&gt;</span>
+. . .
+&lt;/product&gt;</code></pre></div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

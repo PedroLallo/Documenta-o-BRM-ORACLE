@@ -1,0 +1,451 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="About Processing Visiting Subscribers' Roaming Usage">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-337C7FFA-4FF0-4F9C-B686-52D7B3ACAACF">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>About Processing Visiting Subscribers' Roaming Usage</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Implementing Roaming ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Implementing Roaming">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="implementing-roaming.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T08:09:42-08:00">
+      <meta name="dcterms.title" content=" Implementing Roaming ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86225-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="processing-home-subscribers-roaming-usage1.html" title="Previous" type="text/html">
+      <link rel="next" href="setting-roaming-tap1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="IMPLEMENTING-ROAMING">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"About Processing Visiting Subscribers' Roaming Usage","datePublished":"2023-12-18 16:14:42 GMT","dateModified":"2023-12-18 16:14:42 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="processing-home-subscribers-roaming-usage1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="setting-roaming-tap1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Implementing Roaming </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">About Processing Visiting Subscribers' Roaming Usage</li>
+            </ol>
+            <a id="GUID-337C7FFA-4FF0-4F9C-B686-52D7B3ACAACF" name="GUID-337C7FFA-4FF0-4F9C-B686-52D7B3ACAACF"></a><a id="BRMRO145"></a><a id="BRMRO145"></a>
+            
+            <h2 id="BRMRO-GUID-337C7FFA-4FF0-4F9C-B686-52D7B3ACAACF" class="sect2"><span class="enumeration_chapter">4 </span>About Processing Visiting Subscribers' Roaming Usage
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>This chapter describes the roaming outcollect process in Oracle Communications Billing and Revenue Management (BRM) for rating visiting subscribers' roaming usage.</p>
+            </div><a id="BRMRO325"></a><a id="BRMRO147"></a><a id="BRMRO325"></a><a id="BRMRO147"></a><div class="sect2"><a id="GUID-0BBA5109-56CD-46D2-AAE3-97CE40F7B3F8" name="GUID-0BBA5109-56CD-46D2-AAE3-97CE40F7B3F8"></a><h3 id="BRMRO-GUID-0BBA5109-56CD-46D2-AAE3-97CE40F7B3F8" class="sect3">Understanding Roaming Outcollect Architecture and Process Flow</h3>
+               <div>
+                  <p>You use roaming outcollect processing to process call detail records (CDRs) generated by visiting subscribers on your network. The outcollect process architecture primarily consists of the splitter, outcollect rating, and settlement pipelines. These pipelines perform the following tasks:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The splitter pipeline separates home subscribers' CDRs from visiting subscribers' roaming CDRs. </p>
+                     </li>
+                     <li>
+                        <p>The outcollect rating pipeline rates the visiting subscribers' roaming CDRs based on InterCarrier Tariff rates and generates outcollect TAP files for each roaming partner.</p>
+                     </li>
+                     <li>
+                        <p>The settlement pipeline creates settlement events by associating visiting subscribers' roaming CDRs with corresponding roaming partner accounts in the BRM database. These settlement events are loaded into the BRM database and impact your roaming partners' account balance.</p>
+                     </li>
+                  </ul>
+                  <p><a href="processing-visiting-subscribers-roaming-usage1.html#GUID-0BBA5109-56CD-46D2-AAE3-97CE40F7B3F8__CHDJIJFF">Figure 4-1</a> depicts a high-level overview of the roaming outcollect process architecture:
+                  </p>
+                  <div class="figure" id="GUID-0BBA5109-56CD-46D2-AAE3-97CE40F7B3F8__CHDJIJFF">
+                     <p class="titleinfigure">Figure 4-1 Roaming Outcollect Process Architecture</p><img height="527" width="662" src="img/prc_roaming_out_tap311.gif" alt="Description of Figure 4-1 follows" title="Description of Figure 4-1 follows" longdesc="img_text/prc_roaming_out_tap311.html"><br><a href="img_text/prc_roaming_out_tap311.html">Description of "Figure 4-1 Roaming Outcollect Process Architecture"</a></div>
+                  <!-- class="figure" -->
+                  <p>As <a href="processing-visiting-subscribers-roaming-usage1.html#GUID-0BBA5109-56CD-46D2-AAE3-97CE40F7B3F8__CHDJIJFF">Figure 4-1</a> illustrates, incoming CDRs are handled during the outcollect process as follows:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>The splitter pipeline converts the CDRs into event data record (EDR) format and separates the EDRs into home subscribers' EDRs and visiting subscribers' roaming EDRs.</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Home subscribers' EDRs are sent to the normal rating pipeline to be rated and loaded into the BRM database by RE Loader. If the rating pipeline fails to rate the EDR, the EDR is suspended and recycled by using Suspense Manager.</p>
+                           </li>
+                           <li>
+                              <p>Visiting subscribers' roaming EDRs are sent to the outcollect rating pipeline to be rated.</p>
+                           </li>
+                        </ul>
+                        <p>See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-8A5C8F1A-CCC6-4AB1-A077-AEC99D9D099E">How Home CDRs Are Separated from Visiting Subscribers' CDRs</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The outcollect rating pipeline rates the visiting subscribers' roaming EDRs and generates outcollect TAP files, for each roaming partner network operator, that you send to your roaming partners for verification and billing purposes. A copy of the outcollect TAP file is forwarded to the settlement pipeline for further processing.</p>
+                        <p>If the outcollect rating pipeline fails to rate the roaming EDR, the EDR is suspended and recycled by using Suspense Manager.</p>
+                        <p>See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352">How Visiting Subscribers' Roaming CDRs Are Rated</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The settlement pipeline processes the outcollect TAP file and creates settlement events by associating the events with roaming partner accounts in the BRM database. Settlement events are loaded into the BRM database by RE Loader.</p>
+                        <p>If the settlement pipeline fails to create settlement events, the entire TAP file is suspended and loaded into the BRM database. The suspended TAP file can be corrected and recycled back to the settlement pipeline by using Suspense Manager.</p>
+                        <p>See <span class="q">"<a href="settling-roaming-charges2.html#GUID-986D99A4-9299-4EE0-88F9-2077A07CB405">How Settlement Events for Incollect Roaming Charges Are Created</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ol>
+                  <p>For detailed information on configuring outcollect processing, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-9D17F83E-B0F2-417B-835B-8B0B16EE7F33">Setting Up Pipeline Manager for Roaming Outcollect Processing</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMRO148"></a><a id="BRMRO148"></a><div class="sect2"><a id="GUID-8A5C8F1A-CCC6-4AB1-A077-AEC99D9D099E" name="GUID-8A5C8F1A-CCC6-4AB1-A077-AEC99D9D099E"></a><h3 id="BRMRO-GUID-8A5C8F1A-CCC6-4AB1-A077-AEC99D9D099E" class="sect3">How Home CDRs Are Separated from Visiting Subscribers' CDRs</h3>
+               <div>
+                  <p>The splitter pipeline processes CDRs as follows:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Incoming CDRs are converted to EDR format.</p>
+                        <p>The INP_GenericStream module provides the input interface to the splitter pipeline using BRM standard input grammar files. The input grammar converts CDRs into the internal EDR format that can be used by all BRM modules. If there are any errors, INP_GenericStream adds the error to the EDR container and sends the EDR to the reject stream.</p>
+                     </li>
+                     <li>
+                        <p>EDRs are separated into home and roaming EDRs.</p>
+                        <p>The FCT_EnhancedSplitting module separates the EDRs into home subscribers' EDRs and visiting subscribers' roaming EDRs so that they can be sent to the appropriate rating pipeline for processing. </p>
+                        <p>Home subscribers' EDRs are sent to the normal rating pipeline. Visiting subscribers' roaming EDRs are sent to the outcollect rating pipeline. </p>
+                        <p>You use Pricing Center or Pipeline Configuration Center (PCC) to define the splitting rules: for example, you can define a rule using the source network EDR field to send home and roaming EDRs to different output streams. </p>
+                     </li>
+                     <li>
+                        <p>EDRs are written to output files.</p>
+                        <p>The OUT_GenericStream module uses standard BRM SOL42 output grammar to write home and roaming EDRs to separate output files. </p>
+                        <p>As soon as the splitter pipeline generates the output files with the roaming EDRs, the outcollect rating pipeline retrieves the files and rates the roaming EDRs. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352">How Visiting Subscribers' Roaming CDRs Are Rated</a>"</span> for more information.
+                        </p>
+                        <div class="infoboxnote" id="GUID-8A5C8F1A-CCC6-4AB1-A077-AEC99D9D099E__GUID-82DF31D3-067C-4C46-BA1D-C4017E33AA16">
+                           <p class="notep1">Note:</p>
+                           <p></p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>The splitter pipeline is optional. If your mediation system separates home CDRs from roaming CDRs before they are sent to the BRM billing system, you do not need to use the splitter pipeline.</p>
+                              </li>
+                              <li>
+                                 <p>By default, the splitter pipeline does not validate incoming CDRs. You can choose to implement validation by writing your own custom iScripts and using Suspense Manager to handle any CDRs that are suspended due to validation failures.</p>
+                              </li>
+                           </ul>
+                        </div>
+                     </li>
+                  </ul>
+                  <p>For information about configuring the splitter pipeline, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-7182509F-1E64-4FA3-A579-E49A6278AA81">Configuring the Splitter Pipeline</a>"</span>.
+                  </p>
+               </div><a id="BRMRO149"></a><a id="BRMRO149"></a><div class="sect3"><a id="GUID-67C5B78A-C882-45BB-85AD-8265BCDDF795" name="GUID-67C5B78A-C882-45BB-85AD-8265BCDDF795"></a><h4 id="BRMRO-GUID-67C5B78A-C882-45BB-85AD-8265BCDDF795" class="sect4">Transmitting CDRs to the Splitter Pipeline</h4>
+                  <div>
+                     <p>External CDRs must be placed in the input directory of the splitter pipeline for the pipeline to process them. If your mediation system does not automatically place the CDRs in this directory, you can configure a Batch Controller and write a custom Batch Handler to move the CDRs to the splitter pipeline input directory.</p>
+                  </div>
+               </div>
+            </div><a id="BRMRO150"></a><a id="BRMRO150"></a><div class="sect2"><a id="GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352" name="GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352"></a><h3 id="BRMRO-GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352" class="sect3">How Visiting Subscribers' Roaming CDRs Are Rated</h3>
+               <div>
+                  <p>The outcollect rating pipeline processes the roaming EDRs as follows:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The contents of the splitter pipeline output file are mapped to the EDR container.</p>
+                        <p>The INP_GenericStream module uses BRM standard input grammar to parse the file and convert its contents into EDRs for rating.</p>
+                     </li>
+                     <li>
+                        <p>A package and charge offer are selected to rate the roaming EDR. </p>
+                        <p>Based on the roaming agreement you have with your roaming partner, you set up intercarrier tariffs and intercarrier charge offers. These packages and charge offers are stored in the following tables: </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>IFW_NETWORKOPER</p>
+                           </li>
+                           <li>
+                              <p>IFW_NETWORKMODEL</p>
+                           </li>
+                           <li>
+                              <p>IFW_ICPRODUCT</p>
+                           </li>
+                           <li>
+                              <p>IFW_ICPRODUCT_GRP</p>
+                           </li>
+                           <li>
+                              <p>IFW_ICPRODUCT_RATE </p>
+                           </li>
+                           <li>
+                              <p>IFW_ICPRODUCT_CNF</p>
+                           </li>
+                        </ul>
+                        <p>To find the correct price basis for rating the roaming event, the FCT_CarrierIcRating module searches these tables to determine the charge that applies to the roaming event. It then adds the charge and other information such as the network operator, zones for the A and B numbers, and so forth to the EDR container.</p>
+                        <p>For information on setting up intercarrier tariffs and intercarrier charge offers, see <span class="q">"<a href="setting-roaming-tap1.html#GUID-1D58D349-390B-48A7-BFEB-2918636C82D7">Defining Roaming Partner Accounts in the BRM Database</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The impact category is selected.</p>
+                        <p>The FCT_PreRating module reads the EDR container to determine the phone number that originated the call, the destination phone number, and the start and end times of the call. Using this and other information in the EDR, this module determines the impact category and adds it to the EDR container along with supporting information on the zone model, service codes, and so forth.</p>
+                     </li>
+                     <li>
+                        <p>The EDR is rated and the result is rounded.</p>
+                        <p>The FCT_MainRating module evaluates the contents of the EDR and retrieves the appropriate pricing information from the pipeline database. It then calculates the charge amount for the event and adds information on the currency type and other rating characteristics. FCT_MainRating passes the EDR to the FCT_Rounding module, which rounds the charge amount.</p>
+                     </li>
+                     <li>
+                        <p>The charge for the event is converted from the local currency to Special Drawing Right (SDR) currency.</p>
+                        <p>The FCT_ExchangeRate module converts the amount in the charge packet to TAP currency (SDR).</p>
+                     </li>
+                     <li>
+                        <p>Basic service and supplementary service packets are added to the EDR container for GSM services.</p>
+                        <p>The ISC_MiscOutCollect module adds BASIC_SERVICE and SUPPLEMENTARY_SERVICE blocks to the EDR container for GSM services. This is done to ensure that the TAP file generated by the pipeline contains all the required information.</p>
+                     </li>
+                  </ul>
+                  <p>If the outcollect rating pipeline is unable to rate the EDR, the EDR is suspended. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-A64A721F-1F15-480D-B45B-22DD377B8BC1">Processing EDRs Suspended by the Outcollect Rating Pipeline</a>"</span> for more information.
+                  </p>
+                  <p>After the EDRs are rated, the output modules generate outcollect TAP files for each roaming partner. These files contain the rated EDRs (in TAP format) for that partner. Your roaming partner uses the outcollect TAP files to verify their subscribers' roaming usage against the bill you send them and to perform their own rating on the events to bill their subscribers.</p>
+                  <p>The following steps are performed to create and route outcollect TAP files to roaming partner network operator output streams:</p>
+                  <ol>
+                     <li>
+                        <p>A sequence number is generated for the outcollect TAP file.</p>
+                        <p>Each outcollect TAP file is assigned a sequence number. Your roaming partner uses the sequence number to ensure that the TAP file you have sent them is not a duplicate and that there are no missing TAP files. </p>
+                        <p>The Sequence Generator is an instance of the Sequencer module that generates sequence numbers.</p>
+                        <p>Using Pricing Center or Pipeline Configuration Center (PCC), you define a Sequence Generator for each roaming partner. You define each sequence by specifying a unique sequence key that identifies the roaming partner. Depending upon the roaming partner receiving the TAP file, the Sequence Generator generates the sequence number based on the sequence key.</p>
+                        <p>A Sequence Generator can only be associated with one output stream. Because outcollect processing creates separate output streams for each roaming partner, a single Sequencer cannot be shared by multiple output streams. You must configure a Sequencer for each roaming partner output stream. For information on configuring sequence generation for your roaming partners, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-15454ABB-3202-4064-A0ED-D839B58E14D3">Configuring the Outcollect Rating Pipeline Input Processing</a>"</span>. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>The EDRs are written to the corresponding roaming partner output stream.</p>
+                        <p>The FCT_EnhancedSplitting module routes each rated EDR to the corresponding roaming partner output stream. You use Pricing Center or Pipeline Configuration Center (PCC) to define the splitting rules; for example, you can define a rule to route EDRs to different output streams based on the source network EDR field. The output module at each network operator output stream uses TAP output grammar to write the EDRs to output files. If FCT_EnhancedSplitting module is unable to route the EDR to an output stream, the EDR is routed to the suspense output stream.</p>
+                     </li>
+                  </ol>
+                  <p>When the outcollect TAP files are ready, the pipeline notifies the Event Handler by sending it the EVT_OUTPUT_FILE_READY event. Upon receiving this event notification, the Event Handler starts the <span class="bold">move_outcollectTap.pl</span> script, which copies the TAP files into the common directory (where all roaming partner network operator TAP files are stored until settlement events have been created) and moves the original outcollect TAP files to the settlement pipeline input directory for creating settlement events. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-18C54C8F-1A50-4206-9372-388AEBF910D7">About Settling Roaming Charges</a>"</span> for more information.
+                  </p>
+                  <div class="infoboxnote" id="GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352__GUID-E75AE04E-1199-4902-B0D4-9D09AC463609">
+                     <p class="notep1">Note:</p>
+                     <p>Settlement events are created to record the roaming charges and used to bill your roaming partners. DO NOT send the outcollect TAP files to your roaming partner network operators until settlement events and TAP Header information file have been successfully created by the settlement pipeline. Otherwise, billing errors can occur.</p>
+                  </div>
+                  <div class="infoboxnote" id="GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352__GUID-25FB0173-8A73-4E21-8BE8-8956D3671CB3">
+                     <p class="notep1">Note:</p>
+                     <p>You must edit the <span class="bold">move_outcollectTap.pl</span> script to specify the common directory. By default, <span class="bold">move_outcollectTap.pl</span> copies the outcollect TAP files to the <span class="variable" translate="no">Pipeline_home</span><span class="bold">/data/outcollect/tapout/common</span> directory and moves the original outcollect TAP files to the <span class="variable" translate="no">Pipeline_home</span><span class="bold">/data/outcollect/settlement/in</span> directory. See <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-15454ABB-3202-4064-A0ED-D839B58E14D3">Configuring the Outcollect Rating Pipeline Input Processing</a>"</span> for more information.
+                     </p>
+                  </div>
+                  <p>For more information on configuring the outcollect rating pipeline, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-8FA0B30D-D015-4C16-9E20-E1AC8FE9BB34">Configuring the Outcollect Rating Pipeline</a>"</span>.
+                  </p>
+               </div><a id="BRMRO151"></a><a id="BRMRO151"></a><div class="sect3"><a id="GUID-A64A721F-1F15-480D-B45B-22DD377B8BC1" name="GUID-A64A721F-1F15-480D-B45B-22DD377B8BC1"></a><h4 id="BRMRO-GUID-A64A721F-1F15-480D-B45B-22DD377B8BC1" class="sect4">Processing EDRs Suspended by the Outcollect Rating Pipeline</h4>
+                  <div>
+                     <p>If the outcollect rating pipeline is unable to rate an EDR, it sets the error in the EDR and suspends it. The FCT_Reject module evaluates the error and routes the EDR to the suspense output stream as specified by the <span class="bold">RejectStream</span> pipeline registry entry. 
+                     </p>
+                     <p>Using Suspended Event (SE) Loader, you load the suspended EDRs into the BRM database. Using Suspense Management Center, you can query the suspended events and make the necessary corrections. After the corrections are made, you can recycle the events for processing. </p>
+                     <p>When Pipeline Manager receives the recycle request, the INP_Recycle module retrieves the suspended records from the BRM database and routes the events to the pre-recycle pipeline. The pre-recycle pipeline converts the suspended events back to EDR format and sends the EDRs back to the outcollect rating pipeline for rating. </p>
+                  </div>
+               </div><a id="BRMRO152"></a><a id="BRMRO152"></a><div class="sect3"><a id="GUID-54F360AA-7140-49D1-B945-8B9D663582CC" name="GUID-54F360AA-7140-49D1-B945-8B9D663582CC"></a><h4 id="BRMRO-GUID-54F360AA-7140-49D1-B945-8B9D663582CC" class="sect4">Transmitting Roaming EDRs to the Outcollect Rating Pipeline</h4>
+                  <div>
+                     <p>In the default roaming registry, the outcollect rating pipeline's input stream is the same as the splitter pipeline's output stream. As soon as the splitter pipeline generates an output file, the outcollect rating pipeline processes the file. </p>
+                     <p>You can choose to change the default behavior. For example, you can do any of the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Transfer output files from the splitter pipeline to the outcollect rating pipeline at release intervals. For example, you might want to send roaming EDRs for rating twice a day.</p>
+                           <p>To transfer roaming EDRs from the splitter pipeline to the outcollect rating pipeline at release intervals, you can do the following:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>Set up the outcollect rating pipeline's input stream to be different from the splitter pipeline's output stream.</p>
+                              </li>
+                              <li>
+                                 <p>Configure a Batch Controller and a Batch Handler to move the roaming EDRs from the splitter pipeline's output stream to the input stream of the outcollect rating pipeline at specific time intervals.</p>
+                              </li>
+                              <li>
+                                 <p>Set the <span class="bold">UnitsPerTranscation</span> registry entry to a high number. The <span class="bold">UnitsPerTransaction</span> entry determines the number of input files received by the pipeline and consequently the number of output files generated. 
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>Configure the outcollect rating pipeline to process the output files from the splitter pipeline only after a certain number of files have accumulated.</p>
+                           <p>To configure the outcollect rating pipeline to start processing after a certain number of input files has accumulated, you use the <span class="bold">UnitsPerTransaction</span> registry entry to specify the number of input files. For instance, when <span class="bold">UnitsPerTransaction</span> is set to <span class="bold">1</span>, the pipeline starts processing as soon as it receives one input file. However, if <span class="bold">UnitsPerTransaction</span> is set to <span class="bold">10</span>, the pipeline waits until ten input files are received before it starts to process them. 
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMRO153"></a><a id="BRMRO153"></a><div class="sect3"><a id="GUID-66392C42-A9BA-4509-8B85-5445C20C0248" name="GUID-66392C42-A9BA-4509-8B85-5445C20C0248"></a><h4 id="BRMRO-GUID-66392C42-A9BA-4509-8B85-5445C20C0248" class="sect4">About Generation of Notification Files when there Is No Roaming Activity</h4>
+                  <div>
+                     <p>The outcollect rating pipeline generates notification files when there is no roaming activity by a roaming partner's subscribers. If the input file of the outcollect rating pipeline does not contain any roaming EDRs for a network operator configured in this pipeline, a notification file is generated.</p>
+                     <p>The notification file informs your roaming partner that none of its subscribers have been roaming on your network. The notification file is generated based on the information in the EDR header and trailer records and does not contain any call detail records.</p>
+                  </div>
+               </div><a id="BRMRO154"></a><a id="BRMRO154"></a><div class="sect3"><a id="GUID-3E0B549B-DF53-47EA-B971-2E680CFC22C5" name="GUID-3E0B549B-DF53-47EA-B971-2E680CFC22C5"></a><h4 id="BRMRO-GUID-3E0B549B-DF53-47EA-B971-2E680CFC22C5" class="sect4">About Sending Outcollect TAP Files to Your Roaming Partner</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-3E0B549B-DF53-47EA-B971-2E680CFC22C5__GUID-DA5D152A-693C-4787-8FE7-E2ABEFA53901">
+                        <p class="notep1">Note:</p>
+                        <p>You send outcollect TAP files to your roaming partners only after settlement events and TAP Header information file have been successfully created by the settlement pipeline.</p>
+                     </div>
+                     <p>When the settlement pipeline finishes processing the outcollect TAP file, it notifies the Event Handler by sending it the EVT_OUTPUT_FILE_READY event. Upon receiving this event notification, the Event Handler starts the <span class="bold">move_TapSent.pl</span> script. This script identifies the corresponding outcollect TAP file previously stored in the common directory by the outcollect rating pipeline and moves the file to another pre-defined directory for sending the TAP file to your roaming partner or clearing house. 
+                     </p>
+                     <div class="infoboxnote" id="GUID-3E0B549B-DF53-47EA-B971-2E680CFC22C5__GUID-5DAE1FAC-B610-4B4F-9425-A0CDEF0F159D">
+                        <p class="notep1">Note:</p>
+                        <p>You must edit the <span class="bold">move_TapSent.pl</span> script to specify the common directory used for storing the outcollect TAP files and the directory used for sending the TAP files to your roaming partners or clearing house. By default, <span class="bold">move_TapSent.pl</span> uses the <span class="variable" translate="no">Pipeline_home</span><span class="bold">/data/outcollect/tapout/common</span> directory as the common directory and moves the TAP files to the <span class="variable" translate="no">Pipeline_home</span><span class="bold">/data/outcollect/tapout/sent</span> directory. See <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-B3C88261-FFBA-4264-BC45-4C854F0D9861">Configuring the Outcollect Settlement Pipeline Input Processing</a>"</span>.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMRO326"></a><a id="BRMRO155"></a><a id="BRMRO326"></a><a id="BRMRO155"></a><div class="sect2"><a id="GUID-B61B86C0-B655-463E-9BE8-C4B40765DCAF" name="GUID-B61B86C0-B655-463E-9BE8-C4B40765DCAF"></a><h3 id="BRMRO-GUID-B61B86C0-B655-463E-9BE8-C4B40765DCAF" class="sect3">About Processing Rejected Outcollect TAP Files and Records</h3>
+               <div>
+                  <p>When you send outcollect TAP files to a roaming partner, the roaming partner validates the files to ensure there are no errors. If the validation fails, the partner generates a RAP file that includes the failed outcollect TAP file and records and sends it to you for corrections. </p>
+                  <p>RAP file processing involves:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Correcting and reprocessing the erroneous TAP files and records and generating new TAP files to send to your roaming partner.</p>
+                     </li>
+                     <li>
+                        <p>Backing out the balance impacts of settlement events associated with the erroneous TAP files and records that were previously recorded in the BRM database.</p>
+                     </li>
+                  </ul>
+                  <p>RAP files are handled by the RAP processing pipeline as follows:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The RAP file is parsed by the input module and a RAP Acknowledgment file is generated that you send to your roaming partner. The file includes information about the network operator who sent the RAP file, network operator receiving the file, RAP file sequence number, Acknowledgment file creation timestamp, and Acknowledgment file available timestamp.</p>
+                     </li>
+                     <li>
+                        <p>For a fatal error RAP file, the entire file is suspended and sent to the TAP correction pipeline for corrections. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-EC1402C2-47DA-45B7-9ECC-1349301AE8FD">Error Correction for TAP Files with Fatal Errors</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For a severe error RAP file, the records are suspended and sent to the outcollect rating pipeline for processing. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-68555A62-C6B4-4ECC-A02C-54F98EF70EE2">Error Correction for TAP Files with Severe Errors</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For a missing error RAP file, a set of TAP notification files is generated for each missing sequence number.</p>
+                     </li>
+                     <li>
+                        <p>To back out the balance impacts of the outcollect TAP file or records, the pipeline creates an ASCII file that specifies the extraction criteria for extracting settlement events associated with the TAP file or records. The <span class="bold">pin_event_extract</span> utility uses this file to extract the settlement events from the BRM database for backout-only rerating. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-AC4CED10-41C5-47FA-A36A-A33431F958BA">Backing Out the Balance Impacts for the Rejected TAP Files and Records</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For information on configuring the RAP processing pipeline, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-F9A9756F-659D-423E-B327-5B5C1D4CB4B6">Configuring the RAP Processing Pipeline</a>"</span>.
+                  </p>
+                  <p><a href="processing-visiting-subscribers-roaming-usage1.html#GUID-B61B86C0-B655-463E-9BE8-C4B40765DCAF__CHDEDEHB">Figure 4-2</a> depicts a high-level overview of the RAP processing architecture:
+                  </p>
+                  <div class="figure" id="GUID-B61B86C0-B655-463E-9BE8-C4B40765DCAF__CHDEDEHB">
+                     <p class="titleinfigure">Figure 4-2 RAP Processing Architecture</p><img height="587" width="654" src="img/prc_roaming_rapin_tap311.gif" alt="Description of Figure 4-2 follows" title="Description of Figure 4-2 follows" longdesc="img_text/prc_roaming_rapin_tap311.html"><br><a href="img_text/prc_roaming_rapin_tap311.html">Description of "Figure 4-2 RAP Processing Architecture"</a></div>
+                  <!-- class="figure" -->
+               </div><a id="BRMRO156"></a><a id="BRMRO156"></a><div class="sect3"><a id="GUID-EC1402C2-47DA-45B7-9ECC-1349301AE8FD" name="GUID-EC1402C2-47DA-45B7-9ECC-1349301AE8FD"></a><h4 id="BRMRO-GUID-EC1402C2-47DA-45B7-9ECC-1349301AE8FD" class="sect4">Error Correction for TAP Files with Fatal Errors</h4>
+                  <div>
+                     <p>TAP files with fatal errors are processed by RAP processing pipeline as follows:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The input module converts the contents of the TAP file back to EDR format and maps the contents to staging fields in the EDR container by using RAP input grammar.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_RAP_0105_InMap module maps the data in the staging fields to business fields in the EDR container. It creates a header and a trailer EDR that contain information about the RAP file and a single detail EDR that contains information about the rejected outcollect TAP file.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_DupRAPRecords module sends a copy of the detail EDR to an output stream. This output stream uses Event Extraction output grammar to write the EDRs to a file that is used by the <span class="bold">pin_event_extract </span>utility to extract settlement events from the BRM database for backout-only rerating. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-AC4CED10-41C5-47FA-A36A-A33431F958BA">Backing Out the Balance Impacts for the Rejected TAP Files and Records</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The ISC_OverrideSuspenseParams module overrides the suspense parameters to recycle the suspended EDRs to the TAP correction pipeline. </p>
+                        </li>
+                     </ul>
+                     <p>The detail EDR is then routed to the suspense batch output stream. The suspense batch output stream writes the EDRs to a batch file. This batch file contains the TAP file name, location of the file, RAP error code, and the records in the TAP file. You load this file into the BRM database by using Suspended Batch (SB) Loader.</p>
+                     <p>Using Suspense Management Center, you can query the suspended batch file to analyze the errors and resubmit the batch for processing. When Pipeline Manager receives the resubmit request, DAT_ResubmitBatch routes the batch file to the TAP correction pipeline. </p>
+                     <p>In the TAP correction pipeline, the input mapping file maps the batch file into the EDR container. Using your own custom iScript, you implement the logic to make the necessary corrections by modifying and updating the EDR contents.</p>
+                     <p>After the corrections have been made, the output module uses TAP output grammar to write the EDR to an output file, which includes the original outcollect TAP file sequence number and the original RAP file sequence number. </p>
+                     <p>The TAP correction pipeline then notifies the Event Handler by sending it the EVT_OUTPUT_FILE_READY event. Upon receiving this event notification, the Event Handler launches the <span class="bold">move_outcollectTap.pl</span> script to copy the TAP file into the common directory (where all network operator outcollect TAP files are stored until settlement events have been created) and to move the TAP file to the settlement pipeline input directory for creating settlement events. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-18C54C8F-1A50-4206-9372-388AEBF910D7">About Settling Roaming Charges</a>"</span>.
+                     </p>
+                     <p>For information on configuring the TAP correction pipeline, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-3315E7A6-3D77-4853-80DF-F51ECCDC8FA8">Configuring the TAP Correction Pipeline</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMRO157"></a><a id="BRMRO157"></a><div class="sect3"><a id="GUID-68555A62-C6B4-4ECC-A02C-54F98EF70EE2" name="GUID-68555A62-C6B4-4ECC-A02C-54F98EF70EE2"></a><h4 id="BRMRO-GUID-68555A62-C6B4-4ECC-A02C-54F98EF70EE2" class="sect4">Error Correction for TAP Files with Severe Errors</h4>
+                  <div>
+                     <p>TAP files with severe errors are processed by RAP processing pipeline as follows:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The input module converts the call event detail records in the TAP file back to EDR format and maps the call event detail fields to staging fields in the EDR container by using RAP input grammar.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_RAP_0105_InMap module maps the data in the staging fields to business fields in the EDR container. It uses the lookup information in the TAP Header Information file, and information in the RAP file to create header and trailer EDRs. For each call event detail record, it creates an instance of the detail EDR with the call event details.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_DupRAPRecords module duplicates and sends a copy of the detail EDRs to the event extraction output stream. This output stream uses Event Extraction output grammar to write the EDRs to a file that is used by the <span class="bold">pin_event_extract</span> utility to extract settlement events from the BRM database for backout-only rerating. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-AC4CED10-41C5-47FA-A36A-A33431F958BA">Backing Out the Balance Impacts for the Rejected TAP Files and Records</a>"</span> for more information.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The ISC_OverrideSuspenseParams module overrides the suspense parameters to recycle the suspended EDRs to the outcollect rating pipeline. </p>
+                        </li>
+                     </ul>
+                     <p>The detail EDRs are routed to the suspense output stream. The suspense output stream writes the EDRs to a suspense file. You load this file into the BRM database by using SE Loader.</p>
+                     <p>Using Suspense Management Center, you can query the suspended EDRs and make the necessary corrections. After the corrections are made, you can recycle the EDRs for processing. When Pipeline Manager receives the recycle request, the DAT_Recycle module retrieves the suspended events from the BRM database and routes the events to the pre-recycle pipeline.</p>
+                     <p>The pre-recycle pipeline converts the suspended events back to EDR format and sends the EDRs to the outcollect rating pipeline input directory.</p>
+                     <div class="infoboxnote" id="GUID-68555A62-C6B4-4ECC-A02C-54F98EF70EE2__GUID-F4569C8D-4C7F-4905-A3C8-D379D5F63AC3">
+                        <p class="notep1">Note:</p>
+                        <p>The outcollect rating pipeline input directory also contains new roaming EDRs sent from the splitter pipeline.</p>
+                     </div>
+                     <p>The outcollect rating pipeline rates the recycled EDRs and newly arriving EDRs and generates a new outcollect TAP file. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-BA6E4FC7-C87E-4AAD-88E3-115412F86352">How Visiting Subscribers' Roaming CDRs Are Rated</a>"</span> for more information.
+                     </p>
+                     <p>The outcollect rating pipeline notifies the Event Handler by sending it the EVT_OUTPUT_FILE_READY event. Upon receiving this event notification, the Event Handler launches the <span class="bold">move_outcollectTap.pl</span> script to copy the outcollect TAP file into the common directory (where all network operator outcollect TAP files are stored until settlement events have been created) and to move the original outcollect TAP file to the settlement pipeline input directory for creating settlement events. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-18C54C8F-1A50-4206-9372-388AEBF910D7">About Settling Roaming Charges</a>"</span> for more information.
+                     </p>
+                  </div>
+               </div><a id="BRMRO158"></a><a id="BRMRO158"></a><div class="sect3"><a id="GUID-AC4CED10-41C5-47FA-A36A-A33431F958BA" name="GUID-AC4CED10-41C5-47FA-A36A-A33431F958BA"></a><h4 id="BRMRO-GUID-AC4CED10-41C5-47FA-A36A-A33431F958BA" class="sect4">Backing Out the Balance Impacts for the Rejected TAP Files and Records</h4>
+                  <div>
+                     <p>The RAP processing pipeline creates an ASCII file that specifies the extraction criteria for extracting settlement events from the BRM database associated with the rejected outcollect TAP files and records.</p>
+                     <p>For rejected TAP files, the ASCII file is created with a single record with the following information:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Outcollect TAP file sequence number</p>
+                        </li>
+                        <li>
+                           <p>Network operator sending the TAP file</p>
+                        </li>
+                        <li>
+                           <p>Network operator receiving the TAP file</p>
+                        </li>
+                     </ul>
+                     <p>For rejected TAP records, an ASCII file is created that contains a record for each rejected TAP record. Each record contains the following information:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Outcollect TAP file sequence number </p>
+                        </li>
+                        <li>
+                           <p>Network operator sending the TAP file</p>
+                        </li>
+                        <li>
+                           <p>Network operator receiving the TAP file</p>
+                        </li>
+                        <li>
+                           <p>MSISDN</p>
+                        </li>
+                        <li>
+                           <p>IMSI</p>
+                        </li>
+                        <li>
+                           <p>Call event start timestamp</p>
+                        </li>
+                     </ul>
+                     <p>To back out the settlement event balance impacts (applied to the roaming partner's account when the outcollect TAP file was originally created), you manually run the Event Extraction Manager and specify the ASCII file in the input parameter. Event Extraction Manager uses the information in the ASCII file to extract the settlement events from the BRM database and copies the event data to an output file in the standard BRM input format. </p>
+                     <p>The backout pipeline processes the Event Extraction output file and creates shadow events to negate the balance impacts of the settlement events. The output module writes the shadow events to an output file using RE Loader output grammar. You use RE Loader to load the shadow events into the BRM database. </p>
+                     <p>If the backout pipeline is unable to process the Event Extraction output file, it suspends the entire file. Using Suspense Management Center, you can resubmit the file for processing.</p>
+                  </div>
+               </div>
+            </div><a id="BRMRO159"></a><a id="BRMRO159"></a><div class="sect2"><a id="GUID-CB8DBBBC-C6A9-453C-9F3C-8EE32C036351" name="GUID-CB8DBBBC-C6A9-453C-9F3C-8EE32C036351"></a><h3 id="BRMRO-GUID-CB8DBBBC-C6A9-453C-9F3C-8EE32C036351" class="sect3">Including Country Codes in TAP Output Files</h3>
+               <div>
+                  <p>BRM maps the EDR container field DETAIL.CALLED_COUNTRY_CODE into the CalledCountryCode field in the output TAP file. To ensure that the CalledCountryCode field has a valid value in cases where the country code is not present in the EDR, you specify a default country code in the <span class="bold">CalledCountryCode</span> registry entry of the TAP outcollect pipelines. 
+                  </p>
+                  <p>The value of this entry is a three-character country code, such as USA or GBR, that specifies the destination country code for an international call. For example:</p><pre class="oac_no_warn" dir="ltr">ifw.Pipelines.OutCollectPipeline.CalledCountryCode = USA</pre><p></p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

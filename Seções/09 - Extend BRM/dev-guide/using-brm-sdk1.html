@@ -1,0 +1,386 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Using BRM SDK">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) SDK to customize BRM or client applications.">
+      <meta name="description" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) SDK to customize BRM or client applications.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-9AC6402B-9989-4401-9B31-24D53A86B949">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) SDK to customize BRM or client applications.">
+      <meta name="description" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) SDK to customize BRM or client applications.">
+      <title>Using BRM SDK</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Developer's Guide">
+      <meta property="og:description" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) SDK to customize BRM or client applications.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Developer's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="developers-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T09:00:04-07:00">
+      <meta name="dcterms.title" content="Developer's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86242-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="understanding-brm-data-types1.html" title="Previous" type="text/html">
+      <link rel="next" href="finding-errors-your-code1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="DEV-GUIDE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Using BRM SDK","description":"Learn how to use the Oracle Communications Billing and Revenue Management (BRM) SDK to customize BRM or client applications.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="understanding-brm-data-types1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="finding-errors-your-code1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-9AC6402B-9989-4401-9B31-24D53A86B949" name="GUID-9AC6402B-9989-4401-9B31-24D53A86B949"></a><a id="BRMDR224"></a><a id="BRMDR224"></a>
+         
+         <h2 id="BRMDR-GUID-9AC6402B-9989-4401-9B31-24D53A86B949" class="sect2"><span class="enumeration_chapter">8 </span>Using BRM SDK
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use the Oracle Communications Billing and Revenue
+        Management (BRM) SDK to customize BRM or client applications.</p>
+               <p>In addition to the BRM SDK, you can use the Developer Center application to create
+            storable classes and test applications.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="using-brm-sdk1.html#GUID-D8B6C8A9-B75C-4CDA-97CB-E9C7CD0314A1">About BRM SDK</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-brm-sdk1.html#GUID-F7BDAE41-2EEF-4411-BE76-E4AEABD7D51E">BRM SDK Directory Contents</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-brm-sdk1.html#GUID-A371B7A9-CA97-481B-9F6F-E7F45806C493">Deploying New and Customized Components</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-brm-sdk1.html#GUID-EBE9E364-3F38-4103-9BDA-B28578350E34">Compiling CMs for Purify</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMDR225"></a><a id="BRMDR225"></a><div class="sect2"><a id="GUID-D8B6C8A9-B75C-4CDA-97CB-E9C7CD0314A1" name="GUID-D8B6C8A9-B75C-4CDA-97CB-E9C7CD0314A1"></a><h3 id="BRMDR-GUID-D8B6C8A9-B75C-4CDA-97CB-E9C7CD0314A1" class="sect3">About BRM SDK</h3>
+               <div>
+                  <p>BRM Software Development Kit (SDK) provides the APIs, libraries, and other resources you need to perform the following tasks:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Write client applications in C, C++, Java, and Perl.</p>
+                     </li>
+                     <li>
+                        <p>Write and customize policy Facilities Modules (FMs) in C.</p>
+                     </li>
+                     <li>
+                        <p>Write custom standard FMs in C.</p>
+                     </li>
+                     <li>
+                        <p>Write custom Data Managers (DMs) in C.</p>
+                     </li>
+                     <li>
+                        <p>Use sample applications and code as examples for your own work.</p>
+                     </li>
+                     <li>
+                        <p>Use debug versions of libraries, FMs, the DM, and the Connection Manager (CM). </p>
+                     </li>
+                     <li>
+                        <p>Develop multithreaded applications for BRM.</p>
+                     </li>
+                  </ul>
+                  <p>BRM SDK includes a common core library (<span class="bold">libportal.so</span>) that combines the previously separate PCM, PCP, and PIN libraries. (The separate libraries are also included for backward compatibility.) Other libraries, including standard and policy FMs and support for C, C++, Java, and Perl, are located in the same directory.
+                  </p>
+               </div><a id="BRMDR1790"></a><a id="BRMDR1790"></a><div class="sect3"><a id="GUID-14FA99FB-A54F-48C1-9320-EE1BB756170B" name="GUID-14FA99FB-A54F-48C1-9320-EE1BB756170B"></a><h4 id="BRMDR-GUID-14FA99FB-A54F-48C1-9320-EE1BB756170B" class="sect4">About PCM SDK</h4>
+                  <div>
+                     <p>PCM SDK contains 64-bit PCM libraries that you require to create 64-bit client applications. PCM SDK is a part of BRM SDK and is installed along with the BRM server. </p>
+                  </div>
+               </div>
+            </div><a id="BRMDR1498"></a><a id="BRMDR1791"></a><a id="BRMDR1498"></a><a id="BRMDR1791"></a><div class="sect2"><a id="GUID-F7BDAE41-2EEF-4411-BE76-E4AEABD7D51E" name="GUID-F7BDAE41-2EEF-4411-BE76-E4AEABD7D51E"></a><h3 id="BRMDR-GUID-F7BDAE41-2EEF-4411-BE76-E4AEABD7D51E" class="sect3">BRM SDK Directory Contents</h3>
+               <div>
+                  <p>When you install BRM SDK, the following subdirectories are included. The default installation directory for BRM SDK is <span class="italic">BRM_home</span><span class="bold">/PortalDevKit</span>, where <span class="italic">BRM_home</span> is the directory in which the BRM server software is installed. To make it easier to find files, the BRM SDK directory structure is similar to the directory structure on BRM servers as shown in <a href="using-brm-sdk1.html#GUID-F7BDAE41-2EEF-4411-BE76-E4AEABD7D51E__CHDFAIGA" title="This table shows the BRM SDK directory structure.">Table 8-1</a>.
+                  </p>
+                  <div class="tblformal" id="GUID-F7BDAE41-2EEF-4411-BE76-E4AEABD7D51E__CHDFAIGA">
+                     <p class="titleintable">Table 8-1 SDK Directory Structure</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="SDK Directory Structure" summary="This table shows the BRM SDK directory structure." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="42%" id="d24976e148">Directory</th>
+                              <th align="left" valign="bottom" width="58%" id="d24976e151">Contents</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e156" headers="d24976e148 ">
+                                 <p><span class="bold">lib</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e156 d24976e151 ">
+                                 <p>Core and FM libraries, including <span class="bold">libportal.so</span> on Linux.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e167" headers="d24976e148 ">
+                                 <p><span class="bold">bin</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e167 d24976e151 ">
+                                 <p>CM and DM executables, <span class="bold">testnap</span>, <span class="bold">perl.exe</span>.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e181" headers="d24976e148 ">
+                                 <p><span class="bold">include</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e181 d24976e151 ">
+                                 <p>Base BRM header files, including <span class="bold">pin_os_dynload.h</span>.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e192" headers="d24976e148 ">
+                                 <p><span class="bold">sys</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e192 d24976e151 ">
+                                 <p>Server system files.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e200" headers="d24976e148 ">
+                                 <p><span class="bold">sys/lib</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e200 d24976e151 ">
+                                 <p>CM source library files.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e208" headers="d24976e148 ">
+                                 <p><span class="bold">source</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e208 d24976e151 ">
+                                 <p>Top-level directory for source code.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e216" headers="d24976e148 ">
+                                 <p><span class="bold">source/sys</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e216 d24976e151 ">
+                                 <p>Policy FM source code.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e224" headers="d24976e148 ">
+                                 <p><span class="bold">source/sys/cm</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e224 d24976e151 ">
+                                 <p>CM source file and Makefile for use in building Purify versions of the CM.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e232" headers="d24976e148 ">
+                                 <p><span class="bold">source/templates</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e232 d24976e151 ">
+                                 <p>FM and DM templates.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e240" headers="d24976e148 ">
+                                 <p><span class="bold">source/samples</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e240 d24976e151 ">
+                                 <p>Top-level directory for sample code and applications.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e248" headers="d24976e148 ">
+                                 <p><span class="bold">source/samples/context</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e248 d24976e151 ">
+                                 <p>Context management code samples in C, C++, Java, and Perl.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e257" headers="d24976e148 ">
+                                 <p><span class="bold">source/samples/callopcode</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e257 d24976e151 ">
+                                 <p>Opcode-related code samples in C, C++, Java, and Perl.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e265" headers="d24976e148 ">
+                                 <p><span class="bold">source/samples/flists</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e265 d24976e151 ">
+                                 <p>Flist-related code samples in C, C++, Java, and Perl.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e273" headers="d24976e148 ">
+                                 <p><span class="bold">source/samples/apps</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e273 d24976e151 ">
+                                 <p>Sample applications in C, C++, and Java. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e281" headers="d24976e148 ">
+                                 <p><span class="bold">source/samples/apps/c/mta_samples</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e281 d24976e151 ">
+                                 <p>Sample files for creating multithreaded applications.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="42%" id="d24976e289" headers="d24976e148 ">
+                                 <p><span class="bold">jars</span></p>
+                              </td>
+                              <td align="left" valign="top" width="58%" headers="d24976e289 d24976e151 ">
+                                 <p><span class="bold">pcm.jar, pcmext.jar</span>, and other Java PCM files.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div><a id="BRMDR1792"></a><a id="BRMDR1792"></a><div class="sect2"><a id="GUID-A371B7A9-CA97-481B-9F6F-E7F45806C493" name="GUID-A371B7A9-CA97-481B-9F6F-E7F45806C493"></a><h3 id="BRMDR-GUID-A371B7A9-CA97-481B-9F6F-E7F45806C493" class="sect3">Deploying New and Customized Components</h3>
+               <div>
+                  <p>After you successfully test an application, FM, or DM, you can deploy it to your production BRM installation. </p>
+                  <p>Because BRM SDK includes the same libraries as BRM itself, dynamic links work without modification when you deploy new or customized server components to default locations.</p>
+               </div><a id="BRMDR234"></a><a id="BRMDR234"></a><div class="sect3"><a id="GUID-AA992142-996D-4DED-B361-64181A9E90CB" name="GUID-AA992142-996D-4DED-B361-64181A9E90CB"></a><h4 id="BRMDR-GUID-AA992142-996D-4DED-B361-64181A9E90CB" class="sect4">Deploying Applications</h4>
+                  <div>
+                     <p>To deploy a new application, you move the executable itself plus any necessary support libraries to the desired location. The libraries you must include depend on the language you used to write the application. For example, applications written in C need the <span class="bold">libportal.so</span> file, while applications written in Java need <span class="bold">pcm.jar </span>and <span class="bold">pcmext.jar </span>files. Depending on how your application is written, you might also need to include a configuration file (<span class="bold">pin.conf </span>for C/C++ applications or <span class="bold">Infranet.properties </span>for Java applications) for storing login information.
+                     </p>
+                     <p>For more information about the files required, see the sections about writing client applications in the supported languages.</p>
+                     <p>In most cases, you should package your application and its support files so that the files can be installed conveniently.</p>
+                  </div>
+               </div><a id="BRMDR235"></a><a id="BRMDR235"></a><div class="sect3"><a id="GUID-BACD1E1E-12A1-4CCC-BA01-72F14F747F13" name="GUID-BACD1E1E-12A1-4CCC-BA01-72F14F747F13"></a><h4 id="BRMDR-GUID-BACD1E1E-12A1-4CCC-BA01-72F14F747F13" class="sect4">Deploying FMs</h4>
+                  <div>
+                     <p>To deploy a new or customized FM:</p>
+                     <ol>
+                        <li>
+                           <p>Compile the FM into a shared library (<span class="bold">.so</span> for Linux). 
+                           </p>
+                        </li>
+                        <li>
+                           <p>For each CM server in the BRM installation:</p>
+                           <ol type="a">
+                              <li>
+                                 <p>Stop the CM. </p>
+                              </li>
+                              <li>
+                                 <p>Move the new shared library to <span class="italic">BRM_home</span><span class="bold">/lib</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>If this is a new FM, modify the CM <span class="bold">pin.conf </span>file to include the FM.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>Restart the CM.</p>
+                              </li>
+                           </ol>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMDR236"></a><a id="BRMDR236"></a><div class="sect3"><a id="GUID-AC3503BE-EE7A-4FB0-9BAE-0C33F598B4F1" name="GUID-AC3503BE-EE7A-4FB0-9BAE-0C33F598B4F1"></a><h4 id="BRMDR-GUID-AC3503BE-EE7A-4FB0-9BAE-0C33F598B4F1" class="sect4">Deploying DMs</h4>
+                  <div>
+                     <p>The files you must deploy with a DM depend on whether the destination server is already in use as a DM server.</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If you are deploying a new or customized DM to an existing DM server, you must move only the compiled <span class="bold">.so </span>file and the associated <span class="bold">pin.conf </span>file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If you are deploying to a server that has not previously been used for DMs, you need the compiled <span class="bold">.so</span>, <span class="bold">.a</span>, or <span class="bold">.so</span> file, the DM <span class="bold">pin.conf</span> file, all the libraries linked to the DM, and a <span class="bold">dm.exe</span> file.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>In either case, you must modify the <span class="bold">pin.conf</span> file of all CMs that will use this DM. See <span class="q">"<a href="writing-custom-data-manager1.html#GUID-99165F43-DBBC-465B-9CA0-472140AB39F3">Configuring Your CM to Use the Custom DM</a>"</span>.
+                     </p>
+                     <p>You should also modify the BRM start and stop scripts to include the new DM. See <span class="q">"<a href="writing-custom-data-manager1.html#GUID-5CB10DD9-2149-4ED6-B91B-2113C4D6C7F9">Starting and Stopping Your Custom DM</a>"</span>.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMDR1499"></a><a id="BRMDR1793"></a><a id="BRMDR1499"></a><a id="BRMDR1793"></a><div class="sect2"><a id="GUID-EBE9E364-3F38-4103-9BDA-B28578350E34" name="GUID-EBE9E364-3F38-4103-9BDA-B28578350E34"></a><h3 id="BRMDR-GUID-EBE9E364-3F38-4103-9BDA-B28578350E34" class="sect3">Compiling CMs for Purify</h3>
+               <div>
+                  <p>To enable customers to build versions of the CM for use with Rational Purify, BRM SDK includes a C++ source file along with related library and include files. To build a Purify version, you modify the source file to include your custom FMs and then compile. </p>
+                  <p><a href="using-brm-sdk1.html#GUID-EBE9E364-3F38-4103-9BDA-B28578350E34__CHDGCDAB" title="This table lists CM build files for use with Purify.">Table 8-2</a> lists the CM build files for use with Purify:
+                  </p>
+                  <div class="tblformal" id="GUID-EBE9E364-3F38-4103-9BDA-B28578350E34__CHDGCDAB">
+                     <p class="titleintable">Table 8-2 CM Build Files for Purify</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="CM Build Files for Purify" summary="This table lists CM build files for use with Purify." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="53%" id="d24976e507">File</th>
+                              <th align="left" valign="bottom" width="47%" id="d24976e510">Location</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="53%" id="d24976e515" headers="d24976e507 ">
+                                 <p><span class="bold">cm.cpp</span></p>
+                                 <p><span class="bold">makefile</span></p>
+                              </td>
+                              <td align="left" valign="top" width="47%" headers="d24976e515 d24976e510 ">
+                                 <p><span class="italic">BRM_SDK_home</span><span class="bold">/source/sys/cm</span></p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="53%" id="d24976e529" headers="d24976e507 ">
+                                 <p><span class="bold">libcm_main.so </span>(Linux)
+                                 </p>
+                              </td>
+                              <td align="left" valign="top" width="47%" headers="d24976e529 d24976e510 ">
+                                 <p><span class="italic">BRM_SDK_home</span><span class="bold">/sys/lib</span></p>
+                                 <p>Also in:</p>
+                                 <p><span class="italic">BRM_home</span><span class="bold">/sys/lib</span></p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="53%" id="d24976e548" headers="d24976e507 ">
+                                 <p><span class="bold">pin_os_dynload.h</span></p>
+                              </td>
+                              <td align="left" valign="top" width="47%" headers="d24976e548 d24976e510 ">
+                                 <p><span class="italic">BRM_SDK_home</span><span class="bold">/include</span></p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>When you compile a CM, you must specify options that point to the <span class="bold">/include</span> and <span class="bold">/lib</span> directories that contain the <span class="bold">pin_os_dynload</span> and <span class="bold">libcm_main</span> files. You must also specify the use of multithreaded components and dynamically loaded libraries. (The <span class="bold">makefile</span> in <span class="italic">BRM_SDK_home</span><span class="bold">/source/sys/cm</span> includes these options.)
+                  </p>
+                  <p>To reduce thread contention on <span class="bold">malloc</span> calls, CMs include a memory pool mechanism for processing flists and POIDs. When flists and POIDs are allocated memory from a pool, problems with memory leaks are hidden. To detect memory leaks in your CM, before you run Purify or any other diagnostic utilities to test memory usage, disable the memory pool by adding the following entry in the CM <span class="bold">pin.conf</span> file so that memory is allocated from the system heap:
+                  </p><pre class="oac_no_warn" dir="ltr">- - disable_pcm_mempool 1</pre><p>You can use the following commands as examples for compiling a Purify version of the CM. Depending on your operating system and the compiler you use, your syntax may be somewhat different.</p>
+                  <p><span class="bold">Linux:</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">purify gcc -o cm cm.cpp -g -Bdymanic -Wl,--export-dynamic -ldl -lpthread -I ${INFRANET_SDK_home} -L ${INFRANET_SDK_home}-lpinsys -lcm_main</span></pre></div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

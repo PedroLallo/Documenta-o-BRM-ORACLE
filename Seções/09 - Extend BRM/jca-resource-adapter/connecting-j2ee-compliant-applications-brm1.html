@@ -1,0 +1,1175 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Connecting J2EE-Compliant Applications to BRM">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-22BEDDEC-BF05-4563-BDBA-386197DD334F">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>Connecting J2EE-Compliant Applications to BRM</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" JCA Resource Adapter ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="JCA Resource Adapter">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="jca-resource-adapter.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T08:08:55-08:00">
+      <meta name="dcterms.title" content=" JCA Resource Adapter ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86236-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-jca-resource-adapter1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="JCA-RESOURCE-ADAPTER">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Connecting J2EE-Compliant Applications to BRM","datePublished":"2023-12-18 16:14:01 GMT","dateModified":"2023-12-18 16:14:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-jca-resource-adapter1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> JCA Resource Adapter </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Connecting J2EE-Compliant Applications to BRM</li>
+            </ol>
+            <a id="GUID-22BEDDEC-BF05-4563-BDBA-386197DD334F" name="GUID-22BEDDEC-BF05-4563-BDBA-386197DD334F"></a><a id="BRMJC109"></a><a id="BRMJC109"></a>
+            
+            <h2 id="BRMJC-GUID-22BEDDEC-BF05-4563-BDBA-386197DD334F" class="sect2"><span class="enumeration_chapter">1 </span>Connecting J2EE-Compliant Applications to BRM
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>This document describes how a J2EE-compliant application can connect to the Oracle Communications Billing and Revenue Management (BRM) system by using JCA Resource Adapter and how BRM operations are exposed through the adapter.</p>
+               <p>Before using the adapter, you should be familiar with the following:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p>J2EE and J2EE Connector Architecture (JCA) 1.5 Specification.</p>
+                  </li>
+                  <li>
+                     <p>Web Service Invocation Framework (WSIF) and Web Services Description Language (WSDL) with JCA bindings.</p>
+                  </li>
+               </ul>
+            </div><a id="BRMJC187"></a><a id="BRMJC111"></a><a id="BRMJC187"></a><a id="BRMJC111"></a><div class="sect2"><a id="GUID-14B7D93C-053A-42EF-84AB-E0754A097DCC" name="GUID-14B7D93C-053A-42EF-84AB-E0754A097DCC"></a><h3 id="BRMJC-GUID-14B7D93C-053A-42EF-84AB-E0754A097DCC" class="sect3">About Connecting J2EE-Compliant
+        Applications to the BRM System</h3>
+               <div>
+                  <p>You connect J2EE-compliant external applications to your BRM system by using
+            JCA Resource Adapter. The adapter is deployed on a J2EE-compliant application server,
+            such as Oracle WebLogic Server. External applications send requests for information to
+            the adapter, which then calls BRM opcodes and returns data to the external application.
+            This enables any J2EE-compliant application to integrate with the BRM software.</p>
+                  <p>For example, a customer relationship management (CRM) application, such as
+            Oracle's Siebel CRM, that is connected to an application server can send billing and
+            rating requests to the BRM software for processing. For information about using the
+            adapter as part of Oracle Application Integration Architecture (Oracle AIA), see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMDR-GUID-3E08EBAE-9618-4569-8508-31A476B348BB" target="_blank">"Using BRM with Oracle Application Integration Architecture"</a>
+            in <span class="italic">BRM Developer's Guide</span>.
+                  </p>
+                  <p>When a J2EE-compliant application sends a request to the application server,
+            the Business Process Execution Language (BPEL) process on the application server routes
+            the request to the adapter on the application framework (AF). <a href="connecting-j2ee-compliant-applications-brm1.html#GUID-14B7D93C-053A-42EF-84AB-E0754A097DCC__CHDGGHGJ">Figure 1-1</a> illustrates the JCA Resource Adapter
+            architecture.
+                  </p>
+                  <div class="figure" id="GUID-14B7D93C-053A-42EF-84AB-E0754A097DCC__CHDGGHGJ">
+                     <p class="titleinfigure">Figure 1-1 JCA Resource Adapter
+                Architecture</p><img height="289" width="625" src="img/architecture.gif" alt="Description of Figure 1-1 follows" title="Description of Figure 1-1 follows" longdesc="img_text/architecture.html"><br><a href="img_text/architecture.html">Description of "Figure 1-1 JCA Resource Adapter
+                Architecture"</a></div>
+                  <!-- class="figure" -->
+                  <p>When the adapter receives the request, it performs the following tasks:</p>
+                  <ol>
+                     <li>
+                        <p>Retrieves the opcode to call from the interaction
+                    specification.</p>
+                     </li>
+                     <li>
+                        <p>Optionally validates the input XML against the schema
+                    for the target opcode.</p>
+                     </li>
+                     <li>
+                        <p>Converts the input XML into an input flist.</p>
+                     </li>
+                     <li>
+                        <p>Calls the BRM opcode through the BRM context, using the
+                    opcode name, opcode flags, and other attributes passed in the interaction
+                    specification.</p>
+                     </li>
+                  </ol>
+                  <p>The opcode processes the request and returns the result in an output flist
+            to the adapter. The adapter then performs the following tasks:</p>
+                  <ol>
+                     <li>
+                        <p>Converts the opcode's output flist into output XML and
+                    stores it in the payload of the output XML record.</p>
+                     </li>
+                     <li>
+                        <p>Optionally validates the output XML against the schema
+                    for the opcode.</p>
+                     </li>
+                     <li>
+                        <p>Returns the output XML to the calling
+                application.</p>
+                     </li>
+                     <li>
+                        <p>In case of an error, returns a resource
+                exception.</p>
+                     </li>
+                  </ol>
+                  <p>The adapter connects to BRM by using internal connection pooling, which can
+            be configured as part of the adapter's deployment when creating connection
+            factories.</p>
+               </div>
+            </div><a id="BRMJC113"></a><a id="BRMJC113"></a><div class="sect2"><a id="GUID-D08F4659-5B57-46F4-A49A-B92B948C730A" name="GUID-D08F4659-5B57-46F4-A49A-B92B948C730A"></a><h3 id="BRMJC-GUID-D08F4659-5B57-46F4-A49A-B92B948C730A" class="sect3">About JCA Resource Adapter</h3>
+               <div>
+                  <p>The adapter is a system-level software driver that is used by a J2EE-compliant application to connect to the BRM system. The adapter complies with J2EE Connector Architecture 1.5 and follows the guidelines for a standalone packaged adapter. It supports synchronous outbound communication, which means that the request message originates from the J2EE-compliant application and is returned by the BRM system.</p>
+                  <p>The adapter exposes the BRM API through the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>JCA common client interface (CCI) as an Interaction.</p>
+                     </li>
+                     <li>
+                        <p>WSIF provider and WSDL with JCA bindings as a WSIF API.</p>
+                     </li>
+                  </ul>
+                  <p>The adapter performs the following main functions:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Receives data sent by the J2EE-compliant application. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-4E919460-3ACB-4B8A-8547-C7FBF026A9D6">About Sending Data to JCA Resource Adapter</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Validates the input and output XML data. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-DA358F74-CE77-48AA-8D29-FE5A27BC4923">About Validating Input and Output XML Data</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Converts XML data into BRM flist format and calls the appropriate opcode. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-BAC826F8-92B5-470A-A1FB-DCFC4A8E16EE">About Converting XML Data and Calling the BRM API</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Converts output flists into XML format and returns them to the calling application. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-5E2B4CD7-9BC6-49BF-A12E-4091D6AE427F">About Converting Output Flist Data into XML Format</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMJC114"></a><a id="BRMJC114"></a><div class="sect3"><a id="GUID-4E919460-3ACB-4B8A-8547-C7FBF026A9D6" name="GUID-4E919460-3ACB-4B8A-8547-C7FBF026A9D6"></a><h4 id="BRMJC-GUID-4E919460-3ACB-4B8A-8547-C7FBF026A9D6" class="sect4">About Sending Data to JCA Resource
+        Adapter</h4>
+                  <div>
+                     <p>The adapter implements CCI as part of the client API implementation. Any
+            J2EE-compliant application that uses CCI can send data to the adapter, but the XML data
+            it sends must conform to the BRM opcode XML schema.</p>
+                     <p>To send data to the adapter, J2EE-compliant applications send the following
+            data in the interaction specification:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">The BRM opcode to call</span>. For a list of opcodes
+                    that can be called, see the BRM WSDL files. By default, the WSDL files are
+                    installed in the <span class="italic">BRM_home</span><span class="bold">/apps/brm_integrations/wsdls</span> directory,
+                    where <span class="italic">BRM_home</span> is the directory in which the BRM server software is
+                    installed. For information about WSDL files, see <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-775902A0-7F83-48AA-ACC8-C542007F7B81">About BRM Web Services and WSDL Files</a>"</span>.
+                           </p>
+                           <p><span class="italic">BRM_home</span><span class="bold">/apps/brm_integrations/wsdls</span> contains sub-directories
+                    to support BPEL flows on Oracle Application Integration Architecture (AIA) for
+                    Communications. For Oracle AIA 11.<span class="italic">x</span>, use the WSDL files in
+                        <span class="italic">BRM_home</span><span class="bold">/apps/brm_integrations/wsdls/11g</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>(Optional) <span class="bold">Opcode schema file name</span>. This
+                    specifies the location of the input and output schema files. By default, the
+                    schema files are installed in the
+                        <span class="italic">BRM_home</span><span class="bold">/apps/brm_integrations/schemas</span> directory.
+                           </p>
+                           <div class="infoboxnote" id="GUID-4E919460-3ACB-4B8A-8547-C7FBF026A9D6__GUID-656A1E77-9110-4FB5-86E3-CB74CD063FE5">
+                              <p class="notep1">Note:</p>
+                              <p>The schema file
+                        name is mandatory if validation is required.</p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>(Optional) <span class="bold">Opcode flags</span>. This defaults to
+                    zero.
+                           </p>
+                        </li>
+                        <li>
+                           <p>(Optional) <span class="bold">Whether it is a base opcode</span>. This specifies whether the opcode is
+                    a base opcode. See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMDR-GUID-024C4066-403F-47FD-B666-2AE3368446B8" target="_blank">"Base Opcodes"</a> in <span class="italic">BRM Developer's Guide</span> for
+                    more information. By default, an opcode is not a base opcode.
+                           </p>
+                        </li>
+                        <li>
+                           <p>(Optional) <span class="bold">Validation requirements</span>. This specifies
+                    whether the adapter validates the input XML and output XML against the opcode
+                    schema. By default, validation is turned off.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>J2EE-compliant applications send the input data for the opcode in the XML
+            record payload. This includes all data that is required by the opcode's input flist.</p>
+                     <p>For more information about the interaction specification parameters, see the
+            BRM WSDL files. For more information about the input data, see the appropriate opcode
+            flist specification.</p>
+                     <p>The adapter returns a resource exception in the following situations:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If any of the mandatory fields are not passed in the
+                    interaction specification.</p>
+                        </li>
+                        <li>
+                           <p>If the input XML is not in an XML record or is not an
+                    instance of the XML record.</p>
+                        </li>
+                        <li>
+                           <p>If there is any error calling the opcode.</p>
+                        </li>
+                        <li>
+                           <p>If there is any error in the opcode's
+                execution.</p>
+                        </li>
+                        <li>
+                           <p>If there is any error in the input or output
+                    validation.</p>
+                        </li>
+                     </ul>
+                  </div><a id="BRMJC116"></a><a id="BRMJC115"></a><a id="BRMJC116"></a><a id="BRMJC115"></a><div class="sect4"><a id="GUID-775902A0-7F83-48AA-ACC8-C542007F7B81" name="GUID-775902A0-7F83-48AA-ACC8-C542007F7B81"></a><h5 id="BRMJC-GUID-775902A0-7F83-48AA-ACC8-C542007F7B81" class="sect5">About BRM Web Services and WSDL
+        Files</h5>
+                     <div>
+                        <p>The WSDL files included with the adapter define the opcodes that can be
+            called and the attributes required to call a specific opcode. The opcodes are grouped by
+            functional area into a Web service. For example, one Web service defines the billing
+            opcodes and another Web service defines the payment opcodes. The adapter includes one
+            WSDL file for each Web service. </p>
+                        <p><a href="connecting-j2ee-compliant-applications-brm1.html#GUID-775902A0-7F83-48AA-ACC8-C542007F7B81__CHDCCJJF" title="This table describes the WSDL files">Table 1-1</a> describes the WSDL files installed,
+            by default, in the <span class="italic">BRM_home</span><span class="bold">/apps/brm_integrations/wsdls/10g</span> directory.
+                        </p>
+                        <div class="tblformal" id="GUID-775902A0-7F83-48AA-ACC8-C542007F7B81__CHDCCJJF">
+                           <p class="titleintable">Table 1-1 WSDL Default Files (10g)</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="WSDL Default Files (10g)" summary="This table describes the WSDL files" width="100%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="31%" id="d711e312">WSDL File Name</th>
+                                    <th align="left" valign="bottom" width="69%" id="d711e315">Description</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e320" headers="d711e312 ">
+                                       <p><span class="bold">BRMARServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e320 d711e315 ">
+                                       <p>Defines the accounts
+                                receivable Web service, which currently includes these
+                                opcodes:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_AR_ACCOUNT_ADJUSTMENT in
+                                    </p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_BILL_ADJUSTMENT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_EVENT_ADJUSTMENT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_ACCT_ACTION_ITEMS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_ACCT_BAL_SUMMARY</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_ACCT_BILLS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_ACTION_ITEMS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_BAL_SUMMARY</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_BILLS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_GET_BILL_ITEMS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_ITEM_ADJUSTMENT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_AR_RESOURCE_AGGREGATION</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-CD82307C-B976-48D8-A422-01FFE6284C3A" target="_blank">"Accounts Receivable FM Standard
+                                    Opcodes"</a> in <span class="italic">BRM Opcode Guide</span> for more information. 
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e375" headers="d711e312 ">
+                                       <p><span class="bold">BRMBalServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e375 d711e315 ">
+                                       <p>Defines the balances Web
+                                service, which currently includes these opcodes:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_BAL_GET_ACCT_BAL_GRP_AND_SVC</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BAL_GET_ACCT_BILLINFO</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BAL_GET_BALANCES</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BAL_GET_BAL_GRP_AND_SVC</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-41833E55-B3B0-4A84-8BBC-461E4A1F03CE" target="_blank">"Balance FM Standard Opcodes"</a> in <span class="italic">BRM
+                                    Opcode Guide</span> for more information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e405" headers="d711e312 ">
+                                       <p><span class="bold">BRMBaseServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e405 d711e315 ">
+                                       <p>Defines the base Web service,
+                                which currently includes these opcodes:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_READ_FLDS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_READ_OBJ</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SEARCH</p>
+                                          </li>
+                                       </ul>
+                                       <p> See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-0A626A65-EBA8-4A65-BE8F-23FAADD37A51" target="_blank">"Base Opcodes"</a> in <span class="italic">BRM
+                                    Opcode Guide</span> for more information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e432" headers="d711e312 ">
+                                       <p><span class="bold">BRMBillServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e432 d711e315 ">
+                                       <p>Defines the billing Web
+                                service, which currently includes these opcodes:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_BILL_DEBIT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BILL_GET_ITEM_EVENT_CHARGE_DISCOUNT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BILL_GROUP_GET_PARENT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BILL_GROUP_MOVE_MEMBER</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_BILL_MAKE_BILL_NOW</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-A9C0DF89-7028-4472-994A-7A2E78861DE6" target="_blank">"Billing FM Standard Opcodes"</a> in <span class="italic">BRM
+                                    Opcode Guide</span> for more information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e465" headers="d711e312 ">
+                                       <p><span class="bold">BRMCollectionsServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e465 d711e315 ">
+                                       <p>Defines the collections Web
+                                service, which currently includes this opcode:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_COLLECTIONS_SET_ACTION_STATUS</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-F404436D-5ACD-4F94-9D54-1C3E1C9E8DEE" target="_blank">"Collections Manager FM Standard
+                                    Opcodes"</a> in <span class="italic">BRM Opcode Guide</span> for more
+                                information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e486" headers="d711e312 ">
+                                       <p><span class="bold">BRMCustServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e486 d711e315 ">
+                                       <p>Defines the customer Web
+                                service, which currently includes these opcodes:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_CUST_COMMIT_CUSTOMER</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_CREATE_PROFILE</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_DELETE_PAYINFO</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_DELETE_PROFILE</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_MODIFY_CUSTOMER</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_MODIFY_PROFILE</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_SET_STATUS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_UPDATE_CUSTOMER</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_CUST_UPDATE_SERVICES</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-10DC6B77-680D-4C8C-91FC-F95A02B8E574" target="_blank">"Customer FM Standard Opcodes"</a> in <span class="italic">BRM
+                                    Opcode Guide</span> for more information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e531" headers="d711e312 ">
+                                       <p><span class="bold">BRMInvServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e531 d711e315 ">
+                                       <p>Defines the invoicing Web
+                                service, which currently includes this opcode:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_INV_VIEW_INVOICE</p>
+                                          </li>
+                                       </ul>
+                                       <p><span class="bold">Important:</span> You must configure your client
+                                application to convert the invoice data received from the
+                                PCM_OP_INV_VIEW_INVOICE opcode into the appropriate format. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-FF248CB0-19D4-4DAA-8D2E-BF7BEA5429BE">About Invoicing Output XML Data</a>"</span>.
+                                       </p>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-395AD631-0EAC-497E-9B15-C558EA679D71" target="_blank">"Invoicing FM Standard Opcodes"</a> in
+                                    <span class="italic">BRM Opcode Guide</span> for more information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e560" headers="d711e312 ">
+                                       <p><span class="bold">BRMPymtServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e560 d711e315 ">
+                                       <p>Defines the payment Web
+                                service, which currently includes this opcode:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_PYMT_COLLECT</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-FA3DC14F-A808-42CF-ABB8-E9015288DE5E" target="_blank">"Payment FM Standard Opcodes"</a> in <span class="italic">BRM
+                                    Opcode Guide</span> for more information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d711e581" headers="d711e312 ">
+                                       <p><span class="bold">BRMSubscriptionServices.wsdl</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d711e581 d711e315 ">
+                                       <p>Defines the subscription Web
+                                service, which currently includes these opcodes:</p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_CANCEL_DISCOUNT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_CANCEL_PRODUCT</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_CANCEL_SUBSCRIPTION</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_CHANGE_DEAL</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_GET_PURCHASED_OFFERINGS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_PURCHASE_DEAL</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_SET_BUNDLE</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_SET_DISCOUNTINFO</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_SET_DISCOUNT_STATUS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_SET_PRODINFO</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_SET_PRODUCT_STATUS</p>
+                                          </li>
+                                          <li>
+                                             <p>PCM_OP_SUBSCRIPTION_TRANSFER_SUBSCRIPTION</p>
+                                          </li>
+                                       </ul>
+                                       <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMOP-GUID-74E12A77-6CC0-4FF6-8363-EBA23AB8ED4B" target="_blank">"Subscription Management FM Standard
+                                    Opcodes"</a> in <span class="italic">BRM Opcode Guide</span> for more
+                                information.
+                                       </p>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <!-- class="inftblhruleinformal" -->
+                        <p>You can create a new WSDL file or add an opcode description to an existing
+            WSDL file. For more information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-4BDFC1D9-D5F3-41A0-B012-9018794F57CF">Generating the WSDL Files for Your System</a>"</span>.
+                        </p>
+                     </div>
+                  </div>
+               </div><a id="BRMJC188"></a><a id="BRMJC189"></a><a id="BRMJC117"></a><a id="BRMJC188"></a><a id="BRMJC189"></a><a id="BRMJC117"></a><div class="sect3"><a id="GUID-DA358F74-CE77-48AA-8D29-FE5A27BC4923" name="GUID-DA358F74-CE77-48AA-8D29-FE5A27BC4923"></a><h4 id="BRMJC-GUID-DA358F74-CE77-48AA-8D29-FE5A27BC4923" class="sect4">About Validating Input and Output XML Data</h4>
+                  <div>
+                     <p>The adapter optionally validates the input and output XML by comparing the XML fields and values against the opcode XML schema.</p>
+                     <p>During the validation process, the adapter verifies that all date values passed in the input and output XML meet the ISO 8601 standard. The adapter supports the following ISO-8601 date formats:</p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-DA358F74-CE77-48AA-8D29-FE5A27BC4923__GUID-A01190FF-D9CC-4D88-8F99-E915B790596A">Short Formats (without Seconds)</p>
+                     </div>
+                     <!-- class="section" -->
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>yyyy-mm-ddT</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddT+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddT-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddT+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddT-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhZ-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mmZ-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmm-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmZ-hh:mm</p>
+                        </li>
+                     </ul>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-DA358F74-CE77-48AA-8D29-FE5A27BC4923__GUID-972E0625-0615-4418-93E5-A4F653EE808E">Long Formats (with Seconds)</p>
+                     </div>
+                     <!-- class="section" -->
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ+hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ-hh</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ss-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThh:mm:ssZ-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ+hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ-hh:mm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmss-hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ+hhmm</p>
+                        </li>
+                        <li>
+                           <p>yyyy-mm-ddThhmmssZ-hhmm</p>
+                        </li>
+                     </ul>
+                     <p>The adapter includes XML schema for the BRM opcodes specified in the WSDL files. If support for other opcodes, other storable classes, or subclasses is needed, you must convert them into XSD schema before you can use them with the adapter.</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>For information about opcode schemas, see <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-48B97592-2DC8-4F11-A258-2C5FA3E5409A">About Validating the XML Schema for BRM Opcodes</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>For information about storable class schemas, see <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-772830C6-A536-4243-939A-851F6951B1CE">About Validating the XML Schema for Storable Classes and Subclasses</a>"</span>.
+                           </p>
+                        </li>
+                     </ul>
+                  </div><a id="BRMJC118"></a><a id="BRMJC118"></a><div class="sect4"><a id="GUID-48B97592-2DC8-4F11-A258-2C5FA3E5409A" name="GUID-48B97592-2DC8-4F11-A258-2C5FA3E5409A"></a><h5 id="BRMJC-GUID-48B97592-2DC8-4F11-A258-2C5FA3E5409A" class="sect5">About Validating the XML Schema for BRM Opcodes</h5>
+                     <div>
+                        <p>The adapter validates the XML data passed in by the J2EE-compliant application by using the opcode XSD schema. For example, if the input XML includes data for the PCM_OP_CUST_COMMIT_CUSTOMER opcode, the adapter validates the input XML data against the PCM_OP_CUST_COMMIT_CUSTOMER input schema. Likewise, when returning the request, the adapter validates the output XML data against the opcode's output schema.</p>
+                        <p>You must generate the schema for any opcode that the adapter needs to validate by using the <span class="bold">pin_opspec_to_schema</span> utility. For more information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-DC6A889C-E44C-49E7-B31C-CF3BAD420AAE">Generating the Schema for Your Opcodes</a>"</span>.
+                        </p>
+                     </div>
+                  </div><a id="BRMJC119"></a><a id="BRMJC119"></a><div class="sect4"><a id="GUID-772830C6-A536-4243-939A-851F6951B1CE" name="GUID-772830C6-A536-4243-939A-851F6951B1CE"></a><h5 id="BRMJC-GUID-772830C6-A536-4243-939A-851F6951B1CE" class="sect5">About Validating the XML Schema for Storable Classes and Subclasses</h5>
+                     <div>
+                        <p>Opcode schemas define the schema for each opcode only and contain an extension section that references storable classes. To validate flist fields that reference storable class fields, the adapter includes the schema for storable classes in the schema for the opcodes. </p>
+                        <p>The opcode schemas packaged with the adapter have <span class="bold">include</span> sections for the following storable class schema files:
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">/account</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/billinfo</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/discount</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/event</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/event/billing</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/payinfo</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/product</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/profile</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/purchased_discount</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/purchased_product</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">/service</span></p>
+                           </li>
+                        </ul>
+                        <p>You must generate schema files for these storable classes and their subclasses. If you added any opcode schemas to the adapter, you must also generate schema files for any storable classes they need to access. </p>
+                        <p>You generate the XSD schema for your storable classes and subclasses by using the <span class="bold">pin_dd_to_schema</span> utility. The utility generates the schema for all storable classes and their subclasses. For example, if you specify to generate schema for the <span class="bold">/service/telco/gsm</span> storable class, the utility generates the schema for <span class="bold">/service/telco/gsm</span>, <span class="bold">/service/telco/gsm/telephony</span>, <span class="bold">/service/telco/gsm/data</span>, and all other subclasses of the <span class="bold">/service/telco/gsm</span> storable class in your system.
+                        </p>
+                        <p>To create the schema for storable classes, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-7AE506AE-B694-45BE-910C-EC535423B3AC">Generating the Schema for Your Storable Classes and Subclasses</a>"</span>.
+                        </p>
+                     </div>
+                  </div>
+               </div><a id="BRMJC120"></a><a id="BRMJC120"></a><div class="sect3"><a id="GUID-BAC826F8-92B5-470A-A1FB-DCFC4A8E16EE" name="GUID-BAC826F8-92B5-470A-A1FB-DCFC4A8E16EE"></a><h4 id="BRMJC-GUID-BAC826F8-92B5-470A-A1FB-DCFC4A8E16EE" class="sect4">About Converting XML Data and Calling the BRM API</h4>
+                  <div>
+                     <p>The adapter converts the input XML into an opcode input flist according to the rules in the XSL style sheet. The adapter then passes the flist to the appropriate opcode through the Java Portal Communications Module (PCM). If an error occurs during the opcode call or in the opcode functionality, the adapter returns an error to the calling application.</p>
+                  </div>
+               </div><a id="BRMJC121"></a><a id="BRMJC121"></a><div class="sect3"><a id="GUID-5E2B4CD7-9BC6-49BF-A12E-4091D6AE427F" name="GUID-5E2B4CD7-9BC6-49BF-A12E-4091D6AE427F"></a><h4 id="BRMJC-GUID-5E2B4CD7-9BC6-49BF-A12E-4091D6AE427F" class="sect4">About Converting Output Flist Data into XML Format</h4>
+                  <div>
+                     <p>The adapter converts output flists into XML format by using the BRM short tag name format. That is, the adapter creates XML tags by removing the “PIN_FLD_" prefix from the flist field and array name. For example, the PIN_FLD_LOGIN flist field is mapped to the LOGIN XML tag, and the PIN_FLD_SERVICES flist array is mapped to the SERVICES XML tag.</p>
+                     <p>The XML tags for the PIN_FLD_INHERITED_INFO and PIN_FLD_EXTENDED_INFO substructs, however, are constructed using the following syntax:</p><pre class="pre codeblock"><code><span class="italic">Class</span><span class="bold">Extension</span></code></pre><p>The value of <span class="italic">Class</span> is defined in the <span class="bold">brm_extensions.xml</span> file, which specifies the flist field from which to build the tag. The file is preconfigured for the opcode and storable class schemas shipped with the adapter. If your system contains custom opcodes that reference storable class fields, you must modify this file. For information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-C8C08056-81F2-4982-AFE7-802618AB05CE">Specifying the XML Tags for Extended Fields</a>"</span>.
+                     </p>
+                  </div><a id="BRMJC122"></a><a id="BRMJC122"></a><div class="sect4"><a id="GUID-FF248CB0-19D4-4DAA-8D2E-BF7BEA5429BE" name="GUID-FF248CB0-19D4-4DAA-8D2E-BF7BEA5429BE"></a><h5 id="BRMJC-GUID-FF248CB0-19D4-4DAA-8D2E-BF7BEA5429BE" class="sect5">About Invoicing Output XML Data</h5>
+                     <div>
+                        <p>When you use the PCM_OP_INV_VIEW_INVOICE opcode to retrieve and display invoices, the adapter returns an unformatted invoice to the calling application. The adapter returns invoicing data in the BUFFER XML field in hexBinary format and the type of invoice format in the TYPE_STR XML field, as described in the opcode schema. To view a formatted invoice, you must configure your client application to convert the invoicing data into the appropriate format.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMJC123"></a><a id="BRMJC123"></a><div class="sect2"><a id="GUID-42694CDB-13FE-4237-9E9F-E80FAA9A2CD4" name="GUID-42694CDB-13FE-4237-9E9F-E80FAA9A2CD4"></a><h3 id="BRMJC-GUID-42694CDB-13FE-4237-9E9F-E80FAA9A2CD4" class="sect3">About JCA Resource Adapter Connection Management</h3>
+               <div>
+                  <p>Connection management enables J2EE-compliant applications to connect to the BRM system through the adapter. The adapter manages all connections and establishes physical connections through the Java PCM.</p>
+                  <p>When a J2EE-compliant application sends an XML record, the adapter performs the following tasks:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Instantiates a CCI Connection object.</p>
+                     </li>
+                     <li>
+                        <p>Establishes a connection to BRM through the Java PCM.</p>
+                     </li>
+                     <li>
+                        <p>Stores a reference of the BRM context in the CCI Connection object.</p>
+                     </li>
+                     <li>
+                        <p>Returns the CCI Connection object to the application server.</p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMJC124"></a><a id="BRMJC124"></a><div class="sect2"><a id="GUID-A596F959-F1B1-43B7-9A68-72A8752581F4" name="GUID-A596F959-F1B1-43B7-9A68-72A8752581F4"></a><h3 id="BRMJC-GUID-A596F959-F1B1-43B7-9A68-72A8752581F4" class="sect3">About BRM JCA Resource Adapter Transaction
+        Management</h3>
+               <div>
+                  <p>In compliance with the JCA 1.5 Specification, JCA Resource Adapter provides
+            several levels of transaction support. You can deploy the adapter in any of the
+            following transaction modes:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">XA Transaction:</span> (Default) In this mode, the
+                    adapter supports both two-phase commit extended architecture (XA) transactions
+                    and one-phase commit transactions managed by a global transaction manager
+                    through the XAResource interface. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-88FD12DD-53BA-4F13-8BBA-48D68A551F11">About XA Transaction Support</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Local Transaction:</span> In this mode, the adapter
+                    supports only one-phase commit local transactions managed by the application
+                    server, such as Oracle WebLogic Server.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">No Transaction:</span> In this mode, the transaction is
+                    managed by the application, such as Oracle AIA, that is using JCA Resource
+                    Adapter to connect to BRM.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For information about changing the transaction mode, see "<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-73082EFA-9FE0-4F71-97D0-280E6EA446C4">Changing the JCA Resource Adapter Transaction Mode on Oracle WebLogic Server</a>".
+                  </p>
+               </div><a id="BRMJC190"></a><a id="BRMJC190"></a><div class="props_rev_3"><a id="GUID-88FD12DD-53BA-4F13-8BBA-48D68A551F11" name="GUID-88FD12DD-53BA-4F13-8BBA-48D68A551F11"></a><h4 id="BRMJC-GUID-88FD12DD-53BA-4F13-8BBA-48D68A551F11" class="sect4">About XA Transaction Support</h4>
+                  <div>
+                     <p>An <span class="italic">XA transaction</span> (also called a <span class="italic">distributed</span> or <span class="italic">global</span> transaction) is a group of operations implemented as a single transaction involving multiple data stores (resources) on multiple network hosts. Each data store is represented by a resource manager (such as JCA Resource Adapter), and the transaction is presided over by a global transaction manager.
+                     </p>
+                     <p>To ensure that all data stores involved in an XA transaction remain synchronized, each data store must participate in a two-phase commit process:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">Phase 1: Prepare.</span> After verifying whether its data store is accessible and the changes can be successfully committed, each participating resource manager votes either to commit or to roll back the transaction.
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="bold">Phase 2: Commit.</span> If all participating resource managers vote to commit, the transaction manager instructs them to finalize the operation. If one or more vote to roll back, all participating resources are instructed to roll back the prepared changes.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>All J2EE-compliant external applications that need XA transaction support, such as Oracle AIA, must connect to BRM through JCA Resource Adapter.</p>
+                     <p>The adapter supports calls to all the methods in the J2EE standard XA API (<span class="bold">javax.transaction.xa.XAResource</span>).
+                     </p>
+                  </div><a id="BRMJC192"></a><a id="BRMJC191"></a><a id="BRMJC192"></a><a id="BRMJC191"></a><div class="props_rev_3"><a id="GUID-A745224D-F245-4244-8FA0-8FFC41C1B53F" name="GUID-A745224D-F245-4244-8FA0-8FFC41C1B53F"></a><h5 id="BRMJC-GUID-A745224D-F245-4244-8FA0-8FFC41C1B53F" class="sect5">About the XA Transaction Timeout</h5>
+                     <div>
+                        <p>By default, successfully prepared XA transactions expire in BRM if a commit request is not received within a specified time after the transaction opens. The XA transaction timeout is specified in the following places, which are listed in the order of priority:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Application server configuration settings</p>
+                           </li>
+                           <li>
+                              <p>Oracle DM configuration file <span class="bold">dm_xa_trans_timeout_in_secs</span> entry
+                              </p>
+                           </li>
+                        </ul>
+                        <p>Making the XA transaction timeout period long enough for the transaction manager to recover from failure and complete interrupted XA transactions without a database administrator's intervention is a good practice. See <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-24C25A2F-D4D9-4CFA-A5A7-0987493E69E1">Changing the XA Transaction Timeout Period</a>"</span>.
+                        </p>
+                        <p>The following Oracle database views contain information about expired XA transactions:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">DBA_2PC_PENDING.</span> Contains all prepared XA transactions that have expired, including those that have been manually committed or rolled back but not yet purged or forgotten via an XA <span class="bold">forget()</span> request.
+                              </p>
+                              <p>This view is a static data dictionary view in the BRM database. To enable the Oracle DM process to access this view, your system administrator must grant read privileges to the BRM database user. See step <a href="installing-jca-resource-adapter1.html#GUID-CFB04136-258A-46E8-9787-06E8B493CEEB__CIHFIDJC">2</a> in <span class="q">"<a href="installing-jca-resource-adapter1.html#GUID-BA0F833A-B3D7-4D58-823A-F53B5E9C8AC6">Installing JCA Resource Adapter</a>"</span>.
+                              </p>
+                              <p><a href="connecting-j2ee-compliant-applications-brm1.html#GUID-A745224D-F245-4244-8FA0-8FFC41C1B53F__CHDDHICI" title="This table describes the columns in the DBA_2PC_PENDING view.">Table 1-2</a> describes the columns in the DBA_2PC_PENDING view.
+                              </p>
+                              <div class="tblformal" id="GUID-A745224D-F245-4244-8FA0-8FFC41C1B53F__CHDDHICI">
+                                 <p class="titleintable">Table 1-2 DBA_2PC_PENDING View Description</p>
+                                 <table cellpadding="4" cellspacing="0" class="Formal" title="DBA_2PC_PENDING View Description" summary="This table describes the columns in the DBA_2PC_PENDING view." width="90%" frame="hsides" border="1" rules="rows">
+                                    <thead>
+                                       <tr align="left" valign="top">
+                                          <th align="left" valign="bottom" width="31%" id="d711e1325">Column Name</th>
+                                          <th align="left" valign="bottom" width="69%" id="d711e1328">Description</th>
+                                       </tr>
+                                    </thead>
+                                    <tbody>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1333" headers="d711e1325 ">
+                                             <p>LOCAL_TRAN_ID</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1333 d711e1328 ">
+                                             <p>Specifies the branch qualifier element of an XA transaction ID (XID), which uniquely identifies the local BRM database branch of the XA transaction.</p>
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1340" headers="d711e1325 ">
+                                             <p>GLOBAL_TRAN_ID</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1340 d711e1328 ">
+                                             <p>Specifies the global transaction ID element of an XID, which uniquely identifies the XA transaction. </p>
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1347" headers="d711e1325 ">
+                                             <p>STATE</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1347 d711e1328 ">
+                                             <p>Specifies the transaction's state, which can be one of the following values:</p>
+                                             <ul style="list-style-type: disc;">
+                                                <li>
+                                                   <p><span class="bold">Collecting:</span> Applies only to the global coordinator or local coordinators. The node is currently collecting information from other database servers before it can decide whether it can prepare.
+                                                   </p>
+                                                </li>
+                                                <li>
+                                                   <p><span class="bold">Prepared:</span> The node has prepared and may or may not have acknowledged this to its local coordinator or transaction manager with a prepared message. However, no commit request has been received. The node remains prepared, holding any local resource locks necessary for the transaction to commit.	
+                                                   </p>
+                                                </li>
+                                                <li>
+                                                   <p><span class="bold">Committed:</span> The node (any type) has committed the transaction, but other nodes involved in the transaction may not have done the same. That is, the transaction is still pending at one or more nodes.	
+                                                   </p>
+                                                </li>
+                                                <li>
+                                                   <p><span class="bold">Forced commit:</span> A pending transaction can be forced to commit at the discretion of a database administrator. This entry occurs if a transaction is manually committed at a local node.
+                                                   </p>
+                                                </li>
+                                                <li>
+                                                   <p><span class="bold">Forced rollback:</span> A pending transaction can be forced to roll back at the discretion of a database administrator. This entry occurs if this transaction is manually rolled back at a local node.
+                                                   </p>
+                                                </li>
+                                             </ul>
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1380" headers="d711e1325 ">
+                                             <p>MIXED</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1380 d711e1328 ">
+                                             <p>YES means that part of the transaction was committed on one node and rolled back on another node.</p>
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1387" headers="d711e1325 ">
+                                             <p>TRAN_COMMIT</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1387 d711e1328 ">
+                                             <p>Specifies the transaction comment or, if transaction naming is used, the transaction name.</p>
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1394" headers="d711e1325 ">
+                                             <p>HOST</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1394 d711e1328 ">
+                                             <p>Specifies the host machine name.</p>
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" width="31%" id="d711e1401" headers="d711e1325 ">
+                                             <p>COMMIT#</p>
+                                          </td>
+                                          <td align="left" valign="top" width="69%" headers="d711e1401 d711e1328 ">
+                                             <p>Specifies the global commit number for committed transactions.</p>
+                                          </td>
+                                       </tr>
+                                    </tbody>
+                                 </table>
+                              </div>
+                              <!-- class="inftblhruleinformal" -->
+                           </li>
+                           <li>
+                              <p><span class="bold">DBA_PENDING_TRANSACTIONS.</span> Contains all prepared XA transactions waiting to be committed, whether or not they are expired. Expired transactions that have been manually committed or rolled back remain in this view until they are purged or forgotten.
+                              </p>
+                           </li>
+                        </ul>
+                        <p>Expired XA transactions can be completed by one of the following operations:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>The transaction manager's recovery process. See <span class="q">"<a href="connecting-j2ee-compliant-applications-brm1.html#GUID-B4E75B36-D3FF-4C9D-9B82-5364A7054814">About Recovering from XA Transaction Failures</a>"</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>A manual commit or rollback. See <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-A936CECC-50CC-4608-B523-0B35481BFD2B">Manually Committing or Rolling Back XA Transactions</a>"</span>.
+                              </p>
+                           </li>
+                        </ul>
+                     </div>
+                  </div><a id="BRMJC193"></a><a id="BRMJC193"></a><div class="sect4"><a id="GUID-B4E75B36-D3FF-4C9D-9B82-5364A7054814" name="GUID-B4E75B36-D3FF-4C9D-9B82-5364A7054814"></a><h5 id="BRMJC-GUID-B4E75B36-D3FF-4C9D-9B82-5364A7054814" class="sect5">About Recovering from XA Transaction Failures</h5>
+                     <div>
+                        <p>When the transaction manager is restarted after a failure, it sends a recover request to JCA Resource Adapter. The adapter returns a list of XA transaction branches that are in a prepared or manually completed state. </p>
+                        <p>Based on information in its transaction logs, the transaction manager then issues a commit or rollback request for each transaction in the list. If a request fails with one of the following error codes (which indicate that the transaction was manually completed), the transaction manager issues a forget request to prevent the adapter from reprocessing the transaction during the next recovery process:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>PIN_ERR_XA_HEURCOM</p>
+                           </li>
+                           <li>
+                              <p>PIN_ERR_XA_HEURRB</p>
+                           </li>
+                           <li>
+                              <p>PIN_ERR_XA_HEURMIX</p>
+                           </li>
+                        </ul>
+                        <p>For more information about the XA error codes, see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/jca-resource-adapter&amp;id=BRMSA96203" target="_blank">"BRM Error Codes"</a> in <span class="italic">BRM System Administrator's Guide</span>.
+                        </p>
+                        <div class="infoboxnote" id="GUID-B4E75B36-D3FF-4C9D-9B82-5364A7054814__GUID-23ED82F2-9D1B-4A84-AED6-AAA3B0E90AED">
+                           <p class="notep1">Note:</p>
+                           <p>To enable BRM to support the XA recovery process, you must grant read privileges to the DBA_2PC_PENDING and DBA_PENDING_TRANSACTIONS views for each BRM database user. See step <a href="installing-jca-resource-adapter1.html#GUID-CFB04136-258A-46E8-9787-06E8B493CEEB__CIHFIDJC">2</a> in <span class="q">"<a href="installing-jca-resource-adapter1.html#GUID-BA0F833A-B3D7-4D58-823A-F53B5E9C8AC6">Installing JCA Resource Adapter</a>"</span>.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div><a id="BRMJC194"></a><a id="BRMJC194"></a><div class="sect3"><a id="GUID-C6B10F87-E1C8-4659-9B79-B070A185B4DC" name="GUID-C6B10F87-E1C8-4659-9B79-B070A185B4DC"></a><h4 id="BRMJC-GUID-C6B10F87-E1C8-4659-9B79-B070A185B4DC" class="sect4">About Creating Multiple Accounts in One Transaction with JCA Resource Adapter</h4>
+                  <div>
+                     <p>You can create multiple BRM accounts in one transaction with JCA Resource Adapter. This is useful, for example, when a single order in Oracle Communications Order and Service Management (OSM) produces multiple new customers. It enables Oracle AIA to maintain the cross-references between the OSM order and its associated BRM accounts.</p>
+                     <p>To create multiple accounts in one transaction, make all calls to the PCM_OP_CUST_COMMIT_CUSTOMER opcode any time within that transaction. The order of calling the PCM_OP_CUST_COMMIT_CUSTOMER opcode is irrelevant.</p>
+                  </div>
+               </div>
+            </div><a id="BRMJC125"></a><a id="BRMJC125"></a><div class="sect2"><a id="GUID-D455FA85-7AE7-452C-B9EE-54A062986981" name="GUID-D455FA85-7AE7-452C-B9EE-54A062986981"></a><h3 id="BRMJC-GUID-D455FA85-7AE7-452C-B9EE-54A062986981" class="sect3">About JCA Resource Adapter Security</h3>
+               <div>
+                  <p>The adapter logs a J2EE-compliant application into the BRM software using basic security:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Client authentication</span>. The adapter authenticates a valid J2EE-compliant application with a user name and password. You can implement more robust authentication by using the adapter policies.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Client authorization</span>. By default, the adapter does not perform authorization, but you can implement it by using Oracle Identity Manager. You can also use Oracle Identity Manager to implement roles and authorization based on roles.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Secure communication</span>. A secure communication channel between the adapter and BRM is dependent on the implementation.
+                        </p>
+                        <div class="infoboxnote" id="GUID-D455FA85-7AE7-452C-B9EE-54A062986981__GUID-433572E6-4C4D-4438-BBCF-B955103C5DF9">
+                           <p class="notep1">Note:</p>
+                           <p>The adapter does not support reauthentication or reauthorization.</p>
+                        </div>
+                     </li>
+                  </ul>
+                  <p>If the client passes erroneous security information, the adapter returns a security exception to indicate the error.</p>
+                  <p>You set security by using entries in the adapter deployment descriptor file. For more information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-194BD685-A30A-4830-8EE3-AAB3EAE29BCB">Connecting JCA Resource Adapter to BRM from Oracle WebLogic Server</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMJC126"></a><a id="BRMJC126"></a><div class="sect2"><a id="GUID-FFF31148-A919-445E-B493-39A3B13A45AD" name="GUID-FFF31148-A919-445E-B493-39A3B13A45AD"></a><h3 id="BRMJC-GUID-FFF31148-A919-445E-B493-39A3B13A45AD" class="sect3">About JCA Resource Adapter Logging</h3>
+               <div>
+                  <p>JCA Resource Adapter supports Java Unified Logging (JUL), which enables the adapter to use the application server's logging library. </p>
+                  <p>For more information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-0685AAFB-4C67-4D7C-A134-7FA2CCA092E0">Configuring JCA Resource Adapter Logging on Oracle WebLogic Server</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMJC127"></a><a id="BRMJC127"></a><div class="sect2"><a id="GUID-5EE30822-6F86-4F97-8014-6E00C3B297BD" name="GUID-5EE30822-6F86-4F97-8014-6E00C3B297BD"></a><h3 id="BRMJC-GUID-5EE30822-6F86-4F97-8014-6E00C3B297BD" class="sect3">About Deploying and Connecting JCA Resource Adapter</h3>
+               <div>
+                  <p>After installing the adapter package, you must deploy it on your application server. The connection parameters to connect the adapter to BRM are defined in the deployment descriptor packaged along with the adapter archive (RAR) file. The deployment descriptor includes the following files: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Adapter deployment descriptor file (<span class="bold">ra.xml</span>): Includes parameters for connecting the adapter to BRM and the application server. The format of the file is defined in the J2EE Connector Architecture 1.5 Specification.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Oracle WebLogic Server deployment descriptor file (<span class="bold">weblogic-ra.xml</span>): Defines operation parameters that are unique to Oracle WebLogic Server.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For more information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-CD481A7F-EE8D-44DA-AF28-1ADAFADA773F">Deploying and Configuring JCA Resource Adapter on Oracle WebLogic Server</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMJC128"></a><a id="BRMJC128"></a><div class="sect2"><a id="GUID-626A8D90-B460-45DF-9F09-E69CF270E006" name="GUID-626A8D90-B460-45DF-9F09-E69CF270E006"></a><h3 id="BRMJC-GUID-626A8D90-B460-45DF-9F09-E69CF270E006" class="sect3">About the BRMAdapterServletClient Application</h3>
+               <div>
+                  <p>Use the <span class="bold">BRMAdapterServletClient</span> application to test your custom opcodes and develop customized applications that communicate with JCA Resource Adapter.
+                  </p>
+                  <p>For more information, see <span class="q">"<a href="deploying-and-configuring-jca-resource-adapter1.html#GUID-580F5C80-3E05-4B1B-9E5C-D75BDBB01324">Testing JCA Resource Adapter Configuration and BRM Connectivity</a>"</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

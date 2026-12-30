@@ -1,0 +1,1679 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Administering ECE Cloud Native Services">
+      <meta name="abstract" content="Learn how to perform common system administration tasks in Oracle Communications Billing and Revenue Management (BRM) cloud native on your Elastic Charging Engine (ECE) cloud native services.">
+      <meta name="description" content="Learn how to perform common system administration tasks in Oracle Communications Billing and Revenue Management (BRM) cloud native on your Elastic Charging Engine (ECE) cloud native services.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-7EC4224E-6BFF-486F-91EE-D8CF6B369B77">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to perform common system administration tasks in Oracle Communications Billing and Revenue Management (BRM) cloud native on your Elastic Charging Engine (ECE) cloud native services.">
+      <meta name="description" content="Learn how to perform common system administration tasks in Oracle Communications Billing and Revenue Management (BRM) cloud native on your Elastic Charging Engine (ECE) cloud native services.">
+      <title>Administering ECE Cloud Native Services</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to perform common system administration tasks in Oracle Communications Billing and Revenue Management (BRM) cloud native on your Elastic Charging Engine (ECE) cloud native services.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="troubleshooting-brm-cloud-native.html" title="Previous" type="text/html">
+      <link rel="next" href="managing-persisted-data-oracle-database.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Administering ECE Cloud Native Services","description":"Learn how to perform common system administration tasks in Oracle Communications Billing and Revenue Management (BRM) cloud native on your Elastic Charging Engine (ECE) cloud native services.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="troubleshooting-brm-cloud-native.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="managing-persisted-data-oracle-database.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-7EC4224E-6BFF-486F-91EE-D8CF6B369B77" name="GUID-7EC4224E-6BFF-486F-91EE-D8CF6B369B77"></a>
+         
+         <h2 id="BRMNS-GUID-7EC4224E-6BFF-486F-91EE-D8CF6B369B77" class="sect2"><span class="enumeration_chapter">24 </span>Administering ECE Cloud Native
+        Services
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to perform common system administration tasks in Oracle
+                Communications Billing and Revenue Management (BRM) cloud native on your Elastic
+                Charging Engine (ECE) cloud native services.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-7EC4224E-6BFF-486F-91EE-D8CF6B369B77__UL_LWW_DXW_4SB">
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-BD093289-EB5B-4465-BA30-A95ED89427D3">Running SDK Jobs</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0">Changing the ECE Configuration During Runtime</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-D9B215A4-1EF2-4723-92DE-0537D4A07841">Using a Custom TLS Certificate for Secure Connections</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-6F7E497C-A13A-41B6-A358-A668F8523074">Configuring Subscriber-Based Tracing for ECE Services</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-91EA2E80-AB21-4CFF-B144-021F668C0A66">Enabling SSL Communication When Separate Clusters for BRM and ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF">Using Third-Party Libraries and Custom Mediation Specifications</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-64D3C2B0-987A-4083-8EF6-5893A764E527">Setting Up ECE Cloud Native in Firewall-Enabled Environments</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33">Enabling Federation in ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B">Enabling Parallel Pod Management in ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="administering-ece-cloud-native-services.html#GUID-D05F8125-E21F-467C-B4DE-7378FA193DD5">Customizing SDK Source Code</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-BD093289-EB5B-4465-BA30-A95ED89427D3" name="GUID-BD093289-EB5B-4465-BA30-A95ED89427D3"></a><h3 id="BRMNS-GUID-BD093289-EB5B-4465-BA30-A95ED89427D3" class="sect3">Running SDK Jobs</h3>
+               <div>
+                  <p>You can run sample scripts for ECE cloud native services by running an SDK job.</p>
+                  <p>To run SDK jobs:</p>
+                  <ol id="GUID-BD093289-EB5B-4465-BA30-A95ED89427D3__OL_FYP_FZJ_KLB">
+                     <li>
+                        
+                        <p>In the <span class="bold">override-values.yaml</span> file for the ECE Helm chart, set
+                    the <span class="bold">job.sdk.runjob</span> key to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The SDK directory containing the SDK sample scripts, configuration
+                    files, source code, and so on is exposed in the PVC defined under the
+                        <span class="bold">pvc.sdk</span> section of the <span class="bold">values.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm install</span> command to deploy the ECE Helm chart:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        <p>The command creates a default SDK job that prints the following
+                    since you have not run the SDK job with any valid parameters:</p>
+                        <pre class="pre codeblock"><code>"Run the SDK job with script name and parameters. Usage - cd usage; sh &lt;scriptname&gt; build; sh &lt;scriptname&gt; run &lt;parameters&gt;"</code></pre>
+                        <p>The SDK job then goes into a <span class="bold">Completed</span> state.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Check the logs printed by the job by running this command:</p>
+                        <pre class="pre codeblock"><code><span class="bold">kubectl logs</span> <span class="italic">sdkJobName</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>After deployment completes and all of the pods are in a healthy
+                    state, you can run any sample SDK script by doing one of these:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-BD093289-EB5B-4465-BA30-A95ED89427D3__UL_JGL_DY5_TNB">
+                           <li>
+                              
+                              <p>Running the <span class="bold">helm upgrade</span> command in the following format:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">'helm upgrade</span> <span class="italic">eceDeploymentName</span> <span class="italic">helmChartFolder</span> <span class="bold">--set job.sdk.name=</span><span class="italic">SDKJobName</span> <span class="bold">--set job.sdk.command=</span>"cd &lt;folder-name&gt;<span class="bold">; sh</span> &lt;script-name&gt; <span class="bold">build; sh</span> &lt;scriptname&gt; <span class="bold">run</span> &lt;parameters&gt;"'</code></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-BD093289-EB5B-4465-BA30-A95ED89427D3__UL_IFN_PZJ_KLB">
+                                 <li>
+                                    
+                                    <p><span class="italic">eceDeploymentName</span> is the deployment name given
+                                    during Helm installation. The deployment name can be retrieved
+                                    by running the <span class="bold">helm ls</span> command.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">helmChartFolder</span> is the location where the ECE
+                                    Helm chart is located.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">SDKJobName</span> is the user-defined name for this
+                                    instance of the SDK job.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">job.sdk.command</span> is set to the command to run
+                                    as part of the job. The SDK job runs from the
+                                        <span class="bold">ocecesdk/bin</span> directory, so you only need to provide
+                                    the script file location from the reference point of the
+                                        <span class="bold">ocecesdk/bin</span> directory.
+                                    </p>
+                                    
+                                    <p>For example: </p>
+                                    <pre class="pre codeblock"><code>helm upgrade ece . --set job.sdk.name=samplegprssessionjob --set job.sdk.command="cd usage; sh sample_gprs_session.sh build; sh sample_gprs_session.sh run 773-20190923 INITIATE 60 1024 1024 TelcoGprs EventDelayedSessionTelcoGprs 1.0 2020-02-10T00:01:00 1024 1024 sessionId CUMULATIVE 1"</code></pre>
+                                    <p>This command will not affect any other running pod in
+                                    the namespace, except it creates the job specified in
+                                        <span class="bold">job.sdk.name</span>. The job runs the command specified in
+                                        <span class="bold">job.sdk.command</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Setting the SDK job and SDK command in your
+                                <span class="bold">override-values.yaml</span> file:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">sdk:</span>       
+   <span class="bold">name: "SDKJobName"</span>       
+   <span class="bold">command: "cd &lt;folder-name&gt;; sh &lt;script-name&gt; build; sh &lt;scriptname&gt; run &lt;parameters&gt;"</span>       
+   <span class="bold">runjob: "true"</span></code></pre>
+                              <p>Then, running the <span class="bold">helm</span>
+                                 <span class="bold">upgrade</span> command:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">eceDeploymentName</span> <span class="italic">helmChartFolder</span></code></pre>
+                              </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>After the job completes, it goes into a <span class="bold">Completed</span> state. You
+                    can check the logs by running this command: 
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">kubectl logs</span> <span class="italic">sdkJobName</span></code></pre>
+                        <p><span class="italic">sdkJobName</span> will be available from the <span class="bold">kubectl get po</span>
+                    command. The job name will be in the format:
+                        <span class="italic">JobName</span><span class="bold">-</span><span class="italic">IDfromKubernetes</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>To view the logs created by the SDK script, check the <span class="bold">sdk</span> logs folder in
+                    the PVC.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-FC3B8CD0-DAA2-4A80-AEB5-4B443F7C55EE" name="GUID-FC3B8CD0-DAA2-4A80-AEB5-4B443F7C55EE"></a><h4 id="BRMNS-GUID-FC3B8CD0-DAA2-4A80-AEB5-4B443F7C55EE" class="sect4">Error Handling for SDK
+        Jobs</h4>
+                  <div>
+                     <p>Any error that occurs while running an SDK job will result in the job going
+            into an Error state. For example, an SDK job will go into an Error state when the SDK
+            command includes invalid parameter values.</p>
+                     <p>You can check the reason why an error occurred by doing the following:</p>
+                     <ol id="GUID-FC3B8CD0-DAA2-4A80-AEB5-4B443F7C55EE__OL_JHZ_FWX_KLB">
+                        <li>
+                           
+                           <p>Running this command, which prints the output of the script:</p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl logs</span> <span class="italic">sdkJobName</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Checking the log file created under the SDK PVC location.</p>
+                           
+                        </li>
+                     </ol>
+                     <p>After correcting the error, run the <span class="bold">helm upgrade</span> command with a new
+            job name. See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-BD093289-EB5B-4465-BA30-A95ED89427D3">Running SDK Jobs</a>"</span>.
+                     </p>
+                     <p>If you don't provide SDK commands while running the <span class="bold">helm upgrade</span>
+            command, it prints the following:
+                     </p><pre class="pre codeblock"><code>Run the SDK job with script name and parameters. 
+Usage - cd usage; sh &lt;scriptname&gt; build; sh &lt;scriptname&gt; run &lt;parameters&gt;</code></pre><p>If you don't provide a job name, it uses the default job name of <span class="bold">sdk</span>.
+            However, since Kubernetes doesn't allow a completed job to be rerun, you must delete any
+            previous job named <span class="bold">sdk</span> before running the <span class="bold">helm upgrade</span> command again.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0" name="GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0"></a><h3 id="BRMNS-GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0" class="sect3">Changing the ECE Configuration
+        During Runtime</h3>
+               <div>
+                  <p>After initially deploying your ECE cloud native services, any updates to the
+            ECE configuration require you to do a rolling update of the ECE pods. </p>
+                  <p>Alternatively, you can update the ECE configuration during runtime without
+            requiring you to restart ECE pods by:</p>
+                  <ul style="list-style-type: disc;" id="GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0__UL_YXK_3XY_11C">
+                     <li>
+                        
+                        <p>Modifying ECE configuration MBeans through a JMX editor. See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E">Creating a JMX Connection to ECE Using JConsole</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Reloading the ECE application configuration by running a Kubernetes
+                    job. See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0">Changing the ECE Configuration During Runtime</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Reloading the grid log level for an ECE component by running a Kubernetes job.
+                    See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-DE777282-A176-4F39-963D-1CFC4731C317">Reloading the Grid Log Level</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-0F0D41AD-870A-4AD2-B11D-C3779073C0D0__GUID-8F73DE20-8288-4D6F-BC85-F3C6AC6FAC4A">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>You can run a Kubernetes job to reload either the ECE application configuration or
+                the grid log level, but not both at the same time.</p>
+                     
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E" name="GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E"></a><h4 id="BRMNS-GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E" class="sect4">Creating a JMX Connection to ECE
+        Using JConsole</h4>
+                  <div>
+                     <p>To create a JMX connection to ECE cloud native using JConsole:</p>
+                     <ol id="GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E__OL_XPY_5M1_4SB">
+                        <li>
+                           
+                           <p>In your <span class="bold">override-values.yaml</span> file, set the <span class="bold">charging.jmxport</span> key to
+                    the JMX port.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E__GUID-3FF1E915-73AD-4430-ADA4-6B891A719F20">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>The global <span class="bold">charging.jmxport</span> key sets the default JMX port
+                        for all ECE pods. However, you can override the JMX port for an individual
+                        pod by specifying a different port in the pod's <span class="bold">jmxport</span> key. 
+                              </p>
+                              
+                              <p>If an individual pod's JMX port is exposed for JMX connection,
+                        create custom services similar to ece-jmx-service-external for each ECE
+                        deployment type and set the <span class="bold">jmxservice.port</span> key to the same value as
+                        the pod's <span class="bold">jmxport</span> key.
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Label the pod as the ece-jmx-service-external service endpoint by
+                    running this command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl label po ecs1-0 ece-jmx=ece-jmx-external</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Retrieve the worker node's IP address by running this command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl get pod ecs1-0 -o wide</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Update the <span class="bold">/etc/hosts</span> file in the remote machine with the
+                    worker node's IP by running this command:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="italic">ipAddress</span> <span class="bold">ecs1-0.ece-server.namespace.svc.cluster.local</span></code></pre>
+                           <div class="infoboxnote" id="GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E__GUID-8EF21862-60AC-496B-9688-6066076981C5">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>You don't need to update the<span class="bold"> /etc/hosts</span> file if JConsole
+                        is connecting to JMX from within a cluster or machines where the pod's FQDN
+                        is resolved by DNS.
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Connect to JConsole by running this command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">jconsole ecs1-0.ece-server.namespace.svc.cluster.local:jmxport</span></code></pre>
+                           </li>
+                     </ol>
+                     <p>Afterward, you can start using JConsole to change ECE configuration MBeans. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCH-GUID-8F0C0073-D54E-42A0-927A-C8084BC79EE7" target="_blank">Managing Online Charging Sessions</a>"</span> in <span class="italic">ECE
+                Implementing Charging</span>.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-609C624D-19B6-463E-9325-FB075F201A59" name="GUID-609C624D-19B6-463E-9325-FB075F201A59"></a><h4 id="BRMNS-GUID-609C624D-19B6-463E-9325-FB075F201A59" class="sect4">Reloading ECE Application
+        Configuration Changes</h4>
+                  <div>
+                     <p>You can change the ECE appConfiguration during runtime by running a
+            Kubernetes job. The job automatically reloads the application's configuration into the
+            ECE cloud native cache and the <span class="bold">charging-settings.xml</span> file.
+                     </p>
+                     <p>To reload ECE application configuration changes:</p>
+                     <ol id="GUID-609C624D-19B6-463E-9325-FB075F201A59__OL_W5K_3JS_11C">
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for the ECE Helm chart.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Modify the ECE configuration MBeans to meet your business needs. </p>
+                           
+                           <p>For example, changing the<span class="bold"> charging.server.degradedModeThreshold</span>
+                    to <span class="bold">3</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the
+                        <span class="bold">job.chargingConfigurationReloader.reloadAppConfig.runjob</span> key to
+                        <span class="bold">true</span>. 
+                           </p>
+                           
+                           <p>This specifies to run a Kubernetes job.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Optionally, set the
+                        <span class="bold">job.chargingConfigurationReloader.reloadAppConfig.command</span> key to the
+                    location of the configuration MBean. For example, enter <span class="bold">charging.server</span>
+                    for the <span class="bold">degradedModeThreshold</span> Mbean, and enter
+                        <span class="bold">charging.notification</span> for the <span class="bold">rarNotificationMode</span> MBean.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Do not change the pod's specification-related keys that can trigger a
+                    restart of the pod during a Helm upgrade. For example, do not change the
+                        <span class="bold">restartCount</span>, <span class="bold">image</span>, or <span class="bold">jvmGCOpts</span> keys. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update your Helm release:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           <p>The upgrade updates the <span class="bold">charging-settings.xml</span> file in the cache, updates
+                    the ECE <span class="bold">charging-settings-namespace</span> ConfigMap, and triggers the
+                        <span class="bold">charging-configuration-reloader</span> job. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Validate that the MBean attribute was modified by running the <span class="bold">query.sh</span>
+                    script in the ecs pod. 
+                           </p>
+                           
+                           <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCH-GUID-1874B159-5AE6-4A22-AB6C-157007EBBDC8" target="_blank">Using the query Utility to Test
+                            ECE</a>"</span> in <span class="italic">ECE Implementing Charging</span> for more
+                    information.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <div class="infoboxnote" id="GUID-609C624D-19B6-463E-9325-FB075F201A59__GUID-F11A2F02-2843-4F7E-B77B-F26027A10164">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>You do not need to restart the ecs, gateway, or ratedeventformatter pods
+                for most ECE configuration changes. Restarts are required only for changes to
+                database connection URL, Rated Event Formatter, Gateway-related, and Kafka-related
+                appConfiguration parameters. </p>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-DE777282-A176-4F39-963D-1CFC4731C317" name="GUID-DE777282-A176-4F39-963D-1CFC4731C317"></a><h4 id="BRMNS-GUID-DE777282-A176-4F39-963D-1CFC4731C317" class="sect4">Reloading the Grid Log
+        Level</h4>
+                  <div>
+                     <p>You can change the grid log level for any ECE component at runtime by using
+            a Kubernetes job.</p>
+                     <p>To reload the grid log level during runtime:</p>
+                     <ol id="GUID-DE777282-A176-4F39-963D-1CFC4731C317__OL_W5K_3JS_11C">
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for the ECE Helm chart.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the
+                        <span class="bold">job.chargingConfigurationReloader.reloadLogging.runjob</span> key to
+                        <span class="bold">true</span>. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the
+                        <span class="bold">job.chargingConfigurationReloader.reloadLogging.command</span> key to the
+                    following:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="italic">loggerOperation</span> <span class="bold">oracle.communication.brm.charging.</span><span class="italic">loggerName</span> <span class="italic">loggerLevel</span></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-DE777282-A176-4F39-963D-1CFC4731C317__UL_PLJ_NJN_B1C">
+                              <li>
+                                 
+                                 <p><span class="italic">loggerOperation</span>: The type of log operation, which can
+                            be <span class="bold">setGridLogLevel</span>, <span class="bold">setLogLevel</span>,
+                                <span class="bold">setGridLogLevelForFunctionalDomain</span>,
+                                <span class="bold">setLogLevelForFunctionalDomain</span>, or
+                                <span class="bold">updateSubscriberTraceConfiguration</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">loggerName</span>: The name of the component logger or
+                            functional name.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">loggerLevel</span>: Specifies the log level, which can be
+                                <span class="bold">ALL</span>, <span class="bold">DEBUG</span>, <span class="bold">ERROR</span>, <span class="bold">INFO</span>, <span class="bold">TRACE</span>,
+                            or <span class="bold">WARN</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For example, to set the grid log level for the ECE application
+                    configuration to error:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">setGridLogLevel</span> <span class="bold">oracle.communication.brm.charging.appconfiguration</span> <span class="bold">ERROR</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>To persist the log level changes in the database, set the
+                        <span class="bold">log4j2.logger.</span><span class="italic">loggerName</span> key to the log level. The
+                        <span class="italic">loggerName</span> and <span class="italic">loggerLevel</span> must match the values from step
+                    3.
+                           </p>
+                           
+                           <p>For example, if the <span class="bold">command</span> key is set to <span class="bold">setGridLogLevel
+                        oracle.communication.brm.charging.brmgateway</span>
+                              <span class="bold">INFO</span>, you must set the key as follows:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">log4j2.logger.brmgateway: INFO</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Do not change the pod's specification-related keys that can trigger a
+                    restart of the pod during a Helm upgrade. For example, do not change the
+                        <span class="bold">restartCount</span>, <span class="bold">image</span>, or <span class="bold">jvmGCOpts</span> keys. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update your Helm release:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           </li>
+                     </ol>
+                     <p>After the job completes, the logging level is reflected in the ECE grid pods.</p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D9B215A4-1EF2-4723-92DE-0537D4A07841" name="GUID-D9B215A4-1EF2-4723-92DE-0537D4A07841"></a><h3 id="BRMNS-GUID-D9B215A4-1EF2-4723-92DE-0537D4A07841" class="sect3">Using a Custom TLS Certificate for
+        Secure Connections</h3>
+               <div>
+                  <p>To configure ECE to use a custom TLS certificate for communicating with
+            external service providers, set these keys in the <span class="bold">override-values.yaml</span> file for
+                <span class="bold">oc-cn-ece-helm-chart</span>:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-D9B215A4-1EF2-4723-92DE-0537D4A07841__UL_UQT_ZFV_JLB">
+                     <li>
+                        
+                        <p><span class="bold">charging.customSSLWallet</span>: Set this to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.secretCustomWallet.name</span>: Set this to the Secret
+                    name.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.emGatewayConfigurations.emGatewayConfigurationList.emGateway1Config.wallet</span>:
+                    Set this to <span class="bold">/home/charging/wallet/custom/cwallet.sso</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.emGatewayConfigurations.emGatewayConfigurationList.emGateway2Config.wallet</span>:
+                    Set this to the custom wallet path.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.brmWalletServerLocation</span>: Set this to the custom
+                    wallet path.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.brmWalletClientLocation</span>: Set this to the custom
+                    wallet path.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.brmWalletLocation</span>: Set this to the custom wallet path.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">charging.radiusGatewayConfigurations.wallet</span>: Set this to the custom wallet
+                    path.
+                        </p>
+                        
+                     </li>
+                     <li><span class="bold">charging.connectionConfigurations.BRMConnectionConfiguration.brmwallet</span>: Set
+                this to the custom wallet path.
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-D9B215A4-1EF2-4723-92DE-0537D4A07841__GUID-F20F42D5-65D7-4E4E-937D-152042B4DB45">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>If the custom wallet is deployed after ECE is installed, perform a Helm
+                upgrade. You can update the wallet location configured for ECE pods such as
+                radiusgateway, emgateway, and brmgateway by using JMX.</p>
+                     
+                  </div>
+               </div>
+            </div>
+            <div class="props_rev_3"><a id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074" name="GUID-6F7E497C-A13A-41B6-A358-A668F8523074"></a><h3 id="BRMNS-GUID-6F7E497C-A13A-41B6-A358-A668F8523074" class="sect3">Configuring Subscriber-Based Tracing for ECE
+        Services</h3>
+               <div>
+                  <p>You can selectively trace your subscribers' sessions based on one or more subscriber IDs.
+            You can also specify to trace and log selective functions, such as alterations
+            (discounts), charges, and distributions (charge sharing), for each subscriber. </p>
+                  <p>ECE generates log files for the listed subscribers for each session. If a subscriber has
+            multiple sessions, separate log files are generated for each session. The trace file
+            names are unique and are in the format
+                <span class="italic">nodeName</span><span class="bold">.</span><span class="italic">subscriberID</span><span class="bold">.</span><span class="italic">sessionID</span><span class="bold">.log</span>. For
+            example, <span class="bold">ecs1.SUBSCRIBER1.SESSION1.log</span>.
+                  </p>
+                  <div class="infoboxnote" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__GUID-CE844B8B-1A69-4796-99E2-5F94C7639C98">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>ECE does not archive or remove the log files that are generated. Remove or archive
+                the log files periodically to avoid running out of disk space.</p>
+                     
+                  </div>
+                  <p>To configure subscriber-based tracing for your ECE services:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>To enable subscriber-based tracing, do the following:</p>
+                        
+                        <ol type="a" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__OL_BXQ_ZVT_NSB">
+                           <li>
+                              
+                              <p>Open your <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-ece-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set the following keys under the <span class="bold">subscriberTrace</span>
+                            section:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__UL_K1Q_44T_NSB">
+                                 <li>
+                                    
+                                    <p><span class="bold">logMaxSubscribers</span>: Specify the maximum number
+                                    of subscribers for whom you want to enable tracing. The default
+                                    value is <span class="bold">100</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">logMaxSubscriberSessions</span>: Specify the maximum
+                                    number of sessions for which the logs need to be generated per
+                                    subscriber. The default value is <span class="bold">24</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">logExpiryWaitTime</span>: Specify how long to wait,
+                                    in seconds, before the logging session expires. The default
+                                    value is <span class="bold">1</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">logCleanupInterval</span>: Specify the interval
+                                    time, in seconds, for log cleanup. The default value is
+                                    <span class="bold">2</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">logLevel</span>: Specify the log level you want to
+                                    use for generating logs, such as DEBUG or ERROR. The default
+                                    value is <span class="bold">DEBUG</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">subscriberList</span>: Specify a list or range of
+                                    subscriber IDs to trace. For example, you could enter
+                                        <span class="bold">subscriberId1-subscriberId10</span> to specify the range of
+                                    subscribers from 1 through 10.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Save and close your <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>To enable subscriber-based tracing for the alterations, charges, and
+                    distribution functions, do the following:</p>
+                        
+                        <ol type="a" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__OL_LGY_NST_NSB">
+                           <li>
+                              
+                              <p>Open your <span class="bold">charging-settings.yaml</span> ConfigMap.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Go to the <span class="bold">subscriber-trace.xml</span> section of the file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">&lt;componentLoggerList&gt;</span> element to include the list of
+                            functions to trace and log.
+                              </p>
+                              
+                              <p>For example, to enable subscriber-based tracing and logging for the
+                            alteration function, you would add the following lines:</p>
+                              <pre class="pre codeblock"><code>&lt;componentLoggerList config-class="java.util.ArrayList"&gt;                  
+   &lt;componentLogger                      
+      loggerName="ALL"     
+      loggerLevel="ERROR"
+      config-class="oracle.communication.brm.charging.subscribertrace.configuration.internal.ComponentLoggerImpl"/&gt;    
+   &lt;componentLogger
+      loggerName="oracle.communication.brm.charging.rating.alteration"
+      loggerLevel="DEBUG"
+      config-class="oracle.communication.brm.charging.subscribertrace.configuration.internal.ComponentLoggerImpl"/&gt;
+&lt;/componentLoggerList&gt;</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Save and close your <span class="bold">charging-settings.yaml</span> ConfigMap
+                            file.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update your ECE Helm chart:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__UL_IB3_VWT_NSB">
+                           <li>
+                              
+                              <p><span class="italic">EceReleaseName</span> is the release name for <span class="bold">oc-cn-ece-helm-chart</span>
+                            and is used to track this installation instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the name and location of your
+                                <span class="bold">override-values.yaml</span> file for
+                            <span class="bold">oc-cn-ece-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which the BRM
+                            Kubernetes objects reside.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>, set the
+                        <span class="bold">charging.jmxport</span> key to <span class="bold">31022</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Label the ecs1-0 pod so that JMX can connect to it:</p>
+                        <pre class="pre codeblock"><code><span class="bold">kubectl -n namespace label pod ecs1-0 ece-jmx=ece-jmx-external</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Update the <span class="bold">/etc/hosts</span> file on the remote machine with the worker node of
+                    ecs1-0:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">IP_OF_WORKER_NODE ecs1-0.ece-server.namespace.svc.cluster.local</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Connect to JConsole by entering this command:</p>
+                        <pre class="pre codeblock"><code><span class="bold">jconsole ecs1-0.ece-server.namespace.svc.cluster.local:31022</span></code></pre>
+                        <p>JConsole starts.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Do the following in JConsole:</p>
+                        
+                        <ol type="a" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__OL_K5K_YRT_NSB">
+                           <li>
+                              
+                              <p>In the editor's MBean hierarchy, expand the <span class="bold">ECE
+                                Logging</span> node.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Configuration</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Operations</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Select <span class="bold">updateSubscriberTraceConfiguration</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click the <span class="bold">updateSubscriberTraceConfiguration</span>
+                            button.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the editor's MBean hierarchy, expand the <span class="bold">ECE
+                                Subscriber Tracing</span> node.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">SubscriberTraceManager</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Attributes</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        <p>Verify that the values that you specified in step 3 appear.</p>
+                        <div class="infoboxnote" id="GUID-6F7E497C-A13A-41B6-A358-A668F8523074__GUID-45CE9EC2-872F-4823-B7DF-36D6832D6732">
+                           <p class="notep1">Note:</p>
+                           <p>The attributes displayed here are <span class="italic">read-only</span>. You can update these attributes by editing the <span class="italic">ECE_home</span><span class="bold">/config/subscriber-trace.xml</span> file. 
+                           </p>
+                        </div>
+                     </li>
+                  </ol>
+                  <p>To disable subscriber-based tracing, remove the list of subscribers from the
+                <span class="bold">subscriberTrace.subscriberList</span> key in your <span class="bold">override-values.yaml</span> file
+            and then run the <span class="bold">helm upgrade</span> command.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-91EA2E80-AB21-4CFF-B144-021F668C0A66" name="GUID-91EA2E80-AB21-4CFF-B144-021F668C0A66"></a><h3 id="BRMNS-GUID-91EA2E80-AB21-4CFF-B144-021F668C0A66" class="sect3">Enabling SSL Communication When
+        Separate Clusters for BRM and ECE</h3>
+               <div>
+                  <p>If BRM and ECE are located in different Kubernetes clusters or cloud native environments,
+            enable SSL communication between BRM and the External Manager (EM) Gateway.</p>
+                  <p>To enable SSL communication:</p>
+                  <ol id="GUID-91EA2E80-AB21-4CFF-B144-021F668C0A66__OL_UG4_HD1_4SB">
+                     <li>
+                        
+                        <p>In the CM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>), set the
+                        <span class="bold">em_pointer</span> parameter to the host name and port of either the
+                    emgateway service or the load balancer:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">- cm em_pointer ece ip</span> <span class="italic">hostname</span> <span class="italic">port</span></code></pre>
+                        <p>where <span class="italic">hostname</span> is the worker node IP or LoadBalancer IP, and <span class="italic">port</span>
+                    is the emgateway service node port or LoadBalancer exposed port.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>, set the
+                        <span class="bold">emgateway.serviceFqdn</span> key to the dedicated worker node IP or load
+                    balancer IP. 
+                        </p>
+                        
+                        <p>The emgateway pod can be scheduled on specific worker nodes using
+                    nodeSelector.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>If this is the first time you are deploying ECE, run the <span class="bold">helm install</span>
+                    command:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm</span> <span class="bold">install</span><span class="italic"> EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>If you have already deployed ECE, do the following:</p>
+                        
+                        <ol type="a" id="GUID-91EA2E80-AB21-4CFF-B144-021F668C0A66__OL_DH2_3H1_4SB">
+                           <li>
+                              
+                              <p>Delete the<span class="italic"> </span><span class="bold">.brm_wallet_date</span> hidden files from the<span class="italic">
+                                ece-wallet-pvcLocation</span><span class="bold">/brmwallet</span> directory, where
+                                <span class="italic">ece-wallet-pvcLocation</span> is the directory for the wallet
+                            PVC.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Move the <span class="italic">ece-wallet-pvcLocation</span><span class="bold">/brmwallet/server</span><span class="italic"> </span>directory to <span class="bold">server_bkp</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Perform a rolling restart of the ecs1 pod by incrementing the
+                                <span class="bold">restartCount</span> key in your <span class="bold">override-values.yaml</span> file and
+                            then running a <span class="bold">helm upgrade</span> command. See <span class="q">"<a href="managing-ece-pods.html#GUID-F51BA5D4-8431-4C1E-A1DE-9E1823D8FDDD">Rolling Restart of ECE Pods</a>"</span> for more information.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Delete the emgateway pods. This enables the pods to read the
+                            updated BRM Server wallet entries.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm upgrade</span> command to update the ECE Helm chart:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart --values </span><span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF" name="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF"></a><h3 id="BRMNS-GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF" class="sect3">Using Third-Party Libraries and
+        Custom Mediation Specifications</h3>
+               <div>
+                  <p>To use third-party libraries and custom mediation specifications with ECE cloud
+            native:</p>
+                  <ol id="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF__OL_G44_WL1_4SB">
+                     <li>
+                        
+                        <p>Place all third-party libraries in the <span class="bold">3rdparty_jars</span> directory inside
+                    external-pvc.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Place your custom mediation specifications in the <span class="bold">ece_custom_data</span>
+                    directory inside external-pvc.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm install</span> command:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF__UL_JQH_GP1_4SB">
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">EceReleaseName</span> is the release name for <span class="bold">oc-cn-ece-helm-chart</span>
+                            and is used to track this installation instance. It must be different
+                            from the one used for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the path to the YAML file that overrides the
+                            default configurations in the chart's <span class="bold">values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+                  <p>If you need to load custom mediation specifications into ECE cloud native after the ECE
+            cluster is set up, do the following:</p>
+                  <ol id="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF__OL_Q5C_BM1_4SB">
+                     <li>
+                        
+                        <p>Stop the configloader pod.</p>
+                        
+                        <p>Your mediation specifications will be loaded into the ECE cache from
+                    the configloader pod.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Place your custom mediation specifications in the <span class="bold">ece_custom_data</span>
+                    directory inside external-pvc.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Connect to JConsole. See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E">Creating a JMX Connection to ECE Using JConsole</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In JConsole, click the <span class="bold">MBeans</span> tab.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">migration.loader</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">Attributes</span>.
+                        </p>
+                        
+                     </li>
+                     <li id="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF__LI_ZLC_LHZ_PSB">
+                        
+                        <p>Set the <span class="bold">configObjectsDataDirectory</span> attribute
+                        to<span class="bold">/home/charging/opt/ECE/oceceserver/sample_data/config_data/specifications/</span>.
+                        </p>
+                        
+                        <p>This will load all mediation specifications that are placed inside
+                    the <span class="bold">specifications</span> directory, including those in the
+                        <span class="bold">ece_custom_data</span> directory.
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF__GUID-9A974B11-3E76-4EB2-AF30-984CC0B2388A">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>To load only specific mediation specifications, set the
+                            <span class="bold">configObjectsDataDirectory</span> attribute to the absolute path where
+                        the specifications are located (that is, the external-pvc pod's mounted
+                        path). For example, set the attribute to<span class="bold">
+                            /home/charging/ext/ece_custom_data</span> or
+                            <span class="bold">/home/charging/opt/ECE/oceceserver/sample_data/config_data/specifications/ece_custom_data</span>.
+                           </p>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Exit JConsole.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>, set the
+                        <span class="bold">migration.loader.configObjectsDataDirectory</span> key to the same value as
+                    specified in step <a href="administering-ece-cloud-native-services.html#GUID-A577A46C-C160-4BAB-B859-EE31FA065BCF__LI_ZLC_LHZ_PSB">8</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the ECE Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-64D3C2B0-987A-4083-8EF6-5893A764E527" name="GUID-64D3C2B0-987A-4083-8EF6-5893A764E527"></a><h3 id="BRMNS-GUID-64D3C2B0-987A-4083-8EF6-5893A764E527" class="sect3">Setting Up ECE Cloud Native in
+        Firewall-Enabled Environments</h3>
+               <div>
+                  <p>To set up your ECE cloud native services in a firewall-enabled environment,
+            do the following:</p>
+                  <ol id="GUID-64D3C2B0-987A-4083-8EF6-5893A764E527__OL_E2J_GQC_PSB">
+                     <li>
+                        
+                        <p>Ensure that the <span class="bold">conntrack</span> library is installed on your
+                    system. The library must be installed so Coherence can form clusters correctly.
+                    Most Kubernetes distributions install it for you.
+                        </p>
+                        
+                        <p>You can check whether the library is installed by running this
+                    command:</p>
+                        <pre class="pre codeblock"><code><span class="bold">rpm -qa | grep conntrack</span></code></pre>
+                        <p>If it is installed, you should see output similar to the
+                    following:</p>
+                        <pre class="pre codeblock"><code>libnetfilter_conntrack-1.0.6-1.el7_3.x86_64
+conntrack-tools-1.4.4-4.el7.x86_64</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Kubernetes distributions can create iptables rules that block some
+                    types of traffic that Coherence requires to form clusters. If you are not able
+                    to form clusters, do the following:</p>
+                        
+                        <ol type="a" id="GUID-64D3C2B0-987A-4083-8EF6-5893A764E527__OL_PBV_RKZ_NSB">
+                           <li>
+                              
+                              <p>Check whether iptables rules are blocking traffic by running
+                            the following command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">sudo iptables -t nat -v -L POST_public_allow -n</span></code></pre>
+                              <p>If you have entries in the chain, you will see output similar
+                            to the following. Sample chain entries are shown in bold.</p>
+                              <pre class="pre codeblock"><code>Chain POST_public_allow (1 references)
+pkts bytes target prot opt in out source destination
+<span class="bold">53 4730 MASQUERADE all -- * !lo 0.0.0.0/0 0.0.0.0/0
+0 0 MASQUERADE all -- * !lo 0.0.0.0/0 0.0.0.0/0</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Remove any chain entries. To do so, run this command for
+                            each chain entry:</p>
+                              <pre class="pre codeblock"><code><span class="bold">iptables -t nat -v -D POST_public_allow 1</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Ensure that the chain entries have been removed by running
+                            this command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">sudo iptables -t nat -v -L POST_public_allow -n</span></code></pre>
+                              <p>If all chain entries have been removed, you will see
+                            something similar to the following:</p>
+                              <pre class="pre codeblock"><code>Chain POST_public_allow (1 references)
+pkts bytes target prot opt in out source destination</code></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Open ports on the firewall for the following:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-64D3C2B0-987A-4083-8EF6-5893A764E527__UL_ON5_HLZ_NSB">
+                           <li>
+                              
+                              <p>The ECE coherence cluster. That is, if the
+                                <span class="bold">coherencePort</span> key in your <span class="bold">override-values.yaml</span> file
+                            for <span class="bold">oc-cn-ece-helm-chart</span> is configured as <span class="bold">15000/tcp</span> or
+                                <span class="bold">15000/udp</span>, open them on the firewall service.
+                              </p>
+                              
+                           </li>
+                           <li>Open port 19612/tcp on the firewall for the pod init check done
+                        by the metric service.</li>
+                           <li>
+                              
+                              <p>Open a port on the firewall configured as jmxPort for JMX
+                            connection with ecs1 pod and node-ports for other ece services in
+                                <span class="bold">values.yaml</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Ensure that ports specific to the network plugin, such as
+                            flannel and coredns, are open on the firewall.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Ensure that ports required by the volume provisioner are
+                            open on the firewall.</p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Add your network interface and worker node subnets to your firewall by doing the
+                    following:</p>
+                        
+                        <ol type="a" id="GUID-64D3C2B0-987A-4083-8EF6-5893A764E527__OL_CWD_GRC_PSB">
+                           <li>
+                              
+                              <p>Look up the network interface that the Kubernetes cluster
+                            uses for communication:</p>
+                              <pre class="pre codeblock"><code><span class="bold">sudo ip a</span></code></pre>
+                              <p>The network interface is returned.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Add the network interface to the firewall's trusted zone. </p>
+                              
+                              <p>For example, to change the subnet and interface specific to
+                            your cluster:</p>
+                              <pre class="pre codeblock"><code><span class="bold">sudo firewall-cmd --zone=trusted --add-interface=cni0 —permanent”</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>(Optional) Add worker node subnets to the firewall's trusted
+                            zone. For example: </p>
+                              <pre class="pre codeblock"><code><span class="bold">sudo firewall-cmd --permanent --zone=trusted --add-source=</span><span class="italic">ipAddress</span><span class="bold">/16</span>
+<span class="bold">sudo firewall-cmd --permanent --zone=trusted --add-source=</span><span class="italic">ipAddress</span><span class="bold">/16</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Restart the firewall services.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33" name="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33"></a><h3 id="BRMNS-GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33" class="sect3">Enabling Federation in ECE</h3>
+               <div>
+                  <p>Enabling federation in ECE allows you to manage and monitor your ecs pods
+            across multiple clusters in the federation. You enable federation by:</p>
+                  <ul style="list-style-type: disc;" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__UL_LHT_K5S_RZB">
+                     <li>
+                        
+                        <p>Adding each Kubernetes cluster as a member of the Coherence
+                    federation</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Specifying which cluster is the primary cluster and which ones are
+                    secondary clusters</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Specifying how to connect to the ECE service</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Adding the ecs pod to JMX</p>
+                        
+                     </li>
+                  </ul>
+                  <p>To enable federation in ECE:</p>
+                  <ol id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__OL_U3B_ZGX_KLB">
+                     <li>
+                        
+                        <p>Set up the primary cluster by updating these keys in your
+                        <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>:
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__GUID-2CD44D09-94BE-472E-94A4-13038DDAC7B6">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>Set the <span class="bold">jvmCoherenceOpts</span> keys in each
+                            <span class="bold">charging.</span><span class="italic">coherenceMemberName</span> section with Coherence
+                        Federation parameters for the primary and secondary clusters.
+                           </p>
+                           
+                        </div>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__UL_SHX_2HX_KLB">
+                           <li>
+                              
+                              <p><span class="bold">charging.clusterName</span>: Set this to the name of your primary
+                            cluster.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.isFederation</span>: Set this to <span class="bold">true</span>. This
+                            specifies that the cluster is a participant in a federation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.primaryCluster</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.secondaryCluster</span>: Set this to <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.primary.eceServiceName</span>: Set this to the ECE
+                            service name that creates the Kubernetes cluster with all ECE components
+                            in the primary cluster.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.primary.eceServicefqdnOrExternalIP</span>:
+                            Set this to the fully qualified domain name (FQDN) of the ECE service
+                            running in the primary cluster. For example:
+                                <span class="bold">ece-server.</span><span class="italic">NameSpace</span><span class="bold">.svc.cluster.local</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.secondary.eceServiceName</span>: Set this to the ECE
+                            service name that creates the Kubernetes cluster with all ECE components
+                            in the secondary cluster.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.secondary.eceServicefqdnOrExternalIP</span>: Set this
+                            to the FQDN of the ECE service. For example:
+                                <span class="bold">ece-server.</span><span class="italic">NameSpace</span><span class="bold">.svc.cluster.local</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install <span class="bold">oc-cn-ece-helm-chart</span> by running this command from the
+                        <span class="bold">helmcharts</span> directory:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">ReleaseName</span> <span class="bold">oc-cn-ece-helm-chart --namespace</span> <span class="italic">NameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        <p>This brings up the necessary pods in the primary cluster.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set up the secondary cluster by updating these keys in your
+                        <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>:
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__GUID-AA366C02-F568-434E-8964-E05EE3F8680C">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>Set the <span class="bold">jvmCoherenceOpts</span> keys in each
+                            <span class="bold">charging.</span><span class="italic">coherenceMemberName</span> section with Coherence
+                        Federation parameters for the primary and secondary clusters.
+                           </p>
+                           
+                        </div>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__UL_QTC_KHX_KLB">
+                           <li>
+                              
+                              <p><span class="bold">charging.clusterName</span>: Set this to the name of your secondary
+                            cluster.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.isFederation</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.secondaryCluster</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.primaryCluster</span>: Set this to <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.primary.eceServiceName</span>: Set this to the ECE
+                            service name that creates the Kubernetes cluster with all ECE components
+                            in the primary cluster.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.primary.eceServicefqdnOrExternalIP</span>:
+                            Set this to the fully qualified domain name (FQDN) of the ECE service
+                            running in the primary cluster. For example:
+                                <span class="bold">ece-server.</span><span class="italic">NameSpace</span><span class="bold">.svc.cluster.local</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.secondary.eceServiceName</span>: Set this to the ECE
+                            service name that creates the Kubernetes cluster with all ECE components
+                            in the secondary cluster.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.cluster.secondary.eceServicefqdnOrExternalIP</span>: Set this
+                            to the FQDN of the ECE service in the secondary cluster. For example:
+                                <span class="bold">ece-server-2.</span><span class="italic">NameSpace</span><span class="bold">.svc.cluster.local</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install <span class="bold">oc-cn-ece-helm-chart</span> by running this command from the
+                        <span class="bold">helmcharts</span> directory:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">ReleaseName</span> <span class="bold">oc-cn-ece-helm-chart --namespace</span> <span class="italic">NameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        <p>This brings up the necessary pods in the secondary cluster.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <div class="p">Invoke federation from the primary production site to your secondary production sites by connecting from JConsole of the ecs1 pod.
+                           <ol type="a" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__ol_axs_dmf_xgc">
+                              <li>
+                                 <div class="p">Update the label for the ecs1-0 pod:<pre class="oac_no_warn" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__pre_uk4_2mf_xgc" dir="ltr">kubectl label -n NameSpace po ecs1-0 ece-jmx=ece-jmx-external</pre></div>
+                              </li>
+                              <li>
+                                 <div class="p">Update the <span class="bold">/etc/hosts</span> file on the remote machine with the worker node of ecs1-0:<pre class="oac_no_warn" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__pre_pj2_gmf_xgc" dir="ltr">IP_OF_WORKER_NODE ecs1-0.ece-server.namespace.svc.cluster.local</pre></div>
+                              </li>
+                              <li>
+                                 <div class="p">Connect to JConsole:<pre class="oac_no_warn" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__pre_lvx_jmf_xgc" dir="ltr">jconsole ecs1-0.ece-server.namespace.svc.cluster.local:31022</pre></div>
+                                 <p>JConsole starts.</p>
+                              </li>
+                              <li>
+                                 <div class="p">Invoke <span class="bold">start()</span> and <span class="bold">replicateAll()</span> with the secondary production site name from the coordinator node of each federated cache in JMX. To do so:
+                                    <ol type="i" id="GUID-8DA7BA51-7BA0-4CAF-98C5-16343DD16C33__ol_qty_pnf_xgc">
+                                       <li>
+                                          <p>Expand the Coherence node, expand Federation, expand <span class="bold">BRMFederatedCache</span>, expand <span class="bold">Coordinator</span>, and then expand <span class="bold">Coordinator</span>. Click on <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>, where <span class="italic">BRM2</span> is the secondary production site name.
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>, expand <span class="bold">OfferProfileFederatedCache</span>, expand <span class="bold">Coordinator</span>, and then expand <span class="bold">Coordinator</span>. Click on <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>. 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>, expand <span class="bold">ReplicatedFederatedCache</span>, expand <span class="bold">Coordinator</span>, and then expand <span class="bold">Coordinator</span>. Click on <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>.
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>, expand <span class="bold">XRefFederatedCache</span>, expand <span class="bold">Coordinator</span>, and then expand <span class="bold">Coordinator</span>. Click on <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>.
+                                          </p>
+                                       </li>
+                                    </ol>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p>From the secondary production site, verify that data is being federated from the primary production site to the secondary production sites, and that all pods are running.</p>
+                              </li>
+                           </ol>
+                        </div>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B" name="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B"></a><h3 id="BRMNS-GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B" class="sect3">Enabling Parallel Pod Management
+        in ECE</h3>
+               <div>
+                  <p>You can configure the Kubernetes StatefulSet controller to start all ecs
+            pods simultaneously by enabling parallel pod management. To do so:</p>
+                  <ol id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__OL_XPD_GTM_J4B">
+                     <li>
+                        
+                        <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <div class="p">Set the <span class="bold">parallelPodManagement</span> key to one of the following:
+                           <ul style="list-style-type: disc;" id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__UL_FVL_RTM_J4B">
+                              <li>
+                                 
+                                 <p><span class="bold">true</span>: The ecs pods will start in parallel. You
+                                must scale down the replicas manually. See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__SECTION_CRV_BGN_J4B">Scaling Down the ecs Pod Replicas</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">false</span>: The ecs pods will wait for a pod to be in
+                                the <span class="bold">Running and Ready</span> state or completely stopped prior to
+                                starting or stopping another pod. This is the default.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Deploy the ECE Helm chart (<span class="bold">oc-cn-ece-helm-cart</span>):
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        </li>
+                  </ol>
+                  <div class="section" id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__SECTION_CRV_BGN_J4B">
+                     <p class="subhead2" id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__GUID-A1E631F9-786B-4900-997D-5A56EFF5F939">Scaling Down the ecs Pod Replicas</p>
+                     
+                     
+                     <p>To scale down ecs pod replicas when <span class="bold">parallelPodManagement</span> is
+                enabled:
+                     </p>
+                     
+                     <ol id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__OL_XV1_FTM_J4B">
+                        <li>
+                           
+                           <p>Ensure that the ecs pod is in the <span class="bold">Usage Processing</span>
+                        state.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Check the ecs pod's current replica count by running one of
+                        these commands:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-912126DE-2E0B-427E-A0BD-6E6FDD17828B__UL_QT5_NVM_J4B">
+                              <li>
+                                 <pre class="pre codeblock"><code><span class="bold">kubectl get po -n</span> <span class="italic">BrmNameSpace</span> <span class="bold">| grep -i ecs</span></code></pre>
+                                 </li>
+                              <li>
+                                 <pre class="pre codeblock"><code><span class="bold">kubectl get sts ecs -n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                                 </li>
+                           </ul>
+                           
+                           <p>where <span class="italic">BrmNameSpace</span> is the namespace in which the BRM
+                        Kubernetes objects reside.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Reduce the ecs pod's replica count by one by running this
+                        command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl scale sts ecs --replicas=</span><span class="italic">newReplicaCount</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           <p>where <span class="italic">newReplicaCount</span> is the current replica count reduced by one.
+                           </p>
+                           
+                           <p>For example, if the current replica count is 6, you would run
+                        this command to scale down ecs to 5 replicas:</p>
+                           <pre class="pre codeblock"><code>kubectl scale sts ecs --replicas=5 -n <span class="italic">BrmNameSpace</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Wait for the replica to stop.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Continue reducing the ecs pod replica count until you reach the
+                        desired amount. </p>
+                           
+                           <p>The desired minimum ecs replica count is 3.</p>
+                           
+                        </li>
+                     </ol>
+                     
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D05F8125-E21F-467C-B4DE-7378FA193DD5" name="GUID-D05F8125-E21F-467C-B4DE-7378FA193DD5"></a><h3 id="BRMNS-GUID-D05F8125-E21F-467C-B4DE-7378FA193DD5" class="sect3">Customizing SDK Source
+        Code</h3>
+               <div>
+                  <p>If you want to customize the ECE SDK source code for any of the sample
+            scripts or Java code, the SDK directory with all of these files is exposed under the SDK
+            PVC. You can change any file in the PVC, and the same will be reflected inside the pod. </p>
+                  <p>When you run the SDK job with the <span class="bold">build</span> and <span class="bold">run</span> options, the customized
+            code is built and run from the job.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

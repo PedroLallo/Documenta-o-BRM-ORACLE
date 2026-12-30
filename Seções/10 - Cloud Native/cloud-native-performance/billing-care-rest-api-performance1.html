@@ -1,0 +1,300 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Billing Care REST API Performance">
+      <meta name="abstract" content="This chapter provides an analysis of the performance of Oracle Communications Billing Care REST API.">
+      <meta name="description" content="This chapter provides an analysis of the performance of Oracle Communications Billing Care REST API.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-747A8463-94AF-44D5-8B04-2A2682215AC2">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="This chapter provides an analysis of the performance of Oracle Communications Billing Care REST API.">
+      <meta name="description" content="This chapter provides an analysis of the performance of Oracle Communications Billing Care REST API.">
+      <title>Billing Care REST API Performance</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Performance Test Summary ">
+      <meta property="og:description" content="This chapter provides an analysis of the performance of Oracle Communications Billing Care REST API.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Performance Test Summary">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-performance-test-summary.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:00:30-07:00">
+      <meta name="dcterms.title" content="Cloud Native Performance Test Summary ">
+      <meta name="dcterms.dateCopyrighted" content="2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="G30726-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="charging-efficiency1.html" title="Previous" type="text/html">
+      <link rel="next" href="offline-mediation-controller-performance.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CLOUD-NATIVE-PERFORMANCE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Billing Care REST API Performance","description":"This chapter provides an analysis of the performance of Oracle Communications Billing Care REST API.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="charging-efficiency1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="offline-mediation-controller-performance.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-747A8463-94AF-44D5-8B04-2A2682215AC2" name="GUID-747A8463-94AF-44D5-8B04-2A2682215AC2"></a>
+         
+         <h2 id="BRMBG-GUID-747A8463-94AF-44D5-8B04-2A2682215AC2" class="sect2"><span class="enumeration_chapter">6 </span>Billing Care REST API Performance
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter provides an analysis of the performance of Oracle
+        Communications Billing Care REST API.</p>
+               <p> The test focuses on the API’s ability to handle concurrent requests and its
+            processing speed. Apache JMeter, a load testing tool, was used to generate and manage
+            the API requests.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-747A8463-94AF-44D5-8B04-2A2682215AC2__UL_RT1_X5H_Y1C">
+                  <li><a href="billing-care-rest-api-performance1.html#GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE">Scenario 1: Create 100,000 Accounts Using 50 Threads in 2 Schemas</a></li>
+                  <li><a href="billing-care-rest-api-performance1.html#GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A">Scenario 2: Get 100,000 Accounts Using 50 Threads in 2 Schemas</a></li>
+                  <li><a href="billing-care-rest-api-performance1.html#GUID-B06F11D4-D585-4B07-AB06-A298EB4348FA">Performance Results</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE" name="GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE"></a><h3 id="BRMBG-GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE" class="sect3">Scenario 1: Create 100,000 Accounts Using 50
+        Threads in 2 Schemas</h3>
+               <div>
+                  <p>This scenario evaluates the Billing Care REST API’s ability to create 100,000
+            accounts using 50 threads in 2 schemas.</p>
+                  <div class="p"><a href="billing-care-rest-api-performance1.html#GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE__TABLE_J5Y_LWZ_W2C" title="This table shows the server configuration used for the test.">Table 6-1</a> shows the client configuration used for the test.
+                     <div class="tblformalwide" id="GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE__TABLE_J5Y_LWZ_W2C">
+                        <p class="titleintable">Table 6-1 Scenario 1 Test Client
+                    Configuration</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 1 Test Client&#xA;                    Configuration" summary="This table shows the server configuration used for the&#xA;                    test." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="0%" id="d4981e62">Parameter</th>
+                                 <th align="left" valign="bottom" width="0%" id="d4981e64">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d4981e68" headers="d4981e62 ">CPU Cores</td>
+                                 <td align="left" valign="top" width="0%" headers="d4981e68 d4981e64 ">4 OCPU</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d4981e73" headers="d4981e62 ">Memory</td>
+                                 <td align="left" valign="top" width="0%" headers="d4981e73 d4981e64 ">64 GB</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d4981e78" headers="d4981e62 ">Network Bandwidth</td>
+                                 <td align="left" valign="top" width="0%" headers="d4981e78 d4981e64 ">8 Gbps </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+                  <p><a href="billing-care-rest-api-performance1.html#GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE__TABLE_VMK_T3Q_W1C" title="This table lists the setup details for the test case.">Table 6-2</a> shows the various parameters used for the test.
+                  </p>
+                  <div class="tblformalwide" id="GUID-F0D2D82D-94DE-4600-8DA2-228D9BA251FE__TABLE_VMK_T3Q_W1C">
+                     <p class="titleintable">Table 6-2 Scenario 1 Test Case and Setup
+                Details</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 1 Test Case and Setup&#xA;                Details" summary="This table lists the setup details for the test case." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d4981e98">Parameter</th>
+                              <th align="left" valign="bottom" width="0%" id="d4981e100">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e104" headers="d4981e98 ">Account volume</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e104 d4981e100 ">20,000,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e109" headers="d4981e98 ">Number of Accounts to Create</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e109 d4981e100 ">100,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e114" headers="d4981e98 ">Schemas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e114 d4981e100 ">2</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e119" headers="d4981e98 ">Threads</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e119 d4981e100 ">50</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e124" headers="d4981e98 ">CM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e124 d4981e100 ">10</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e129" headers="d4981e98 ">Oracle DM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e129 d4981e100 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e134" headers="d4981e98 ">Oracle DM2 Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e134 d4981e100 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e139" headers="d4981e98 ">OKE Nodes</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e139 d4981e100 ">12 (10 OCPUs each)</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e144" headers="d4981e98 ">Shape</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e144 d4981e100 ">VM.Standard.E4.Flex</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A" name="GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A"></a><h3 id="BRMBG-GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A" class="sect3">Scenario 2: Get 100,000 Accounts Using 50
+        Threads in 2 Schemas</h3>
+               <div>
+                  <p>This scenario evaluates the Billing Care REST API’s ability to retrieve
+            100,000 accounts using 50 threads in 2 schemas.</p>
+                  <div class="p"><a href="billing-care-rest-api-performance1.html#GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A__TABLE_J1M_1XZ_W2C" title="This table shows the JMeter server configuration used for the test.">Table 6-3</a> shows the client configuration used for the test.
+                     <div class="tblformalwide" id="GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A__TABLE_J1M_1XZ_W2C">
+                        <p class="titleintable">Table 6-3 Scenario 2 Test Client
+                    Configuration</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 2 Test Client&#xA;                    Configuration" summary="This table shows the JMeter server configuration used for the&#xA;                    test." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="0%" id="d4981e182">Parameter</th>
+                                 <th align="left" valign="bottom" width="0%" id="d4981e184">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d4981e188" headers="d4981e182 ">CPU Cores</td>
+                                 <td align="left" valign="top" width="0%" headers="d4981e188 d4981e184 ">4 OCPU</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d4981e193" headers="d4981e182 ">Memory</td>
+                                 <td align="left" valign="top" width="0%" headers="d4981e193 d4981e184 ">64 GB</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d4981e198" headers="d4981e182 ">Network Bandwidth</td>
+                                 <td align="left" valign="top" width="0%" headers="d4981e198 d4981e184 ">8 Gbps</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+                  <p><a href="billing-care-rest-api-performance1.html#GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A__TABLE_VMK_T3Q_W1C" title="This table lists the setup details for the test case.">Table 6-4</a> shows the various parameters used for the test.
+                  </p>
+                  <div class="tblformalwide" id="GUID-5A05F315-F2DC-484E-AEDC-C2B6961E769A__TABLE_VMK_T3Q_W1C">
+                     <p class="titleintable">Table 6-4 Scenario 2 Test Case and Setup
+                Details</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 2 Test Case and Setup&#xA;                Details" summary="This table lists the setup details for the test case." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d4981e218">Parameter</th>
+                              <th align="left" valign="bottom" width="0%" id="d4981e220">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e224" headers="d4981e218 ">Account volume</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e224 d4981e220 ">20,000,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e229" headers="d4981e218 ">Number of Accounts to Retrieve</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e229 d4981e220 ">100,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e234" headers="d4981e218 ">Schemas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e234 d4981e220 ">2</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e239" headers="d4981e218 ">Threads</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e239 d4981e220 ">50</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e244" headers="d4981e218 ">CM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e244 d4981e220 ">10</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e249" headers="d4981e218 ">Oracle DM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e249 d4981e220 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e254" headers="d4981e218 ">Oracle DM2 Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e254 d4981e220 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e259" headers="d4981e218 ">OKE Nodes</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e259 d4981e220 ">12 (10 OCPUs each)</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d4981e264" headers="d4981e218 ">Shape</td>
+                              <td align="left" valign="top" width="0%" headers="d4981e264 d4981e220 ">VM.Standard.E4.Flex</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-B06F11D4-D585-4B07-AB06-A298EB4348FA" name="GUID-B06F11D4-D585-4B07-AB06-A298EB4348FA"></a><h3 id="BRMBG-GUID-B06F11D4-D585-4B07-AB06-A298EB4348FA" class="sect3">Performance Results</h3>
+               <div>
+                  <p><a href="billing-care-rest-api-performance1.html#GUID-B06F11D4-D585-4B07-AB06-A298EB4348FA__TABLE_L3F_KTH_Y1C" title="This table shows the various performance results of the Billing Care REST API">Table 6-5</a> shows the performance results for the Billing Care REST API.
+                  </p>
+                  <div class="tblformalwide" id="GUID-B06F11D4-D585-4B07-AB06-A298EB4348FA__TABLE_L3F_KTH_Y1C">
+                     <p class="titleintable">Table 6-5 Performance Results</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Performance Results" summary="This table shows the various performance results of the Billing Care&#xA;                REST API" width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="17%" id="d4981e303">Test</th>
+                              <th align="left" valign="bottom" width="17%" id="d4981e305">Number of Accounts</th>
+                              <th align="left" valign="bottom" width="17%" id="d4981e307">Number of Threads</th>
+                              <th align="left" valign="bottom" width="17%" id="d4981e309">Number of Schemas</th>
+                              <th align="left" valign="bottom" width="16%" id="d4981e311">Throughput (transactions/second)</th>
+                              <th align="left" valign="bottom" width="16%" id="d4981e313">Latency 95th Percentile (ms)</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="17%" id="d4981e317" headers="d4981e303 ">Scenario 1</td>
+                              <td align="left" valign="top" width="17%" headers="d4981e317 d4981e305 ">100,000</td>
+                              <td align="left" valign="top" width="17%" headers="d4981e317 d4981e307 ">50</td>
+                              <td align="left" valign="top" width="17%" headers="d4981e317 d4981e309 ">2</td>
+                              <td align="left" valign="top" width="16%" headers="d4981e317 d4981e311 ">142</td>
+                              <td align="left" valign="top" width="16%" headers="d4981e317 d4981e313 ">423</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="17%" id="d4981e330" headers="d4981e303 ">Scenario 2</td>
+                              <td align="left" valign="top" width="17%" headers="d4981e330 d4981e305 ">100,000</td>
+                              <td align="left" valign="top" width="17%" headers="d4981e330 d4981e307 ">50</td>
+                              <td align="left" valign="top" width="17%" headers="d4981e330 d4981e309 ">2</td>
+                              <td align="left" valign="top" width="16%" headers="d4981e330 d4981e311 ">112</td>
+                              <td align="left" valign="top" width="16%" headers="d4981e330 d4981e313 ">772</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>See <span class="q">"<a href="system-performance-benchmarking-metrics1.html#GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6">System Performance Benchmarking Metrics</a>"</span> for more information on how these metrics are calculated.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

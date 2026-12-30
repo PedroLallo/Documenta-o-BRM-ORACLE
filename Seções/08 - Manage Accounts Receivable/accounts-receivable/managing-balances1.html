@@ -1,0 +1,189 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Managing Balances">
+      <meta name="abstract" content="Learn how Oracle Communications Billing and Revenue Management (BRM) stores, displays, and manipulates balance data.">
+      <meta name="description" content="Learn how Oracle Communications Billing and Revenue Management (BRM) stores, displays, and manipulates balance data.">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-3E052D87-AD1D-453F-9917-A39C47E54A2A">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how Oracle Communications Billing and Revenue Management (BRM) stores, displays, and manipulates balance data.">
+      <meta name="description" content="Learn how Oracle Communications Billing and Revenue Management (BRM) stores, displays, and manipulates balance data.">
+      <title>Managing Balances</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Managing Accounts Receivable">
+      <meta property="og:description" content="Learn how Oracle Communications Billing and Revenue Management (BRM) stores, displays, and manipulates balance data.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Managing Accounts Receivable">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="managing-accounts-receivable.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:29-07:00">
+      <meta name="dcterms.title" content="Managing Accounts Receivable">
+      <meta name="dcterms.dateCopyrighted" content="2023, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86249-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="transferring-rollover-balances1.html" title="Previous" type="text/html">
+      <link rel="next" href="accounts-receivable-utilities1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="ACCOUNTS-RECEIVABLE">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Managing Balances","description":"Learn how Oracle Communications Billing and Revenue Management (BRM) stores, displays, and manipulates balance data.","datePublished":"2023-12-20 07:16:01 GMT","dateModified":"2024-09-12 14:41:08 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="transferring-rollover-balances1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="accounts-receivable-utilities1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Managing Accounts Receivable</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Managing Balances</li>
+            </ol>
+            <a id="GUID-3E052D87-AD1D-453F-9917-A39C47E54A2A" name="GUID-3E052D87-AD1D-453F-9917-A39C47E54A2A"></a><a id="BRMAR109"></a><a id="BRMAR109"></a>
+            
+            <h2 id="BRMAR-GUID-3E052D87-AD1D-453F-9917-A39C47E54A2A" class="sect2"><span class="enumeration_chapter">9 </span>Managing Balances
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how Oracle Communications Billing and Revenue Management (BRM) stores,
+        displays, and manipulates balance data.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="managing-balances1.html#GUID-FA717173-04E1-487E-A1F0-D228234E3B56">Transferring Balance Amounts</a></p>
+                  </li>
+                  <li>
+                     <p><a href="managing-balances1.html#GUID-5820F9C5-909A-446B-ACE8-5BF835889C7A">Moving a Balance Group from One Bill Unit to Another</a></p>
+                  </li>
+                  <li>
+                     <p><a href="managing-balances1.html#GUID-2A59E53E-0E47-4ED5-A583-E1D897310E2B">Backdating A/R Actions</a></p>
+                  </li>
+                  <li>
+                     <p><a href="managing-balances1.html#GUID-02A4CB79-34F0-4532-902D-18E5C495391E">Synchronizing BRM and ECE Balance Group Transfer Data</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMAR670"></a><a id="BRMAR670"></a><div class="sect2"><a id="GUID-FA717173-04E1-487E-A1F0-D228234E3B56" name="GUID-FA717173-04E1-487E-A1F0-D228234E3B56"></a><h3 id="BRMAR-GUID-FA717173-04E1-487E-A1F0-D228234E3B56" class="sect3">Transferring Balance Amounts</h3>
+               <div>
+                  <p>Transfers are made to correct payments that were allocated incorrectly, to allocate
+            a debit adjustment for any account, and to allocate an account adjustment for an account
+            that pays by credit card. In Customer Center and Billing Care, a CSR can transfer
+            amounts between bill items. Transfers can also be made from payment items and account
+            adjustment items to bill items. </p>
+                  <p>A CSR can also make a credit or debit transfer of a currency balance. </p>
+               </div>
+            </div><a id="BRMAR627"></a><a id="BRMAR627"></a><div class="sect2"><a id="GUID-5820F9C5-909A-446B-ACE8-5BF835889C7A" name="GUID-5820F9C5-909A-446B-ACE8-5BF835889C7A"></a><h3 id="BRMAR-GUID-5820F9C5-909A-446B-ACE8-5BF835889C7A" class="sect3">Moving a Balance Group from One Bill Unit to Another</h3>
+               <div>
+                  <p>To move a balance group from one bill unit to another in the same account, use
+            Billing Care or Customer Center. </p>
+                  <p>Moving a balance group to a different bill unit means that any new charges for the services in the balance group are applied to the new bill unit.</p>
+                  <p>For example, an account has two bill units. One bill unit tracks charges for services that are invoiced. The other tracks charges for services paid by credit card. The customer decides to pay for all services by credit card. The balance group for invoiced services is moved to the bill unit with the credit card payment method. Any new charges for these services are applied to the new bill unit and are charged to the credit card. Existing charges for these services that occurred before the balance group was moved are associated with the old bill unit and are invoiced.</p>
+                  <p>You cannot move a balance group to another bill unit if the balance group's bill unit has unallocated payments or adjustments, open refunds, or unresolved disputes. All disputes must be settled, refunds paid, and payments and adjustments allocated before the balance group can be moved.</p>
+                  <p>A bill unit must have at least one balance group. When a bill unit has only one balance group and that balance group is moved to another bill unit, BRM automatically creates a new balance group not associated with any service for the bill unit from which the balance group was moved.</p>
+                  <p><span class="bold">Important:</span></p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>You cannot move account default balance groups to a different bill unit.</p>
+                     </li>
+                     <li>
+                        <p>You should never move a balance group to a bill unit in a different account. To have a different account be responsible for the charges in a balance group, you must create a bill unit hierarchy that includes the appropriate bill units from both accounts.</p>
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-5820F9C5-909A-446B-ACE8-5BF835889C7A__GUID-0B8BB843-0122-4752-9C5E-A6C1AEBFFAA7">
+                     <p class="notep1">Note:</p>
+                     <p>To move a balance group from one bill unit to another in the same account, create a custom application that calls PCM_OP_CUST_MODIFY_CUSTOMER.</p>
+                  </div>
+               </div>
+            </div><a id="BRMAR650"></a><a id="BRMAR650"></a><div class="sect2"><a id="GUID-2A59E53E-0E47-4ED5-A583-E1D897310E2B" name="GUID-2A59E53E-0E47-4ED5-A583-E1D897310E2B"></a><h3 id="BRMAR-GUID-2A59E53E-0E47-4ED5-A583-E1D897310E2B" class="sect3">Backdating A/R Actions</h3>
+               <div>
+                  <p>You can backdate A/R actions so that, for accounting purposes, the action is considered to have occurred at an earlier point in time and the revenue for that time is reported accurately. The A/R actions you can backdate include adjustments, disputes, settlements, externally initiated payments, payment reversals, and write-offs. </p>
+                  <div class="infoboxnote" id="GUID-2A59E53E-0E47-4ED5-A583-E1D897310E2B__GUID-F58F36D7-622C-40B6-A64A-D7FB3E68FF74">
+                     <p class="notep1">Note:</p>
+                     <p>BRM does not support future dating of A/R actions.</p>
+                  </div>
+                  <p>To backdate an A/R action, the CSR sets the transaction date (the date that the action is to take effect) to a date before the current date. When backdating, the CSR must select a date after the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The last posted G/L transaction report. </p>
+                     </li>
+                     <li>
+                        <p>The account creation date</p>
+                     </li>
+                  </ul>
+                  <p>Whether backdated A/R actions appear on the current bill depends on the accounting method you use:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If you use balance forward accounting, the total of A/R actions for all prior open bills appears on the current bill or invoice as part of the previous balance.</p>
+                     </li>
+                     <li>
+                        <p>If you use open item accounting, A/R actions do not appear on the current bill or invoice.</p>
+                     </li>
+                  </ul>
+                  <p>If customers request an invoice that includes information on specific A/R actions in a prior billing period, you can create the invoice by running PCM_OP_INV_MAKE_INVOICE. </p>
+               </div>
+            </div><a id="BRMAR184"></a><a id="BRMAR184"></a><div class="sect2"><a id="GUID-02A4CB79-34F0-4532-902D-18E5C495391E" name="GUID-02A4CB79-34F0-4532-902D-18E5C495391E"></a><h3 id="BRMAR-GUID-02A4CB79-34F0-4532-902D-18E5C495391E" class="sect3">Synchronizing BRM and ECE Balance Group Transfer Data</h3>
+               <div>
+                  <p>You must configure BRM to synchronize the following database updates with the ECE cache:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Service transfers to a different balance group</p>
+                     </li>
+                     <li>
+                        <p>Balance group transfers to a different bill unit</p>
+                     </li>
+                  </ul>
+                  <p>To configure BRM to send updated balance group transfer information to ECE, use the
+            account synchronization feature to publish the <span class="bold">ServiceBalanceGroupTransfer</span>
+            business event to the Oracle DM database queue. For installation and configuration
+            instructions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMIG97356" target="_blank">Installing and Configuring Account Synchronization</a>"</span> in
+                <span class="italic">BRM Installation Guide</span>.
+                  </p>
+                  <p>When configuring the Oracle DM for account synchronization:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Make sure the <span class="bold">ServiceBalanceGroupTransfer</span> business event is listed in your payload configuration file under the <span class="bold">&lt;PublisherDefs&gt;</span> section. This business event appears in the default Oracle DM payload configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/eai_js/payloadconfig_ifw_sync.xml</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Make sure the event notification list maps the <span class="bold">/event/notification/service_balgrp_transfer/data</span> notification event to opcode number <span class="bold">3626</span>. This mapping appears in the default account synchronization event notification file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/data/config/pin_notify_ifw_sync</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Add the <span class="bold">ServiceBalanceGroupTransfer</span> business event to your <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/dm_oracle/ifw_sync_queuenames</span>
+                    file if the file maps specific business events to queues.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

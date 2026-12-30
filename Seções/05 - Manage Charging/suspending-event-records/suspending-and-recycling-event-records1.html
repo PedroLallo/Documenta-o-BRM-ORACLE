@@ -1,0 +1,324 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="About Suspending and Recycling Event Records">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-56F8BBAB-2341-4CFE-A7C2-BABB9B2D5BB1">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>About Suspending and Recycling Event Records</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Suspending and Recycling Event Records ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Suspending and Recycling Event Records">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="suspending-and-recycling-event-records.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T08:08:35-08:00">
+      <meta name="dcterms.title" content=" Suspending and Recycling Event Records ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86211-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-suspense-manager1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="SUSPENDING-EVENT-RECORDS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"About Suspending and Recycling Event Records","datePublished":"2023-12-18 16:13:39 GMT","dateModified":"2023-12-18 16:13:39 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-suspense-manager1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Suspending and Recycling Event Records </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">About Suspending and Recycling Event Records</li>
+            </ol>
+            <a id="GUID-56F8BBAB-2341-4CFE-A7C2-BABB9B2D5BB1" name="GUID-56F8BBAB-2341-4CFE-A7C2-BABB9B2D5BB1"></a><a id="BRMSU546"></a><a id="BRMSU546"></a>
+            
+            <h2 id="BRMSU-GUID-56F8BBAB-2341-4CFE-A7C2-BABB9B2D5BB1" class="sect2"><span class="enumeration_chapter">1 </span>About Suspending and Recycling Event Records
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>This document provides an overview of how to suspend failed records and recycle them by using Oracle Communications Billing and Revenue Management (BRM) and Oracle Communications Offline Mediation Controller.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="suspending-and-recycling-event-records1.html#GUID-D82510E0-0AC7-4752-A727-B648D420B398">About Suspending and Recycling Call Detail Records</a></p>
+                  </li>
+                  <li>
+                     <p><a href="suspending-and-recycling-event-records1.html#GUID-A6CA8034-1503-4D49-BB95-2C65F8B97691">Suspending and Recycling Individual Event Records</a></p>
+                  </li>
+                  <li>
+                     <p><a href="suspending-and-recycling-event-records1.html#GUID-46EA25D2-62B9-467F-9EE9-AF2FC2E50AC9">Suspense Handling Workflow for a Batch of Records</a></p>
+                  </li>
+                  <li>
+                     <p><a href="suspending-and-recycling-event-records1.html#GUID-0F963BA2-CCB0-40A3-AD66-3D20A7032940">About Recycling Suspended Records after Rating Interruptions</a></p>
+                  </li>
+                  <li>
+                     <p><a href="suspending-and-recycling-event-records1.html#GUID-9ECD004D-7362-463B-9852-F9BE549ED932">About Implementing Suspense and Recycle</a></p>
+                  </li>
+               </ul>
+               <p>See also:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="installing-suspense-manager1.html#GUID-0FFDF15E-64E7-4F82-8C1A-FB416FF9165A">Installing Suspense Manager</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-suspense-and-recycle-brm-server1.html#GUID-16537377-0D97-4191-BDD9-866954F20234">Configuring Suspense and Recycle on the BRM Server</a></p>
+                  </li>
+                  <li>
+                     <p><a href="increasing-performance1.html#GUID-74636513-46AF-41BD-9932-2BB8A4F309FD">Increasing Performance</a></p>
+                  </li>
+                  <li>
+                     <p><a href="changing-list-suspense-reasons-and-subreasons2.html#GUID-E6FA8367-82B7-48F8-928D-51F3A1B4388E">Changing the List of Suspense Reasons and Subreasons</a></p>
+                  </li>
+                  <li>
+                     <p><a href="customizing-suspense-and-recycle1.html#GUID-7DA45390-9CCE-4E70-B57D-A1A4D9A2D23B">Customizing Suspense and Recycle</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMSU614"></a><a id="BRMSU614"></a><div class="props_rev_3"><a id="GUID-D82510E0-0AC7-4752-A727-B648D420B398" name="GUID-D82510E0-0AC7-4752-A727-B648D420B398"></a><h3 id="BRMSU-GUID-D82510E0-0AC7-4752-A727-B648D420B398" class="sect3">About Suspending and Recycling Call Detail Records</h3>
+               <div>
+                  <p>You can suspend and recycle events to correct processing errors. Processing errors can occur when:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>There is an issue with a record, such as, missing or incorrect fields.</p>
+                     </li>
+                     <li>
+                        <p>There is a problem with an incoming CDR file due to a bad policy or configuration.</p>
+                     </li>
+                     <li>
+                        <p>There is an issue in your system configuration, such as, it contains the wrong pricing information or the account information is not loaded into the system.</p>
+                     </li>
+                  </ul>
+                  <p>You can suspend and recycle individual records or a batch of records. </p>
+                  <p>Failed records and batches are found during processing in Offline Mediation Controller. They are sent to the BRM database where they are stored as <span class="bold">/suspended_usage</span> objects or <span class="bold">/suspended_batch</span> objects. You can then use two methods to process the records and return them to Offline Mediation Controller:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Use Suspense Manager Center, a GUI application, to analyze and correct records, and then return them to Offline Mediation Controller.</p>
+                     </li>
+                     <li>
+                        <p>Use the <span class="bold">pin_recycle</span> utility to process suspended records and return them to Offline Mediation Controller.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>Both components are part of Suspense Manager, an optional BRM manager.</p>
+                  <p>You typically use the <span class="bold">pin_recycle</span> utility to recycle events after a rating
+            interruption. In this usage, you configure the <span class="bold">pin_recycle</span> utility to run
+            automatically at specified times to search for and recycle events. See "<a href="configuring-suspense-and-recycle-brm-server1.html#GUID-5EE4A6F3-0115-4AEA-9DB8-985C65F14EF3">Setting Up pin_recycle to Run Periodically</a>."
+                  </p>
+               </div>
+            </div><a id="BRMSU616"></a><a id="BRMSU615"></a><a id="BRMSU616"></a><a id="BRMSU615"></a><div class="props_rev_3"><a id="GUID-A6CA8034-1503-4D49-BB95-2C65F8B97691" name="GUID-A6CA8034-1503-4D49-BB95-2C65F8B97691"></a><h3 id="BRMSU-GUID-A6CA8034-1503-4D49-BB95-2C65F8B97691" class="sect3">Suspending and Recycling Individual Event Records</h3>
+               <div>
+                  <p>The suspense handling workflow for individual event records is as follows:</p>
+                  <ol>
+                     <li>
+                        <p>In Offline Mediation Controller a node such as the ECE DC node detects an error. </p>
+                     </li>
+                     <li>
+                        <p>If an error is detected, the record is sent to the NAR CC node.</p>
+                     </li>
+                     <li>
+                        <p>The NAR CC node collects failed records and sends them to the Suspense DC node.</p>
+                     </li>
+                     <li>
+                        <p>The Suspense DC node generates <span class="bold">Create</span> files and <span class="bold">Update</span> files.
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Create files contain records that have not been suspended before.</p>
+                           </li>
+                           <li>
+                              <p>Update files contain records that have been suspended before.</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>The Suspense DC node sends the file to the BRM Suspended Event (SE) Loader. </p>
+                     </li>
+                     <li>
+                        <p>The SE Loader loads the suspended events into <span class="bold">/suspended_usage</span> objects in the BRM database. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>You use Suspense Manager Center or the <span class="bold">pin_recycle</span> utility to process the suspended records. In either case, the record is sent to the Oracle AQ queue.
+                        </p>
+                        <p>Instead of recycling the records and batches, you can delete, write off, or archive them.</p>
+                     </li>
+                     <li>
+                        <p>The Recycle AQ Job CC node polls the Oracle AQ and receives the recycled records.</p>
+                     </li>
+                     <li>
+                        <p>The Recycle AQ Job CC node sends the records to the Recycle EP node to continue processing.</p>
+                     </li>
+                     <li>
+                        <p>The recycled record is processed by the node that detected the error.</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>If no more errors are detected, the record is sent to the next node in the node chain. Also, the recycled record is sent to the Suspense DC node, which changes the status to a succeeded state and generates an <span class="bold">Update</span> file for SE Loader.
+                              </p>
+                           </li>
+                           <li>
+                              <p>If more errors are detected, the recycled CDR is sent back to the Suspense DC node, which changes the status to a suspended state and generates an <span class="bold">Update</span> file for SE Loader. 
+                              </p>
+                              <p>The recycled CDR continues through the suspense handling flow until either it is removed (<span class="bold">Written off</span>) by Suspense Management Center, or it is successful (<span class="bold">Succeeded</span>).
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+                  <p><a href="suspending-and-recycling-event-records1.html#GUID-A6CA8034-1503-4D49-BB95-2C65F8B97691__CJAFBFAF">Figure 1-1</a> shows the suspense handling flow of suspended and recycled event CDRs.
+                  </p>
+                  <div class="figure" id="GUID-A6CA8034-1503-4D49-BB95-2C65F8B97691__CJAFBFAF">
+                     <p class="titleinfigure">Figure 1-1 Record Suspense Handling Flow</p><img height="485" width="599" src="img/srm_suspense_cdr.gif" alt="Description of Figure 1-1 follows" title="Description of Figure 1-1 follows" longdesc="img_text/srm_suspense_cdr.html"><br><a href="img_text/srm_suspense_cdr.html">Description of "Figure 1-1 Record Suspense Handling Flow"</a></div>
+                  <!-- class="figure" -->
+               </div>
+            </div><a id="BRMSU618"></a><a id="BRMSU617"></a><a id="BRMSU618"></a><a id="BRMSU617"></a><div class="props_rev_3"><a id="GUID-46EA25D2-62B9-467F-9EE9-AF2FC2E50AC9" name="GUID-46EA25D2-62B9-467F-9EE9-AF2FC2E50AC9"></a><h3 id="BRMSU-GUID-46EA25D2-62B9-467F-9EE9-AF2FC2E50AC9" class="sect3">Suspense Handling Workflow for a Batch of Records</h3>
+               <div>
+                  <p>The suspense handling workflow for processing a suspended batch file is as follows:</p>
+                  <ol>
+                     <li>
+                        <p>In Offline Mediation Controller, a node that processes records as files detects errors in the file. The node manager counts how many records have errors, and when a threshold percentage value is reached, the entire file is rejected. You set the threshold value in the node manager configuration file.</p>
+                     </li>
+                     <li>
+                        <p>The file-level transaction threshold is configured in the Node Manager configuration file. The file-level transaction threshold determines what percentage of records in a file can be suspended before the entire input file is rejected. </p>
+                     </li>
+                     <li>
+                        <p>If the file is rejected, the suspended batch file is put into a reject directory and information on the batch CDR file's suspension is written to a file.</p>
+                     </li>
+                     <li>
+                        <p>The NAR CC node collects failed records and sends them to the Suspense DC node.</p>
+                     </li>
+                     <li>
+                        <p>The Suspense DC node generates <span class="bold">Create</span> files and <span class="bold">Update</span> files.
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Create files contain records that have not been suspended before.</p>
+                           </li>
+                           <li>
+                              <p>Update files contain records that have been suspended before.</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>The Suspense DC node sends the file to the BRM Suspended Event (SE) Loader. </p>
+                     </li>
+                     <li>
+                        <p>The SE Loader loads the suspended events into <span class="bold">/suspended_usage</span> objects in the BRM database. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>You use Suspense Manager Center or the <span class="bold">pin_recycle</span> utility to process the suspended records. In either case, the record is sent to the Oracle AQ queue.
+                        </p>
+                        <p>Instead of recycling the batch, you can delete it or write it off (you cannot archive only batches).</p>
+                     </li>
+                     <li>
+                        <p>The Recycle AQ Job CC node polls the Oracle AQ and receives the recycled records.</p>
+                     </li>
+                     <li>
+                        <p>The Recycle AQ Job CC node sends the records to the Recycle EP node to continue processing.</p>
+                     </li>
+                     <li>
+                        <p>The Recycle EP node uses the job ID message from the Recycle AQ Job CC node to retrieve the resubmitted batch and returns the suspended batch CDR file back to the input stream of the file-based CC node. </p>
+                     </li>
+                     <li>
+                        <p>The file-based CC node continues processing the suspended batch CDR file:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>If no more errors are detected, the records from the suspended batch are distributed to the target system, such as, ECE for rating. Also, the resubmitted batch goes back to the Suspense DC node, which changes the status to a succeeded state and generates an <span class="bold">Update</span> file for SB Loader.
+                              </p>
+                           </li>
+                           <li>
+                              <p>If more errors are detected, the resubmitted batch is sent back to the Suspense DC node, which changes the status to a suspended state and generates an <span class="bold">Update</span> file for SB Loader. 
+                              </p>
+                              <p>The resubmitted batch continues through the suspense handling flow until either it is removed (<span class="bold">Written off</span>) by Suspense Management Center, or it is successful (<span class="bold">Succeeded</span>).
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+                  <p><a href="suspending-and-recycling-event-records1.html#GUID-46EA25D2-62B9-467F-9EE9-AF2FC2E50AC9__CJADIEII">Figure 1-2</a> shows the suspense handling flow of suspended and resubmitted batch records.
+                  </p>
+                  <div class="figure" id="GUID-46EA25D2-62B9-467F-9EE9-AF2FC2E50AC9__CJADIEII">
+                     <p class="titleinfigure">Figure 1-2 Batch Suspense Handling Flow</p><img height="488" width="599" src="img/srm_suspense_batch_cdr.gif" alt="Description of Figure 1-2 follows" title="Description of Figure 1-2 follows" longdesc="img_text/srm_suspense_batch_cdr.html"><br><a href="img_text/srm_suspense_batch_cdr.html">Description of "Figure 1-2 Batch Suspense Handling Flow"</a></div>
+                  <!-- class="figure" -->
+               </div>
+            </div><a id="BRMSU619"></a><a id="BRMSU619"></a><div class="sect2"><a id="GUID-0F963BA2-CCB0-40A3-AD66-3D20A7032940" name="GUID-0F963BA2-CCB0-40A3-AD66-3D20A7032940"></a><h3 id="BRMSU-GUID-0F963BA2-CCB0-40A3-AD66-3D20A7032940" class="sect3">About Recycling Suspended Records after Rating Interruptions</h3>
+               <div>
+                  <p>Some BRM functionality temporarily interrupts and then restarts rating. These programs and features use <span class="bold">pin_recycle</span> to recycle records when the interruption is over. These features, such as account migration, temporarily stop rating by suspending calls that come in during the interruption. As these call records arrive, they are appended with a recycle key. When the interruption is over, you use <span class="bold">pin_recycle</span> to rate all the stored calls that contain that recycle key. You can further configure this feature by using any number of different recycle keys to control when suspended records get recycled.
+                  </p>
+                  <p>The <span class="bold">-k </span><span class="italic">recycle key </span>option directs <span class="bold">pin_recycle</span> to search for all records that contain a specific recycle key string and a status of <span class="bold">suspended</span>, and queues them for rating. The BRM feature that suspends records determines which records contain the same recycle key and need to be recycled together. This gives <span class="bold">pin_recycle</span> the flexibility to selectively restrict recycling to just the records with specific characteristics.
+                  </p>
+                  <p>For example, the account migration feature moves groups of accounts across databases, and must temporarily stop rating for each group of accounts while they are being moved. Account migration uses internal job IDs to keep track of the accounts being moved, and it also uses these job IDs in the recycle keys for suspended records associated with those same accounts. </p>
+               </div>
+            </div><a id="BRMSU620"></a><a id="BRMSU620"></a><div class="props_rev_3"><a id="GUID-9ECD004D-7362-463B-9852-F9BE549ED932" name="GUID-9ECD004D-7362-463B-9852-F9BE549ED932"></a><h3 id="BRMSU-GUID-9ECD004D-7362-463B-9852-F9BE549ED932" class="sect3">About Implementing Suspense and Recycle</h3>
+               <div>
+                  <p>To implement suspending and recycling records, you configure functions in Offline Mediation Controller, and on the BRM Server.</p>
+                  <p>The configuration tasks on Offline Mediation Controller are:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Configure nodes to send failed records and batches to the NAR CC node.</p>
+                     </li>
+                     <li>
+                        <p>Create the NAR CC and Suspense DC Node Chain. This node chain receives failed records and batch files and sends them to SE Loader and SB Loader.</p>
+                     </li>
+                     <li>
+                        <p>Create the Recycle AQ Job CC and Recycle EP Node Chain. This node chain receives recycled records and batches and sends them back into the original record processing node chain.</p>
+                     </li>
+                  </ul>
+                  <p>For information about configuring Offline Mediation Controller node chains, see the Offline Mediation Controller documentation and the Offline Mediation Controller Administration client Online Help.</p>
+                  <p>The configuration tasks on the BRM server are:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Configure how suspended records and batches are loaded into the BRM database.</p>
+                     </li>
+                     <li>
+                        <p>Configure how recycled records and batches are sent to Offline Mediation Controller</p>
+                     </li>
+                     <li>
+                        <p>Enable Suspense Manager to handle custom data.</p>
+                     </li>
+                     <li>
+                        <p>Configure debugging and performance options.</p>
+                     </li>
+                  </ul>
+                  <p>See "<a href="configuring-suspense-and-recycle-brm-server1.html#GUID-16537377-0D97-4191-BDD9-866954F20234">Configuring Suspense and Recycle on the BRM Server</a>."
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

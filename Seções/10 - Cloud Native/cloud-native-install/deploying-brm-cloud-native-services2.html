@@ -1,0 +1,204 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Deploying BRM Cloud Native Services">
+      <meta name="abstract" content="Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.">
+      <meta name="description" content="Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.">
+      <meta name="description" content="Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.">
+      <title>Deploying BRM Cloud Native Services</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Deployment Guide">
+      <meta property="og:description" content="Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Deployment Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-deployment-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:31-07:00">
+      <meta name="dcterms.title" content="Cloud Native Deployment Guide">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86189-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-ece-services.html" title="Previous" type="text/html">
+      <link rel="next" href="deploying-into-oracle-cloud-infrastructure2.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNV">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Deploying BRM Cloud Native Services","description":"Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-ece-services.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="deploying-into-oracle-cloud-infrastructure2.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606" name="GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606"></a>
+         
+         <h2 id="BRMNV-GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606" class="sect2"><span class="enumeration_chapter">11 </span>Deploying BRM Cloud Native
+        Services
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to deploy Oracle Communications Billing and Revenue Management
+        (BRM) cloud native services by running the Helm install command.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606__UL_W4C_1JZ_5QB">
+                  <li><a href="deploying-brm-cloud-native-services2.html#GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B">Deploying BRM Cloud Native Services</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B" name="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B"></a><h3 id="BRMNV-GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B" class="sect3">Deploying BRM Cloud Native
+        Services</h3>
+               <div>
+                  <div class="infoboxnote" id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B__GUID-98E6EA60-7F1D-4036-A9C7-3BA169E7D606">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>The <span class="bold">oc-cn-init-db-helm-chart</span> and <span class="bold">oc-cn-helm-chart</span> charts
+                must be deployed in different namespaces.
+                     </p>
+                     
+                  </div>
+                  <p>To deploy BRM cloud native services, do this:</p>
+                  <ol id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B__OL_PV5_3SJ_X3B">
+                     <li id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B__LI_DRY_N4T_JLB">
+                        
+                        <p>Create a namespace for the BRM Helm chart.</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl create namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                        <p>where <span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                    Kubernetes objects for the BRM Helm chart.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate the content of your Helm charts by using the <span class="bold">Helm
+                        lint</span> command.
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B__UL_PXF_ZZQ_5PB">
+                           <li>
+                              
+                              <p>For Helm 3.6.0 and later releases, enter these commands from
+                            the <span class="bold">helmcharts</span> directory:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm lint --strict oc-cn-helm-chart</span> <span class="bold">--values oc-cn-helm-chart/values.yaml --values </span><span class="italic">OverrideValuesFile</span>
+<span class="bold">helm lint --strict oc-cn-ece-helm-chart</span><span class="bold"> --values oc-cn-ece-helm-chart/values.yaml --values </span><span class="italic">OverrideValuesFile</span><span class="bold">
+helm lint --strict oc-cn-op-job-helm-chart</span> <span class="bold">--values oc-cn-op-job-helm-chart/values.yaml</span> <span class="bold">--values </span><span class="italic">OverrideValuesFile</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>For previous Helm releases, enter these commands from the
+                                <span class="bold">helmcharts</span> directory:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm lint --strict oc-cn-helm-chart
+</span><span class="bold">helm lint --strict oc-cn-ece-helm-chart</span><span class="bold">
+helm lint --strict oc-cn-op-job-helm-chart</span></pre>
+                              </li>
+                        </ul>
+                        
+                        <p>You'll see this if the commands complete successfully:</p>
+                        <pre class="oac_no_warn" dir="ltr">3 chart(s) listed, no failures</pre>
+                        </li>
+                     <li>
+                        
+                        <p>If you are using Pricing Design Center (PDC), Billing Care, the
+                    Billing Care REST API, Web Services Manager, or Business Operations Center, do
+                    this:</p>
+                        
+                        <ol type="a" id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B__OL_IRB_124_YMB">
+                           <li>
+                              
+                              <p>Ensure BRM images are available and BRM is deployed successfully, for PDC
+                            pods to deploy successfully</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Direct WebLogic Kubernetes Operator to monitor the BRM
+                            namespace:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade weblogic-operator  weblogic-operator/weblogic-operator \     
+--namespace </span><span class="italic">Operator</span><span class="bold"> \     
+--reuse-values \     
+--set "domainNamespaces={</span><span class="italic">BrmNameSpace</span><span class="bold">}" \     
+--wait</span></pre>
+                              <p>where <span class="italic">Operator</span> is the namespace you created for
+                            WebLogic Kubernetes Operator as part of the prerequisite tasks.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Create WebLogic domains by entering this command from the
+                                <span class="bold">helmcharts</span> directory:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install</span> <span class="italic">OpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></pre>
+                              <p>where <span class="italic">OpJobReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-op-job-helm-chart</span> and is used to track this
+                            installation instance. It must be different from the one used for the
+                            BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p id="GUID-4BD07C8B-4A77-4B49-A7A1-D897BFAB069B__P_GZL_J2W_KNB">Install BRM cloud native services by entering this
+                    command from the <span class="bold">helmcharts</span> directory:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                        <p>where <span class="italic">BrmReleaseName</span> is the release name for
+                        <span class="bold">oc-cn-helm-chart</span> and is used to track this installation instance. It
+                    must be different from the one used for <span class="bold">oc-cn-init-db-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>To install the ECE cloud native service, enter this command from the
+                        <span class="bold">helmcharts</span> directory:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></pre>
+                        <p>where <span class="italic">EceReleaseName</span> is the release name for
+                        <span class="bold">oc-cn-ece-helm-chart</span> and is used to track this installation instance.
+                    It must be different from the one used for the BRM Helm chart.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

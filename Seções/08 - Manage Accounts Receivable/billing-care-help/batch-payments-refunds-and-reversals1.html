@@ -1,0 +1,2087 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Batch Payments, Refunds, and Reversals">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-5BA43EDC-B53C-4AE1-BF53-4888D147E707">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>Batch Payments, Refunds, and Reversals</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Billing Care Online Help">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Billing Care Online Help">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="billing-care-online-help.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:15-07:00">
+      <meta name="dcterms.title" content="Billing Care Online Help">
+      <meta name="dcterms.dateCopyrighted" content="2018, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86202-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="billing1.html" title="Previous" type="text/html">
+      <link rel="next" href="payments1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BILLING-CARE-HELP">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Batch Payments, Refunds, and Reversals","datePublished":"2024-02-09 06:08:18 GMT","dateModified":"2024-09-12 14:42:06 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="billing1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="payments1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Billing Care Online Help</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Batch Payments, Refunds, and Reversals</li>
+            </ol>
+            <a id="GUID-5BA43EDC-B53C-4AE1-BF53-4888D147E707" name="GUID-5BA43EDC-B53C-4AE1-BF53-4888D147E707"></a><a id="CCOHL362"></a><a id="CCOHL362"></a>
+            
+            <h2 id="CCOHL-GUID-5BA43EDC-B53C-4AE1-BF53-4888D147E707" class="sect2"><span class="enumeration_chapter">8 </span>Batch Payments, Refunds, and Reversals
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>You can process customer payments collected by banks and payment processors by
+                                    providing batch payment files to Billing Care for allocation to
+                                    customer accounts. Batch payment files are text files containing
+                                    payment information, such as account number, payment amount, and
+                                    payment date, in delimiter-separated rows.</p>
+               <p>Starting in Release 15.0.1, you can also create and process batches for
+                                    payments, refunds, and reversals in Billing Care. Using this
+                                    method, you can also import files and manually edit and process
+                                    them. You can create and edit templates for processing batches
+                                    as well.</p>
+               <p>For more information, see the following topics:</p>
+               <ul style="list-style-type: disc;" id="GUID-5BA43EDC-B53C-4AE1-BF53-4888D147E707__UL_M5P_ZXK_3BC">
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-82927C5F-97B7-4EBF-9DA3-7284B18CA7A6">Importing a Batch Payment File</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-8F7E2C14-343D-49C1-92B4-EE7AE9F4CC78">About Batch Payment Template Files</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-55C79DCB-4AB7-43BB-9FCE-8B1F614C23D8">Creating, Editing, and Processing Payment, Refund, and Reversal Batches (Release 15.0.1 or later)</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-7E7ABAF8-9E9A-4D2A-8F6B-1D98A5104E8C">Working with Batch Templates (Release 15.0.1 or later)</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B">Create Batch Page (Release 15.0.1 or later)</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92">Create or Edit Template Page (Release 15.0.1 or later)</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618">Search Dialog Box (Release 15.0.1 or later)</a></li>
+                  <li><a href="batch-payments-refunds-and-reversals1.html#GUID-2046D559-7838-47B7-9688-DCC4462C4E82">Suspend Payment Dialog Box (Release 15.0.1 or later)</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-82927C5F-97B7-4EBF-9DA3-7284B18CA7A6" name="GUID-82927C5F-97B7-4EBF-9DA3-7284B18CA7A6"></a><h3 id="CCOHL-GUID-82927C5F-97B7-4EBF-9DA3-7284B18CA7A6" class="sect3">Importing a Batch Payment File</h3>
+               <div>
+                  <p>You can upload payment files created externally either by placing them in the
+                        appropriate directory or by uploading them manually</p>
+                  <p>The following sections contain information about methods of creating
+                        or importing a batch payment file:</p>
+                  <ul style="list-style-type: disc;" id="GUID-82927C5F-97B7-4EBF-9DA3-7284B18CA7A6__UL_GBS_QWG_2BC">
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-35A95AE7-7EF4-4EEB-877A-FAA2F80F69F7">About Batch Payment File Directories</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-BF9A56B6-5E23-4A8D-8F73-6C7CFC533AB0">About Batch Payment File Names</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-350DE4DA-F364-45B1-B318-C082753252BF">Configuring Auto Processing of Batch Payment Files</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-211D243E-BCDB-44F2-848D-9D595D8257B0">Processing Payments in Foreign Currencies</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-BEF7F292-C8AB-47D7-90E7-0C205738F3AC">Uploading Batch Payment Files to the Billing Care Server</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD">Importing Batch Payment Files Manually Using Billing Care</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-BAC88BA0-4067-4BD5-97E8-BC1379CCB266">Viewing Imported File Status and Errors</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-9EC48A9E-154F-4F15-8639-59E11887C4B0">Reversing Failed Batch Payments</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-FDCE0FAF-B7D4-4738-B8DD-6E4725E70625">Viewing Batch Payment Processing History</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-81FFFE60-5704-4D80-9EAD-C927B6B38915">Viewing Suspended Batch Payments</a></li>
+                  </ul>
+               </div><a id="CCOHL363"></a><a id="CCOHL363"></a><div class="props_rev_3"><a id="GUID-35A95AE7-7EF4-4EEB-877A-FAA2F80F69F7" name="GUID-35A95AE7-7EF4-4EEB-877A-FAA2F80F69F7"></a><h4 id="CCOHL-GUID-35A95AE7-7EF4-4EEB-877A-FAA2F80F69F7" class="sect4">About Batch Payment File Directories</h4>
+                  <div>
+                     <p>Billing Care stores uploaded and imported batch payment files in the following directories on the Billing Care server:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="italic">Middleware_home</span>/<span class="bold">BatchPaymentFiles/unprocessed</span> contains unprocessed files
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="italic">Middleware_home</span>/<span class="bold">BatchPaymentFiles/processed</span> contains processed files
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="italic">Middleware_home</span>/<span class="bold">BatchPaymentFiles/processing</span> contains processing files
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="italic">Middleware_home</span>/<span class="bold">BatchPaymentFiles/error</span> contains files with processing failures 
+                           </p>
+                        </li>
+                     </ul>
+                     <p>where <span class="italic">Middleware_home</span> is the home directory of the Oracle WebLogic Server installation where Billing Care is installed. 
+                     </p>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-BF9A56B6-5E23-4A8D-8F73-6C7CFC533AB0" name="GUID-BF9A56B6-5E23-4A8D-8F73-6C7CFC533AB0"></a><h4 id="CCOHL-GUID-BF9A56B6-5E23-4A8D-8F73-6C7CFC533AB0" class="sect4">About Batch Payment File Names</h4>
+                  <div>
+                     <p>Each batch payment file that you upload and import into Billing Care must have a
+            unique file name. Otherwise, the batch payment file fails.</p>
+                     <p>Sometimes, you may need to re-import the same batch payment file into Billing
+            Care, such as after you correct errors in its content. To maintain auditing data, rename
+            the batch payment file before you import it into Billing Care again.</p>
+                  </div>
+               </div><a id="CCOHL364"></a><a id="CCOHL364"></a><div class="props_rev_3"><a id="GUID-350DE4DA-F364-45B1-B318-C082753252BF" name="GUID-350DE4DA-F364-45B1-B318-C082753252BF"></a><h4 id="CCOHL-GUID-350DE4DA-F364-45B1-B318-C082753252BF" class="sect4">Configuring Auto Processing of Batch Payment Files</h4>
+                  <div>
+                     <p>Configure Billing Care to either automatically process transferred batch payment
+            files or require manual processing in the Batch Payment interface. This setting applies
+            to batch files uploaded to the Billing Care server or imported in the Batch Payment
+            interface.</p>
+                     <div class="infoboxnote" id="GUID-350DE4DA-F364-45B1-B318-C082753252BF__GUID-4682BD65-428A-4F76-935F-C18A3FA72EBD">
+                        <p class="notep1">Note:</p>
+                        <p>When auto processing is enabled, Billing Care continues to automatically process files uploaded or imported even when Batch Payment interface browser sessions are closed.</p>
+                     </div>
+                     <p>To configure Billing Care auto processing behavior:</p>
+                     <ol>
+                        <li>
+                           <p>Log into Billing Care.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Batch Payment</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Auto Process</span> to enable or disable auto processing of batch files immediate after upload.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="CCOHL370"></a><a id="CCOHL370"></a><div class="props_rev_3"><a id="GUID-211D243E-BCDB-44F2-848D-9D595D8257B0" name="GUID-211D243E-BCDB-44F2-848D-9D595D8257B0"></a><h4 id="CCOHL-GUID-211D243E-BCDB-44F2-848D-9D595D8257B0" class="sect4">Processing Payments in Foreign Currencies</h4>
+                  <div>
+                     <p>Billing Care can process batch payment files in a currency different from an
+                                                account's primary currency if the connected BRM
+                                                system has been configured with currency conversion
+                                                rates. An error is displayed if a batch payment file
+                                                contains payments for accounts in a currency
+                                                different from the accounts' profile currency.</p>
+                     <p>See "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/billing-care-help&amp;id=BRMCU675" target="_blank">Changing
+                Currency Conversion Rates</a>" in<span class="italic"> BRM Managing Customers</span> for more
+            information about configuring currency conversion rates.
+                     </p>
+                  </div>
+               </div><a id="CCOHL366"></a><a id="CCOHL366"></a><div class="props_rev_3"><a id="GUID-BEF7F292-C8AB-47D7-90E7-0C205738F3AC" name="GUID-BEF7F292-C8AB-47D7-90E7-0C205738F3AC"></a><h4 id="CCOHL-GUID-BEF7F292-C8AB-47D7-90E7-0C205738F3AC" class="sect4">Uploading Batch Payment Files to the Billing Care Server</h4>
+                  <div>
+                     <p>Upload batch payment files in supported formats to the following directory on your Billing Care server:</p>
+                     <p><span class="italic">Middleware_home</span>/<span class="bold">BatchPaymentFiles/unprocessed</span></p>
+                     <p>where <span class="italic">Middleware_home</span> is the home directory of the Oracle WebLogic Server installation where Billing Care is installed. This is the default location for unprocessed batch payment files. The Billing Care installation allows specifying an alternative location. Confirm with your administrator to determine where your unprocessed folder is located.
+                     </p>
+                     <p>Batch payment files placed into the unprocessed folder are uploaded into Billing Care and viewable in the Batch Payment interface.</p>
+                     <p>To view uploaded files:</p>
+                     <ol>
+                        <li>
+                           <p>Log into Billing Care</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Batch Payment</span>.
+                           </p>
+                           <div class="infoboxnote" id="GUID-BEF7F292-C8AB-47D7-90E7-0C205738F3AC__GUID-FBAAA0DB-99BE-4367-A486-04512CBFF2F2">
+                              <p class="notep1">Note:</p>
+                              <p>If Auto Process is enabled, uploaded batch payment files are automatically processed by Billing Care.</p>
+                           </div>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="CCOHL367"></a><a id="CCOHL367"></a><div class="props_rev_3"><a id="GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD" name="GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD"></a><h4 id="CCOHL-GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD" class="sect4">Importing Batch Payment Files Manually Using Billing Care</h4>
+                  <div>
+                     <p>To manually import and process batch payment files:</p>
+                     <ol>
+                        <li>
+                           <p>Log into Billing Care.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Batch Payment</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Import</span> to upload a batch payment file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Select the batch payment file.</p>
+                           
+                           <div class="infoboxnote" id="GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD__GUID-A3B36E88-B338-4A5C-981D-278D00E72D7B">
+                              <p class="notep1">Note:</p>If your batch file includes any non-standard data in the header area, it will
+                    be ignored. Standard header data which must be named which must have the exact
+                    name listed below:
+                              <ul style="list-style-type: disc;" id="GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD__UL_WN3_1QR_MBC">
+                                 <li>Locale</li>
+                                 <li>Batch Date</li>
+                                 <li>Batch Total</li>
+                                 <li>Currency ID</li>
+                                 <li>Channel</li>
+                                 <li>Batch Size</li>
+                                 <li>Batch Name</li>
+                                 <li>Lockbox ID</li>
+                                 <li>Lockbox Date</li>
+                              </ul>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Open</span>.
+                           </p>
+                           <p>The payment file is imported and listed as <span class="bold">Unprocessed</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>(Optional) Click <span class="bold">File Details</span> to view general information about the payment file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">View File</span> to confirm the contents of your payment file.
+                           </p>
+                           <p>The payment file is rendered in a separate tab or window.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Process</span> to process the batch payment.
+                           </p>
+                           <p>Billing Care processes the batch payment file.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="CCOHL368"></a><a id="CCOHL368"></a><div class="props_rev_3"><a id="GUID-BAC88BA0-4067-4BD5-97E8-BC1379CCB266" name="GUID-BAC88BA0-4067-4BD5-97E8-BC1379CCB266"></a><h4 id="CCOHL-GUID-BAC88BA0-4067-4BD5-97E8-BC1379CCB266" class="sect4">Viewing Imported File Status and Errors</h4>
+                  <div>
+                     <p>Uploaded and imported batch payment files are displayed as summary cards, each containing a status, in the <span class="bold">Active</span> tab of the Batch Payment interface. The displayed status indicates which Billing Care server batch payment folder a file is currently located in. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-35A95AE7-7EF4-4EEB-877A-FAA2F80F69F7">About Batch Payment File Directories</a>"</span> for more information of file locations.
+                     </p>
+                     <p>Billing Care displays each payment batch in either the Unprocessed or Processed areas of the Batch Payment interface.</p>
+                     <p>The Unprocessed area includes:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Files that have been transferred but not manually processed</p>
+                        </li>
+                        <li>
+                           <p>Files currently being processed by Billing Care</p>
+                        </li>
+                        <li>
+                           <p>Files placed into error status</p>
+                        </li>
+                     </ul>
+                     <p>The Processed area includes all successfully processed batch payment files from the
+            past 24 hours. Select the <span class="bold">Stay on This Page if Suspended Payments Remain</span> check
+            box to retain processed payments containing outstanding suspended payments until all
+            suspended payments in the batch have been resolved. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-81FFFE60-5704-4D80-9EAD-C927B6B38915">Viewing Suspended Batch Payments</a>"</span> for more information on suspended batch payments.
+                     </p>
+                  </div><a id="CCOHL369"></a><a id="CCOHL369"></a><div class="props_rev_3"><a id="GUID-A2823EE3-1FD7-4F38-98D7-9FD29FB66740" name="GUID-A2823EE3-1FD7-4F38-98D7-9FD29FB66740"></a><h5 id="CCOHL-GUID-A2823EE3-1FD7-4F38-98D7-9FD29FB66740" class="sect5">About Batch Processing Errors</h5>
+                     <div>
+                        <p>Unprocessed failed batch payment files result from one of the following errors. </p>
+                        <div class="tblformal" id="GUID-A2823EE3-1FD7-4F38-98D7-9FD29FB66740__GUID-948EAF87-5DF4-4472-8F30-58F307D1246D">
+                           <table cellpadding="4" cellspacing="0" class="Formal" title summary="Contains Billing Care batch payment processing errors." width="100%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="31%" id="d19742e458">Error</th>
+                                    <th align="left" valign="bottom" width="69%" id="d19742e461">Description</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d19742e466" headers="d19742e458 ">
+                                       <p>Older Version Found</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d19742e466 d19742e461 ">
+                                       <p>An older version of the same batch payment file has been previously loaded and not
+                                processed. When prompted, do one of the following:</p>
+                                       
+                                       <ul style="list-style-type: disc;" id="GUID-A2823EE3-1FD7-4F38-98D7-9FD29FB66740__UL_YQ3_5NN_MNB">
+                                          <li>
+                                             
+                                             <p>Click <span class="bold">Continue</span> to have Billing Care overwrite the
+                                        older file version with the newly imported version. In this
+                                        case, you will lose the previous file data and auditing will
+                                        not be possible.
+                                             </p>
+                                             
+                                          </li>
+                                          <li>
+                                             
+                                             <p>Click <span class="bold">Cancel</span> to leave the file unprocessed. To
+                                        maintain auditing data, rename the batch payment file and
+                                        then upload or import the file again.
+                                             </p>
+                                             
+                                          </li>
+                                       </ul>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d19742e491" headers="d19742e458 ">
+                                       <p>Processing Error</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d19742e491 d19742e461 ">
+                                       <p>A Billing Care system error or connection failure occurred. Clear the error and
+                                retry processing. Contact your administrator if the problem
+                                persists.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d19742e498" headers="d19742e458 ">
+                                       <p>Threshold Exceeded</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d19742e498 d19742e461 ">
+                                       <p>The number of suspended payments in a batch has exceeded a preconfigured threshold.
+                                Successful allocations in the payment batch are rolled back. Check
+                                the batch payment file for errors before reattempting
+                                processing.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d19742e505" headers="d19742e458 ">
+                                       <p>Unknown Bank</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d19742e505 d19742e461 ">
+                                       <p>The batch payment file is readable but cannot be processed due to an
+                                unknown/unidentifiable bank. This error occurs when a valid template
+                                for the batch payment file cannot be determined. A list of valid
+                                templates is shown. If the file complies with an existing template,
+                                select the template and click <span class="bold">Retry</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d19742e515" headers="d19742e458 ">
+                                       <p>Unrecognizable File Type</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d19742e515 d19742e461 ">
+                                       <p>The file uploaded or imported is not a recognizable batch payment file.</p>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <!-- class="inftblhruleinformal" -->
+                     </div>
+                  </div>
+               </div><a id="CCOHL373"></a><a id="CCOHL373"></a><div class="props_rev_3"><a id="GUID-9EC48A9E-154F-4F15-8639-59E11887C4B0" name="GUID-9EC48A9E-154F-4F15-8639-59E11887C4B0"></a><h4 id="CCOHL-GUID-9EC48A9E-154F-4F15-8639-59E11887C4B0" class="sect4">Reversing Failed Batch Payments</h4>
+                  <div>
+                     <p>Use Billing Care's batch payment functionality to reverse multiple failed payments within a batch processing file. Failed batch processing files contain a list of payments and amounts by payment ID instead of account number. </p>
+                     <p>To reverse a batch of failed payments, upload a batch processing file that complies with the Failed payment template and follow the same procedures for either <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-5F735809-37AB-47C0-ADD7-32D0D6DB65FD">Importing Batch Payment Files Manually Using Billing Care</a>"</span> or <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-350DE4DA-F364-45B1-B318-C082753252BF">Configuring Auto Processing of Batch Payment Files</a>"</span> for uploading reversal batch payment files. Billing Care identifies the payment IDs listed in the batch processing file and reverses the listed amount.
+                     </p>
+                     <p>Individual payments can be reversed when viewing an account. See <span class="q">"<a href="payments1.html#GUID-A8798B18-02F1-45CB-B506-E21A6C3D9EEA">Reversing a Payment</a>"</span> for more information on reversing payments when viewing an account.
+                     </p>
+                  </div>
+               </div><a id="CCOHL371"></a><a id="CCOHL371"></a><div class="props_rev_3"><a id="GUID-FDCE0FAF-B7D4-4738-B8DD-6E4725E70625" name="GUID-FDCE0FAF-B7D4-4738-B8DD-6E4725E70625"></a><h4 id="CCOHL-GUID-FDCE0FAF-B7D4-4738-B8DD-6E4725E70625" class="sect4">Viewing Batch Payment Processing History</h4>
+                  <div>
+                     <p>The batch payments <span class="bold">History</span> tab includes information on:
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Currency totals</p>
+                        </li>
+                        <li>
+                           <p>Number of records</p>
+                        </li>
+                        <li>
+                           <p>Process completion date</p>
+                        </li>
+                        <li>
+                           <p>Processing duration</p>
+                        </li>
+                        <li>
+                           <p>Queue duration</p>
+                        </li>
+                        <li>
+                           <p>Source</p>
+                        </li>
+                     </ul>
+                     <p>To view batch payments history:</p>
+                     <ol>
+                        <li>
+                           <p>Click <span class="bold">Batch Payment</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Select <span class="bold">History</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Sort batch payment processing history using the <span class="bold">Sort</span> list.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="CCOHL372"></a><a id="CCOHL372"></a><div class="props_rev_3"><a id="GUID-81FFFE60-5704-4D80-9EAD-C927B6B38915" name="GUID-81FFFE60-5704-4D80-9EAD-C927B6B38915"></a><h4 id="CCOHL-GUID-81FFFE60-5704-4D80-9EAD-C927B6B38915" class="sect4">Viewing Suspended Batch Payments</h4>
+                  <div>
+                     <p>Payments within a batch that Billing Care cannot apply to a customer account are automatically placed into suspense. Payments can be suspended due to improper information, such as account number, in the batch payment file. </p>
+                     <p>To view suspended payments in a processed payment batch:</p>
+                     <ol>
+                        <li>
+                           <p>Navigate to the Processed section in the Batch Payment interface.</p>
+                        </li>
+                        <li>
+                           <p>In the payment's card summary, click <span class="bold">Suspended</span>.
+                           </p>
+                           <p>The Payment Suspense interface with the suspended payments from the processed batch is displayed.</p>
+                        </li>
+                     </ol>
+                     <div class="infoboxnote" id="GUID-81FFFE60-5704-4D80-9EAD-C927B6B38915__GUID-2DF2CABD-FA7D-4F4B-AACB-4A8A0868BB0B">
+                        <p class="notep1">Note:</p>
+                        <p>The Suspended link is also available in the History tab of the Batch Payment interface for payment batches containing suspended payments.</p>
+                     </div>
+                     <p>See <span class="q">"<a href="payments1.html#GUID-ACB0A49B-0F3A-4522-8B18-3940A08C2FF8">Working with Suspended Payments</a>"</span> for more information on managing suspended payments.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="CCOHL365"></a><a id="CCOHL365"></a><div class="props_rev_3"><a id="GUID-8F7E2C14-343D-49C1-92B4-EE7AE9F4CC78" name="GUID-8F7E2C14-343D-49C1-92B4-EE7AE9F4CC78"></a><h3 id="CCOHL-GUID-8F7E2C14-343D-49C1-92B4-EE7AE9F4CC78" class="sect3">About Batch Payment Template Files</h3>
+               <div>
+                  <p>Batch files must conform to one of the following supported template formats:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Cash payment</p>
+                     </li>
+                     <li>
+                        <p>Check payment</p>
+                     </li>
+                     <li>
+                        <p>Failed payment</p>
+                     </li>
+                     <li>
+                        <p>Interbank pay order</p>
+                     </li>
+                     <li>
+                        <p>Postal order</p>
+                     </li>
+                     <li>
+                        <p>Wire-transfer payment</p>
+                     </li>
+                     <li>
+                        <p>Custom payment (configured with the Billing Care SDK)</p>
+                     </li>
+                  </ul>
+                  <p>Batch payment templates are installed during Billing Care installation. See your administrator for more information on ensuring your batch payment files are formatted according to a supported template or creating a custom template to support custom payment types. Billing Care will not process batch files that are not properly formatted.</p>
+                  <p>See "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/billing-care-help&amp;id=CCSDK419" target="_blank">Enabling
+                Custom Payment Types in Batch Processing</a>" in <span class="italic">Billing Care SDK Guide</span>
+            for more information on batch payment templates.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-55C79DCB-4AB7-43BB-9FCE-8B1F614C23D8" name="GUID-55C79DCB-4AB7-43BB-9FCE-8B1F614C23D8"></a><h3 id="CCOHL-GUID-55C79DCB-4AB7-43BB-9FCE-8B1F614C23D8" class="sect3">Creating, Editing, and Processing Payment,
+                Refund, and Reversal Batches (Release 15.0.1 or later)</h3>
+               <div>
+                  <p>Starting with Billing Care 15.0.1, you can edit the contents of batch files,
+                        whether you have imported them or created them in the Billing Care GUI. With
+                        this new mechanism, you can also provide refunds and reversals in batches in
+                        addition to payments.</p>
+                  <p>You can work with batches in the following ways:</p>
+                  <ul style="list-style-type: disc;" id="GUID-55C79DCB-4AB7-43BB-9FCE-8B1F614C23D8__UL_NMM_HYG_2BC">
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-4C3BF2D9-FA29-4DAB-9F63-AB111A2205F3">Creating a Record in a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7">Searching for Records to Add to a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780">Modifying a Record in a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1">Allocating Payments to Bills or Items</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-A6207C68-8E75-4A6E-AEA7-0494A6BAE7F7">Suspending a Payment in a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-305F118B-10DF-4D72-915D-0EA157388BE3">Removing Suspension from a Payment in a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1">Importing and Editing Batches Manually Using Billing Care</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B">Validating a Batch</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1">Exporting a Batch to a File</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-2C1304BB-3F09-4BDE-9254-145132B455DB">Submitting a Batch</a></li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-A2678AED-913D-4007-B127-FF51A6BE7029" name="GUID-A2678AED-913D-4007-B127-FF51A6BE7029"></a><h4 id="CCOHL-GUID-A2678AED-913D-4007-B127-FF51A6BE7029" class="sect4">Creating and Processing a Batch</h4>
+                  <div>
+                     <p>You can create a batch in Billing Care.</p>
+                     <p>To create a batch:</p>
+                     <ol id="GUID-A2678AED-913D-4007-B127-FF51A6BE7029__OL_L5X_W5M_1BC">
+                        <li>
+                           
+                           <p>Log into Billing Care and click <span class="bold">More Actions</span>. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Batch Payment.</span></p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">More Actions</span> and click <span class="bold">Create Batch</span>.
+                           </p>
+                           
+                           <p>The Create Batch dialog box appears. </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Continue</span> to continue without uploading a file to create
+                    a new batch.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Enter details for the batch such as <span class="bold">Number of Records, Projected
+                        Total Amount</span> in the Create Batch page. See <a href="batch-payments-refunds-and-reversals1.html#GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B">Create Batch Page (Release 15.0.1 or later)</a> for more details about the Create Batch page.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-A2678AED-913D-4007-B127-FF51A6BE7029__GUID-375641C7-B7DF-4908-9CBD-D6B894C42360">
+                              <p class="notep1">Note:</p>Type, Payment Method, Currency,
+                    Effective Date and Number of Records are populated by default but you can change
+                    them if required. The Batch ID field is read-only. It is automatically populated
+                    when the batch is submitted.
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Add records to the batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-4C3BF2D9-FA29-4DAB-9F63-AB111A2205F3">Creating a Record in a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>You can search for records to add to the batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7">Searching for Records to Add to a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>You can modify a record in a batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780">Modifying a Record in a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>You can allocate payments to bills or items in a batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1">Allocating Payments to Bills or Items</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>You can manually suspend records in a batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A6207C68-8E75-4A6E-AEA7-0494A6BAE7F7">Suspending a Payment in a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>You can remove suspension from manually suspended records in a batch. See
+                            <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-305F118B-10DF-4D72-915D-0EA157388BE3">Removing Suspension from a Payment in a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Validate the batch, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B">Validating a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>You can export the batch, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1">Exporting a Batch to a File</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Submit the batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-2C1304BB-3F09-4BDE-9254-145132B455DB">Submitting a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-4C3BF2D9-FA29-4DAB-9F63-AB111A2205F3" name="GUID-4C3BF2D9-FA29-4DAB-9F63-AB111A2205F3"></a><h4 id="CCOHL-GUID-4C3BF2D9-FA29-4DAB-9F63-AB111A2205F3" class="sect4">Creating a Record in a Batch</h4>
+                  <div>
+                     <p>You can create a record in a batch in Billing Care.</p>
+                     <p>To create a record in a batch:</p>
+                     <ol id="GUID-4C3BF2D9-FA29-4DAB-9F63-AB111A2205F3__OL_L5X_W5M_1BC">
+                        <li>
+                           
+                           <p>Create a batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Records in Batch table, click <span class="bold">Add Record</span> and add records to the
+                    table by filling details like <span class="bold">Payment Amount, Account Number</span>. See <a href="batch-payments-refunds-and-reversals1.html#GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B">Create Batch Page (Release 15.0.1 or later)</a> to learn about the fields in the table.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7" name="GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7"></a><h4 id="CCOHL-GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7" class="sect4">Searching for Records to Add to a
+        Batch</h4>
+                  <div>
+                     <p>You can search for a record in a batch through <span class="bold">Account</span> or <span class="bold">Bill</span>
+            details while adding an existing record to a batch.
+                     </p>
+                     <p>You can search for records or payments to add them to batch in the following ways:</p>
+                     <ul style="list-style-type: disc;" id="GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7__UL_O5W_V2X_3BC">
+                        <li><a href="batch-payments-refunds-and-reversals1.html#GUID-C9C708BF-E84A-4863-AA2E-5A6FF08B657A">Search for Records Through Accounts</a></li>
+                        <li><a href="batch-payments-refunds-and-reversals1.html#GUID-A1F1EDBF-1240-4F3F-A62E-1C0208189E59">Search for Records Through Bills</a></li>
+                        <li><a href="batch-payments-refunds-and-reversals1.html#GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD">Search for Payments in a Reversal Batch</a></li>
+                     </ul>
+                  </div>
+                  <div class="sect4"><a id="GUID-C9C708BF-E84A-4863-AA2E-5A6FF08B657A" name="GUID-C9C708BF-E84A-4863-AA2E-5A6FF08B657A"></a><h5 id="CCOHL-GUID-C9C708BF-E84A-4863-AA2E-5A6FF08B657A" class="sect5">Search for Records Through Accounts</h5>
+                     <div>
+                        <p>To search for a record by providing <span class="bold">Accounts</span> details:
+                        </p>
+                        <ol id="GUID-C9C708BF-E84A-4863-AA2E-5A6FF08B657A__OL_MWC_4WL_1BC">
+                           <li>
+                              
+                              <p>In the Create Batch page, select a row to activate the <span class="bold">Search</span>
+                    button at the top.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click the <span class="bold">Search</span> button to open the Search dialog box.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the Search dialog box, keep the default of <span class="bold">Accounts</span> in the
+                    list. Optionally, you can enter any of the details as search criteria.
+                              </p>
+                              
+                              <p>All fields are optional. If no criteria are entered, all accounts
+                    are fetched.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click the <span class="bold">Search</span> button to find all the matching
+                    accounts.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>You can clear existing search results and criteria by clicking the
+                        <span class="bold">Reset</span> button.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>When the results are fetched, select one of the accounts and press
+                        <span class="bold">Enter</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Add To Batch</span>.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-C9C708BF-E84A-4863-AA2E-5A6FF08B657A__GUID-DD5364AD-114B-4ABA-8714-93FB8938BA8C">
+                                 <p class="notep1">Note:</p>You can also double-click the
+                    desired record to add it to the batch.
+                              </div>
+                              
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-A1F1EDBF-1240-4F3F-A62E-1C0208189E59" name="GUID-A1F1EDBF-1240-4F3F-A62E-1C0208189E59"></a><h5 id="CCOHL-GUID-A1F1EDBF-1240-4F3F-A62E-1C0208189E59" class="sect5">Search for Records Through Bills</h5>
+                     <div>
+                        <p>To search for a record by providing <span class="bold">Bills</span> details:
+                        </p>
+                        <ol id="GUID-A1F1EDBF-1240-4F3F-A62E-1C0208189E59__OL_RWC_4WL_1BC">
+                           <li>
+                              
+                              <p>In the Create Batch page, select a row to activate the <span class="bold">Search</span>
+                    button at the top.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Search</span> to open the Search dialog box.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the Search dialog box, choose <span class="bold">Bills</span> from the list.
+                    Optionally, you can enter any of the details as search criteria.
+                              </p>
+                              
+                              <p>All fields are optional. If no criteria are entered, all bills are
+                    fetched.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Search</span> to find all the matching bills.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>You can clear existing search results and criteria by clicking the
+                        <span class="bold">Reset</span> button.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>When the results are fetched, select one of the Bills and press
+                        <span class="bold">Enter</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Add To Batch</span>.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-A1F1EDBF-1240-4F3F-A62E-1C0208189E59__GUID-1E9DE307-B8EE-48DB-9293-3E59896699CD">
+                                 <p class="notep1">Note:</p>You can also double-click the
+                    desired record to add it to batch.
+                              </div>
+                              
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD" name="GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD"></a><h5 id="CCOHL-GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD" class="sect5">Search for Payments in a Reversal
+        Batch</h5>
+                     <div>
+                        <p>In a reversal batch, you search only for payments which are not suspended or already
+            reversed.</p>
+                        <div class="infoboxnote" id="GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD__GUID-B6466886-DB86-4BA5-8403-7F81D740B0F2">
+                           <p class="notep1">Note:</p>The type of reversal batch
+            determines the payment being searched. For example, in a <span class="bold">"Check Reversal Batch"</span>
+            only check payments can be searched.
+                        </div>
+                        <p>To search for <span class="bold">Payments</span> in a <span class="bold">Reversal</span> type batch:
+                        </p>
+                        <ol id="GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD__OL_CJV_HLS_3BC">
+                           <li>
+                              
+                              <p>In the Create Batch page, change the batch <span class="bold">Type</span> to
+                        <span class="bold">Reversal</span>. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Select a row on the table to activate the <span class="bold">Search</span> button at the
+                    top.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click the <span class="bold">Search</span> button to open the Search dialog box.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the Search dialog box, you can search for any <span class="bold">Payment</span>.
+                    Optionally, you can enter any of the details as search criteria.
+                              </p>
+                              
+                              <p>All fields are optional. If no criteria are entered, all payments
+                    are fetched.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Search</span> button to find all the matching payments.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <div class="p">Click <span class="bold">Add to Batch</span> to add the desired record to batch.
+                                 <div class="infoboxnote" id="GUID-E439D655-A530-4E41-8DE2-1EEC9033AEDD__GUID-E4B0E928-04B5-475E-A687-BCDED7636498">
+                                    <p class="notep1">Note:</p>You can also double-click the
+                        record to add it to batch.
+                                 </div>
+                              </div>
+                              
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780" name="GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780"></a><h4 id="CCOHL-GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780" class="sect4">Modifying a Record in a Batch</h4>
+                  <div>
+                     <p></p>
+                     <p>To modify a record in a batch:</p>
+                     <ol id="GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780__OL_DK2_5YM_1BC">
+                        <li>
+                           
+                           <p>Access a batch. For more information, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> and <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1">Importing and Editing Batches Manually Using Billing Care</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the table, click the <span class="bold">Edit</span>
+                              <img id="GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780__IMAGE_EVM_SXC_GBC" height="40" width="42" src="img/ccohl_edit_icon.gif" alt="Edit icon" title="Edit icon"> button to modify a record in a batch.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780__GUID-B98B9D68-F22C-4240-A82D-A7C2DCB61019">
+                              <p class="notep1">Note:</p>You can also
+                                        edit a record by double-clicking the required row.
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Save.</span></p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1" name="GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1"></a><h4 id="CCOHL-GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1" class="sect4">Allocating Payments to Bills or Items</h4>
+                  <div>
+                     <p>You can allocate payments in Billing Care. If the payment is already allocated, you
+            can change the allocation using this method.</p>
+                     <p>To allocate payments to bills or items: </p>
+                     <ol id="GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1__OL_AXY_XYL_1BC">
+                        <li>
+                           
+                           <p>Access a batch. For more information, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> and <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1">Importing and Editing Batches Manually Using Billing Care</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the table, identify the row corresponding to the record you wish
+                    to allocate and click <span class="bold">Allocation</span>.
+                           </p>
+                           
+                           <p> The Allocate Payment dialog box appears with the details for the
+                    row, such as bill unit, bill ID, due date, and balance.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Allocate Payment dialog box, you can switch between <span class="bold">Simple View</span> for
+                    bill-level allocation and <span class="bold">Advanced View</span> for item-level allocation.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Enter the allocation amount which should be lesser than the unallocated amount
+                    and click <span class="bold">Allocate</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Save</span> or <span class="bold">Cancel</span> the changes you have made in any view.
+                           </p>
+                           
+                           <p> You can also <span class="bold">Reset</span> the changes in both the views.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-A6207C68-8E75-4A6E-AEA7-0494A6BAE7F7" name="GUID-A6207C68-8E75-4A6E-AEA7-0494A6BAE7F7"></a><h4 id="CCOHL-GUID-A6207C68-8E75-4A6E-AEA7-0494A6BAE7F7" class="sect4">Suspending a Payment in a Batch</h4>
+                  <div>
+                     <p>You can manually suspend a payment in Billing Care.</p>
+                     <p>To manually suspend a payment:</p>
+                     <ol id="GUID-A6207C68-8E75-4A6E-AEA7-0494A6BAE7F7__OL_Z5D_1YL_1BC">
+                        <li>Access a batch file. For more information, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> and <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1">Importing and Editing Batches Manually Using Billing Care</a>"</span></li>
+                        <li>(Optional) Click the <span class="bold">Validate</span> button to validate the records. 
+                        </li>
+                        <li>Click <span class="bold">More Actions </span>(three dots).
+                        </li>
+                        <li>You will get two options, <span class="bold">Suspend Payment</span>, and <span class="bold">Delete
+                    Record</span>. If the status is already Suspended or the records are not validated,
+                the <span class="bold">Suspend Payment</span> button is disabled.
+                        </li>
+                        <li>If you select <span class="bold">Suspend Payment</span>, select a Reason and add Comments in the
+                Suspend Payment dialog box. 
+                        </li>
+                        <li>Click <span class="bold">Suspend</span>. 
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-305F118B-10DF-4D72-915D-0EA157388BE3" name="GUID-305F118B-10DF-4D72-915D-0EA157388BE3"></a><h4 id="CCOHL-GUID-305F118B-10DF-4D72-915D-0EA157388BE3" class="sect4">Removing Suspension from a Payment in a
+        Batch</h4>
+                  <div>
+                     <p>You can remove suspension of a manually suspended payment in Billing Care.</p>
+                     <p>To remove manual suspension of a payment:</p>
+                     <ol id="GUID-305F118B-10DF-4D72-915D-0EA157388BE3__OL_MJX_GZL_1BC">
+                        <li>
+                           
+                           <p>Access a batch. For more information, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> and <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1">Importing and Editing Batches Manually Using Billing Care</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">More Actions </span> from the <span class="bold">Action Column</span> in the end of each
+                    row.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>From the list, select <span class="bold">Remove Suspension</span>.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1" name="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1"></a><h4 id="CCOHL-GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1" class="sect4">Importing and Editing Batches Manually Using
+        Billing Care</h4>
+                  <div>
+                     <p>You can edit imported batches in the same way as created batches using the
+            following mechanism.</p>
+                     <p>To manually import and edit batches:</p>
+                     <p> </p>
+                     <ol id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1__OL_LMF_XPW_FBC">
+                        <li>
+                           
+                           <p>Log into Billing Care.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Batch Payment.</span></p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">More Actions</span> and select <span class="bold">Create Batch</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Create Batch dialog box, click <span class="bold">Upload File</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Browse to and select the batch file and click <span class="bold">Continue</span>. Make
+                    sure that the batch name in your imported batch <span class="bold">.pmt</span> file is the same as
+                    the template name.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1__GUID-C79070B6-F42E-42AC-85BE-023D84BA02F7">
+                              <p class="notep1">Note:</p>If your batch file includes any non-standard data in the header area, it will
+                    be ignored. Standard header data which must be named which must have the exact
+                    name listed below:
+                              <ul style="list-style-type: disc;" id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1__UL_WN3_1QR_MBC">
+                                 <li>Locale</li>
+                                 <li>Batch Date</li>
+                                 <li>Batch Total</li>
+                                 <li>Currency ID</li>
+                                 <li>Channel</li>
+                                 <li>Batch Size</li>
+                                 <li>Batch Name</li>
+                                 <li>Lockbox ID</li>
+                                 <li>Lockbox Date</li>
+                              </ul>
+                           </div>
+                           
+                           <p>If the system can find a template that matches your batch file, the
+                        <span class="bold">Matching template ready for processing</span> option will be selected by
+                    default, and the <span class="bold">Select template</span> field will contain the name of the
+                    matching template. If not, the <span class="bold">Create Template</span> option will be selected by
+                    default.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Do one of the following:</p>
+                           
+                           <ol type="a" id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1__OL_MMF_XPW_FBC">
+                              <li>
+                                 
+                                 <p>To process the payment file with an existing template, click
+                                <span class="bold">Matching template ready for processing</span> and select a template
+                            from the <span class="bold">Select Template</span> list to use as the template you will use
+                            to process the file. If the system selected a template by default, you
+                            can select a different template if you want. Click <span class="bold">Continue</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To process the payment file with a template that you create
+                            from scratch, click <span class="bold">Create template</span>, click <span class="bold">Continue</span>, and
+                            create a template to process the file. See “<a href="batch-payments-refunds-and-reversals1.html#GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418">Creating a Batch Template</a>” for more information. When you are finished, click
+                                <span class="bold">Save</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To process the payment file with an existing template and
+                            edit the template before processing, click <span class="bold">Edit and use existing
+                                template</span>.
+                                 </p>
+                                 
+                                 <ol type="i" id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1__OL_NMF_XPW_FBC">
+                                    <li>
+                                       
+                                       <p>Select a template from the <span class="bold">Select template</span> list to edit
+                                    and use.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Click <span class="bold">Continue</span>.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>In the Edit Batch Template page, set the options to
+                                    process your batch file. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92">Create or Edit Template Page (Release 15.0.1 or later)</a>"</span> for more information.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>When you are finished, click <span class="bold">Save</span>.
+                                       </p>
+                                       
+                                    </li>
+                                 </ol>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To process the payment file using a new template that is
+                            based on an existing template, click <span class="bold">Duplicate and use an existing
+                                template</span>.
+                                 </p>
+                                 
+                                 <ol type="i" id="GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1__OL_OMF_XPW_FBC">
+                                    <li>
+                                       
+                                       <p>Select a template from the <span class="bold">Select template</span> list to use as
+                                    the basis for the template you will use to process the file.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Click <span class="bold">Continue</span>.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>In the Create template page, set the options to
+                                    process your batch file. See “<a href="batch-payments-refunds-and-reversals1.html#GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92">Create or Edit Template Page (Release 15.0.1 or later)</a>” for more information.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>When you are finished, click <span class="bold">Save</span>.
+                                       </p>
+                                       
+                                    </li>
+                                 </ol>
+                                 
+                              </li>
+                           </ol>
+                           
+                           <p>The Create Batch page appears where you can edit your batch
+                    file.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Make changes in the batch file as appropriate, validate, and submit the file. See
+                            <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> for more information.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B" name="GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B"></a><h4 id="CCOHL-GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B" class="sect4">Validating a Batch</h4>
+                  <div>
+                     <p>You can validate the records in a batch in Billing Care.</p>
+                     <p>To validate a batch:</p>
+                     <ol id="GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B__OL_M5N_5XL_1BC">
+                        <li>
+                           
+                           <p>Access a batch. For more information, see <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> and <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-B604088E-0E5D-4ADF-95B9-A603DEBCC8C1">Importing and Editing Batches Manually Using Billing Care</a>"</span> for more information.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B__GUID-FC7E2EB6-F5A3-4545-A1A4-D29AE401570F">
+                              <p class="notep1">Note:</p>The Validate
+                                        button is enabled only after you provide the account number,
+                                        bill number and payment amount of the respective
+                                        records.
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click the <span class="bold">Validate</span> button to validate the records.
+                           </p>
+                           
+                           <div class="p">The status of the validated records will show as
+                                        validated and you can see a summary table with the validated
+                                        records. Records that have not been validated successfully
+                                        will be marked for suspension if you are using Payment
+                                        Suspense Manager. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/billing-care-help&amp;id=BRMPY-GUID-C883953D-BB4A-404C-B1A3-30C2CF9D8D46" target="_blank">Managing Suspended Payments</a>"</span> in
+                                                <span class="italic">Configuring and Collecting Payments</span> for more
+                                        information about Payment Suspense Manager.
+                              <div class="infoboxnote" id="GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B__GUID-A7D7CC5D-6128-4EC9-8920-2DD72C54368E">
+                                 <p class="notep1">Note:</p>A payment
+                                                can fail validation if it is less or more than the
+                                                amount for a specific bill. If you have the correct
+                                                permission in Billing Care
+                                                (noManualAllocationMandatory), you can select to
+                                                ignore this error and allocate the payment at the
+                                                account level rather than the bill level by
+                                                selecting the <span class="bold">Deferred Allocation</span> check
+                                                box.
+                              </div>
+                           </div>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1" name="GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1"></a><h4 id="CCOHL-GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1" class="sect4">Exporting a Batch to a File</h4>
+                  <div>
+                     <p>You can export a batch to a file in Billing Care.</p>
+                     <p>To export a batch to a file:</p>
+                     <ol id="GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1__OL_G4V_Y2J_3BC">
+                        <li>Create a batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>"</span> for more information on how to create a batch.
+                        </li>
+                        <li>When you have finished creating and editing the records in your new
+                batch, or at any time during the creation process, click <span class="bold">More Actions</span> and
+                select <span class="bold">Save this payment batch</span>.
+                           <p>The Export File dialog box
+                    appears.</p>
+                        </li>
+                        <li>Choose one of the two formats - <span class="bold">Grid view</span> to export in default
+                grid format or the uploaded file template format, for example, <span class="bold">Cash Refund Batch
+                    Template</span>.
+                        </li>
+                        <li>If the batch has a different locale than the locale for your browser,
+                choose a locale to export between <span class="bold">Original File Locale</span> or <span class="bold">Current
+                    Locale</span>.
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Export</span>.
+                           </p>
+                           
+                           <p>The data from the table will be saved as
+                        <span class="bold">Export_</span><span class="italic">BatchName</span><span class="bold">_</span><span class="italic">Date</span><span class="bold">_</span><span class="italic">Time</span><span class="bold">_</span><span class="italic">Locale</span><span class="bold">.pmt</span>
+                    where <span class="italic">BatchName</span> is the name of the batch template, <span class="italic">Date</span> and
+                        <span class="italic">Time</span> are the date and time of the export, and <span class="italic">Locale</span> is the
+                    locale of the payments in the file.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-2C1304BB-3F09-4BDE-9254-145132B455DB" name="GUID-2C1304BB-3F09-4BDE-9254-145132B455DB"></a><h4 id="CCOHL-GUID-2C1304BB-3F09-4BDE-9254-145132B455DB" class="sect4">Submitting a Batch</h4>
+                  <div>
+                     <p>You can submit a batch after exporting in Billing Care.</p>
+                     <p>To submit a batch:</p>
+                     <ol id="GUID-2C1304BB-3F09-4BDE-9254-145132B455DB__OL_RWX_3JJ_3BC">
+                        <li>
+                           
+                           <p>Create a batch. See "<a href="batch-payments-refunds-and-reversals1.html#GUID-A2678AED-913D-4007-B127-FF51A6BE7029">Creating and Processing a Batch</a>" for more information on how to create a batch.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Validate all the records in a batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B">Validating a Batch</a>"</span> to learn how to validate records.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-2C1304BB-3F09-4BDE-9254-145132B455DB__GUID-93B2169A-EEE9-4654-9BF3-26622EE2BB1D">
+                              <p class="notep1">Note:</p>The <span class="bold">Submit</span> button will
+                    be enabled only after all the records are either validated, suspended or
+                    manually suspended.
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">Submit</span>.
+                           </p>
+                           
+                           <p>A dialog box will be displayed indicating whether the batch submission was
+                    successful. If the batch submission is not successful, the number of records
+                    which couldn't be processed will also be displayed.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click <span class="bold">OK</span>.
+                           </p>
+                           
+                           <p>You are returned to the Create Batch page, with all buttons disabled
+                    except <span class="bold">Close</span> and <span class="bold">Save this payment batch</span>. If any of the records
+                    were not successful, there will also be a link at the top to <span class="bold">Edit failed
+                        records</span>.
+                           </p>
+                           
+                        </li>
+                        <li>If you want to export the final version of this batch, click <span class="bold">Save
+                    this payment batch</span>.
+                        </li>
+                        <li>If there were failed records and you want to correct them, click <span class="bold">Edit
+                    failed records</span>. This will create a new batch with only the failed records
+                that you can update just like any batch. See <span class="q">"<a href="batch-payments-refunds-and-reversals1.html#GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B">Create Batch Page (Release 15.0.1 or later)</a>"</span></li>
+                        <li>Click <span class="bold">Close</span>.
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-7E7ABAF8-9E9A-4D2A-8F6B-1D98A5104E8C" name="GUID-7E7ABAF8-9E9A-4D2A-8F6B-1D98A5104E8C"></a><h3 id="CCOHL-GUID-7E7ABAF8-9E9A-4D2A-8F6B-1D98A5104E8C" class="sect3">Working with Batch Templates (Release 15.0.1
+                or later)</h3>
+               <div>
+                  <p>The following sections contain information about batch templates:</p>
+                  <ul style="list-style-type: disc;" id="GUID-7E7ABAF8-9E9A-4D2A-8F6B-1D98A5104E8C__UL_STL_CZG_2BC">
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418">Creating a Batch Template</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-C8560B32-988C-4BFA-856B-81492FAD8093">Creating a Batch Template Based on an Existing Template</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-4D30BD74-9759-4FDB-96CE-797E03C083DC">Editing a Batch Template</a></li>
+                     <li><a href="batch-payments-refunds-and-reversals1.html#GUID-764D2F6E-1DD5-4017-956B-BF12663B9017">Viewing Existing Batch Templates</a></li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418" name="GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418"></a><h4 id="CCOHL-GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418" class="sect4">Creating a Batch Template</h4>
+                  <div>
+                     <p>If the batch file you upload doesn't match any existing templates, an error
+                        message will appear. The Create Batch dialog box will pop up where you can
+                        either choose an existing batch or proceed without uploading a file to
+                        create a new batch. You can create, edit, and duplicate existing templates
+                        here.</p>
+                     <div class="p">To create a new batch template:
+                        <ol id="GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418__OL_ZLQ_VWM_1BC">
+                           <li>
+                              
+                              <p>Log into Billing Care and click <span class="bold">Batch Payment</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">More Actions</span> and select <span class="bold">Batch
+                                                  Templates</span> from the list.
+                              </p>
+                              
+                              <p>The Batch Templates page will appear with a
+                                                list of templates.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Create Template</span> to create a new
+                                                template.
+                              </p>
+                              
+                              <p>The Create Batch Template page will
+                                                appear.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Enter details for the new template like
+                                                  <span class="bold">Name, Number of Fields</span> according to your
+                                                needs. See <a href="batch-payments-refunds-and-reversals1.html#GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92">Create or Edit Template Page (Release 15.0.1 or later)</a> for information about the fields in
+                                                this page.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418__GUID-8994B590-0D42-4F54-9C62-B0AF70126E39">
+                                 <p class="notep1">Note:</p>If you
+                                                have an existing <span class="bold">.pit</span> file, you can enter the
+                                                data from your file to the Create Template
+                                                page.
+                              </div>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">Create</span>.
+                              </p>
+                              
+                              <p>The Create Batch Template dialog box will
+                                                appear indicating that the template was created
+                                                successfully.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">OK.</span></p>
+                              
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-C8560B32-988C-4BFA-856B-81492FAD8093" name="GUID-C8560B32-988C-4BFA-856B-81492FAD8093"></a><h4 id="CCOHL-GUID-C8560B32-988C-4BFA-856B-81492FAD8093" class="sect4">Creating a Batch Template Based on an Existing
+                Template</h4>
+                  <div>
+                     <p>You can create a batch template based on an existing template in Billing Care.</p>
+                     <p>To create a batch template based on an existing template:</p>
+                     <div class="p">
+                        
+                        <ol id="GUID-C8560B32-988C-4BFA-856B-81492FAD8093__OL_VJK_TSM_1BC">
+                           <li>Log into Billing Care and click <span class="bold">More Actions</span>. 
+                           </li>
+                           <li>Click <span class="bold">Batch Templates</span>.
+                           </li>
+                           <li>On the Batch Payments page, click <span class="bold">More
+                                                Actions</span> (three dots) on the corresponding row
+                                        for the template you want to edit.
+                           </li>
+                           <li>Select <span class="bold">Duplicate</span> from the list.
+                              <p>The Edit Batch Template page
+                                                appears.</p>The new template is created with the
+                                        name <span class="italic">BaseTemplate</span><span class="bold">_copy</span> and values that match
+                                        the ones in the source template where <span class="italic">BaseTemplate</span> is
+                                        the name of the source template.
+                           </li>
+                           <li>Edit the template according to your needs. See
+                                                <a href="batch-payments-refunds-and-reversals1.html#GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92">Create or Edit Template Page (Release 15.0.1 or later)</a> for information about the fields in
+                                        this page.
+                           </li>
+                        </ol>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-4D30BD74-9759-4FDB-96CE-797E03C083DC" name="GUID-4D30BD74-9759-4FDB-96CE-797E03C083DC"></a><h4 id="CCOHL-GUID-4D30BD74-9759-4FDB-96CE-797E03C083DC" class="sect4">Editing a Batch Template</h4>
+                  <div>
+                     <p>You can edit a batch template in Billing Care.</p>
+                     <p>To edit a batch template:</p>
+                     <ol id="GUID-4D30BD74-9759-4FDB-96CE-797E03C083DC__OL_VJK_TSM_1BC">
+                        <li>Log into Billing Care and click <span class="bold">More Actions</span>. 
+                        </li>
+                        <li>Click <span class="bold">Batch Templates</span>.
+                        </li>
+                        <li>On the Batch Payments page, click <span class="bold">More Actions</span> (three dots) on
+                the corresponding row for the template you want to edit.
+                        </li>
+                        <li>Edit the template according to your needs. See <a href="batch-payments-refunds-and-reversals1.html#GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92">Create or Edit Template Page (Release 15.0.1 or later)</a> for information about the fields in this page.
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-764D2F6E-1DD5-4017-956B-BF12663B9017" name="GUID-764D2F6E-1DD5-4017-956B-BF12663B9017"></a><h4 id="CCOHL-GUID-764D2F6E-1DD5-4017-956B-BF12663B9017" class="sect4">Viewing Existing Batch Templates</h4>
+                  <div>
+                     <p>You can view an existing batch template in the Billing Care UI. </p>
+                     <p>To view an existing standard template:</p>
+                     <ol id="GUID-764D2F6E-1DD5-4017-956B-BF12663B9017__OL_Y1H_RSM_1BC">
+                        <li>Log into Billing Care and click <span class="bold">Batch Payments</span>. 
+                        </li>
+                        <li>On the Batch Payments page, click <span class="bold">More Actions</span>.
+                        </li>
+                        <li>Select <span class="bold">Batch Templates</span> from the list.
+                           <p>A list of standard batch
+                    templates will be displayed.</p>
+                        </li>
+                     </ol>
+                     <p>To search for a specific template in the list of standard preinstalled batch
+            templates:</p>
+                     <ol id="GUID-764D2F6E-1DD5-4017-956B-BF12663B9017__OL_SNB_WQ4_KBC">
+                        <li>Use the <span class="bold">Browse batch templates by name</span> search bar to search for a specific
+                template name.
+                        </li>
+                        <li>(Optional) Click <span class="bold">More Filters</span> to refine your search by selecting
+                a <span class="bold">Type </span>and <span class="bold">Payment Method</span>.
+                        </li>
+                        <li>Click <span class="bold">Update</span> to apply the selected search filters.
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B" name="GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B"></a><h3 id="CCOHL-GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B" class="sect3">Create Batch Page (Release 15.0.1 or
+        later)</h3>
+               <div>
+                  <div class="section">
+                     
+                     <p>Use the Create Batch page to create and make batch payments.</p>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="tblformal" id="GUID-2CA51907-8C9C-4166-A660-3A45FCFD1D3B__TABLE_J31_P1M_1BC">
+                     <table cellpadding="4" cellspacing="0" class="Formal" title summary="Description of fields in Create Batch page." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="25%" id="d19742e2288">
+                            Field
+                        </th>
+                              <th align="left" valign="bottom" width="75%" id="d19742e2293">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2300" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Type</span>
+                                    
+                                 </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2300 d19742e2293 ">
+                                 
+                                 <p>Select the type of payment for the batch
+                                (<span class="bold">Payment</span>, <span class="bold">Refund</span>, or <span class="bold">Reversal</span>).
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2322" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Payment Method</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2322 d19742e2293 ">
+                                 
+                                 <p>States the method of payment of the source template,
+                                such as <span class="bold">Cash</span> or <span class="bold">Check</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2340" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Number of Records</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2340 d19742e2293 ">
+                                 
+                                 <p>Enter the number of records or transactions to include
+                                in the batch.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2352" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Batch ID</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2352 d19742e2293 ">
+                                 
+                                 <p>A unique identifier for the batch which is populated by
+                                Billing Care automatically.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2364" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Effective Date</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2364 d19742e2293 ">
+                                 
+                                 <p>Select the date of the batch from which it is
+                                effective.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2376" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Currency</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2376 d19742e2293 ">
+                                 
+                                 <p>Select the currency for the batch (for example
+                                    <span class="bold">USD</span> for  US Dollars or <span class="bold">EUR</span> for Euros).
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2394" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Payment Channel</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2394 d19742e2293 ">
+                                 
+                                 <p>The delivery method by which customer payments are sent
+                                to a financial institution.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2406" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Projected Total Amount</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2406 d19742e2293 ">
+                                 
+                                 <p>The projected total amount for the batch.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2418" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Add Record</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2418 d19742e2293 ">
+                                 
+                                 <p>Click to add a new payment to the batch.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2430" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Search</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2430 d19742e2293 ">
+                                 
+                                 <p>Click to search for a record in a batch.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2442" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Validate</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2442 d19742e2293 ">
+                                 
+                                 <p>Click to validate the batch.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2455" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">More Actions</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2455 d19742e2293 ">
+                                 
+                                 <p>Use this menu to access additional commands, like <span class="bold">Save
+                                    this payment batch</span> or <span class="bold">Clear Data</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d19742e2473" headers="d19742e2288 ">
+                                 
+                                 <p><span class="bold">Records in Batch</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d19742e2473 d19742e2293 ">
+                                 
+                                 <p>This table displays the details of the  payment, refund,
+                                or reversal records, for example, <span class="bold">Account Number</span> and
+                                    <span class="bold">Amount</span>. You can edit, allocate, suspend, and delete
+                                records in this table.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92" name="GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92"></a><h3 id="CCOHL-GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92" class="sect3">Create or Edit Template Page (Release 15.0.1
+        or later)</h3>
+               <div>
+                  <div class="section">
+                     
+                     <p>The Create Template page and the Edit Template page have the same fields.
+                Use these pages to create or edit a batch template.</p>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="tblformal" id="GUID-02C9EFA9-7CE8-42C1-91E5-55D15F8D1D92__TABLE_HTM_NPM_1BC">
+                     <table cellpadding="4" cellspacing="0" class="Formal" title summary="Description of fields in the Create Template page and the Edit&#xA;                Template page." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="33%" id="d19742e2519">
+                            Field
+                        </th>
+                              <th align="left" valign="bottom" width="67%" id="d19742e2524">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2531" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Name</span>
+                                    
+                                 </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2531 d19742e2524 ">
+                                 
+                                 <p>Enter batch template file name.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2544" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Type</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2544 d19742e2524 ">
+                                 
+                                 <p>States the type of batch: <span class="bold">Payment</span>, <span class="bold">Refund</span>,
+                                or <span class="bold">Reversal</span>. This field is disabled if you are editing the
+                                template after it is created.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2565" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Payment Method</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2565 d19742e2524 ">
+                                 
+                                 <p>States the method of payment, such as <span class="bold">Cash</span> or
+                                    <span class="bold">Check</span>. This field is disabled if you are editing the
+                                template after it is created.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2583" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Delimiter</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2583 d19742e2524 ">
+                                 
+                                 <p>Select a column delimiter like comma or tab or enter a
+                                different delimiter.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2595" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Ignore delimiters within specific characters</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2595 d19742e2524 ">
+                                 
+                                 <p>Select this option to ignore column delimiters within
+                                strings, and then select the appropriate string delimiter character
+                                in the field below.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2607" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Treat consecutive delimiters as one</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2607 d19742e2524 ">
+                                 
+                                 <p>Select this option to ignore duplicate delimiter
+                                characters.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2619" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">File includes a batch header</span></p>
+                                 
+                                 <p><span class="bold">File includes a batch footer</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2619 d19742e2524 ">
+                                 
+                                 <p>Select whether the file includes a batch header and
+                                footer and enter start and end line numbers for any headers or
+                                footers.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2635" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Sample File Contents</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2635 d19742e2524 ">
+                                 
+                                 <p>Enter some sample payment records from a <span class="bold">.pmt</span>
+                                file. The data will be displayed in the <span class="bold">Field Mapping</span>
+                                table.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2653" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Records Start Line</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2653 d19742e2524 ">
+                                 
+                                 <p>Choose the line number in the file of the first record.
+                                Ensure that this does not conflict with the lines containing any
+                                header rows.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2665" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Number of Fields</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2665 d19742e2524 ">
+                                 
+                                 <p>Choose the number of fields in your template.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="33%" id="d19742e2677" headers="d19742e2519 ">
+                                 
+                                 <p><span class="bold">Field Mapping</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="67%" headers="d19742e2677 d19742e2524 ">
+                                 
+                                 <p>The data entered in <span class="bold">Sample File Contents</span> will be
+                                displayed here. You can map each column by selecting the fields from
+                                the lists as per the data.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618" name="GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618"></a><h3 id="CCOHL-GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618" class="sect3">Search Dialog Box (Release 15.0.1 or
+        later)</h3>
+               <div>
+                  <div class="section">
+                     
+                     <p>Use the Search dialog box to search for accounts, bills and, payments
+                through account, bill, and payment information. </p>
+                     
+                     <p>The default of <span class="bold">Accounts</span> is selected. You can use the fields in
+                the following table to search for accounts to add them to batch.
+                     </p>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="tblformal" id="GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618__GUID-3DD9D3DB-AFC6-4803-A7C3-CC3BEA7E3960">
+                     <table cellpadding="4" cellspacing="0" class="Formal" title summary="Description of fields in the Search Dialog box when you put in account&#xA;                information." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" id="d19742e2725">
+                            Field
+                        </th>
+                              <th align="left" valign="bottom" id="d19742e2730">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2737" headers="d19742e2725 ">
+                                 
+                                 <p><span class="bold">Account Information</span>
+                                    
+                                 </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2737 d19742e2730 ">
+                                 
+                                 <p>Enter account information details like Account Number or
+                                Company Name in the search filters.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2750" headers="d19742e2725 ">
+                                 
+                                 <p><span class="bold">Results</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2750 d19742e2730 ">
+                                 
+                                 <p>Search results will show in a table with columns like
+                                Account Number, First and Last Name, and, Company Name.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2762" headers="d19742e2725 ">
+                                 
+                                 <p><span class="bold">Add to Batch</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2762 d19742e2730 ">
+                                 
+                                 <p>Select the appropriate rows in the table and click to add
+                                them to the batch</p>
+                                 
+                                 <p>You can also double-click any record to add it to
+                                batch.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <div class="section">
+                     
+                     <p>When you select <span class="bold">Bills</span> in the list, you can use the fields in the
+                following table to search for bills to add them to batch.
+                     </p>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="tblformal" id="GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618__TABLE_H4P_HSC_DBC">
+                     <table cellpadding="4" cellspacing="0" class="Formal" title summary="Description of fields in the Search Dialog box when you put in bill&#xA;                information." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" id="d19742e2792">
+                            Field
+                        </th>
+                              <th align="left" valign="bottom" id="d19742e2797">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2804" headers="d19742e2792 ">
+                                 
+                                 <p><span class="bold">Bill Information</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2804 d19742e2797 ">
+                                 
+                                 <p>Enter bill information details like Account details and
+                                Bill number in the search filters. </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2816" headers="d19742e2792 ">
+                                 
+                                 <p><span class="bold">Results</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2816 d19742e2797 ">
+                                 
+                                 <p>Search results will show in a table consisting of columns
+                                like Account Number, Bill Number, Cycle Start Date, Days Overdue,
+                                Billed Amount, Balance Due.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2828" headers="d19742e2792 ">
+                                 
+                                 <p><span class="bold">Add to Batch</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2828 d19742e2797 ">
+                                 
+                                 <p>Select the appropriate rows in the table and click to add
+                                them to the batch.</p>
+                                 
+                                 <p>You can also double-click any record to add it to
+                                batch.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <div class="section">
+                     
+                     <p>When you search for <span class="bold">Payment</span> in a Reversal type batch, you can use
+                the fields in the following table to search for payments to add them to batch.
+                     </p>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="tblformal" id="GUID-C25DFA22-407B-4BB3-B9D0-DC3498373618__TABLE_VG5_45L_KBC">
+                     <table cellpadding="4" cellspacing="0" class="Formal" title summary="Description of fields in the Search Dialog box when you put in Payment&#xA;                information." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" id="d19742e2858">
+                            Field
+                        </th>
+                              <th align="left" valign="bottom" id="d19742e2863">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2870" headers="d19742e2858 ">
+                                 
+                                 <p><span class="bold">Payment Information</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2870 d19742e2863 ">
+                                 
+                                 <p>Enter payment information details such as account number,
+                                check number, bank code, date in the search filters.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2882" headers="d19742e2858 ">
+                                 
+                                 <p><span class="bold">Results</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2882 d19742e2863 ">
+                                 
+                                 <p>Search results will be displayed in a table consisting of
+                                columns like Account Number, Payment ID, Effective Date, Amount,
+                                Check Number, Bank Code, Bank Account Number.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2894" headers="d19742e2858 ">
+                                 
+                                 <p><span class="bold">Add to Batch</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2894 d19742e2863 ">
+                                 
+                                 <p>Select the appropriate rows in the table and click to add
+                                them to the batch.</p>
+                                 
+                                 <p>You can also double-click any payment record to add it
+                                to batch.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-2046D559-7838-47B7-9688-DCC4462C4E82" name="GUID-2046D559-7838-47B7-9688-DCC4462C4E82"></a><h3 id="CCOHL-GUID-2046D559-7838-47B7-9688-DCC4462C4E82" class="sect3">Suspend Payment Dialog Box (Release 15.0.1 or
+        later)</h3>
+               <div>
+                  <div class="section">
+                     
+                     <p>Use the Suspend Payment dialog box to manually suspend payments.</p>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="tblformal" id="GUID-2046D559-7838-47B7-9688-DCC4462C4E82__GUID-3F1BCE11-941A-40BD-81E1-7B13AEACBFE4">
+                     <table cellpadding="4" cellspacing="0" class="Formal" title summary="Description of fields in the Suspend Payment Dialog box." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" id="d19742e2936">
+                            Field
+                        </th>
+                              <th align="left" valign="bottom" id="d19742e2941">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2948" headers="d19742e2936 ">
+                                 
+                                 <p><span class="bold">Reason</span>
+                                    
+                                 </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2948 d19742e2941 ">
+                                 
+                                 <p>Enter the reason that you want to suspend the payment.
+                                You can select any reason from the list, or you can enter a reason
+                                manually.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d19742e2961" headers="d19742e2936 ">
+                                 
+                                 <p><span class="bold">Comments</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d19742e2961 d19742e2941 ">
+                                 
+                                 <p>Enter comments about the suspension if needed.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

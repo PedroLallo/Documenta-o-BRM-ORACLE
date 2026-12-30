@@ -1,0 +1,265 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring PDC in a Cloud Native Environment">
+      <meta name="abstract" content="Learn how to monitor Pricing Design Center (PDC) in your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using external applications.">
+      <meta name="description" content="Learn how to monitor Pricing Design Center (PDC) in your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using external applications.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-54C22E31-DD96-4E6E-8842-C8586DA709EE">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor Pricing Design Center (PDC) in your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using external applications.">
+      <meta name="description" content="Learn how to monitor Pricing Design Center (PDC) in your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using external applications.">
+      <title>Monitoring PDC in a Cloud Native Environment</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to monitor Pricing Design Center (PDC) in your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using external applications.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="running-pdc-applications1.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-pdc-rest-services-manager1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring PDC in a Cloud Native Environment","description":"Learn how to monitor Pricing Design Center (PDC) in your Oracle Communications Billing and Revenue Management (BRM) cloud native environment by using external applications.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="running-pdc-applications1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-pdc-rest-services-manager1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-54C22E31-DD96-4E6E-8842-C8586DA709EE" name="GUID-54C22E31-DD96-4E6E-8842-C8586DA709EE"></a>
+         
+         <h2 id="BRMNS-GUID-54C22E31-DD96-4E6E-8842-C8586DA709EE" class="sect2"><span class="enumeration_chapter">20 </span>Monitoring PDC in a Cloud Native
+        Environment
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor Pricing Design Center (PDC) in your Oracle
+        Communications Billing and Revenue Management (BRM) cloud native environment by using
+        external applications.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-54C22E31-DD96-4E6E-8842-C8586DA709EE__UL_E1S_2H4_1QB">
+                  <li>
+                     
+                     <p><a href="monitoring-pdc-cloud-native-environment1.html#GUID-2CF8D476-1DC3-43F4-B699-CDFA0077C3FA">About Monitoring PDC Cloud Native</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-pdc-cloud-native-environment1.html#GUID-24F95540-D414-47B5-9A6E-BC6652676C68">Setting Up Monitoring in PDC Cloud Native</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-2CF8D476-1DC3-43F4-B699-CDFA0077C3FA" name="GUID-2CF8D476-1DC3-43F4-B699-CDFA0077C3FA"></a><h3 id="BRMNS-GUID-2CF8D476-1DC3-43F4-B699-CDFA0077C3FA" class="sect3">About Monitoring PDC Cloud
+        Native</h3>
+               <div>
+                  <p>You use the following external applications to monitor operations in PDC
+            cloud native:</p>
+                  <ul style="list-style-type: disc;" id="GUID-2CF8D476-1DC3-43F4-B699-CDFA0077C3FA__UL_FTP_DNW_1QB">
+                     <li>
+                        
+                        <p><span class="bold">WebLogic Monitoring Exporter</span>: Use this Oracle web application
+                    to scrape runtime information from PDC and then export the metric data in
+                    Prometheus format. It exposes different WebLogic Mbeans metrics, such as memory
+                    usage and session count, that are required for monitoring and maintaining the
+                    PDC application deployed on the server.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Prometheus</span>: Use this open-source toolkit to aggregate and
+                    store the PDC metric data scraped by the WebLogic Monitoring Exporter.
+                        </p>
+                        
+                        <p>You can install a standalone version of Prometheus or Prometheus
+                    Operator. If you install Prometheus Operator, PDC adds a ServiceMonitor that
+                    declaratively specifies how to monitor groups of services. It automatically
+                    generates the Prometheus scrape configuration based on the definition.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Grafana</span>: Use this open-source tool to view all PDC metric data
+                    stored in Prometheus on a graphical dashboard.
+                        </p>
+                        
+                        <p>To configure Grafana for displaying PDC metric data, see <span class="q">"<a href="https://grafana.com/docs/grafana/latest/getting-started/getting-started/" target="_blank">Getting Started with
+                            Grafana</a>"</span> in the Grafana documentation.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-24F95540-D414-47B5-9A6E-BC6652676C68" name="GUID-24F95540-D414-47B5-9A6E-BC6652676C68"></a><h3 id="BRMNS-GUID-24F95540-D414-47B5-9A6E-BC6652676C68" class="sect3">Setting Up Monitoring in PDC Cloud
+        Native</h3>
+               <div>
+                  <p>Setting up monitoring in PDC cloud native involves these high-level tasks:</p>
+                  <ol id="GUID-24F95540-D414-47B5-9A6E-BC6652676C68__OL_MVK_P34_1QB">
+                     <li>
+                        
+                        <p>Deploying Prometheus in one of the following ways:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-24F95540-D414-47B5-9A6E-BC6652676C68__UL_WPK_HL4_1QB">
+                           <li>
+                              
+                              <p>Deploy a standalone version of Prometheus. See <span class="q">"<a href="https://prometheus.io/docs/prometheus/latest/installation/" target="_blank">Installation</a>"</span> in the Prometheus documentation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy Prometheus Operator. See <span class="q">"<a href="https://github.com/prometheus-operator/prometheus-operator" target="_blank">prometheus-operator</a>"</span> on the GitHub website.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment
+                            Software Compatibility</a>"</span> in <span class="italic">BRM Compatibility
+                    Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configuring Prometheus to scrape data and send alerts. For more
+                    information, see <span class="q">"<a href="https://prometheus.io/docs/prometheus/latest/configuration/configuration/" target="_blank">Configuration</a>"</span> in
+                    the Prometheus documentation.
+                        </p>
+                        
+                     </li>
+                     <li>Installing Grafana. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/installation/" target="_blank">Install Grafana</a>"</span> in the Grafana
+                documentation for information.
+                        <p>For the list of compatible software
+                    versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment
+                            Software Compatibility</a>"</span> in <span class="italic">BRM Compatibility
+                    Matrix</span>.
+                        </p>
+                     </li>
+                     <li>
+                        
+                        <p>Enabling monitoring in your PDC cloud native deployment:</p>
+                        
+                        <ol type="a" id="GUID-24F95540-D414-47B5-9A6E-BC6652676C68__OL_N5D_FGB_DQB">
+                           <li>
+                              
+                              <p>In the <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>, set the
+                                <span class="bold">ocpdc.configEnv.monitoring.isEnabled</span> key to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If you are using Prometheus Operator, also set these keys:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-24F95540-D414-47B5-9A6E-BC6652676C68__UL_DMB_4MB_DQB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocpdc.configEnv.monitoring.prometheus.operator.isEnabled</span>:
+                                    Set this to <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocpdc.configEnv.monitoring.prometheus.operator.namespace</span>:
+                                    Set this to the namespace of the Prometheus Operator.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm upgrade</span> command to update the Helm
+                            release:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-24F95540-D414-47B5-9A6E-BC6652676C68__UL_IMP_4GB_DQB">
+                                 <li>
+                                    
+                                    <p><span class="italic">BrmReleaseName</span> is the release name for
+                                        <span class="bold">oc-cn-helm-chart</span> and is used to track this
+                                    installation instance.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">OverrideValuesFile</span> is the file name and path
+                                    to your <span class="bold">override-values.yaml</span> file.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">BrmNameSpace</span> is the namespace in which to
+                                    create BRM Kubernetes objects for the BRM Helm chart.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>WebLogic Monitoring Exporter is installed in your cloud
+                            native environment. </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update your BRM Helm
+                    release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

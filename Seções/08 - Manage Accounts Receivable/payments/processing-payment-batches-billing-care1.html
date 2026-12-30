@@ -1,0 +1,471 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Processing Payment Batches in Billing Care">
+      <meta name="abstract" content="Learn how to use Billing Care to process externally-initiated payments, such as payments made by checks, in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to use Billing Care to process externally-initiated payments, such as payments made by checks, in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-499C3744-E9B4-4F54-BD5F-D278F1C2F59C">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use Billing Care to process externally-initiated payments, such as payments made by checks, in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to use Billing Care to process externally-initiated payments, such as payments made by checks, in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Processing Payment Batches in Billing Care</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Configuring and Collecting Payments ">
+      <meta property="og:description" content="Learn how to use Billing Care to process externally-initiated payments, such as payments made by checks, in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring and Collecting Payments">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-and-collecting-payments.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T14:12:07-07:00">
+      <meta name="dcterms.title" content="Configuring and Collecting Payments ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86229-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="resolving-failed-brm-initiated-payment-transactions1.html" title="Previous" type="text/html">
+      <link rel="next" href="allocating-payments1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PAYMENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Processing Payment Batches in Billing Care","description":"Learn how to use Billing Care to process externally-initiated payments, such as payments made by checks, in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2024-02-09 06:02:16 GMT","dateModified":"2024-09-11 21:15:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="resolving-failed-brm-initiated-payment-transactions1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="allocating-payments1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Configuring and Collecting Payments </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Processing Payment Batches in Billing Care</li>
+            </ol>
+            <a id="GUID-499C3744-E9B4-4F54-BD5F-D278F1C2F59C" name="GUID-499C3744-E9B4-4F54-BD5F-D278F1C2F59C"></a><a id="BRMPY425"></a><a id="BRMPY425"></a>
+            
+            <h2 id="BRMPY-GUID-499C3744-E9B4-4F54-BD5F-D278F1C2F59C" class="sect2"><span class="enumeration_chapter">10 </span>Processing Payment Batches in Billing Care
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to use Billing Care to process externally-initiated
+                payments, such as payments made by checks, in Oracle Communications Billing and
+                Revenue Management (BRM).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-4B858629-C045-4A27-BC49-9CF1FF66E767">About Batches</a></p>
+                     
+                  </li>
+                  <li>
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-22AE6EB5-1C87-4654-B22A-89769C2AF686">Processing Lockbox Batches</a></p>
+                  </li>
+                  <li>
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-9B5005F8-7027-458A-A4E3-8BBD6686B47D">Importing and Submitting Batch Payment Files into Billing Care Without Editing</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-96E8C937-534E-4BD5-9EAE-1327156BCE73">Creating or Importing and Editing Batches (Release 15.0.1 or later)</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-63729970-1289-4526-B789-3F99316A18E7">Working with Individual Records in Batches (Release 15.0.1 or later)</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-BE422E34-09C8-4123-97D6-F88CB99097F7">Validating and Submitting Batches (Release 15.0.1 or later)</a></p>
+                     
+                  </li>
+                  <li>
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-B2E23DA2-FD7C-4677-9BBC-F3034499E245">Managing Batch Entries that Fail Validation (Release 15.0.1 or later)</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-7E772E6E-5266-4888-BC56-C719BD3FB0A0">About Batch Templates (Release 15.0.1 or later)</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="processing-payment-batches-billing-care1.html#GUID-4B80AF55-6983-4F01-9CDD-C2AA5D07D789">Sample Batch Templates (Release 15.0.1 or later)</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-4B858629-C045-4A27-BC49-9CF1FF66E767" name="GUID-4B858629-C045-4A27-BC49-9CF1FF66E767"></a><h3 id="BRMPY-GUID-4B858629-C045-4A27-BC49-9CF1FF66E767" class="sect3">About Batches</h3>
+               <div>
+                  <p>Batches are collections of individual payments processed together for
+            efficiency and convenience. Customers can send their payments directly to your bank or
+            payment processor. The payment information from various customers are bundled together
+            to include multiple payment records to be processed as a batch. Batches streamline the
+            process of handling numerous transactions simultaneously. Batches can be of three types,
+                <span class="bold">Payment</span>, <span class="bold">Refund</span>, and <span class="bold">Reversal</span>.
+                  </p>
+                  <p>You can upload batch payment (<span class="bold">.pmt</span>) files created externally either by
+            placing them in the appropriate directory or by uploading them manually. Billing Care
+            will validate the files against batch payment templates that are installed during
+            Billing Care installation and process the batch file, automatically or manually, based
+            on configuration. You can validate, manually suspend, allocate payments in the batch as
+            well as view batch payment processing history, reverse failed batch payments, view
+            suspended payments or imported file status.
+                  </p>
+                  <p>Starting from Release 15.0.1, you can create or edit batches, import and edit
+            batch files, and validate and submit these batches in the Billing Care UI. Batches are
+            stored in the database. You can create batches directly using the Billing Care UI and
+            save them in your local file system, or you can import batch files manually into Billing
+            Care. Batch files are text files containing payment information, such as account number,
+            payment amount, and payment date, in delimiter-separated rows.</p>
+                  <p>In Billing Care, the records in a batch are displayed in a table where you
+            can add, edit, and delete records. See <span class="q">"<a href="processing-payment-batches-billing-care1.html#GUID-63729970-1289-4526-B789-3F99316A18E7">Working with Individual Records in Batches (Release 15.0.1 or later)</a>"</span> for more information.
+                  </p>
+                  <p>When you import a batch file to create a new batch, Billing Care will
+            validate the imported batch file against an existing batch template. If there are no
+            matching templates, you can edit and use an existing one or create a new template.</p>
+               </div>
+            </div><a id="BRMPY448"></a><a id="BRMPY448"></a><div class="sect2"><a id="GUID-22AE6EB5-1C87-4654-B22A-89769C2AF686" name="GUID-22AE6EB5-1C87-4654-B22A-89769C2AF686"></a><h3 id="BRMPY-GUID-22AE6EB5-1C87-4654-B22A-89769C2AF686" class="sect3">Processing Lockbox Batches</h3>
+               <div>
+                  <p><span class="italic">Lockbox processing</span> is a typical way to handle externally initiated payments, reversals, and refunds. With lockbox processing, the bank sends you a record of the data, which you enter into the BRM database by using Billing Care.
+                  </p>
+                  <p>Most banks that perform lockbox processing can format a text file according to your specifications. You can specify:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Which data to include</p>
+                     </li>
+                     <li>
+                        <div class="p">The format (fixed width or delimited)
+                           <div class="infoboxnote" id="GUID-22AE6EB5-1C87-4654-B22A-89769C2AF686__GUID-FC2B8231-9A5E-49A6-BA68-A0624A443B7A">
+                              <p class="notep1">Note:</p>Fixed width is only supported when you
+                        import batches using the method in <span class="q">"<a href="processing-payment-batches-billing-care1.html#GUID-9B5005F8-7027-458A-A4E3-8BBD6686B47D">Importing and Submitting Batch Payment Files into Billing Care Without Editing</a>"</span>.
+                           </div>
+                        </div>
+                     </li>
+                     <li>
+                        <p>The order of the entries</p>
+                     </li>
+                     <li>
+                        <p>A batch header or footer. The batch header and footer can contain information common to all payments in the payment batch, and information specific to the batch, including the lockbox number, date, number of checks, and total payment amount. If a payment is missing information, the batch data is used.</p>
+                     </li>
+                     <li>
+                        
+                        <p>Starting with 15.0.1, you can also specify the payment method, payment type, and
+                    qualifier, and whether to treat  consecutive delimiters as one in the given
+                    data.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>You can have the bank deliver the file electronically, and you can use Billing Care to import data directly from the file. See <span class="q">"<a href="processing-payment-batches-billing-care1.html#GUID-9B5005F8-7027-458A-A4E3-8BBD6686B47D">Importing and Submitting Batch Payment Files into Billing Care Without Editing</a>"</span>.
+                  </p>
+                  <div class="infoboxnote" id="GUID-22AE6EB5-1C87-4654-B22A-89769C2AF686__GUID-E8EF4B48-2B4D-4AE1-8DEA-F1CF58FB7863">
+                     <p class="notep1">Note:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>You might need to create an application to retrieve the file.</p>
+                        </li>
+                        <li>
+                           <p>If the bank creates the file with the EBCDIC character set, you must create an application to convert it to ASCII.</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMPY450"></a><a id="BRMPY450"></a><div class="sect2"><a id="GUID-9B5005F8-7027-458A-A4E3-8BBD6686B47D" name="GUID-9B5005F8-7027-458A-A4E3-8BBD6686B47D"></a><h3 id="BRMPY-GUID-9B5005F8-7027-458A-A4E3-8BBD6686B47D" class="sect3">Importing and Submitting Batch Payment Files
+                        into Billing Care Without Editing</h3>
+               <div>
+                  <p>You can import data from text files into Billing Care in batch payment format. When
+                                    you import files using this method, you cannot edit them. For
+                                    example, if you have electronic files of data formatted in
+                                    columns, you can import that data into a batch instead of
+                                    entering it manually.</p>
+                  <p>Batch payment files are text files containing payment information, such as account
+                                    number, payment amount, and payment date, in delimiter-separated
+                                    rows. Each batch payment file that you import into Billing Care
+                                    must have a unique file name.</p>
+                  <p>Before you begin importing data, ensure that you know how your data is formatted:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>When you import data, you must specify how the data is separated in columns (for example, with spaces or tabs). Open a file containing your data to see how it is formatted.</p>
+                     </li>
+                     <li>
+                        <p>Your data can include information that is not formatted in columns (for example, a document heading). This information can be imported as the batch header and batch footer. </p>
+                     </li>
+                     <li>
+                        <p>For payment data and refund data, there are two required columns:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>The amount paid</p>
+                           </li>
+                           <li>
+                              <p>Either the account number or the bill number</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>For payment reversal data, the only required column is the payment ID.</p>
+                     </li>
+                  </ul>
+                  <p>A typical input file looks like this:</p><pre class="oac_no_warn" dir="ltr">Account Number,Payment Amount,Date,Check Number
+0.0.0.1-887,19.95,5/11/99,1243
+0.0.0.1-425,19.95,5/11/99,1543
+0.0.0.1-776,19.95,5/11/99,1273
+0.0.0.1-143,19.95,5/11/99,1254</pre><p>After you import the batch, you can process it to validate and submit the
+                                    records to BRM. If any of the records fail, you are given the
+                                    option to create an exception batch. If you choose this option,
+                                    a new batch is created with the failed records, and the failed
+                                    records are removed from the original batch.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-96E8C937-534E-4BD5-9EAE-1327156BCE73" name="GUID-96E8C937-534E-4BD5-9EAE-1327156BCE73"></a><h3 id="BRMPY-GUID-96E8C937-534E-4BD5-9EAE-1327156BCE73" class="sect3">Creating or Importing and Editing Batches
+        (Release 15.0.1 or later)</h3>
+               <div>
+                  <p>In Billing Care, you can create a batch in the UI or you can import a batch
+            from an existing batch file. If you import a file, make sure that the batch name in your
+            imported batch <span class="bold">.pmt</span> file is the same as the template name. In either case, you
+            can edit the batch in the same way. You can set the batch's characteristics, like the
+            type of batch (payment, refund, or reversal), the number of records, and the payment
+            method. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-55C79DCB-4AB7-43BB-9FCE-8B1F614C23D8" target="_blank">Creating, Editing, and Processing Payment, Refund,
+                    and Reversal Batches (Release 15.0.1 or later)</a>"</span> in <span class="italic">Billing Care
+                Online Help</span> for more information. You can also edit a table containing the
+            individual records. See <span class="q">"<a href="processing-payment-batches-billing-care1.html#GUID-63729970-1289-4526-B789-3F99316A18E7">Working with Individual Records in Batches (Release 15.0.1 or later)</a>"</span> for more information.
+                  </p>
+                  <p>You can also edit failed records during submission of the batch and create a
+            new batch with the failed records. This function allows you to identify and revise
+            errors within a batch during its processing. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-2C1304BB-3F09-4BDE-9254-145132B455DB" target="_blank">Submitting a Batch</a>"</span> in <span class="italic">Billing Care Online
+                Help</span> for more information.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-63729970-1289-4526-B789-3F99316A18E7" name="GUID-63729970-1289-4526-B789-3F99316A18E7"></a><h3 id="BRMPY-GUID-63729970-1289-4526-B789-3F99316A18E7" class="sect3">Working with Individual Records in Batches
+        (Release 15.0.1 or later)</h3>
+               <div>
+                  <p>You can add, edit, manually suspend, allocate, or delete records in a table
+            in the Create Batch page for the batch. You can import fields in the batch such as first
+            name, last name, due amount from the file edit all of the payment, refund, or reversal
+            information for the records in the batch, including account number, bill number, payment
+            amount, due amount, receipt date. When you import a batch, fields such as due amount,
+            status, first name, last name will be imported from the file and are not editable in the
+            batch. Those fields will be auto-populated with the latest information when the batch is
+            validated.</p>
+                  <p>You can validate batches and the status of the validated records in the
+            table will be displayed. You can edit the failed records through this table. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B" target="_blank">Validating a Batch</a>"</span> in
+                <span class="italic">Billing Care Online Help</span> for more information on validation.
+                  </p>
+                  <p>You can allocate payments to bills or items. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-575B83DC-E300-4131-B9BA-4BFA9B0F1FC1" target="_blank">Allocating Records to Bills or Items</a>"</span> in
+                <span class="italic">Billing Care Online Help</span> to learn how to allocate payments.
+                  </p>
+                  <p>You can manually suspend payments if you find a successful payment in a
+            batch that you suspect contains incorrect data or requires special handling, so that it
+            can be carefully examined before it is posted to the account. You can also remove
+            suspension from manually suspended payments or delete records through this table.</p>
+                  <p>You can also search for records through account or bill details to easily
+            add them to the batch. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-A22A0927-935F-4E5C-B2CA-BDE807633FD7" target="_blank">Searching for Records to Add to a Batch</a>"</span>
+            in <span class="italic">Billing Care Online Help</span> to learn how to search for any records.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-BE422E34-09C8-4123-97D6-F88CB99097F7" name="GUID-BE422E34-09C8-4123-97D6-F88CB99097F7"></a><h3 id="BRMPY-GUID-BE422E34-09C8-4123-97D6-F88CB99097F7" class="sect3">Validating and Submitting Batches (Release
+        15.0.1 or later)</h3>
+               <div>
+                  <p>After a batch is created, you can validate it. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-1C0EA6DC-0338-4077-B999-0AFD2A6F604B" target="_blank">Validating a Batch</a>"</span> in <span class="italic">Billing Care
+                Online Help</span> for instructions. After validation, a summary table is displayed
+            with details such as validated total, suspended total, total entered in the batch,
+            expected total and the remaining total. If any of the records fail validation, you can
+            edit them to correct them. See <span class="q">"<a href="processing-payment-batches-billing-care1.html#GUID-B2E23DA2-FD7C-4677-9BBC-F3034499E245">Managing Batch Entries that Fail Validation (Release 15.0.1 or later)</a>"</span> for more information.
+                  </p>
+                  <p>After validation is complete, you can:</p>
+                  <ul style="list-style-type: disc;" id="GUID-BE422E34-09C8-4123-97D6-F88CB99097F7__UL_K2G_FFV_JBC">
+                     <li>
+                        
+                        <div class="p">Edit the unvalidated entries so that they can pass validation.
+                           <div class="infoboxnote" id="GUID-BE422E34-09C8-4123-97D6-F88CB99097F7__GUID-9380859A-8EB0-4973-9764-ECAF5771E31D">
+                              <p class="notep1">Note:</p>A
+                        payment can fail validation if it is less or more than the amount for a
+                        specific bill. If you have the correct permission in Billing Care
+                        (noManualAllocationMandatory), you can select to ignore this error and
+                        allocate the payment at the account level rather than the bill
+                    level.
+                           </div>
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Export the batch to your system. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-5E9848A0-21F5-4113-B534-37CB6D39D6E1" target="_blank">Exporting a Batch to a
+                            File</a>"</span> in <span class="italic">Billing Care Online Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Submit the batch. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-2C1304BB-3F09-4BDE-9254-145132B455DB" target="_blank">Submitting a
+                        Batch</a>"</span> in <span class="italic">Billing Care Online Help</span>. This completes the
+                    processing of a batch. After a batch is submitted, you cannot make any further
+                    edits to the records. You can edit the failed records and create a new batch
+                    with those records.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMPY777"></a><a id="BRMPY777"></a><div class="sect2"><a id="GUID-B2E23DA2-FD7C-4677-9BBC-F3034499E245" name="GUID-B2E23DA2-FD7C-4677-9BBC-F3034499E245"></a><h3 id="BRMPY-GUID-B2E23DA2-FD7C-4677-9BBC-F3034499E245" class="sect3">Managing Batch Entries that Fail Validation
+        (Release 15.0.1 or later)</h3>
+               <div>
+                  <p>If you have records that fail validation, and if Payment Suspense Manager is
+            enabled, their status indicates that they will be suspended when the batch is submitted.
+            You can edit these records to correct them using the same mechanism that you use for
+            editing records before validation. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-D83F2C46-77EA-4FE5-936E-5E95BE3F3780" target="_blank">Modifying a Record in a Batch</a>"</span> in
+                <span class="italic">Billing Care Online Help</span> for instructions. You must then validate the batch
+            again before submitting it.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-7E772E6E-5266-4888-BC56-C719BD3FB0A0" name="GUID-7E772E6E-5266-4888-BC56-C719BD3FB0A0"></a><h3 id="BRMPY-GUID-7E772E6E-5266-4888-BC56-C719BD3FB0A0" class="sect3">About Batch Templates (Release 15.0.1 or
+        later)</h3>
+               <div>
+                  <p>Batch templates are used by Billing Care to process batches of payments,
+            refunds or reversals. Billing Care provides some default templates which are stored in
+            the database.</p>
+                  <p>Starting from Release 15.0.1, batch templates can be created, edited, or
+            duplicated from an existing template directly in the UI.</p>
+                  <div class="infoboxnote" id="GUID-7E772E6E-5266-4888-BC56-C719BD3FB0A0__GUID-E03E125D-10C1-4BA0-8ADC-4843FC1D45A3">
+                     <p class="notep1">Note:</p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-7E772E6E-5266-4888-BC56-C719BD3FB0A0__UL_M5D_S3R_MBC">
+                        <li>If you have existing <span class="bold">.pit</span> files, you can enter the data from your files
+                    to the Billing Care UI. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=CCOHL-GUID-2264C68F-C4E3-4A90-88F6-5CFB6FC15418" target="_blank">Creating a Batch
+                            Template</a>"</span> in <span class="italic">Billing Care Online Help</span> to know
+                    more.
+                        </li>
+                        <li>Make sure that the batch name in your imported batch <span class="bold">.pmt</span> file is the
+                    same as the template name.
+                        </li>
+                     </ul>
+                     
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-4B80AF55-6983-4F01-9CDD-C2AA5D07D789" name="GUID-4B80AF55-6983-4F01-9CDD-C2AA5D07D789"></a><h3 id="BRMPY-GUID-4B80AF55-6983-4F01-9CDD-C2AA5D07D789" class="sect3">Sample Batch Templates (Release 15.0.1 or
+        later)</h3>
+               <div>
+                  <p>BRM server contains batch payment templates which are used to process batch
+            files.</p>
+                  <p><a href="processing-payment-batches-billing-care1.html#GUID-4B80AF55-6983-4F01-9CDD-C2AA5D07D789__TABLE_S2T_HTJ_KBC" title="This table contains information about standard templates.">Table 10-1</a> contains a list of standard batch payment templates in the Billing
+            Care server:
+                  </p>
+                  <div class="tblformal" id="GUID-4B80AF55-6983-4F01-9CDD-C2AA5D07D789__TABLE_S2T_HTJ_KBC">
+                     <p class="titleintable">Table 10-1 Standard Batch Templates</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Standard Batch Templates" summary="This table contains information about standard templates." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="9%" id="d10281e479">Template Type</th>
+                              <th align="left" valign="bottom" width="5%" id="d10281e481">Payment Code</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e485" headers="d10281e479 ">Cash Payment Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e485 d10281e481 ">10011</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e490" headers="d10281e479 ">Check Payment Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e490 d10281e481 ">10012</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e495" headers="d10281e479 ">Wire-Transfer Payment Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e495 d10281e481 ">10013</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e500" headers="d10281e479 ">Inter Bank Payment Order Payment Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e500 d10281e481 ">10014</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e505" headers="d10281e479 ">Postal Order Payment Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e505 d10281e481 ">10015</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e510" headers="d10281e479 ">Failed Payment Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e510 d10281e481 ">10017</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e515" headers="d10281e479 ">Cash Refund Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e515 d10281e481 ">10011</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e520" headers="d10281e479 ">Check Refund Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e520 d10281e481 ">10012</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e525" headers="d10281e479 ">Failed Refund Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e525 d10281e481 ">10017</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e530" headers="d10281e479 ">Inter Bank Payment Order Refund Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e530 d10281e481 ">10014</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e535" headers="d10281e479 ">Postal Order Refund Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e535 d10281e481 ">10015</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e541" headers="d10281e479 ">Wire-Transfer Refund Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e541 d10281e481 ">10013</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e546" headers="d10281e479 ">Check Reversal Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e546 d10281e481 ">10012</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e551" headers="d10281e479 ">Credit Card Reversal Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e551 d10281e481 ">10002</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e556" headers="d10281e479 ">Direct Debit Reversal Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e556 d10281e481 ">10005</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e561" headers="d10281e479 ">Inter Bank Payment Order Reversal Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e561 d10281e481 ">10014</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e566" headers="d10281e479 ">Postal Order Reversal Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e566 d10281e481 ">10015</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="9%" id="d10281e571" headers="d10281e479 ">Wire-Transfer Reversal Batch</td>
+                              <td align="left" valign="top" width="5%" headers="d10281e571 d10281e481 ">10013</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

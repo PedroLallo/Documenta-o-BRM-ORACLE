@@ -1,0 +1,1598 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Sample Applications">
+      <meta name="DC.Publisher" content="June2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-4406725B-C2CE-44F0-86E5-1565AC253549">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>Sample Applications</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Developer's Reference ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Developer's Reference">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="developers-reference.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-06-10T05:09:18-07:00">
+      <meta name="dcterms.title" content=" Developer's Reference ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86227-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="storable-class-sql-mapping1.html" title="Previous" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="DEV-REFERENCE">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Sample Applications","datePublished":"2023-12-20 14:43:12 GMT","dateModified":"2024-06-10 12:13:46 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="storable-class-sql-mapping1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="#" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Developer's Reference </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Sample Applications</li>
+            </ol>
+            <a id="GUID-4406725B-C2CE-44F0-86E5-1565AC253549" name="GUID-4406725B-C2CE-44F0-86E5-1565AC253549"></a><a id="BRMRF1661"></a><a id="BRMRF1661"></a>
+            
+            <h2 id="BRMRF-GUID-4406725B-C2CE-44F0-86E5-1565AC253549" class="sect2"><span class="enumeration_chapter">5 </span>Sample Applications
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>This chapter describes the sample programs included with the Oracle Communications Billing and Revenue Management (BRM) SDK, how to use the sample code, and how to run the sample programs. </p>
+               <div class="infobox-caution" id="GUID-4406725B-C2CE-44F0-86E5-1565AC253549__GUID-3189C780-F3D6-43C0-98F1-1A1937702946">
+                  <p class="notep1">Caution:</p>
+                  <p>These programs can change or delete data in your BRM database.</p>
+               </div>
+            </div><a id="BRMRF1662"></a><a id="BRMRF1662"></a><div class="sect2"><a id="GUID-29EF99A7-6FC1-4AE0-9324-643D6AAA2F4A" name="GUID-29EF99A7-6FC1-4AE0-9324-643D6AAA2F4A"></a><h3 id="BRMRF-GUID-29EF99A7-6FC1-4AE0-9324-643D6AAA2F4A" class="sect3">About Using the PCM C Sample Programs</h3>
+               <div>
+                  <p>BRM SDK includes a set of sample applications and templates using the Portal Communication Model (PCM)&nbsp;C application programming interface (API). You can use these sample programs and templates in the following ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Use the sample programs as code samples for extending BRM components and applications and for writing custom applications. </p>
+                     </li>
+                     <li>
+                        <p>Run the corresponding executable application with a sample program to observe the changes it makes in BRM.</p>
+                     </li>
+                     <li>
+                        <p>Use the templates, which provide the basic structure for the components, to create your custom components, such as Facilities Modules (FMs) and Data Managers (DMs) </p>
+                     </li>
+                  </ul>
+                  <p>These samples are supported on Linux. Compile these sample programs using the
+            appropriate compiler for your platform.</p>
+               </div><a id="BRMRF1663"></a><a id="BRMRF1663"></a><div class="sect3"><a id="GUID-2FE8CEBE-650B-4164-9705-2E835DAB5477" name="GUID-2FE8CEBE-650B-4164-9705-2E835DAB5477"></a><h4 id="BRMRF-GUID-2FE8CEBE-650B-4164-9705-2E835DAB5477" class="sect4">Finding the PCM C Sample Programs</h4>
+                  <div>
+                     <p>You can view the sample programs by clicking the links to the sample programs. When
+            you install BRM SDK on Linux, sample programs and templates are found in the following
+            directories:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Most sample programs and the templates are installed in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span> by default. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Other sample programs can be found in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/c</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Templates are located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/templates</span>.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>You can install BRM SDK on the BRM server at the same time as you install
+            BRM, or independently as an individual component. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIG-GUID-CD5481A9-5F49-4BF5-9A25-0EE8C262E7B9" target="_blank">About BRM Install Package</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIN-GUID-A8E1A015-F0DC-4033-8DCC-CAFF23A31997" target="_blank">Installing Individual BRM Components</a>"</span> in
+                <span class="italic">BRM Installation Guide</span> for more information.
+                     </p>
+                  </div>
+               </div><a id="BRMRF1665"></a><a id="BRMRF1666"></a><a id="BRMRF1667"></a><a id="BRMRF1668"></a><a id="BRMRF1669"></a><a id="BRMRF1670"></a><a id="BRMRF1671"></a><a id="BRMRF1672"></a><a id="BRMRF1664"></a><a id="BRMRF1665"></a><a id="BRMRF1666"></a><a id="BRMRF1667"></a><a id="BRMRF1668"></a><a id="BRMRF1669"></a><a id="BRMRF1670"></a><a id="BRMRF1671"></a><a id="BRMRF1672"></a><a id="BRMRF1664"></a><div class="sect3"><a id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0" name="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0"></a><h4 id="BRMRF-GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0" class="sect4">Description of the PCM C Sample Programs</h4>
+                  <div>
+                     <p>The sample programs demonstrate how to write code for various tasks when customizing BRM.</p>
+                     <p>Each sample includes these supporting files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Source files to view or modify for your own applications.</p>
+                        </li>
+                        <li>
+                           <p>Makefiles to compile the sample programs on Linux, if you make changes to the
+                    samples.</p>
+                        </li>
+                        <li>
+                           <p>A compiled application that verifies that the sample programs work as expected and that allows you to observe the changes the programs make in BRM.</p>
+                        </li>
+                        <li>
+                           <p>A <span class="bold">pin.conf</span> that allows you to specify the information required for the sample application to connect to BRM.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>The following tables provide: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>A list of the sample programs and templates.</p>
+                        </li>
+                        <li>
+                           <p>A description of each sample program and template.</p>
+                        </li>
+                        <li>
+                           <p>Information on any executable program that you can run to observe the results. </p>
+                        </li>
+                     </ul>
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHEFDCE" title="This table describes BRM sample programs.">Table 5-1</a> lists a sample for setting makefile macros.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHEFDCE">
+                        <p class="titleintable">Table 5-1 Setting Makefile Macros (File Located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span>)
+                        </p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Setting Makefile Macros (File Located in BRM_SDK_home/source/samples)" summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e197">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e200">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e205" headers="d21923e197 ">
+                                    <p><span class="bold">env.unix</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e205 d21923e200 ">
+                                    <p>Shows you how the environment is set up, for example, the location of include directories. The makefiles reference the appropriate environment file for this information.</p>
+                                    <p>Instructions on setting the makefile macros are included in these text files.</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHHEHCF" title="This table describes BRM sample programs.">Table 5-2</a> lists the sample flist files.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHHEHCF">
+                        <p class="titleintable">Table 5-2 Creating an Flist (Files Located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/flists/C</span>)
+                        </p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating an Flist (Files Located in BRM_SDK_home/source/samples/flists/C)" summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e235">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e238">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e243" headers="d21923e235 ">
+                                    <p><span class="bold">simple_flist.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e243 d21923e238 ">
+                                    <p>Shows how to create an flist with simple fields.</p>
+                                    <p>Run <span class="bold">simple_flist.exe</span> to see a printout of the flist created, which contains a POID and two strings containing the first and last names.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">simple_flist</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e265" headers="d21923e235 ">
+                                    <p><span class="bold">flists_with_arrays.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e265 d21923e238 ">
+                                    <p>Shows how to create flists with arrays containing a single element and multiple elements.</p>
+                                    <p>Run <span class="bold">flists_with_arrays.exe</span> to see the flists created by this sample.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">flists_with_arrays</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e287" headers="d21923e235 ">
+                                    <p><span class="bold">flists_with_substructs.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e287 d21923e238 ">
+                                    <p>Shows how to create an flist with a substructure.</p>
+                                    <p>Run <span class="bold">flists_with_substructs.exe </span>to see the flists created by this sample. 
+                                    </p>
+                                    <p>For information on how to run <span class="bold">flists_with_substructs</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHDAAJG" title="This table describes BRM sample programs.">Table 5-3</a> lists a sample file for creating a context.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHDAAJG">
+                        <p class="titleintable">Table 5-3 Creating a Context (File Located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/context/C</span>)
+                        </p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Context (File Located in BRM_SDK_home/source/samples/context/C)" summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="21%" id="d21923e329">Sample</th>
+                                 <th align="left" valign="bottom" width="79%" id="d21923e332">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="21%" id="d21923e337" headers="d21923e329 ">
+                                    <p><span class="bold">create_context.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="79%" headers="d21923e337 d21923e332 ">
+                                    <p>Shows you how to open a context, connect to BRM, perform operations, close the context and test if the connection is open.</p>
+                                    <p>Run <span class="bold">CreateContext.exe </span>to see how to open a context.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">create_context</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHIDBGF" title="This table describes BRM sample programs.">Table 5-4</a> lists a sample file for calling an opcode.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHIDBGF">
+                        <p class="titleintable">Table 5-4 Calling an Opcode (Files Located in BRM_SDK_home/source/samples/callopcode/C)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Calling an Opcode (Files Located in BRM_SDK_home/source/samples/callopcode/C)" summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="21%" id="d21923e375">Sample</th>
+                                 <th align="left" valign="bottom" width="79%" id="d21923e378">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="21%" id="d21923e383" headers="d21923e375 ">
+                                    <p><span class="bold">test_loopback.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="79%" headers="d21923e383 d21923e378 ">
+                                    <p>Shows you how to call an opcode. </p>
+                                    <p>This sample calls the PCM_OP_TEST_LOOPBACK opcode which just returns the flist that you pass in as the input.</p>
+                                    <p>Run<span class="bold"> test_loopback.exe</span> to verify that the program returns input flist as the output.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">test_loopback</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHCHDCC" title="This table describes BRM sample programs.">Table 5-5</a> lists the sample files for client application functions.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHCHDCC">
+                        <p class="titleintable">Table 5-5 Creating a Client Application (Files Located in BRM_SDK_home/source/samples/apps/c)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Client Application (Files Located in BRM_SDK_home/source/samples/apps/c)" summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="21%" id="d21923e422">Sample</th>
+                                 <th align="left" valign="bottom" width="79%" id="d21923e425">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="21%" id="d21923e430" headers="d21923e422 ">
+                                    <p><span class="bold">sample_app.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="79%" headers="d21923e430 d21923e425 ">
+                                    <p>Shows how to create a customer account with services.</p>
+                                    <p>For more information about this program, see <span class="q">"<a href="sample-applications1.html#GUID-D84A8403-7436-4B59-8B6F-EEDF39DF34D7">Creating Accounts by Using the sample_app.c Program</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="21%" id="d21923e444" headers="d21923e422 ">
+                                    <p><span class="bold">sample_del.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="79%" headers="d21923e444 d21923e425 ">
+                                    <p>Shows how to remove accounts from BRM.</p>
+                                    <p>For more information about this program, see <span class="q">"<a href="sample-applications1.html#GUID-7119EB63-3F54-4788-8D2B-8E42A6773379">Removing Accounts by Using the sample_del.c Program</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="21%" id="d21923e458" headers="d21923e422 ">
+                                    <p><span class="bold">sample_search.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="79%" headers="d21923e458 d21923e425 ">
+                                    <p>Shows how to search for objects and fields. </p>
+                                    <p>For more information about this program, see <span class="q">"<a href="sample-applications1.html#GUID-4F03D765-75F1-40DF-B871-7E3629AF54A8">Searching by Using the sample_search.c Program</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="21%" id="d21923e472" headers="d21923e422 ">
+                                    <p><span class="bold">sample_who.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="79%" headers="d21923e472 d21923e425 ">
+                                    <p>Shows how to display the current users. </p>
+                                    <p>For more information about this program, see <span class="q">"<a href="sample-applications1.html#GUID-772A4EC9-CE19-47D4-AA46-D4F1AC78ED6D">Displaying Current Users by Using the sample_who.c Program</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHICHED" title="This table describes BRM sample programs.">Table 5-6</a> lists the FM template files.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHICHED">
+                        <p class="titleintable">Table 5-6 Templates for Creating an FM </p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Templates for Creating an FM " summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="34%" id="d21923e501">Sample</th>
+                                 <th align="left" valign="bottom" width="66%" id="d21923e504">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e509" headers="d21923e501 ">
+                                    <p><span class="bold">fm_generic_opcode.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e509 d21923e504 ">
+                                    <p>Provides structure for generic (FM) opcodes. See <span class="q">"<a href="sample-applications1.html#GUID-B918D51A-20AC-46AA-A32E-356074403C60">Using the FM and DM Templates</a>"</span>.
+                                    </p>
+                                    <p>This file is in <span class="italic">BRM_SDK_home</span><span class="bold">/templates/fm_template</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e528" headers="d21923e501 ">
+                                    <p><span class="bold">fm_generic_config.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e528 d21923e504 ">
+                                    <p>Shows you how to map from the opcode to the function. See <span class="q">"<a href="sample-applications1.html#GUID-B918D51A-20AC-46AA-A32E-356074403C60">Using the FM and DM Templates</a>"</span>.
+                                    </p>
+                                    <p>This file is in <span class="italic">BRM_SDK_home</span><span class="bold">/templates/fm_template</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e547" headers="d21923e501 ">
+                                    <p><span class="bold">op_define.h</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e547 d21923e504 ">
+                                    <p>Header file required by FM templates which defines <span class="bold">PCM_OP_GENERIC</span>.
+                                    </p>
+                                    <p>This file is in <span class="italic">BRM_SDK_home</span><span class="bold">/templates/fm_template</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHFFDFH" title="This table describes BRM sample programs.">Table 5-7</a> lists the template file for creating a DM.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHFFDFH">
+                        <p class="titleintable">Table 5-7 Template for Creating a DM </p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Template for Creating a DM " summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="34%" id="d21923e580">Sample</th>
+                                 <th align="left" valign="bottom" width="66%" id="d21923e583">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e588" headers="d21923e580 ">
+                                    <p><span class="bold">dm_generic.c</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e588 d21923e583 ">
+                                    <p>Shows the basic structure of a Data Manager. See <span class="q">"<a href="sample-applications1.html#GUID-B918D51A-20AC-46AA-A32E-356074403C60">Using the FM and DM Templates</a>"</span>.
+                                    </p>
+                                    <p>This file is in <span class="italic">BRM_SDK_home</span><span class="bold">/templates/dm_template</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHJHHFF" title="This table describes BRM sample programs.">Table 5-8</a> lists the sample files for using the multithreaded application (MTA) APIs.
+                     </p>
+                     <div class="tblformalwide" id="GUID-B3DD6A6A-5DE9-4071-ABF1-65F2924B8EF0__CIHJHHFF">
+                        <p class="titleintable">Table 5-8 Using the Multithreaded Application (MTA) API</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Using the Multithreaded Application (MTA) API" summary="This table describes BRM sample programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="34%" id="d21923e622">Sample</th>
+                                 <th align="left" valign="bottom" width="66%" id="d21923e625">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e630" headers="d21923e622 ">
+                                    <p><span class="bold">pin_mta_monitor.c</span></p>
+                                    <p>(located in <span class="italic">BRM_SDK_home</span><span class="bold">/bin</span>)
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e630 d21923e625 ">
+                                    <p>Sample monitoring utility.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e645" headers="d21923e622 ">
+                                    <p><span class="bold">pin_mta_test.c</span></p>
+                                    <p>(located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/</span></p>
+                                    <p><span class="bold">samples/apps/c/mta_sample</span>)
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e645 d21923e625 ">
+                                    <p>Sample test program using the MTA framework.</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div><a id="BRMRF1673"></a><a id="BRMRF1673"></a><div class="sect3"><a id="GUID-BCEA4882-2491-4314-A715-7625209239D0" name="GUID-BCEA4882-2491-4314-A715-7625209239D0"></a><h4 id="BRMRF-GUID-BCEA4882-2491-4314-A715-7625209239D0" class="sect4">Compiling the Sample PCM C Programs</h4>
+                  <div>
+                     <p>In addition to using the sample programs as a working programming example, you can also use them as a basis for your own applications. You can make changes to the sample programs, compile, and run them to test your changes. The sample programs directory includes the following files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">env.unix</span> to set the environment
+                           </p>
+                        </li>
+                        <li>
+                           <p>Makefiles for Linux to compile the samples</p>
+                        </li>
+                     </ul>
+                     <p>To compile the sample programs on Linux:</p>
+                     <ol>
+                        <li>
+                           <p>Go to <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples </span>and open <span class="bold">env.nt</span> or
+                        <span class="bold">env.unix</span>, depending on your operating system.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Set up the path for the environment by following the instructions in the file.</p>
+                        </li>
+                        <li>
+                           <p>Save the file.</p>
+                        </li>
+                        <li>
+                           <p>Compile using the appropriate <span class="bold">make</span> utility:
+                           </p><pre class="oac_no_warn" dir="ltr">make</pre></li>
+                     </ol>
+                  </div>
+               </div><a id="BRMRF1674"></a><a id="BRMRF1674"></a><div class="sect3"><a id="GUID-0B0BD905-FEE5-4E10-829D-821090A584F8" name="GUID-0B0BD905-FEE5-4E10-829D-821090A584F8"></a><h4 id="BRMRF-GUID-0B0BD905-FEE5-4E10-829D-821090A584F8" class="sect4">Running the Sample PCM C Programs</h4>
+                  <div>
+                     <p>The executable versions of the sample programs are provided in addition to the source files. To see the output generated by a sample program, follow these basic steps: </p>
+                     <ol>
+                        <li>
+                           <p>Go to the directory where the sample program is located. The default structure is: <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span> or <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/c</span>. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the entry in the configuration file <span class="bold">pin.conf</span> to point to the Connection Manager (CM).
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the program by running the executable file, for example: </p><pre class="oac_no_warn" dir="ltr">create_context.exe</pre><div class="infoboxnote" id="GUID-0B0BD905-FEE5-4E10-829D-821090A584F8__GUID-277ED401-A65F-4835-8D7A-7F1262BAD55E">
+                              <p class="notep1">Note:</p>
+                              <p>Some sample programs require parameters or have special syntax requirements. For more information, see <span class="q">"<a href="sample-applications1.html#GUID-D84A8403-7436-4B59-8B6F-EEDF39DF34D7">Creating Accounts by Using the sample_app.c Program</a>"</span>, <span class="q">"<a href="sample-applications1.html#GUID-7119EB63-3F54-4788-8D2B-8E42A6773379">Removing Accounts by Using the sample_del.c Program</a>"</span>, or <span class="q">"<a href="sample-applications1.html#GUID-4F03D765-75F1-40DF-B871-7E3629AF54A8">Searching by Using the sample_search.c Program</a>"</span>.
+                              </p>
+                           </div>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMRF1675"></a><a id="BRMRF1675"></a><div class="sect3"><a id="GUID-B918D51A-20AC-46AA-A32E-356074403C60" name="GUID-B918D51A-20AC-46AA-A32E-356074403C60"></a><h4 id="BRMRF-GUID-B918D51A-20AC-46AA-A32E-356074403C60" class="sect4">Using the FM and DM Templates</h4>
+                  <div>
+                     <p>In addition to the sample programs, the BRM SDK includes FM and DM templates that you can use as starting points for your own customized versions. You can make changes to the templates, compile them, and run them to test your changes. Makefiles and .dlls are provided for the templates in <span class="italic">BRM_SDK_home</span><span class="bold">/source/templates/fm_template</span> and <span class="italic">BRM_SDK_home</span><span class="bold">/source/templates/dm_template</span>.
+                     </p>
+                     <p>The templates are provided in two forms:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>C files that you can modify and compile according to the instructions in <a href="sample-applications1.html#GUID-BCEA4882-2491-4314-A715-7625209239D0">Compiling the Sample PCM C Programs</a>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>DSP files that you can open as projects in Microsoft Visual Studio. </p>
+                        </li>
+                     </ul>
+                     <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMDR231" target="_blank">"Testing New or Customized Policy FMs"</a> and<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMDR232" target="_blank"> "Testing New or Customized DMs"</a> in <span class="italic">BRM Developer's Guide</span> for information about testing the modified templates.
+                     </p>
+                  </div>
+               </div><a id="BRMRF1678"></a><a id="BRMRF1678"></a><div class="sect3"><a id="GUID-D84A8403-7436-4B59-8B6F-EEDF39DF34D7" name="GUID-D84A8403-7436-4B59-8B6F-EEDF39DF34D7"></a><h4 id="BRMRF-GUID-D84A8403-7436-4B59-8B6F-EEDF39DF34D7" class="sect4">Creating Accounts by Using the sample_app.c Program</h4>
+                  <div>
+                     <p>The<span class="bold"> sample_app.c </span>program creates an account with services in the specified package. You can modify this program to add new services to an account or to create dummy accounts to test BRM functionality.
+                     </p>
+                     <p>This program performs the following actions:</p>
+                     <ol>
+                        <li>
+                           <p>Opens a database channel</p>
+                        </li>
+                        <li>
+                           <p>Retrieves the specified package</p>
+                        </li>
+                        <li>
+                           <p>Adds the customer information to the package</p>
+                        </li>
+                        <li>
+                           <p>Creates the customer account</p>
+                        </li>
+                        <li>
+                           <p>Closes the database channel</p>
+                        </li>
+                     </ol>
+                     <p>For information on the structure and parameters, see the source file<span class="bold"> sample_app.c </span>located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/c</span>.
+                     </p>
+                  </div><a id="BRMRF1858"></a><a id="BRMRF1679"></a><a id="BRMRF1858"></a><a id="BRMRF1679"></a><div class="sect4"><a id="GUID-246F0AE2-5A84-4F44-AC75-0B4A5A734BF3" name="GUID-246F0AE2-5A84-4F44-AC75-0B4A5A734BF3"></a><h5 id="BRMRF-GUID-246F0AE2-5A84-4F44-AC75-0B4A5A734BF3" class="sect5">Syntax for sample_app.c</h5>
+                     <div>
+                        <p>Run the program with appropriate options listed in <a href="sample-applications1.html#GUID-246F0AE2-5A84-4F44-AC75-0B4A5A734BF3__CIHHGDDH" title="This table lists sample_act parameters.">Table 5-9</a> and package name. The options can be in any order except that the name of the package must be the last entry.
+                        </p><pre class="oac_no_warn" dir="ltr">% <span class="bold">sample_app</span>  [<span class="bold">-l</span> <span class="italic"><code class="codeph">login</code></span>] [<span class="bold">-p</span> <span class="italic"><code class="codeph">password</code></span>] <span class="italic"><code class="codeph">&lt;package&gt;</code></span></pre><div class="tblformal" id="GUID-246F0AE2-5A84-4F44-AC75-0B4A5A734BF3__CIHHGDDH">
+                           <p class="titleintable">Table 5-9 sample_app.c Account Creation Parameters</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="sample_app.c Account Creation Parameters" summary="This table lists sample_act parameters." width="100%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="26%" id="d21923e946">Parameter</th>
+                                    <th align="left" valign="bottom" width="49%" id="d21923e949">Description</th>
+                                    <th align="left" valign="bottom" width="25%" id="d21923e952">Condition</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="26%" id="d21923e957" headers="d21923e946 ">
+                                       <p><span class="bold">-l</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="49%" headers="d21923e957 d21923e949 ">
+                                       <p>Login</p>
+                                    </td>
+                                    <td align="left" valign="top" width="25%" headers="d21923e957 d21923e952 ">
+                                       <p>Required</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="26%" id="d21923e968" headers="d21923e946 ">
+                                       <p><span class="bold">-p</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="49%" headers="d21923e968 d21923e949 ">
+                                       <p>Password</p>
+                                    </td>
+                                    <td align="left" valign="top" width="25%" headers="d21923e968 d21923e952 ">
+                                       <p>Required</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="26%" id="d21923e979" headers="d21923e946 ">
+                                       <p><span class="bold">-d</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="49%" headers="d21923e979 d21923e949 ">
+                                       <p>Set error level</p>
+                                    </td>
+                                    <td align="left" valign="top" width="25%" headers="d21923e979 d21923e952 ">
+                                       <p>Optional</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="26%" id="d21923e990" headers="d21923e946 ">
+                                       <p><span class="bold">-h</span></p>
+                                    </td>
+                                    <td align="left" valign="top" width="49%" headers="d21923e990 d21923e949 ">
+                                       <p>Print standard error</p>
+                                    </td>
+                                    <td align="left" valign="top" width="25%" headers="d21923e990 d21923e952 ">
+                                       <p>Optional</p>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <!-- class="inftblhruleinformal" -->
+                        <p>The following example accepts the account logon and password for <span class="bold">jsmith</span>.
+                        </p><pre class="oac_no_warn" dir="ltr">sample_app -l jsmith -p my_password email_package</pre></div>
+                  </div>
+               </div><a id="BRMRF1680"></a><a id="BRMRF1680"></a><div class="sect3"><a id="GUID-7119EB63-3F54-4788-8D2B-8E42A6773379" name="GUID-7119EB63-3F54-4788-8D2B-8E42A6773379"></a><h4 id="BRMRF-GUID-7119EB63-3F54-4788-8D2B-8E42A6773379" class="sect4">Removing Accounts by Using the sample_del.c Program</h4>
+                  <div>
+                     <p>The<span class="bold"> sample_del.c</span> program finds an account by searching for one of its service logins, and then deletes the account and all of its related objects. 
+                     </p>
+                     <div class="infobox-caution" id="GUID-7119EB63-3F54-4788-8D2B-8E42A6773379__GUID-6E6CE1AE-9D8C-4AA5-B48D-963408950E06">
+                        <p class="notep1">Caution:</p>
+                        <p>This program deletes accounts permanently. You cannot retrieve any accounts that you delete by running this program.</p>
+                     </div>
+                     <p>For information on the structure and parameters, see the source file, <span class="bold">sample_del.c </span>located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/c</span>.
+                     </p>
+                  </div><a id="BRMRF1681"></a><a id="BRMRF1681"></a><div class="sect4"><a id="GUID-9CFBD38E-F9AC-4D3E-8100-90F31B4F89A9" name="GUID-9CFBD38E-F9AC-4D3E-8100-90F31B4F89A9"></a><h5 id="BRMRF-GUID-9CFBD38E-F9AC-4D3E-8100-90F31B4F89A9" class="sect5">Syntax for sample_del.c</h5>
+                     <div>
+                        <p>The <span class="bold">sample_del.c </span>program does not take any parameters.
+                        </p><pre class="oac_no_warn" dir="ltr">% <span class="bold">sample_del</span>  <span class="italic"><code class="codeph">/servicetype</code></span> <span class="italic"><code class="codeph">login</code></span>
+&nbsp;&nbsp;</pre><p>This example deletes the <span class="bold">/service/ip</span> account with the login <span class="bold">smith</span>:
+                        </p><pre class="oac_no_warn" dir="ltr">% sample_del /service/ip smith</pre></div>
+                  </div>
+               </div><a id="BRMRF1682"></a><a id="BRMRF1682"></a><div class="sect3"><a id="GUID-4F03D765-75F1-40DF-B871-7E3629AF54A8" name="GUID-4F03D765-75F1-40DF-B871-7E3629AF54A8"></a><h4 id="BRMRF-GUID-4F03D765-75F1-40DF-B871-7E3629AF54A8" class="sect4">Searching by Using the sample_search.c Program</h4>
+                  <div>
+                     <p>The <span class="bold">sample_search.c</span> program demonstrates the different types of searches in BRM.
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Read-object search with single result expected</p>
+                           <p>Searches for the primary account object and displays the results with
+                    PIN_FLIST_PRINT.</p>
+                        </li>
+                        <li>
+                           <p>Read-fields search with multiple results expected</p>
+                           <p>Searches for the POID, merchant, and status of all nonbillable accounts in the database.</p>
+                        </li>
+                        <li>
+                           <p>Step search</p>
+                           <p>Searches for services that require AES-encrypted passwords. The first 10 such services are retrieved in 2 blocks of 5 services each.</p>
+                        </li>
+                     </ul>
+                     <p>For information on the structure, see the source file <span class="bold">sample_search.c </span>located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/c</span>.
+                     </p>
+                  </div><a id="BRMRF1683"></a><a id="BRMRF1683"></a><div class="sect4"><a id="GUID-106E3D36-E178-439B-93F3-67C2D91D99FA" name="GUID-106E3D36-E178-439B-93F3-67C2D91D99FA"></a><h5 id="BRMRF-GUID-106E3D36-E178-439B-93F3-67C2D91D99FA" class="sect5">Syntax for sample_search.c</h5>
+                     <div>
+                        <p>The <span class="bold">sample_search.c</span> program does not take any parameters.
+                        </p><pre class="oac_no_warn" dir="ltr">% <span class="bold">sample_search</span></pre></div>
+                  </div>
+               </div><a id="BRMRF1684"></a><a id="BRMRF1684"></a><div class="sect3"><a id="GUID-772A4EC9-CE19-47D4-AA46-D4F1AC78ED6D" name="GUID-772A4EC9-CE19-47D4-AA46-D4F1AC78ED6D"></a><h4 id="BRMRF-GUID-772A4EC9-CE19-47D4-AA46-D4F1AC78ED6D" class="sect4">Displaying Current Users by Using the sample_who.c Program</h4>
+                  <div>
+                     <p>The <span class="bold">sample_who.c</span> program finds all the active dialup sessions in the database, looks up the login for each user with an open session, and displays a list of all customers currently logged in to your Internet service.
+                     </p>
+                     <p>For information on the structure, see the source file <span class="bold">sample_who.c </span>located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/c</span>.
+                     </p>
+                  </div><a id="BRMRF1685"></a><a id="BRMRF1685"></a><div class="sect4"><a id="GUID-348BE468-20A8-4C58-86D7-86A329CE718C" name="GUID-348BE468-20A8-4C58-86D7-86A329CE718C"></a><h5 id="BRMRF-GUID-348BE468-20A8-4C58-86D7-86A329CE718C" class="sect5">Syntax for sample_who.c</h5>
+                     <div>
+                        <p>The <span class="bold">sample_who.c</span> program does not take any parameters.
+                        </p><pre class="oac_no_warn" dir="ltr">% <span class="bold">sample_who</span></pre></div>
+                  </div>
+               </div><a id="BRMRF1686"></a><a id="BRMRF1686"></a><div class="sect3"><a id="GUID-312A6643-D0A3-46F0-91F9-23D6B6EAD4B5" name="GUID-312A6643-D0A3-46F0-91F9-23D6B6EAD4B5"></a><h4 id="BRMRF-GUID-312A6643-D0A3-46F0-91F9-23D6B6EAD4B5" class="sect4">Troubleshooting the sample_app.c Application</h4>
+                  <div>
+                     <p>If you cannot run the <span class="bold">sample_app</span> application, use this information to identify any problems and resolve them.
+                     </p>
+                  </div><a id="BRMRF1860"></a><a id="BRMRF1687"></a><a id="BRMRF1860"></a><a id="BRMRF1687"></a><div class="sect4"><a id="GUID-10C24443-4FE4-45B9-8260-646A486996FC" name="GUID-10C24443-4FE4-45B9-8260-646A486996FC"></a><h5 id="BRMRF-GUID-10C24443-4FE4-45B9-8260-646A486996FC" class="sect5">Problem: Test Failed</h5>
+                     <div><pre class="oac_no_warn" dir="ltr">sample# <span class="bold">sample_app</span> 
+bad/no "userid" from pin.conf file
+&nbsp;&nbsp;
+Test Failed, See Log File.</pre><div class="section">
+                           <p class="subhead3" id="GUID-10C24443-4FE4-45B9-8260-646A486996FC__GUID-94F805D1-DD3A-4FFF-A9D7-40DEEAB1E520">Solution</p>
+                        </div>
+                        <!-- class="section" -->
+                        <p>Edit the <span class="bold">sample_app</span> configuration file to include the correct <span class="bold">userid</span> entry and make sure the application is configured correctly.
+                        </p>
+                     </div>
+                  </div><a id="BRMRF1861"></a><a id="BRMRF1688"></a><a id="BRMRF1861"></a><a id="BRMRF1688"></a><div class="sect4"><a id="GUID-12B92A7A-6338-4CF9-96A1-5B714E2FE8A9" name="GUID-12B92A7A-6338-4CF9-96A1-5B714E2FE8A9"></a><h5 id="BRMRF-GUID-12B92A7A-6338-4CF9-96A1-5B714E2FE8A9" class="sect5">Problem: Bad Port Number</h5>
+                     <div><pre class="oac_no_warn" dir="ltr">sample# <span class="bold">sample_app</span> 
+(11400): bad receive of login response, err 4 
+(11400): login failed 4
+&nbsp;&nbsp;
+Test Failed, See Log File
+&nbsp;&nbsp;
+sample# cat default.pinlog 
+E Fri Mar 15 14:56:44 1998  db2.corp &lt;no name&gt;:11393  pcm.c(1.41):90
+         Connect open failed (4/100) in pcm_context_open 
+E Fri Mar 15 14:58:39 1998  db2.corp  &lt;no name&gt;:11400  pcm.c(1.41):90
+         Connect open failed (4/5) in pcm_context_open</pre><div class="section">
+                           <p class="subhead3" id="GUID-12B92A7A-6338-4CF9-96A1-5B714E2FE8A9__GUID-D916B331-90EF-416B-8747-9255065129B5">Solution</p>
+                        </div>
+                        <!-- class="section" -->
+                        <p>Edit the <span class="bold">cm_ptr</span> entry in the <span class="bold">sample_app</span> configuration file with the valid CM port number.
+                        </p>
+                     </div>
+                  </div><a id="BRMRF1862"></a><a id="BRMRF1689"></a><a id="BRMRF1862"></a><a id="BRMRF1689"></a><div class="sect4"><a id="GUID-D60D9017-B0DE-446C-8C5E-C8FDDE7FEA44" name="GUID-D60D9017-B0DE-446C-8C5E-C8FDDE7FEA44"></a><h5 id="BRMRF-GUID-D60D9017-B0DE-446C-8C5E-C8FDDE7FEA44" class="sect5">Problem: Customer Account Creation Error</h5>
+                     <div><pre class="oac_no_warn" dir="ltr">sample# <span class="bold">sample_app</span>
+&nbsp;&nbsp;
+Test Failed, See Log File
+&nbsp;&nbsp;
+E Fri Mar 15 15.10:37 1998  db2.corp  :11405  sample_app.c:167
+         op_cust_create_acct error [location= class= errno= field num= recid=&lt;0&gt; reserved=&lt;0&gt;]</pre><div class="section">
+                           <p class="subhead3" id="GUID-D60D9017-B0DE-446C-8C5E-C8FDDE7FEA44__GUID-B9E03F1D-7412-401C-ACA7-415259E77E14">Solution</p>
+                        </div>
+                        <!-- class="section" -->
+                        <p>Load the BRM objects into the database. </p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMRF1690"></a><a id="BRMRF1690"></a><div class="sect2"><a id="GUID-55199181-D8AF-47A8-9A54-BD28F1C9CC5A" name="GUID-55199181-D8AF-47A8-9A54-BD28F1C9CC5A"></a><h3 id="BRMRF-GUID-55199181-D8AF-47A8-9A54-BD28F1C9CC5A" class="sect3">About Using the PCM C++ Sample Programs</h3>
+               <div>
+                  <p>BRM SDK includes a set of sample applications using the PCM C++ API. You can use these sample programs in the following ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Use the sample programs as code samples for extending BRM components and applications and for writing custom applications. </p>
+                     </li>
+                     <li>
+                        <p>Run the corresponding executable application with a sample program to observe the changes it makes in BRM.</p>
+                     </li>
+                  </ul>
+                  <p>These samples are supported Linux. Compile these sample programs using the
+            appropriate compiler for your platform.</p>
+               </div><a id="BRMRF1691"></a><a id="BRMRF1691"></a><div class="sect3"><a id="GUID-0FB692CF-EF2A-41DA-96FA-E5B34869EC5B" name="GUID-0FB692CF-EF2A-41DA-96FA-E5B34869EC5B"></a><h4 id="BRMRF-GUID-0FB692CF-EF2A-41DA-96FA-E5B34869EC5B" class="sect4">Finding the Sample PCM C++ Programs</h4>
+                  <div>
+                     <p>When you install BRM SDK on Linux, the sample programs are installed by default in
+                <span class="italic">BRM_home</span><span class="bold">/InfranetSDK/source/samples</span>.
+                     </p>
+                     <p>You can also display the sample programs by clicking the links in this document. </p>
+                     <div class="infoboxnote" id="GUID-0FB692CF-EF2A-41DA-96FA-E5B34869EC5B__GUID-07AA181B-0495-4E3F-B47A-682D9E9AA9AD">
+                        <p class="notep1">Note:</p>
+                        <p>The installation directory is called <span class="italic">BRM_SDK_hom</span>e in the documentation.
+                        </p>
+                     </div>
+                     <p>You can install BRM SDK on the BRM server at the same time as you install
+            BRM, or independently as an individual component. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIG-GUID-CD5481A9-5F49-4BF5-9A25-0EE8C262E7B9" target="_blank">About BRM Install Package</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIN-GUID-A8E1A015-F0DC-4033-8DCC-CAFF23A31997" target="_blank">Installing Individual BRM Components</a>"</span> in
+                <span class="italic">BRM Installation Guide</span> for more information.
+                     </p>
+                  </div>
+               </div><a id="BRMRF1693"></a><a id="BRMRF1694"></a><a id="BRMRF1695"></a><a id="BRMRF1696"></a><a id="BRMRF1697"></a><a id="BRMRF1698"></a><a id="BRMRF1692"></a><a id="BRMRF1693"></a><a id="BRMRF1694"></a><a id="BRMRF1695"></a><a id="BRMRF1696"></a><a id="BRMRF1697"></a><a id="BRMRF1698"></a><a id="BRMRF1692"></a><div class="sect3"><a id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20" name="GUID-E0A7D78A-934B-485B-8087-547FF1813C20"></a><h4 id="BRMRF-GUID-E0A7D78A-934B-485B-8087-547FF1813C20" class="sect4">Description of the Sample PCM C++ Programs</h4>
+                  <div>
+                     <p>The sample programs demonstrate how to write code for various tasks when customizing BRM.</p>
+                     <p>Each sample includes these supporting files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Source files to view or modify for your own applications</p>
+                        </li>
+                        <li>
+                           <p>Makefiles to compile the sample programs on Linux, if you make changes to the
+                    samples</p>
+                        </li>
+                        <li>
+                           <p>A compiled application that verifies that the sample programs work as expected and that allows you to observe the changes the programs make in BRM</p>
+                        </li>
+                        <li>
+                           <p>A configuration file <span class="bold">pin.conf</span> that allows you to specify the information required for the sample application to connect to BRM
+                           </p>
+                        </li>
+                     </ul>
+                     <p>The following tables provide: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>A list of the sample programs</p>
+                        </li>
+                        <li>
+                           <p>A description of each sample program</p>
+                        </li>
+                        <li>
+                           <p>Information on any executable program that you can run to observe the results</p>
+                        </li>
+                     </ul>
+                     <p><a href="sample-applications1.html#GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHCJCIC" title="This table lists sample PCM C++ programs.">Table 5-10</a> lists the file for setting makefile macros.
+                     </p>
+                     <div class="tblformalwide" id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHCJCIC">
+                        <p class="titleintable">Table 5-10 Setting Makefile Macros (File Located in BRM_SDK_home/source/samples)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Setting Makefile Macros (File Located in BRM_SDK_home/source/samples)" summary="This table lists sample PCM C++ programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="27%" id="d21923e1495">Sample</th>
+                                 <th align="left" valign="bottom" width="73%" id="d21923e1498">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e1503" headers="d21923e1495 ">
+                                    <p><span class="bold">env.unix</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e1503 d21923e1498 ">
+                                    <p>Shows you how the environment is set up, for example, the location of include directories. The makefiles reference the appropriate environment file for this information. </p>
+                                    <p>Instructions on setting the makefile macros are included in these text files.</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHGDEEG" title="This table lists sample PCM C++ programs.">Table 5-11</a> lists the sample files for creating an flist.
+                     </p>
+                     <div class="tblformalwide" id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHGDEEG">
+                        <p class="titleintable">Table 5-11 Creating an Flist (Files Located in BRM_SDK_home/source/samples/flists/C++)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating an Flist (Files Located in BRM_SDK_home/source/samples/flists/C++)" summary="This table lists sample PCM C++ programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="27%" id="d21923e1528">Sample</th>
+                                 <th align="left" valign="bottom" width="73%" id="d21923e1531">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e1536" headers="d21923e1528 ">
+                                    <p><span class="bold">simple_flist.cpp</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e1536 d21923e1531 ">
+                                    <p>Shows how to create an flist with simple fields.</p>
+                                    <p>Run <span class="bold">simple_flist.exe</span> to see a printout of the flist created, which contains a POID and two strings containing the first and last names.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">simple_flist</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e1558" headers="d21923e1528 ">
+                                    <p><span class="bold">flists_with_arrays.cpp</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e1558 d21923e1531 ">
+                                    <p>Shows how to create flists with arrays containing a single element and multiple elements.</p>
+                                    <p>Run <span class="bold">flists_with_arrays.exe</span> to see the flists created by this sample.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">flists_with_arrays</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e1580" headers="d21923e1528 ">
+                                    <p><span class="bold">flists_with_substruct.cpp</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e1580 d21923e1531 ">
+                                    <p>Shows how to create an flist with a substructure.</p>
+                                    <p>Run <span class="bold">flists_with_substruct.exe</span> to see the flists created by this sample.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">flists_with_substruct</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHDBACD" title="This table lists sample PCM C++ programs.">Table 5-12</a> lists the sample file for creating a context.
+                     </p>
+                     <div class="tblformalwide" id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHDBACD">
+                        <p class="titleintable">Table 5-12 Creating a Context (File Located in BRM_SDK_home/source/samples/context/C++)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Context (File Located in BRM_SDK_home/source/samples/context/C++)" summary="This table lists sample PCM C++ programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="27%" id="d21923e1617">Sample</th>
+                                 <th align="left" valign="bottom" width="73%" id="d21923e1620">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e1625" headers="d21923e1617 ">
+                                    <p><span class="bold">create_context.cpp</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e1625 d21923e1620 ">
+                                    <p>Shows you how to open a context, connect to BRM, perform operations, test if the connection is open, and close the context.</p>
+                                    <p>Run <span class="bold">create_context.exe</span> to verify that the program returns input flist as the output.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">create_context</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHCEHAD" title="This table lists sample PCM C++ programs.">Table 5-13</a> lists the sample file for calling an opcode.
+                     </p>
+                     <div class="tblformalwide" id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHCEHAD">
+                        <p class="titleintable">Table 5-13 Calling an opcode (File Located in BRM_SDK_home/source/samples/callopcode/C++)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Calling an opcode (File Located in BRM_SDK_home/source/samples/callopcode/C++)" summary="This table lists sample PCM C++ programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="27%" id="d21923e1663">Sample</th>
+                                 <th align="left" valign="bottom" width="73%" id="d21923e1666">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e1671" headers="d21923e1663 ">
+                                    <p><span class="bold">test_loopback.cpp</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e1671 d21923e1666 ">
+                                    <p>Shows you how to call an opcode. </p>
+                                    <p>This sample calls the PCM_OP_TEST_LOOPBACK opcode which just returns the flist that you pass in as the input.</p>
+                                    <p>Run<span class="bold"> test_loopback.exe</span> to verify that the program returns input flist as the output.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">test_loopback</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHCEAGE" title="This table lists sample PCM C++ programs.">Table 5-14</a> lists the sample files for creating a client application.
+                     </p>
+                     <div class="tblformalwide" id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHCEAGE">
+                        <p class="titleintable">Table 5-14 <span class="bold">Creating a Client Application (Files Located in BRM_SDK_home/source/samples/apps/C++)</span></p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Client Application (Files Located in BRM_SDK_home/source/samples/apps/C++)" summary="This table lists sample PCM C++ programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="32%" id="d21923e1711">Sample</th>
+                                 <th align="left" valign="bottom" width="68%" id="d21923e1714">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="32%" id="d21923e1719" headers="d21923e1711 ">
+                                    <p><span class="bold">sample_PinBD.cpp</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="68%" headers="d21923e1719 d21923e1714 ">
+                                    <p>Shows how to use the class PinBigDecimal. This program illustrates how to create a big decimal number from a string or double, the use of various rounding modes and setting the number of decimal places, the use of mathematical functions, etc.</p>
+                                    <p>Run <span class="bold">sample_PinBD.exe</span> to see how the program works.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">sample_PinBD</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHDCHHC" title="This table lists sample PCM C++ programs.">Table 5-15</a> lists the sample files for using the multithreaded application (MTA) APIs.
+                     </p>
+                     <div class="tblformalwide" id="GUID-E0A7D78A-934B-485B-8087-547FF1813C20__CIHDCHHC">
+                        <p class="titleintable">Table 5-15 Using the Multithreaded Application (MTA) API</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Using the Multithreaded Application (MTA) API" summary="This table lists sample PCM C++ programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="34%" id="d21923e1756">Sample</th>
+                                 <th align="left" valign="bottom" width="66%" id="d21923e1759">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e1764" headers="d21923e1756 ">
+                                    <p><span class="bold">pin_mta_monitor</span></p>
+                                    <p>(located in <span class="italic">BRM_SDK_home/bin</span>)
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e1764 d21923e1759 ">
+                                    <p>Sample monitoring utility.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="34%" id="d21923e1777" headers="d21923e1756 ">
+                                    <p><span class="bold">pin_mta_test.c</span></p>
+                                    <p>(located in <span class="italic">BRM_SDK_home/source/</span></p>
+                                    <p><span class="italic">samples/apps/c/mta_sample</span>)
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="66%" headers="d21923e1777 d21923e1759 ">
+                                    <p>Sample test program using the MTA framework.</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div><a id="BRMRF1699"></a><a id="BRMRF1699"></a><div class="sect3"><a id="GUID-634E913F-F321-40FE-BC2C-8737B47F3FD1" name="GUID-634E913F-F321-40FE-BC2C-8737B47F3FD1"></a><h4 id="BRMRF-GUID-634E913F-F321-40FE-BC2C-8737B47F3FD1" class="sect4">Compiling the Sample PCM C++ Programs</h4>
+                  <div>
+                     <p>In addition to using the sample programs as working programming examples, you can also use them as a basis for your own applications. You can make changes to the sample programs, compile, and run them to test your changes. The sample programs directory includes the following files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">env.unix</span> to set the environment
+                           </p>
+                        </li>
+                        <li>
+                           <p>Makefiles for Linux to compile the samples</p>
+                        </li>
+                     </ul>
+                     <p>To compile the sample programs:</p>
+                     <ol>
+                        <li>
+                           <p>Go to <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span>, and open <span class="bold">env.unix</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Set up the path for the environment by following the instructions in the file.</p>
+                        </li>
+                        <li>
+                           <p>Save the file.</p>
+                        </li>
+                        <li>
+                           <p>Compile using the <span class="bold">make</span> utility:
+                           </p><pre class="oac_no_warn" dir="ltr">make</pre></li>
+                     </ol>
+                  </div>
+               </div><a id="BRMRF1700"></a><a id="BRMRF1700"></a><div class="sect3"><a id="GUID-1D74A2EA-60D9-405B-87EB-267164E3D659" name="GUID-1D74A2EA-60D9-405B-87EB-267164E3D659"></a><h4 id="BRMRF-GUID-1D74A2EA-60D9-405B-87EB-267164E3D659" class="sect4">Running the Sample PCM C++ Programs</h4>
+                  <div>
+                     <p>The executable versions of the sample programs are provided. To see the output generated by a sample program, follow these basic steps: </p>
+                     <ol>
+                        <li>
+                           <p>Go to the directory where the sample program is located. The default path is <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the entry in the configuration file <span class="bold">pin.conf</span> to point to the CM.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the program by running the executable, for example: </p><pre class="oac_no_warn" dir="ltr">create_context.exe</pre></li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMRF1701"></a><a id="BRMRF1701"></a><div class="sect2"><a id="GUID-1CB4EBEB-60D4-4116-BC0D-CFF9460E788D" name="GUID-1CB4EBEB-60D4-4116-BC0D-CFF9460E788D"></a><h3 id="BRMRF-GUID-1CB4EBEB-60D4-4116-BC0D-CFF9460E788D" class="sect3">About Using the PCM Java Sample Programs</h3>
+               <div>
+                  <p>BRM SDK includes a set of sample applications using the PCM Java API. You can use these sample programs in the following ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Use the sample programs as code samples for extending BRM components and applications and for writing custom applications. </p>
+                     </li>
+                     <li>
+                        <p>Run the corresponding executable application with a sample program to observe the changes it makes in BRM.</p>
+                     </li>
+                  </ul>
+                  <p>These samples are supported on Linux. Compile these sample programs using the
+            appropriate compiler for your platform.</p>
+               </div><a id="BRMRF1702"></a><a id="BRMRF1702"></a><div class="sect3"><a id="GUID-E94A03FB-7CA9-45F2-8E61-3730FDCF8779" name="GUID-E94A03FB-7CA9-45F2-8E61-3730FDCF8779"></a><h4 id="BRMRF-GUID-E94A03FB-7CA9-45F2-8E61-3730FDCF8779" class="sect4">Finding the Sample PCM Java Programs</h4>
+                  <div>
+                     <p>When you install BRM SDK, the sample programs are installed by default in <span class="italic">BRM_home</span><span class="bold">/InfranetSDK/source/samples.</span></p>
+                     <p>You can also display the sample programs by clicking the links in this document. </p>
+                     <div class="infoboxnote" id="GUID-E94A03FB-7CA9-45F2-8E61-3730FDCF8779__GUID-C767A812-A24E-4A80-82E9-C8EF44CC112D">
+                        <p class="notep1">Note:</p>
+                        <p>The installation directory is called <span class="italic">BRM_SDK_hom</span>e in the documentation.
+                        </p>
+                        
+                        <p>You can install BRM SDK on the BRM server at the same time as you install
+                BRM, or independently as an individual component. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIG-GUID-CD5481A9-5F49-4BF5-9A25-0EE8C262E7B9" target="_blank">About BRM Install Package</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIN-GUID-A8E1A015-F0DC-4033-8DCC-CAFF23A31997" target="_blank">Installing Individual BRM
+                        Components</a>"</span> in <span class="italic">BRM Installation Guide</span> for more
+                information.
+                        </p>
+                     </div>
+                  </div>
+               </div><a id="BRMRF1704"></a><a id="BRMRF1705"></a><a id="BRMRF1706"></a><a id="BRMRF1707"></a><a id="BRMRF1708"></a><a id="BRMRF1703"></a><a id="BRMRF1704"></a><a id="BRMRF1705"></a><a id="BRMRF1706"></a><a id="BRMRF1707"></a><a id="BRMRF1708"></a><a id="BRMRF1703"></a><div class="sect3"><a id="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17" name="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17"></a><h4 id="BRMRF-GUID-329DDC8D-1298-4D10-A048-D02FBF995A17" class="sect4">Description of the Sample PCM Java Programs</h4>
+                  <div>
+                     <p>The sample programs demonstrate how to write code for various tasks when customizing BRM.</p>
+                     <p>Each sample includes these supporting files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Source files to view or modify for your own applications</p>
+                        </li>
+                        <li>
+                           <p>Makefiles to compile the sample programs, if you make changes to the samples</p>
+                        </li>
+                        <li>
+                           <p>A compiled application that verifies that the sample programs work as expected and that allows you to observe the changes the programs make in BRM</p>
+                        </li>
+                        <li>
+                           <p>A configuration file <span class="bold">infranet.properties</span> that allows you to specify the information required for the sample application to connect to BRM
+                           </p>
+                        </li>
+                     </ul>
+                     <p>The following tables provide: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>A list of the sample programs and makefiles</p>
+                        </li>
+                        <li>
+                           <p>A description of each sample program and makefile</p>
+                        </li>
+                        <li>
+                           <p>Information on any executable program that you can run to observe the results</p>
+                        </li>
+                     </ul>
+                     <p><a href="sample-applications1.html#GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHJBGEC" title="This table lists sample PCM Java programs.">Table 5-16</a> lists the sample file for setting the makefile macros.
+                     </p>
+                     <div class="tblformalwide" id="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHJBGEC">
+                        <p class="titleintable">Table 5-16 Setting Makefile Macros (File Located in BRM_SDK_home/source/samples)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Setting Makefile Macros (File Located in BRM_SDK_home/source/samples)" summary="This table lists sample PCM Java  programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e2040">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e2043">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2048" headers="d21923e2040 ">
+                                    <p><span class="bold">env.unix</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2048 d21923e2043 ">
+                                    <p>Shows you how the environment is set up, for example, the location of include directories. The makefiles reference the appropriate environment file for this information.</p>
+                                    <p>Instructions on setting the makefile macros are included in these text files.</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHEIGJD" title="This table lists sample PCM Java programs.">Table 5-17</a> lists the sample files for creating an flist.
+                     </p>
+                     <div class="tblformalwide" id="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHEIGJD">
+                        <p class="titleintable">Table 5-17 Creating an Flist (Files Located in BRM_SDK_home/source/samples/flists/Java)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating an Flist (Files Located in BRM_SDK_home/source/samples/flists/Java)" summary="This table lists sample PCM Java  programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e2073">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e2076">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2081" headers="d21923e2073 ">
+                                    <p><span class="bold">SimpleFlist.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2081 d21923e2076 ">
+                                    <p>Shows how to create an flist with simple fields.</p>
+                                    <p>Run <span class="bold">SimpleFlist.class </span>to see a printout of the flist created, which contains a POID and two strings containing the first and last names.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">SimpleFlist</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2103" headers="d21923e2073 ">
+                                    <p><span class="bold">FlistsWithArrays.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2103 d21923e2076 ">
+                                    <p>Shows how to create flists with arrays containing a single element and with arrays containing multiple elements.</p>
+                                    <p>Run <span class="bold">FlistsWithArrays.class </span>to see the flists created by this sample.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">FlistsWithArrays</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2125" headers="d21923e2073 ">
+                                    <p><span class="bold">FlistsWithSubstructs.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2125 d21923e2076 ">
+                                    <p>Shows how to create an flist with a substructure.</p>
+                                    <p>Run <span class="bold">FlistsWithSubstructs.class </span>to see the flists created by this sample.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">FlistsWithSubstructs</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHJFAFB" title="This table lists sample PCM Java programs.">Table 5-18</a> lists the sample file for creating a context.
+                     </p>
+                     <div class="tblformalwide" id="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHJFAFB">
+                        <p class="titleintable">Table 5-18 Creating a Context (File Located in BRM_SDK_home/source/samples/context/Java)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Context (File Located in BRM_SDK_home/source/samples/context/Java)" summary="This table lists sample PCM Java  programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e2162">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e2165">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2170" headers="d21923e2162 ">
+                                    <p><span class="bold">CreateContext.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2170 d21923e2165 ">
+                                    <p>Shows you how to open a context, connect to BRM, perform operations, test if the connection is open, and close the context.</p>
+                                    <p>Run <span class="bold">CreateContext.class </span>to see how to open a context.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">CreateContext</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHFBBBJ" title="This table lists sample PCM Java programs.">Table 5-19</a> lists the sample file for calling an opcode.
+                     </p>
+                     <div class="tblformalwide" id="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHFBBBJ">
+                        <p class="titleintable">Table 5-19 Calling an Opcode (File Located in BRM_SDK_home/source/samples/callopcode/Java)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Calling an Opcode (File Located in BRM_SDK_home/source/samples/callopcode/Java)" summary="This table lists sample PCM Java  programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e2208">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e2211">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2216" headers="d21923e2208 ">
+                                    <p><span class="bold">TestLoopback.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2216 d21923e2211 ">
+                                    <p>Shows you how to call an opcode. </p>
+                                    <p>This sample calls the PCM_OP_TEST_LOOPBACK opcode which just returns the flist that you pass in as the input.</p>
+                                    <p>Run<span class="bold"> TestLoopback.class</span> to verify that the program returns input flist as the output.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">TestLoopback</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHBCJCA" title="This table lists sample PCM Java programs.">Table 5-20</a> lists the sample files for creating a client application.
+                     </p>
+                     <div class="tblformalwide" id="GUID-329DDC8D-1298-4D10-A048-D02FBF995A17__CIHBCJCA">
+                        <p class="titleintable">Table 5-20 Creating a Client Application (Files Located in BRM_SDK_home/source/samples/apps/Java)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Client Application (Files Located in BRM_SDK_home/source/samples/apps/Java)" summary="This table lists sample PCM Java  programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="36%" id="d21923e2255">Sample</th>
+                                 <th align="left" valign="bottom" width="64%" id="d21923e2258">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="36%" id="d21923e2263" headers="d21923e2255 ">
+                                    <p><span class="bold">CreateCustomUsageEvent.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="64%" headers="d21923e2263 d21923e2258 ">
+                                    <p>Shows you how to generate an email activity event for a particular account.</p>
+                                    <p>Run <span class="bold">CreateCustomUsageEvent.class</span> to see how the program works.
+                                    </p>
+                                    <p>For more information on <span class="bold">CreateCustomUsageEvent</span>, see <span class="q">"<a href="sample-applications1.html#GUID-DC556763-17D3-4E47-8AA9-963BBDFF56A1">Creating Events by Using the CreateCustomUsageEvent.java Program</a>"</span></p>
+                                    <p>For information on how to run <span class="bold">CreateCustomUsageEvent</span>, see <span class="q">"<a href="sample-applications1.html#GUID-DC556763-17D3-4E47-8AA9-963BBDFF56A1">Creating Events by Using the CreateCustomUsageEvent.java Program</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="36%" id="d21923e2293" headers="d21923e2255 ">
+                                    <p><span class="bold">CreateCustomer.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="64%" headers="d21923e2293 d21923e2258 ">
+                                    <p>Shows you how to create a new customer through the user interface defined in <span class="bold">CreateCustomerUI.java,</span>using the account information definition from <span class="bold">CreateCustomerAccountInfo.java </span>and the model created by <span class="bold">CreateCustomerModel.java</span></p>
+                                    <p>Run <span class="bold">CreateCustomer.class </span>to see how to create a customer using these four programs. For more information on <span class="bold">CreateCustomer</span>, see <span class="q">"<a href="sample-applications1.html#GUID-BC25DAAB-20B9-42D4-ACBB-B195B1589A2F">Creating Accounts by Using the CreateCustomer.java Program</a>"</span></p>
+                                    <p>For information on how to run <span class="bold">CreateCustomer</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="36%" id="d21923e2329" headers="d21923e2255 ">
+                                    <p><span class="bold">CreateCustomerUI.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="64%" headers="d21923e2329 d21923e2258 ">
+                                    <p>Defines the user interface used by <span class="bold">CreateCustomer</span>. 
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="36%" id="d21923e2340" headers="d21923e2255 ">
+                                    <p><span class="bold">CreateCustomerAccountInfo.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="64%" headers="d21923e2340 d21923e2258 ">
+                                    <p>Defines the account information and holds the data. </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="36%" id="d21923e2348" headers="d21923e2255 ">
+                                    <p><span class="bold">CreateCustomerModel.java</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="64%" headers="d21923e2348 d21923e2258 ">
+                                    <p>Shows you how to create new customers by creating flists to pass information to it, including customer name and address, pertinent package, billing information, invoice data, and so on. Then it adds the requested login and password to each service array element and creates the customer in the BRM database. </p>
+                                    <p>Of the four <span class="bold">CreateCustomer</span> programs, <span class="bold">Create CustomerModel.java</span> is where all the BRM actions take place in this program.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div><a id="BRMRF1709"></a><a id="BRMRF1709"></a><div class="sect3"><a id="GUID-56CFCE1A-C693-4BD3-A65E-0F20FE084971" name="GUID-56CFCE1A-C693-4BD3-A65E-0F20FE084971"></a><h4 id="BRMRF-GUID-56CFCE1A-C693-4BD3-A65E-0F20FE084971" class="sect4">Compiling the Sample PCM Java Programs</h4>
+                  <div>
+                     <p>In addition to using the sample programs as working programming examples, you can also use them as a basis for your own applications. You can make changes to the sample programs, compile, and run them to test your changes. The sample programs directory includes the following files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">env.unix</span> to set the environment
+                           </p>
+                        </li>
+                        <li>
+                           <p>Makefiles to compile the samples</p>
+                        </li>
+                     </ul>
+                     <p>To compile the sample programs:</p>
+                     <div class="infoboxnote" id="GUID-56CFCE1A-C693-4BD3-A65E-0F20FE084971__GUID-C6955147-4CA9-4299-9BD3-E3939A16B698">
+                        <p class="notep1">Note:</p>
+                        <p>To compile the sample programs, you must have a Java compiler installed on your
+                system. For a list of compatible versions of Java, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMCM-GUID-745C52E4-C503-4444-A5DE-DB9D051457F6" target="_blank">Additional BRM Software Requirements</a>"</span> in <span class="italic">BRM
+                    Compatibility Matrix</span>.
+                        </p>
+                     </div>
+                     <ol>
+                        <li>
+                           <p>Go to <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span>, and open <span class="bold">env.unix</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Set up the path for the environment by following the instructions in the file. Make sure the JDK_HOME variable includes the absolute path of your Java compiler.</p>
+                        </li>
+                        <li>
+                           <p>Save the file.</p>
+                        </li>
+                        <li>
+                           <p>Compile using the <span class="bold">make</span> utility:
+                           </p><pre class="oac_no_warn" dir="ltr">make</pre></li>
+                     </ol>
+                  </div>
+               </div><a id="BRMRF1710"></a><a id="BRMRF1710"></a><div class="sect3"><a id="GUID-238F67F8-A527-4AEB-869D-08A1ACF138C7" name="GUID-238F67F8-A527-4AEB-869D-08A1ACF138C7"></a><h4 id="BRMRF-GUID-238F67F8-A527-4AEB-869D-08A1ACF138C7" class="sect4">Running the Sample PCM Java Programs</h4>
+                  <div>
+                     <p>The executable versions of the sample programs are provided. To see the output generated by a sample program, follow these basic steps: </p>
+                     <ol>
+                        <li>
+                           <p>Go to the directory where the sample program is located. The default structure is: <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples</span>. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the configuration file <span class="bold">infranet.properties </span>to point to the CM.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Set the classpath to: </p><pre class="oac_no_warn" dir="ltr">java -classpath &lt;path to jar files&gt; &lt;sample_name&gt;
+&nbsp;&nbsp;</pre><p>For example:</p><pre class="oac_no_warn" dir="ltr">classpath/<span class="italic"><code class="codeph">BRM_SDK_home</code></span>/jars/pcm.jar;/<span class="italic"><code class="codeph">BRM_SDK_home</code></span>/jars/pcmext.jar;. SimpleFlist
+&nbsp;&nbsp;</pre></li>
+                        <li>
+                           <p>Run the program, for example: </p><pre class="oac_no_warn" dir="ltr">java create_context</pre></li>
+                     </ol>
+                  </div>
+               </div><a id="BRMRF1711"></a><a id="BRMRF1711"></a><div class="sect3"><a id="GUID-BC25DAAB-20B9-42D4-ACBB-B195B1589A2F" name="GUID-BC25DAAB-20B9-42D4-ACBB-B195B1589A2F"></a><h4 id="BRMRF-GUID-BC25DAAB-20B9-42D4-ACBB-B195B1589A2F" class="sect4">Creating Accounts by Using the CreateCustomer.java Program</h4>
+                  <div>
+                     <p>The <span class="bold">CreateCustomer.java </span>program creates an account with services in the specified package. You can modify this program to add new services to an account or to create dummy accounts to test BRM functionality.
+                     </p>
+                     <p>This program performs the following actions:</p>
+                     <ol>
+                        <li>
+                           <p>Opens a database channel</p>
+                        </li>
+                        <li>
+                           <p>Retrieves the specified package</p>
+                        </li>
+                        <li>
+                           <p>Adds the customer information to the package</p>
+                        </li>
+                        <li>
+                           <p>Creates the customer account</p>
+                        </li>
+                        <li>
+                           <p>Closes the database channel</p>
+                        </li>
+                     </ol>
+                     <p>For information on the structure and parameters, look at the source file <span class="bold">CreateCustomer.java</span> located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/Java</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMRF1712"></a><a id="BRMRF1712"></a><div class="sect3"><a id="GUID-DC556763-17D3-4E47-8AA9-963BBDFF56A1" name="GUID-DC556763-17D3-4E47-8AA9-963BBDFF56A1"></a><h4 id="BRMRF-GUID-DC556763-17D3-4E47-8AA9-963BBDFF56A1" class="sect4">Creating Events by Using the CreateCustomUsageEvent.java Program</h4>
+                  <div>
+                     <p>The <span class="bold">CreateCustomUsageEvent.java</span> program simulates customer activity by creating an activity event for an email service object. Use this program to generate any number of email events.
+                     </p>
+                     <p>For information on the structure, see the source file <span class="bold">CreateCustomUsageEvent.java </span>located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/apps/Java</span>.
+                     </p>
+                  </div><a id="BRMRF1713"></a><a id="BRMRF1713"></a><div class="sect4"><a id="GUID-7258D84B-8C06-4519-8A1E-33CEC992C5E7" name="GUID-7258D84B-8C06-4519-8A1E-33CEC992C5E7"></a><h5 id="BRMRF-GUID-7258D84B-8C06-4519-8A1E-33CEC992C5E7" class="sect5">Running the CreateCustomUsageEvent Program</h5>
+                     <div>
+                        <ol>
+                           <li>
+                              <p>Create the storable class of type<span class="bold"> event/activity/email</span> and these custom fields.
+                              </p><pre class="oac_no_warn" dir="ltr">EMAIL_EVENT_INFO   PIN_FLDT_SUBSTRUCT [0]   ID# 10001
+EMAIL_FROM    PIN_FLDT_STR [0]             10002
+EMAIL_TO      PIN_FLDT_STR [0]             10003
+&nbsp;</pre><p>For information, see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMDR439" target="_blank">"Creating, Editing, and Deleting Fields and Storable Classes"</a> in <span class="italic">BRM Developer's Guide</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Follow the instructions in <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMDR445" target="_blank">"Making Custom Fields Available to Your Applications"</a> in <span class="italic">BRM Developer's Guide</span> to make the custom fields available to your applications.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Restart the CM, the client tools, and other components.</p>
+                           </li>
+                           <li>
+                              <p>Run <span class="bold">CreateCustomUsageEvent</span> to generate email activity events:
+                              </p><pre class="oac_no_warn" dir="ltr">java CreateCustomUsageEvent</pre></li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMRF1714"></a><a id="BRMRF1714"></a><div class="sect2"><a id="GUID-0CEBD138-FB10-48F3-A957-DBB1F32B9A7E" name="GUID-0CEBD138-FB10-48F3-A957-DBB1F32B9A7E"></a><h3 id="BRMRF-GUID-0CEBD138-FB10-48F3-A957-DBB1F32B9A7E" class="sect3">About Using the PCM Perl Sample Programs</h3>
+               <div>
+                  <p>BRM SDK includes a set of sample applications using the PCM Perl API. You can use these sample programs in the following ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Use the sample programs as code samples for extending BRM components and applications and for writing custom applications. </p>
+                     </li>
+                     <li>
+                        <p>Run the corresponding executable application with a sample program to observe the changes it makes in BRM.</p>
+                     </li>
+                  </ul>
+                  <p>These samples are supported on Linux. Compile these sample programs using the
+            appropriate compiler for your platform.</p>
+               </div><a id="BRMRF1715"></a><a id="BRMRF1715"></a><div class="sect3"><a id="GUID-6529CF6F-2F61-4475-9D7A-982EC2EB9C02" name="GUID-6529CF6F-2F61-4475-9D7A-982EC2EB9C02"></a><h4 id="BRMRF-GUID-6529CF6F-2F61-4475-9D7A-982EC2EB9C02" class="sect4">Finding the Sample PCM Perl Programs</h4>
+                  <div>
+                     <p>When you install BRM SDK on Linux, the sample programs are installed by default in
+                <span class="italic">BRM_home</span><span class="bold">/InfranetSDK/source/samples</span>.
+                     </p>
+                     <p>You can also display the sample programs by clicking the links in this document. </p>
+                     <div class="infoboxnote" id="GUID-6529CF6F-2F61-4475-9D7A-982EC2EB9C02__GUID-375BD5FD-4BB8-4DDF-B20B-ABBB9DBB8BB2">
+                        <p class="notep1">Note:</p>
+                        <p>The installation directory is called <span class="italic">BRM_SDK_hom</span>e in the documentation.
+                        </p>
+                     </div>
+                     <p>You can install BRM SDK on the BRM server at the same time as you install
+            BRM, or independently as an individual component. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIG-GUID-CD5481A9-5F49-4BF5-9A25-0EE8C262E7B9" target="_blank">About BRM Install Package</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-reference&amp;id=BRMIN-GUID-A8E1A015-F0DC-4033-8DCC-CAFF23A31997" target="_blank">Installing Individual BRM Components</a>"</span> in
+                <span class="italic">BRM Installation Guide</span> for more information.
+                     </p>
+                  </div>
+               </div><a id="BRMRF1717"></a><a id="BRMRF1718"></a><a id="BRMRF1719"></a><a id="BRMRF1716"></a><a id="BRMRF1717"></a><a id="BRMRF1718"></a><a id="BRMRF1719"></a><a id="BRMRF1716"></a><div class="sect3"><a id="GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95" name="GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95"></a><h4 id="BRMRF-GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95" class="sect4">Description of the Sample PCM Perl Programs</h4>
+                  <div>
+                     <p>The sample programs demonstrate how to write code for various tasks when customizing BRM.</p>
+                     <p>Each sample includes these supporting files:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Source files to view or modify for your own applications</p>
+                        </li>
+                        <li>
+                           <p>A compiled application that you can run to verify that the sample programs work as expected and to observe the changes the program makes in BRM</p>
+                        </li>
+                        <li>
+                           <p>A configuration file <span class="bold">pin.conf</span> where you specify the configuration information for the sample application to connect to BRM
+                           </p>
+                        </li>
+                     </ul>
+                     <p>The following tables provide: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>A list of the sample programs</p>
+                        </li>
+                        <li>
+                           <p>A description of each sample program</p>
+                        </li>
+                        <li>
+                           <p>Information on any executable program that you can run to observe the results</p>
+                        </li>
+                     </ul>
+                     <p><a href="sample-applications1.html#GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95__CIHDCFFD" title="This table lists sample PCM Perl programs.">Table 5-21</a> lists the sample files for creating an flist.
+                     </p>
+                     <div class="tblformalwide" id="GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95__CIHDCFFD">
+                        <p class="titleintable">Table 5-21 Creating an Flist (Files Located in <span class="italic">BRM_SDK_home</span><span class="bold">/source/samples/flists/perl</span>)
+                        </p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating an Flist (Files Located in BRM_SDK_home/source/samples/flists/perl)" summary="This table lists sample PCM Perl programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="27%" id="d21923e2774">Sample</th>
+                                 <th align="left" valign="bottom" width="73%" id="d21923e2777">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e2782" headers="d21923e2774 ">
+                                    <p><span class="bold">simple_flist.pl</span> 
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e2782 d21923e2777 ">
+                                    <p>Shows how to create an flist with simple fields.</p>
+                                    <p>Run simple_flist.pl to see a printout of the flist created, which contains a POID and two strings containing the first and last names.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e2793" headers="d21923e2774 ">
+                                    <p><span class="bold">flist_with_arrays.pl</span> 
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e2793 d21923e2777 ">
+                                    <p>Shows how to create flists with arrays containing a single element.</p>
+                                    <p>Run <span class="bold">flist_with_arrays.pl</span> to see the flist created by this sample.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="27%" id="d21923e2807" headers="d21923e2774 ">
+                                    <p><span class="bold">flist_with_substruct.pl</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="73%" headers="d21923e2807 d21923e2777 ">
+                                    <p>Shows how to create an flist with a substructure.</p>
+                                    <p>Run <span class="bold">flist_with_substruct.pl</span> to see the flist created by this sample
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95__CIHCICIH" title="This table lists sample PCM Perl programs.">Table 5-22</a> lists the sample files for creating a context.
+                     </p>
+                     <div class="tblformalwide" id="GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95__CIHCICIH">
+                        <p class="titleintable">Table 5-22 Creating a Context (Files Located in BRM_SDK_home/source/samples/context/perl)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Creating a Context (Files Located in BRM_SDK_home/source/samples/context/perl)" summary="This table lists sample PCM Perl programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e2835">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e2838">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2843" headers="d21923e2835 ">
+                                    <p><span class="bold">connect.pl</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2843 d21923e2838 ">
+                                    <p>Shows you how to open a context, connect to BRM using <span class="bold">pin.conf</span> parameters, perform operations, test if the connection is open, and close the context.
+                                    </p>
+                                    <p>Run <span class="bold">contect.pl</span> to verify that the program returns input flist as the output.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">connect.pl</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2868" headers="d21923e2835 ">
+                                    <p><span class="bold">create_context.pl</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2868 d21923e2838 ">
+                                    <p>Shows you how to open a context, connect to BRM using logon information within the program, perform operations, test if the connection is open, and close the context.</p>
+                                    <p>Run <span class="bold">create_context.pl</span> to demonstrate how to open a context.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">create_context.pl</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p><a href="sample-applications1.html#GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95__CIHGDFDI" title="This table lists sample PCM Perl programs.">Table 5-23</a> lists the sample file for calling an opcode.
+                     </p>
+                     <div class="tblformalwide" id="GUID-D8070775-8ABD-4A9F-821D-E9C260C85E95__CIHGDFDI">
+                        <p class="titleintable">Table 5-23 Calling an Opcode (Files Located in BRM_SDK_home/source/samples/callopcode/perl)</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Calling an Opcode (Files Located in BRM_SDK_home/source/samples/callopcode/perl)" summary="This table lists sample PCM Perl programs." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d21923e2905">Sample</th>
+                                 <th align="left" valign="bottom" width="74%" id="d21923e2908">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d21923e2913" headers="d21923e2905 ">
+                                    <p><span class="bold">test_loopback.pl</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="74%" headers="d21923e2913 d21923e2908 ">
+                                    <p>Shows you how to call an opcode. </p>
+                                    <p>This sample calls the PCM_OP_TEST_LOOPBACK opcode which just returns the flist that you pass in as the input.</p>
+                                    <p>Run<span class="bold"> test_loopback.pl</span> to verify that the program returns input flist as the output.
+                                    </p>
+                                    <p>For information on how to run <span class="bold">test_loopback.pl</span>, see <span class="q">"<a href="sample-applications1.html#GUID-0B0BD905-FEE5-4E10-829D-821090A584F8">Running the Sample PCM C Programs</a>"</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div><a id="BRMRF1720"></a><a id="BRMRF1720"></a><div class="sect3"><a id="GUID-B0B1A3A9-7A71-4F20-A232-3C87078A6673" name="GUID-B0B1A3A9-7A71-4F20-A232-3C87078A6673"></a><h4 id="BRMRF-GUID-B0B1A3A9-7A71-4F20-A232-3C87078A6673" class="sect4">Running the Sample PCM Perl Programs</h4>
+                  <div>
+                     <p>The executable versions of the sample programs are provided. To see the output generated by a sample program, follow these basic steps: </p>
+                     <ol>
+                        <li>
+                           <p>Go to the directory where the sample program is located. The default structure is: <span class="italic">BRM_home</span><span class="bold">/InfranetSDK/source/samples</span>. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the entry in the configuration file <span class="bold">pin.conf</span> to point to the CM.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the program by executing the program name under Perl, for example: </p><pre class="oac_no_warn" dir="ltr">perl create_context.pl</pre><div class="infoboxnote" id="GUID-B0B1A3A9-7A71-4F20-A232-3C87078A6673__GUID-2687D5C9-5528-4B6C-A8AE-518D3802EFE7">
+                              <p class="notep1">Note:</p>
+                              <p>Use the Perl installed by the SDK (or with the BRM server), located in <span class="italic">BRM_home</span><span class="bold">/perl/bin/perl</span>. This version of Perl is preconfigured for BRM.
+                              </p>
+                           </div>
+                        </li>
+                     </ol>
+                     <p></p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

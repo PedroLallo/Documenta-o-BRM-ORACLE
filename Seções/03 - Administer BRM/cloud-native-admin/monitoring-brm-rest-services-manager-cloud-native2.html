@@ -1,0 +1,632 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Monitoring BRM REST Services Manager Cloud Native">
+      <meta name="abstract" content="Learn how to use external applications, such as Prometheus, Grafana, and Helidon MP, to monitor BRM REST Services Manager in a cloud native environment.">
+      <meta name="description" content="Learn how to use external applications, such as Prometheus, Grafana, and Helidon MP, to monitor BRM REST Services Manager in a cloud native environment.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-CAE8BAFE-98D6-4A3C-9B25-F77489382BEB">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use external applications, such as Prometheus, Grafana, and Helidon MP, to monitor BRM REST Services Manager in a cloud native environment.">
+      <meta name="description" content="Learn how to use external applications, such as Prometheus, Grafana, and Helidon MP, to monitor BRM REST Services Manager in a cloud native environment.">
+      <title>Monitoring BRM REST Services Manager Cloud Native</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to use external applications, such as Prometheus, Grafana, and Helidon MP, to monitor BRM REST Services Manager in a cloud native environment.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-autoscaling-billing-care-cloud-native1.html" title="Previous" type="text/html">
+      <link rel="next" href="tracing-brm-rest-services-manager-cloud-native.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring BRM REST Services Manager Cloud Native","description":"Learn how to use external applications, such as Prometheus, Grafana, and Helidon MP, to monitor BRM REST Services Manager in a cloud native environment.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-autoscaling-billing-care-cloud-native1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="tracing-brm-rest-services-manager-cloud-native.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-CAE8BAFE-98D6-4A3C-9B25-F77489382BEB" name="GUID-CAE8BAFE-98D6-4A3C-9B25-F77489382BEB"></a>
+         
+         <h2 id="BRMNS-GUID-CAE8BAFE-98D6-4A3C-9B25-F77489382BEB" class="sect2"><span class="enumeration_chapter">14 </span>Monitoring BRM REST Services Manager Cloud Native
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use external applications, such as Prometheus, Grafana, and
+                Helidon MP, to monitor BRM REST Services Manager in a cloud native
+                environment.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-CAE8BAFE-98D6-4A3C-9B25-F77489382BEB__UL_Z1G_5YC_NQB">
+                  <li><a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-08386CAA-216D-4931-89BD-66A22B46494C">About Monitoring BRM REST Services Manager Cloud Native</a></li>
+                  <li><a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0">Setting Up Monitoring for BRM REST Services Manager</a></li>
+                  <li><a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-70A7117E-C9C7-4351-9954-9F16D30A164F">Creating Grafana Dashboards for BRM REST Services Manager</a></li>
+                  <li><a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-84864FBB-03BE-4282-A1C4-4AFFF826B6F2" title="After deploying Prometheus Operator, you can add alert rules in Prometheus or make changes in the Grafana user interface.">Modifying Prometheus and Grafana Alert Rules After Deployment</a></li>
+                  <li><a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0" title="You can use REST endpoints to monitor metrics and run a health check on BRM REST Services Manager.">About REST Endpoints for Monitoring BRM REST Services Manager</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-08386CAA-216D-4931-89BD-66A22B46494C" name="GUID-08386CAA-216D-4931-89BD-66A22B46494C"></a><h3 id="BRMNS-GUID-08386CAA-216D-4931-89BD-66A22B46494C" class="sect3">About Monitoring BRM REST Services
+        Manager Cloud Native</h3>
+               <div>
+                  <p>You set up monitoring for BRM REST Services Manager by using the following
+            applications:</p>
+                  <ul style="list-style-type: disc;" id="GUID-08386CAA-216D-4931-89BD-66A22B46494C__UL_FTP_DNW_1QB">
+                     <li>
+                        
+                        <p><span class="bold">Helidon MP</span>: Use this Eclipse Microprofile application to run health checks
+                    and collect metrics. Helidon MP is configured and ready to use in the BRM REST
+                    Services Manager deployment package.
+                        </p>
+                        
+                        <p>For information about using the health check and metrics endpoints,
+                    see <span class="q">"<a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0" title="You can use REST endpoints to monitor metrics and run a health check on BRM REST Services Manager.">About REST Endpoints for Monitoring BRM REST Services Manager</a>"</span>. For more information about Helidon MP, see <span class="q">"<a href="https://helidon.io/docs/v2/#/mp/introduction/01_introduction" target="_blank">Helidon MP
+                            Introduction</a>"</span> in the Helidon MP documentation.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Prometheus</span>: Use this open-source toolkit to scrape metric data and then
+                    store it in a time-series database. Use Prometheus Operator for BRM REST
+                    Services Manager. 
+                        </p>
+                        
+                        <p>See <span class="q">"<a href="https://github.com/prometheus-operator/prometheus-operator" target="_blank">prometheus-operator</a>"</span> on GitHub.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Grafana</span>: Use this open-source tool to view all BRM REST
+                    Services Manager metric data stored in Prometheus on a graphical dashboard.
+                        </p>
+                        
+                        <p>See <span class="q">"<a href="https://prometheus.io/docs/visualization/grafana/#grafana-support-for-prometheus" target="_blank">Grafana Support for
+                            Prometheus</a>"</span> in the Prometheus documentation for information
+                    about using Grafana and Prometheus together.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0" name="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0"></a><h3 id="BRMNS-GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0" class="sect3">Setting Up Monitoring for BRM REST
+    Services Manager</h3>
+               <div>
+                  <p>To set up monitoring for BRM REST Services Manager cloud native:</p>
+                  <ol id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0__OL_MVK_P34_1QB">
+                     <li>
+                        
+                        <p>Install Prometheus Operator:</p>
+                        
+                        <ol type="a" id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0__OL_XHH_21C_NQB">
+                           <li>
+                              
+                              <p>Ensure that BRM cloud native prerequisite software, such as the
+              Kubernetes cluster and Helm, are running and that Git is installed on the node that
+              runs the Helm chart.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Create a namespace for monitoring. For example:</p>
+                              <pre class="pre codeblock"><code>kubectl create namespace monitoring</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Set the HTTP_PROXY environment variable on all cluster nodes with the following
+              command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">export HTTP_PROXY="</span><span class="italic">proxy_host</span><span class="bold">"</span>
+<span class="bold">export HTTPS_PROXY=$HTTP_PROXY</span></code></pre>
+                              <p>where <span class="italic">proxy_host</span> is the hostname or IP address of your proxy
+              server.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download the Prometheus Operator helm charts with the following commands:</p>
+                              <pre class="pre codeblock"><code><span class="bold">helm repo add stable https://charts.helm.sh/stable
+helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+helm repo update
+helm fetch prometheus-community/kube-prometheus-stack</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Unset the HTTP_PROXY environment variable with the following command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">unset HTTP_PROXY
+unset HTTPS_PROXY</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Create an <span class="bold">override-values.yaml</span> file for Prometheus Operator and configure
+              optional values to:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0__UL_R2P_SQC_NQB">
+                                 <li>
+                                    
+                                    <p>Add alert rules, such as the two rules in the sample below.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Make Prometheus, Alert Manager, and Grafana accessible outside the cluster and
+                  host machine by changing the service type to <span class="bold">LoadBalancer</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Enable Grafana to send email alerts.</p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>The following sample <span class="bold">override-values.yaml</span> shows alert rules and
+              configuration options.
+                              </p>
+                              <pre class="pre codeblock"><code>additionalPrometheusRulesMap:
+  - rule-name: BRM-RSM-rule
+    groups:
+    - name: brm-rsm-alert-rules
+      rules:
+      - alert: CPU_UsageWarning
+        annotations:
+          message: CPU has reached 80% utilization
+        expr: avg without(cpu) (rate(node_cpu_seconds_total{job="node-exporter", instance="<span class="italic">instance</span>", mode!="idle"}[5m])) &gt; 0.8
+        for: 5m
+        labels:
+          severity: critical
+      - alert: Memory_UsageWarning
+        annotations:
+          message: Memory has reached 80% utilization
+        expr: node_memory_MemTotal_bytes{job="node-exporter", instance="<span class="italic">instance</span>"} - node_memory_MemFree_bytes{job="node-exporter", instance="<span class="italic">instance</span>"} - node_memory_Cached_bytes{job="node-exporter",instance="<span class="italic">instance</span>"} - node_memory_Buffers_bytes{job="node-exporter", instance="<span class="italic">instance</span>"} &gt; 22322927872
+        for: 5m
+        labels:
+          severity: critical
+alertmanager:
+  service:
+    type: LoadBalancer
+grafana:
+  service:
+    type: LoadBalancer
+  grafana.ini:
+    smtp:
+      enabled: true
+      host: <span class="italic">email_host</span>
+      user: "<span class="italic">email_address</span>"
+      password: "<span class="italic">password</span>"
+      skip_verify: true
+prometheus:
+  service:
+    type: LoadBalancer</code></pre>
+                              <p>For details about the default Prometheus Operator values to base your
+                <span class="bold">override-values.yaml</span> on, see <span class="q">"<a href="https://github.com/helm/charts/blob/master/stable/prometheus-operator/values.yaml" target="_blank">prometheus-operator/values.yaml</a>"</span> on the GitHub website.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Save and close the <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Install Prometheus Operator with the following command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">helm install prometheus kube-prometheus-stack --values override-values.yaml -n</span> <span class="italic">monitoringNamespace</span></code></pre>
+                              <p>where <span class="italic">monitoringNamespace</span> is the namespace you created for
+              monitoring.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Verify the installation with the following command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl get all -n</span> <span class="italic">monitoringNamespace</span></code></pre>
+                              <p>Pods and services for the following components should be listed:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0__UL_LRP_4KC_NQB">
+                                 <li>
+                                    
+                                    <p>Alert Manager</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Grafana</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Prometheus Operator</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Prometheus</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Node Exporter</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>kube-state-metrics</p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                        </ol>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment Software
+              Compatibility</a>"</span> in <span class="italic">BRM Compatibility Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure BRM REST Services Manager ServiceMonitor, which specifies how to monitor groups
+          of services. Prometheus Operator automatically generates the scrape configuration based on
+          this definition.</p>
+                        
+                        <ol type="a" id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0__OL_HWW_JLC_NQB">
+                           <li>
+                              
+                              <p>Ensure that BRM REST Services Manager is running.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Create an <span class="bold">rsm-sm.yaml</span> file with the following content:
+                              </p>
+                              <pre class="pre codeblock"><code>apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  annotations:
+    meta.helm.sh/release-name: <span class="italic">releaseName</span>
+    meta.helm.sh/release-namespace: <span class="italic">rsm_namespace</span>
+  labels:
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: brm-rest-services-manager
+    app.kubernetes.io/version: <span class="italic">rsm_version</span>
+    chart: brmrestservicesmanager-15.0.0.0.0
+    heritage: Helm
+    release: prometheus
+  name: brm-rest-services-manager-monitoring
+  namespace: <span class="italic">rsm_namespace</span>
+spec:
+  endpoints:
+  - path: /metrics
+    port: api-http-prt
+  namespaceSelector:
+    matchNames:
+    - <span class="italic">rsm_namespace</span>
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: brm-rest-services-manager</code></pre>
+                              <div class="p">where:
+                                 <ul style="list-style-type: disc;" id="GUID-AFC1DD70-55BC-40B6-ABA5-4E868DADA9C0__UL_KJT_B31_PQB">
+                                    <li>
+                                       
+                                       <p><span class="italic">releaseName</span> is the name given to the BRM REST Services Manager
+                    deployment during Helm installation
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">rsm_namespace</span> is the namespace where BRM REST Services Manager is
+                    deployed
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">rsm_version</span> is the version of BRM REST Services Manager, for
+                    example, <span class="bold">15.0.0.0.0</span></p>
+                                       
+                                    </li>
+                                 </ul>
+                              </div>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Save and close the file.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Apply the changes with the following command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl apply -f rsm-sm.yaml -n </span><span class="italic">rsm_namespace</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Verify the configuration in the Prometheus user interface. From the
+                <span class="bold">Status</span> menu, select <span class="bold">Targets</span> and confirm that the <span class="bold">/metrics</span>
+              endpoint appears.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure Grafana to display BRM REST Services Manager metric data. See <span class="q">"<a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-70A7117E-C9C7-4351-9954-9F16D30A164F">Creating Grafana Dashboards for BRM REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Access the health and metrics REST endpoints. See <span class="q">"<a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0" title="You can use REST endpoints to monitor metrics and run a health check on BRM REST Services Manager.">About REST Endpoints for Monitoring BRM REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-70A7117E-C9C7-4351-9954-9F16D30A164F" name="GUID-70A7117E-C9C7-4351-9954-9F16D30A164F"></a><h3 id="BRMNS-GUID-70A7117E-C9C7-4351-9954-9F16D30A164F" class="sect3">Creating Grafana Dashboards for
+        BRM REST Services Manager</h3>
+               <div>
+                  <p>Create a dashboard in Grafana for displaying your BRM REST Services Manager metric
+            data. Alternatively, you can use the sample dashboard JSON model that is included in the
+                <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span> package.
+                  </p>
+                  <p>To use the sample dashboard: </p>
+                  <ol id="GUID-70A7117E-C9C7-4351-9954-9F16D30A164F__OL_EZ4_WTV_PQB">
+                     <li>
+                        
+                        <p>Open the <span class="bold">oc-cn-docker-files/samples/monitoring/ocrsm-rsm-dashboard.json</span>
+                    file in a text editor.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Search for <span class="bold">instance=\"</span> and replace the default host and port all
+                    occurrences with the host where your instance of Prometheus Operator is running
+                    and your prometheus-node-exporter port. 
+                        </p>
+                        
+                        <p>For example, for the <span class="bold">node_memory_MemFree_bytes</span> expression,
+                    replace <span class="italic">Prometheus_Operator_host</span> and
+                    <span class="italic">Prometheus_Node_Exporter_Port</span>:
+                        </p>
+                        <pre class="pre codeblock"><code>{
+   "exemplar": true,
+   "expr": "node_memory_MemFree_bytes{job=\"node-exporter\", instance=\"<span class="italic">Prometheus_Operator_host</span>:<span class="italic">Prometheus_Node_Exporter_Port</span>\"}",
+   "hide": false,
+   "interval": "",
+   "legendFormat": "Free",
+   "refId": "D"
+}</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In Grafana, import the edited
+                        <span class="bold">oc-cn-docker-files/samples/monitoring/ocrsm-rsm-dashboard.json</span>
+                    dashboard file. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/dashboards/export-import/" target="_blank">Export and Import</a>"</span>
+                    in the <span class="italic">Grafana Dashboards</span> documentation for more information.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-84864FBB-03BE-4282-A1C4-4AFFF826B6F2" name="GUID-84864FBB-03BE-4282-A1C4-4AFFF826B6F2"></a><h3 id="BRMNS-GUID-84864FBB-03BE-4282-A1C4-4AFFF826B6F2" class="sect3">Modifying Prometheus and Grafana
+        Alert Rules After Deployment</h3>
+               <div>
+                  <p>After deploying Prometheus Operator, you can add alert rules in Prometheus
+        or make changes in the Grafana user interface.</p>
+                  <p>You have the following options for editing or adding Prometheus alert rules:</p>
+                  <ul style="list-style-type: disc;" id="GUID-84864FBB-03BE-4282-A1C4-4AFFF826B6F2__UL_F45_MTC_NQB">
+                     <li>
+                        
+                        <p>Edit the <span class="bold">override-values.yaml</span> file and upgrade the Helm release.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>If you added rules in <span class="bold">override-values.yaml</span> before installing Prometheus
+                    Operator, use the following command to edit the rules file:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">kubectl edit prometheusrule kube-prometheus-stack-0 -n </span><span class="italic">monitoringNamespace</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>If you didn't add any rules in <span class="bold">override-values.yaml</span>, use the following
+                    command to edit the rules file:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">kubectl edit prometheusrule prometheus-kube-prometheus-alertmanager -n</span> <span class="italic">monitoringNamespace</span></code></pre>
+                        </li>
+                  </ul>
+                  <p>You can also configure alert rules and add or remove email recipients in the
+            Grafana user interface. See <span class="q">"<a href="https://grafana.com/docs/grafana-cloud/legacy-alerting/" target="_blank">Legacy Grafana Alerts</a>"</span> in the Grafana
+            documentation for more information.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0" name="GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0"></a><h3 id="BRMNS-GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0" class="sect3">About REST Endpoints for
+        Monitoring BRM REST Services Manager</h3>
+               <div>
+                  <p>You can use REST endpoints to monitor metrics and run a health check on BRM
+        REST Services Manager.</p>
+                  <p>Use a browser to send HTTP/HTTPS requests to the endpoints listed in <a href="monitoring-brm-rest-services-manager-cloud-native2.html#GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0__TABLE_JV2_QGZ_JQB" title="Shows the health and metrics monitoring endpoints">Table 14-1</a>, where
+                <span class="italic">hostname</span> and <span class="italic">port</span> are the URL and port for your BRM REST Services
+            Manager server.
+                  </p>
+                  <div class="tblformal" id="GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0__TABLE_JV2_QGZ_JQB">
+                     <p class="titleintable">Table 14-1 BRM REST Services Manager Monitoring Endpoints</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="BRM REST Services Manager Monitoring Endpoints" summary="Shows the health and metrics monitoring endpoints" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="30%" id="d24573e652">Type</th>
+                              <th align="left" valign="bottom" width="35%" id="d24573e654">Description</th>
+                              <th align="left" valign="bottom" width="35%" id="d24573e656">Endpoint</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d24573e660" headers="d24573e652 ">Health</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e660 d24573e654 ">Returns details for both <span class="bold">health/live</span> and <span class="bold">health/ready</span>
+                            endpoints
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d24573e660 d24573e656 "><code class="codeph"><span class="bold">https://</span><span class="codeinlineitalic">hostname</span><span class="bold">:</span><span class="codeinlineitalic">port</span><span class="bold">/health</span></code></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d24573e683" headers="d24573e652 ">Liveness</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e683 d24573e654 ">Confirms that the application can run in the environment. Checks disk
+                            space, heap memory, and deadlocks.</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e683 d24573e656 "><code class="codeph"><span class="bold">https://</span><span class="codeinlineitalic">hostname</span><span class="bold">:</span><span class="codeinlineitalic">port</span><span class="bold">/health/live</span></code></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d24573e700" headers="d24573e652 ">Readiness</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e700 d24573e654 ">Confirms that the application is ready to perform work.</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e700 d24573e656 "><code class="codeph"><span class="bold">https://</span><span class="codeinlineitalic">hostname</span><span class="bold">:</span><span class="codeinlineitalic">port</span><span class="bold">/health/ready</span></code></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d24573e717" headers="d24573e652 ">Metrics</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e717 d24573e654 ">Returns standard Helidon MP monitoring metrics for BRM REST Services
+                            Manager.</td>
+                              <td align="left" valign="top" width="35%" headers="d24573e717 d24573e656 "><code class="codeph"><span class="bold">https://</span><span class="codeinlineitalic">hostname</span><span class="bold">:</span><span class="codeinlineitalic">port</span><span class="bold">/metrics</span></code></td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0__GUID-B689B532-D436-46CF-9B13-697B2F3A8385">Sample Response for the Health Endpoint </p>
+                     
+                     
+                     <p>The following example shows a response for the health endpoint, which includes both
+                liveness and readiness details:</p>
+                     <pre class="pre codeblock"><code>{
+    "outcome": "UP",
+    "status": "UP",
+    "checks": [
+        {
+            "name": "deadlock",
+            "state": "UP",
+            "status": "UP"
+        },
+        {
+            "name": "diskSpace",
+            "state": "UP",
+            "status": "UP",
+            "data": {
+                "free": "144.85 GB",
+                "freeBytes": 155532308480,
+                "percentFree": "62.71%",
+                "total": "231.00 GB",
+                "totalBytes": 248031531008
+            }
+        },
+        {
+            "name": "heapMemory",
+            "state": "UP",
+            "status": "UP",
+            "data": {
+                "free": "225.08 MB",
+                "freeBytes": 236014824,
+                "max": "3.48 GB",
+                "maxBytes": 3739746304,
+                "percentFree": "97.37%",
+                "total": "319.00 MB",
+                "totalBytes": 334495744
+            }
+        }
+    ]
+}</code></pre>
+                     </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0__GUID-0B514F31-7364-4F03-B5B0-20B3810D3990">Sample Response for the Metrics Endpoint</p>
+                     
+                     
+                     <p>The response for the metrics endpoint contains the standard Helidon application and
+                vendor metrics. The following example shows some of the metrics in the response:</p>
+                     <pre class="pre codeblock"><code># TYPE base_classloader_loadedClasses_count gauge
+# HELP base_classloader_loadedClasses_count Displays the number of classes that are currently loaded in the Java virtual machine.
+base_classloader_loadedClasses_count 9095
+# TYPE base_classloader_loadedClasses_total counter
+# HELP base_classloader_loadedClasses_total Displays the total number of classes that have been loaded since the Java virtual machine has started execution.
+base_classloader_loadedClasses_total 9097
+...
+# TYPE base_memory_usedHeap_bytes gauge
+# HELP base_memory_usedHeap_bytes Displays the amount of used heap memory in bytes.
+base_memory_usedHeap_bytes 138109824
+# TYPE base_thread_count gauge
+# HELP base_thread_count Displays the current number of live threads including both daemon and nondaemon threads
+base_thread_count 20
+...
+# TYPE vendor_requests_count_total counter
+# HELP vendor_requests_count_total Each request (regardless of HTTP method) will increase this counter
+vendor_requests_count_total 4
+# TYPE vendor_requests_meter_total counter
+# HELP vendor_requests_meter_total Each request will mark the meter to see overall throughput
+vendor_requests_meter_total 4
+# TYPE vendor_requests_meter_rate_per_second gauge
+vendor_requests_meter_rate_per_second 0.008296727017772145</code></pre>
+                     <p>For details about all of the metrics and more information about Helidon
+                monitoring, see:</p>
+                     
+                  </div>
+                  <ul style="list-style-type: disc;" id="GUID-37BCA77F-0B8E-4B69-8ABE-199661BF5BF0__UL_XKP_R21_PQB">
+                     <li><span class="q">"<a href="https://helidon.io/docs/v2/#/mp/guides/05_metrics" target="_blank">Helidon MP Metrics Guide</a>"</span> in the Helidon MP
+                documentation
+                     </li>
+                     <li><span class="q">"<a href="https://github.com/eclipse/microprofile-metrics/releases/tag/2.0" target="_blank">MicroProfile Metrics
+                        specification</a>"</span> on the GitHub website
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

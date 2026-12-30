@@ -1,0 +1,842 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring ECE Using ECE Monitoring Agent">
+      <meta name="abstract" content="Learn how to monitor and manage Oracle Communications Billing and Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.">
+      <meta name="description" content="Learn how to monitor and manage Oracle Communications Billing and Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-AAED3C06-6DF3-42A9-80EE-12893CB3447D">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor and manage Oracle Communications Billing and Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.">
+      <meta name="description" content="Learn how to monitor and manage Oracle Communications Billing and Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.">
+      <title>Monitoring ECE Using ECE Monitoring Agent</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to monitor and manage Oracle Communications Billing and Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="starting-stopping-ece2.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-ece-components.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring ECE Using ECE Monitoring Agent","description":"Learn how to monitor and manage Oracle Communications Billing and Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="starting-stopping-ece2.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-ece-components.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-AAED3C06-6DF3-42A9-80EE-12893CB3447D" name="GUID-AAED3C06-6DF3-42A9-80EE-12893CB3447D"></a><a id="BRMSA96552"></a><a id="BRMSA96552"></a><a id="BRMSA96552"></a><a id="BRMSA96552"></a>
+         
+         <h2 id="BRMSA-GUID-AAED3C06-6DF3-42A9-80EE-12893CB3447D" class="sect2"><span class="enumeration_chapter">74 </span>Monitoring ECE Using ECE Monitoring
+        Agent
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor and manage Oracle Communications Billing and
+        Revenue Management Elastic Charging Engine (ECE) using the ECE Monitoring Agent.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-5C94F445-3F76-4BF9-8FF2-14C3ABFC668C">About Monitoring ECE Using Monitoring Agent</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-D58D2131-1435-4019-9030-2DA5DC5507DE">Reading Log Files</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-0190EF5B-233C-4696-A8C0-0C0285BA5F2C">Configuring Log Location</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-80A3C65A-EB56-4266-8C08-EF49307B99D4">Setting Log Levels</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-45A383D4-498F-4B68-94B2-E0D37A01285A">Configuring the Charging-Server Health Threshold</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-B92C3285-75D9-498D-B8D3-6EDCABACDA08">Checking If Nodes are Started or Stopped</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-75C04FC1-464B-4F6A-846C-5BC77D717E3D">Checking the Health Status of Charging Server Nodes</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-D5EA754D-0EF9-4E63-B52D-8EBA4050EDBF">Configuring KeepAlive for EM Gateway</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMSA97062"></a><a id="BRMSA97062"></a><a id="BRMSA97062"></a><a id="BRMSA97062"></a><div class="props_rev_3"><a id="GUID-5C94F445-3F76-4BF9-8FF2-14C3ABFC668C" name="GUID-5C94F445-3F76-4BF9-8FF2-14C3ABFC668C"></a><h3 id="BRMSA-GUID-5C94F445-3F76-4BF9-8FF2-14C3ABFC668C" class="sect3">About Monitoring ECE Using Monitoring
+        Agent</h3>
+               <div>
+                  <p>You can use the ECE Monitoring Agent to monitor:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">ECE cluster.</span> Monitors the state of each ECE node configured with JMX port in the ECE topology and generates alerts in case of node failures, shutdowns, or network failures. For ECE charging server nodes, the Monitoring Agent generates alerts when there are unbalanced partitions across ECE server nodes and when the number of running storage-enabled nodes falls below the threshold configured.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">ECE caches.</span> Monitors the ECE cache based on the estimated size of the cache and the threshold configured and generates alerts when the threshold breach occurs. You can define the threshold for generating alerts; for example, you can configure the threshold percentage to generate an alert when the threshold is approaching or when the threshold breach occurs.
+                        </p>
+                        <p>You can configure to monitor the following caches:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Subscriber-based caches, such as Customer and Balance caches, based on the estimated size and the number of nodes available.</p>
+                           </li>
+                           <li>
+                              <p>Session-based caches, such as ActiveSession and RatedEvent caches, based on the number of nodes configured and the size of each node.</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p><span class="bold">WebLogic Server and Oracle NoSQL database connections.</span> Monitors the connections to WebLogic Server and the Oracle NoSQL database storage nodes and reports connection failures encountered while publishing notifications or storing rated events into the database.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">ECE server response time. </span>Monitors the ECE server response time for the different types of ECE requests received during the monitoring cycle; for example, IUT requests. You can define the response time and configure the Monitoring Agent to generate alerts in case of threshold breaches. The information about the requests are included in the <span class="bold">DiameterGatewayStatistics</span> and <span class="bold">EMGatewayStatistics</span> sections in the summary report logs.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Rated event throughput. </span>Monitors the number of rated events stored or retrieved from the cache or from the Oracle NoSQL database and generates alerts on threshold breaches.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Charging sessions.</span> Monitors the status of all charging sessions and logs the total number of sessions that are opened or closed after the last monitoring check and the sessions that are currently active at the time of current monitoring check. This summary includes the overall status of the charging sessions.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Network sessions.</span> Monitors the status of all network sessions and logs the total number of sessions that are opened or closed after the last monitoring check and the sessions that are currently active at the time of the current monitoring check. This summary includes the overall status of the network sessions.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Diameter Peers.</span> Monitors all the Diameter peers connected to the Diameter
+                    Gateway instances at regular intervals and logs the details of the peers
+                    (including the transport protocol). You can also view the details of the
+                    diameter peers that are connected to specific Diameter Gateway instances by
+                    using ECE MBeans. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMCH-GUID-F9CA6583-4D74-4250-ABF8-F4421535B192" target="_blank">Viewing Active Diameter Peers</a>"</span>
+                    in <span class="italic">ECE Implementing Charging</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Diameter Responses.</span> Monitors all the Gy and Sy responses and their result codes and logs the total number of success and failure responses. This summary includes the overall status of the responses and the details of the failed responses for each result code and product type. The product type is a combination of Service-Context-Id, Service-Identifier, and Rating-Group and it is shown in the summary only for the Initiate, Update, Terminate (IUT) requests. For other requests, such as TopUp, Debit, and Refund, the product type is not applicable and it is shown as <span class="bold">Unknown</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>In addition to generating periodical reports and alerts on threshold breaches, the Monitoring Agent reports any unusual scenarios that prevents ECE from continuing the processes. By default, the Monitoring Agent generates the following types of alerts: Warning, Critical, and Fatal. You can also define the conditions for generating the alerts; for example, you can define to generate alerts only five times in an hour.</p>
+                  <p>To configure monitoring of ECE, a sample file named <span class="bold">monitor-configuration.xml</span>, is included in the <span class="italic">ECE_home</span><span class="bold">/config</span> directory. You can use this file to configure the settings for monitoring ECE. See <span class="q">"<a href="monitoring-ece-using-monitoring-agent1.html#GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407">Configuring Monitoring of ECE</a>"</span> for more information.
+                  </p>
+                  <p>The Monitoring Agent runs periodically based on the configured intervals. It also runs when certain event-based scenarios occur; for example, node failures.</p>
+               </div><a id="BRMSA97064"></a><a id="BRMSA97065"></a><a id="BRMSA97066"></a><a id="BRMSA97063"></a><a id="BRMSA97064"></a><a id="BRMSA97065"></a><a id="BRMSA97066"></a><a id="BRMSA97063"></a><a id="BRMSA97064"></a><a id="BRMSA97065"></a><a id="BRMSA97066"></a><a id="BRMSA97063"></a><a id="BRMSA97064"></a><a id="BRMSA97065"></a><a id="BRMSA97066"></a><a id="BRMSA97063"></a><div class="sect3"><a id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD" name="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD"></a><h4 id="BRMSA-GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD" class="sect4">Types of Log Files</h4>
+                  <div>
+                     <p>The Monitoring Agent generates the following types of log files: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__CEGIGGJF">monitorAgentX.log</a></p>
+                        </li>
+                        <li>
+                           <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__CEGIJJBC">monitorAgentX_ECE_SUMMARY_REPORT.log</a></p>
+                        </li>
+                        <li>
+                           <p><a href="monitoring-ece-using-monitoring-agent1.html#GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__CEGJAJBB">monitorAgentX_ECE_ALERT_REPORT.log</a></p>
+                        </li>
+                     </ul>
+                     <p>These log files are stored in the <span class="italic">ECE_home</span><span class="bold">/logs</span> directory by default.
+            Review these log files regularly to monitor your system and detect and diagnose system
+            problems.
+                     </p>
+                     <div class="section" id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__CEGIGGJF">
+                        <p class="subhead3" id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__GUID-BD6B0DB8-3BA1-4C04-841E-2A5766C5B41E">monitorAgentX.log</p>
+                     </div>
+                     <p>This log file contains general information about various activities of the Monitoring Agent. This log provides information about the issues encountered by the Monitoring Agent.</p>
+                     <div class="section" id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__CEGIJJBC">
+                        <p class="subhead3" id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__GUID-96BFEE1D-A3F1-4EF3-91B4-9AA8DBA327E8">monitorAgentX_ECE_SUMMARY_REPORT.log</p>
+                     </div>
+                     <p>This log file contains the summary report generated at regular monitoring intervals in the JSON format. The last section in the log file contains the details and the format of the information provided in the summary logs. By default, the Monitoring Agent creates 24 summary log files in a day (one summary log file for each hour of the day). After 24 hours, it starts deleting the summary log files one by one every hour and adds the summary log files for the current day. You can view a maximum of 24 summary log files at any time of a day.</p>
+                     <div class="section" id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__CEGJAJBB">
+                        <p class="subhead3" id="GUID-7382457C-C234-4CD1-8555-8046C8EFD8AD__GUID-72E9D2A9-3C31-42CA-8261-7BD0035DF923">monitorAgentX_ECE_ALERT_REPORT.log</p>
+                     </div>
+                     <p>This log file contains the alerts logged at regular monitoring intervals in the JSON format. The Alert Format section in this file specifies the formats and the types of alerts logged. The Monitoring Agent publishes the alerts as notifications to a JMS queue. By default, the Monitoring Agent creates 24 alert log files in a day (one alert log file for each hour of the day). After 24 hours, it starts deleting the alert log files one by one every hour and adds the alert log files for the current day. You can view a maximum of 24 alert log files at any time of a day.</p>
+                     <p>You can also view these notifications and subscribe to receive the notifications by accessing the <span class="bold">ECE Monitoring.Notifier</span> node. See <span class="q">"<a href="monitoring-ece-using-monitoring-agent1.html#GUID-AA3FC8EF-D17B-4501-814E-23514C34592A">Subscribing Notifications</a>"</span> for more information. 
+                     </p>
+                  </div>
+               </div><a id="BRMSA97120"></a><a id="BRMSA97067"></a><a id="BRMSA97120"></a><a id="BRMSA97067"></a><a id="BRMSA97120"></a><a id="BRMSA97067"></a><a id="BRMSA97120"></a><a id="BRMSA97067"></a><div class="props_rev_3"><a id="GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407" name="GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407"></a><h4 id="BRMSA-GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407" class="sect4">Configuring Monitoring of ECE</h4>
+                  <div>
+                     <p>To configure monitoring of ECE:</p>
+                     <ol>
+                        <li>
+                           <p>Open the <span class="italic">ECE_home</span><span class="bold">/config/monitor-configuration.xml</span> file.
+                           </p>
+                        </li>
+                        <li id="GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407__CEGCBECD">
+                           <p>Specify or update the value for the entries listed in <a href="monitoring-ece-using-monitoring-agent1.html#GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407__CEGHIIAJ" title="This table shows the Elastic Chargine Controller (ECE) commands.">Table 74-1</a> as appropriate.
+                           </p>
+                           <div class="tblformalwide" id="GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407__CEGHIIAJ">
+                              <p class="titleintable">Table 74-1 Entries in the Monitoring
+                        Configuration XML File</p>
+                              <table cellpadding="4" cellspacing="0" class="FormalWide" title="Entries in the Monitoring&#xA;                        Configuration XML File" summary="This table shows the Elastic Chargine Controller (ECE)&#xA;                        commands." width="90%" frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th align="left" valign="bottom" width="31%" id="d172569e295">
+                                    Command
+                                </th>
+                                       <th align="left" valign="bottom" width="69%" id="d172569e300">
+                                    Description
+                                </th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e307" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">nodeHealthCheckInterval</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e307 d172569e300 ">
+                                          
+                                          <p>The regular interval (in seconds) in which the
+                                        Monitoring Agent is run.</p>
+                                          
+                                          <p><span class="bold">Note:</span> The maximum and the default
+                                        interval is 30 seconds.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e324" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">alertCountResetInterval</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e324 d172569e300 ">
+                                          
+                                          <p>The interval (in seconds) for resetting the alert
+                                        count.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e336" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">fatalAlertCount</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e336 d172569e300 ">
+                                          
+                                          <p>The number of fatal alerts generated after which
+                                        the alerts are suppressed for the time defined by
+                                            <span class="bold">alertCountResetInterval</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e351" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">criticalAlertCount</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e351 d172569e300 ">
+                                          
+                                          <p>The number of critical alerts generated after
+                                        which the alerts are suppressed for the time defined by
+                                            <span class="bold">alertCountResetInterval</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e366" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">warningAlertCount</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e366 d172569e300 ">
+                                          
+                                          <p>The number of warnings generated after which
+                                        they are suppressed for the time defined by
+                                            <span class="bold">alertCountResetInterval</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e381" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">iutThresholdLatency</span>
+                                             
+                                          </p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e381 d172569e300 ">
+                                          
+                                          <p>The latency (in milliseconds) for the Initiate,
+                                        Update, and Terminate requests from Diameter Gateway to the
+                                        ECE server.</p>
+                                          
+                                          <p><span class="bold">Note:</span> Ensure that you enter the
+                                        appropriate latency for generating this report; for example,
+                                        a 99.99% or 100% latency.
+                                          </p>
+                                          
+                                          <p>When <span class="bold">iutThresholdLatency</span> is set, the
+                                        Monitoring Agent tracks the percentage of requests that are
+                                        below the <span class="bold">iutThresholdLatency</span> value and generate the
+                                        alerts based on <span class="bold">alertType</span> and <span class="bold">alertValue</span>.
+                                          </p>
+                                          
+                                          <p>For example, if <span class="bold">iutThresholdLatency</span> is
+                                        set to 10 and out of 100 calls made, 95 calls are less than
+                                        or equal to 10 milliseconds, the latency percentile is
+                                        considered as 95. If <span class="bold">alertType</span> is set to Warning and
+                                            <span class="bold">alertValue</span> for Warning is set to 95, the
+                                        Monitoring Agent checks if the latency percentile is less
+                                        than <span class="bold">alertValue</span>, which is 95. In this case, the
+                                        latency percentile is not less than <span class="bold">alertValue</span> for
+                                        Warning, therefore the Monitoring Agent does not generate a
+                                        Warning alert. In case if the latency percentile is 94, the
+                                        Monitoring Agent generates a Warning alert.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e432" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">thresholdLatency</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e432 d172569e300 ">
+                                          
+                                          <p>The latency (in milliseconds) for all the traced
+                                        requests from EM Gateway to the ECE server.</p>
+                                          
+                                          <p>When <span class="bold">thresholdLatency</span> is set, the
+                                        Monitoring Agent tracks the percentage of requests that are
+                                        below the <span class="bold">thresholdLatency</span> value and generates alert
+                                        based on the <span class="bold">alertType</span> and <span class="bold">alertValue</span>.
+                                          </p>
+                                          
+                                          <p>For example, if <span class="bold">thresholdLatency</span> is set to
+                                        10 and out of 100 requests received, 89 requests took less
+                                        than or equal to 10 milliseconds, the latency percentile is
+                                        considered as 89. If <span class="bold">alertType</span> is set to Critical and
+                                            <span class="bold">alertValue</span> for Critical is set to 90, the
+                                        Monitoring Agent checks if the latency percentile is less
+                                        than <span class="bold">alertValue</span>, which is 90. In this case, the
+                                        latency percentile is less than <span class="bold">alertValue</span> for
+                                        Critical, therefore the Monitoring Agent generates a
+                                        Critical alert. If the latency percentile is equal to or
+                                        more than <span class="bold">alertValue</span>, the Monitoring Agent does not
+                                        generate a Critical alert. However, if the latency
+                                        percentile is less than the <span class="bold">alertValue</span> for Warning,
+                                        the Monitoring Agent generates a Warning alert.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e484" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">alertType</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e484 d172569e300 ">
+                                          
+                                          <p>The type of alert generated. The following are
+                                        the valid alert types: Warning, Critical, and Fatal.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e496" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">alertValue</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e496 d172569e300 ">
+                                          
+                                          <p>The value at which the alert is generated. You
+                                        specify the value for this entry as follows:</p>
+                                          
+                                          <ul style="list-style-type: disc;">
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">diameterGatewayLatency</span> and
+                                                  <span class="bold">emGatewayLatency</span> sections, you specify the
+                                                percentages for tracking requests from Diameter
+                                                Gateway and EM Gateway. For example, you can
+                                                configure 95% latency for Warnings, 90% latency for
+                                                Critical alerts, and 80% latency for Fatal
+                                                alerts.
+                                                </p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">ratedEventThroughput</span>
+                                                section, you specify the ratio for tracking rated
+                                                events throughput. This is the ratio of the number
+                                                of rated events stored or retrieved from the cache
+                                                or from the Oracle NoSQL database. For example, you
+                                                can configure 0.95 for Warnings, 0.90 for Critical
+                                                alerts, and 0.80 for Fatal alerts.
+                                                </p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">partitionsUnbalanced</span>
+                                                section, you specify the number of occurrences for
+                                                tracking unbalanced partitions across ECE server
+                                                nodes. For example, you can configure 3 occurrences
+                                                for Warnings, 10 occurrences for Critical alerts,
+                                                and 20 occurrences for Fatal alerts.
+                                                </p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">runningServers</span> section, you
+                                                specify the number of server nodes that are
+                                                currently running for tracking the server nodes
+                                                availability. For example, you can configure 2 nodes
+                                                for Warnings, 1 node for Critical alerts, and 0 node
+                                                for Fatal alerts.
+                                                </p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">noSQLCommitFailure</span> and
+                                                  <span class="bold">webLogicPublishFailure</span> sections, you
+                                                specify the number of connection failures at which
+                                                the alerts are generated. For example, you can
+                                                configure 1 failure for Warnings, 3 failures for
+                                                Critical alerts, and 5 failures for Fatal
+                                                alerts.
+                                                </p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">subscriberCacheUtilization</span>
+                                                section, you specify the percentage for tracking the
+                                                total subscriber cache size (in bytes) across all
+                                                the ECE server nodes; for example, reaching 60% of
+                                                cache size for Warnings, reaching 80% of cache size
+                                                for Critical alerts, and reaching 100% of cache size
+                                                for Fatal alerts.
+                                                </p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>In the <span class="bold">sessionCacheUtilization</span>
+                                                section, you specify the percentage for tracking the
+                                                total session cache size (in bytes) for a ECE server
+                                                node; for example, reaching 60% of cache size for
+                                                Warnings, reaching 80% of cache size for Critical
+                                                alerts, and reaching 100% of cache size for Fatal
+                                                alerts.
+                                                </p>
+                                                
+                                             </li>
+                                          </ul>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e572" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">subscriberCacheCapacity name</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e572 d172569e300 ">
+                                          
+                                          <p>The name of the subscriber-related caches, such
+                                        as Customer and Balance caches.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e584" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">projectedClusterCapacity</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e584 d172569e300 ">
+                                          
+                                          <p>The projected capacity of all ECE server nodes to
+                                        hold a configured subscriber-based cache, such as Customer
+                                        and Balance caches.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e597" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">sessionCacheCapacity name</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e597 d172569e300 ">
+                                          
+                                          <p>The name of the session-related caches, such as
+                                        ActiveSession, RatedEvent, ServiceContext, and
+                                        RecurringBundleIdHistory.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="31%" id="d172569e609" headers="d172569e295 ">
+                                          
+                                          <p><span class="bold">projectedNodeCapacity</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="69%" headers="d172569e609 d172569e300 ">
+                                          
+                                          <p>The projected capacity of a ECE server node to
+                                        hold a configured session-based cache, such as the
+                                        ActiveSession cache.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>On the machine where you have Elastic Charging Controller (ECC) installed, go to
+                        <span class="italic">ECE_home</span><span class="bold">/bin</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start ECC:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">./ecc</span></pre></li>
+                        <li>
+                           <p>Run the following command, which deploys the ECE installation onto the server machines:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">sync</span></pre><p>The <span class="bold">sync</span> command copies the relevant files of the ECE installation onto the server machines in the ECE cluster. 
+                           </p>
+                        </li>
+                        <li>
+                           
+                           <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-persisted-data-oracle-database.html#GUID-FDFF822A-320E-42D7-B77F-73E8BE68CC58">Accessing ECE Configuration MBeans</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Expand the <span class="bold">ECE Monitoring</span> node.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Expand a <span class="bold">MonitorConfiguration</span> node; for example, <span class="bold">MonitorConfiguration.diameterGatewayLatency</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Expand <span class="bold">Attributes</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Verify that the values that you specified in step <a href="monitoring-ece-using-monitoring-agent1.html#GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407__CEGCBECD">2</a> appears.
+                           </p>
+                           <div class="infoboxnote" id="GUID-906AAD7A-FEB2-45D2-A08E-CC5FFF6D0407__GUID-7855068C-E42F-4B02-8E78-F08C70870145">
+                              <p class="notep1">Note:</p>
+                              <p>The attributes displayed here are <span class="italic">read-only</span>. You can update these attributes by editing the <span class="italic">ECE_home</span><span class="bold">/config/monitor-configuration.xml</span> file. 
+                              </p>
+                           </div>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMSA97069"></a><a id="BRMSA97069"></a><a id="BRMSA97069"></a><a id="BRMSA97069"></a><div class="props_rev_3"><a id="GUID-AA3FC8EF-D17B-4501-814E-23514C34592A" name="GUID-AA3FC8EF-D17B-4501-814E-23514C34592A"></a><h4 id="BRMSA-GUID-AA3FC8EF-D17B-4501-814E-23514C34592A" class="sect4">Subscribing Notifications</h4>
+                  <div>
+                     <p>To subscribe for receiving monitoring notifications:</p>
+                     <ol>
+                        <li>
+                           
+                           <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-persisted-data-oracle-database.html#GUID-FDFF822A-320E-42D7-B77F-73E8BE68CC58">Accessing ECE Configuration MBeans</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Expand the <span class="bold">ECE Monitoring</span> node.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Expand the <span class="bold">Notifier</span> node.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Expand <span class="bold">Attributes</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Notifications</span>.
+                           </p>
+                           <p>The monitoring notifications published to the JMX notification queue appears.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Subscribe</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMSA96554"></a><a id="BRMSA96554"></a><a id="BRMSA96554"></a><a id="BRMSA96554"></a><div class="sect2"><a id="GUID-D58D2131-1435-4019-9030-2DA5DC5507DE" name="GUID-D58D2131-1435-4019-9030-2DA5DC5507DE"></a><h3 id="BRMSA-GUID-D58D2131-1435-4019-9030-2DA5DC5507DE" class="sect3">Reading Log Files</h3>
+               <div>
+                  <p>By default, ECE stores log files in the <span class="italic">ECE_home</span><span class="bold">/logs</span> directory, but
+   you can configure a new log location. See <span class="q">"<a href="monitoring-ece-using-monitoring-agent1.html#GUID-0190EF5B-233C-4696-A8C0-0C0285BA5F2C">Configuring Log Location</a>"</span>.
+                  </p>
+                  <p>Log file names use the format <span class="italic">node_name</span><span class="bold">.log</span>. ECE error messages use this syntax:
+                  </p><pre class="oac_no_warn" dir="ltr"><span class="italic">date_and_time</span> <span class="italic">log_level</span> - 
+<span class="italic">error_code</span> - <span class="italic">request_ID</span> - <span class="italic">customer_ID</span> - <span class="italic">message_1</span> <span class="italic">message_2</span></pre><p>For example:</p><pre class="oac_no_warn" dir="ltr">2012-09-11 22:27:09.565 PDT DEBUG - 
+324984520132531235 - 49de072b-33ae-4f6c-816d-35c25b9ade78 - Cust#6500000587 -
+ Successfully retrieved tariffPolicy from customer; candidate balance ids ::
+ [Bal#6500000587\]</pre></div>
+            </div><a id="BRMSA97070"></a><a id="BRMSA97070"></a><a id="BRMSA97070"></a><a id="BRMSA97070"></a><div class="props_rev_3"><a id="GUID-0190EF5B-233C-4696-A8C0-0C0285BA5F2C" name="GUID-0190EF5B-233C-4696-A8C0-0C0285BA5F2C"></a><h3 id="BRMSA-GUID-0190EF5B-233C-4696-A8C0-0C0285BA5F2C" class="sect3">Configuring Log Location</h3>
+               <div>
+                  <p>To configure a log location:</p>
+                  <ol>
+                     <li>
+                        <p>On the driver machine, open the <span class="italic">ECE_home</span><span class="bold">/config/ece.properties</span>
+                    file.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Search for and uncomment the following system property:</p><pre class="oac_no_warn" dir="ltr">#<span class="bold">logDir = </span></pre></li>
+                     <li>
+                        <p>Specify the path to the new log location:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">logDir = </span><span class="italic">ECE_log_path</span></pre><p>where <span class="italic">ECE_log_path</span> is the absolute path to the directory that you want to use as your log location.
+                        </p>
+                        <p>For example:</p><pre class="oac_no_warn" dir="ltr">logDir = <span class="italic">ECE_home</span>/ece/logs</pre></li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96842"></a><a id="BRMSA96842"></a><a id="BRMSA96842"></a><a id="BRMSA96842"></a><div class="sect2"><a id="GUID-80A3C65A-EB56-4266-8C08-EF49307B99D4" name="GUID-80A3C65A-EB56-4266-8C08-EF49307B99D4"></a><h3 id="BRMSA-GUID-80A3C65A-EB56-4266-8C08-EF49307B99D4" class="sect3">Setting Log Levels</h3>
+               <div>
+                  <p>To set log levels:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-persisted-data-oracle-database.html#GUID-FDFF822A-320E-42D7-B77F-73E8BE68CC58">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">ECE Logging</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">Operations</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Set the log level of the appropriate ECE modules. You can set log levels for a module by name or for a set of modules by function (for example, modules used for rerating).</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>To set the log level by ECE module name:</p>
+                              <ol type="a">
+                                 <li>
+                                    <p>Click the <span class="bold">getLoggerLevels</span> operation button.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>From the list, identify the ECE module relevant to your debugging scenario.</p>
+                                 </li>
+                                 <li>
+                                    <p>In the input argument of the <span class="bold">setLogLevel</span> operation, for each parameter (for example, <span class="bold">p1</span>), replace <span class="bold">String</span> with the name of the ECE module.
+                                    </p>
+                                    <p>For example, if you are debugging a problem with using the simulator testing tool, you might set a log level of DEBUG for these ECE modules:</p><pre class="oac_no_warn" dir="ltr">oracle.communication.brm.charging.appconfiguration
+oracle.communication.brm.charging.brs
+oracle.communication.brm.charging.tools.simulator</pre></li>
+                              </ol>
+                           </li>
+                           <li>
+                              <p>To set the log level by ECE functional domain:</p>
+                              <ol type="a">
+                                 <li>
+                                    <p>Click the <span class="bold">getFunctionalDomains</span> operation button.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>From the list, identify the ECE functional domain relevant to your debugging scenario.</p>
+                                 </li>
+                                 <li>
+                                    <p>In the input argument of the <span class="bold">setLogLevelForFunctionalDomain</span> operation for the first parameter (<span class="bold">p1</span>), replace <span class="bold">String</span> with the name of the ECE functional domain by pasting the name you copied in the previous step. 
+                                    </p>
+                                    <p>Enter the name of the functional domain exactly as it appears in the list of the <span class="bold">getFunctionalDomains</span> operation.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>In the input argument of the <span class="bold">setLogLevelForFunctionalDomain</span> operation for the second parameter (<span class="bold">p2</span>), replace String with the log level you want to set for the ECE modules associated with the ECE functional domain.
+                                    </p>
+                                 </li>
+                              </ol>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96556"></a><a id="BRMSA96556"></a><a id="BRMSA96556"></a><a id="BRMSA96556"></a><div class="sect2"><a id="GUID-45A383D4-498F-4B68-94B2-E0D37A01285A" name="GUID-45A383D4-498F-4B68-94B2-E0D37A01285A"></a><h3 id="BRMSA-GUID-45A383D4-498F-4B68-94B2-E0D37A01285A" class="sect3">Configuring the Charging-Server Health Threshold</h3>
+               <div>
+                  <p>You can configure a charging-server health threshold so that you are alerted when charging server node failures threaten the ability of your system to handle usage requests. A charging-server health threshold is the minimum number of charging server nodes needed for your customer base. If the number of charging server nodes running on your system goes below the threshold, ECE stops processing usage requests and issues a <span class="bold">SystemHealthException</span>. ECE continues to process update, management, query, top-up, debit, and refund requests.
+                  </p>
+                  <p>When setting a charging-server health threshold, note the following points:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If a threshold is <span class="italic">N</span>, you need to run at least<span class="italic"> N+ 1</span> nodes to have uninterrupted usage processing during a rolling upgrade.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure a minimum of two charging server nodes per machine.</p>
+                     </li>
+                  </ul>
+                  <p>To configure a charging-server health threshold:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-persisted-data-oracle-database.html#GUID-FDFF822A-320E-42D7-B77F-73E8BE68CC58">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">chargingServer</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">Attributes</span></p>
+                     </li>
+                     <li>
+                        <p>Set the <span class="bold">degradedModeThreshold</span> attribute to the minimum number of charging server nodes needed for your customer base (the number that can handle the normal expected throughput for your system). The default is <span class="bold">0</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Save your changes.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96746"></a><a id="BRMSA96746"></a><a id="BRMSA96746"></a><a id="BRMSA96746"></a><div class="props_rev_3"><a id="GUID-B92C3285-75D9-498D-B8D3-6EDCABACDA08" name="GUID-B92C3285-75D9-498D-B8D3-6EDCABACDA08"></a><h3 id="BRMSA-GUID-B92C3285-75D9-498D-B8D3-6EDCABACDA08" class="sect3">Checking If Nodes are Started or Stopped</h3>
+               <div>
+                  <p>You can use Elastic Charging Controller (ECC) to find out which nodes are started and stopped.</p>
+                  <ol>
+                     <li>
+                        <p>On the driver machine, path to the <span class="bold">/oceceserver/bin</span> directory.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Start ECC</p><pre class="oac_no_warn" dir="ltr"><span class="bold">./ecc</span>
+</pre></li>
+                     <li>
+                        <p>Run the <span class="bold">status</span> command.
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">status</span></pre></li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96643"></a><a id="BRMSA96643"></a><a id="BRMSA96643"></a><a id="BRMSA96643"></a><div class="props_rev_3"><a id="GUID-75C04FC1-464B-4F6A-846C-5BC77D717E3D" name="GUID-75C04FC1-464B-4F6A-846C-5BC77D717E3D"></a><h3 id="BRMSA-GUID-75C04FC1-464B-4F6A-846C-5BC77D717E3D" class="sect3">Checking the Health Status of Charging Server Nodes</h3>
+               <div>
+                  <p>To check the ongoing health of ECE charging-server nodes:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-persisted-data-oracle-database.html#GUID-FDFF822A-320E-42D7-B77F-73E8BE68CC58">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">ChargingClient</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">BatchRequestService</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">Attributes</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Check the value of the <span class="bold">SystemHealth</span> attribute:
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">HEALTHY</span>: Charging server nodes are functioning. 
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">DEGRADED</span>: Charging server nodes are not available.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA97071"></a><a id="BRMSA97071"></a><a id="BRMSA97071"></a><a id="BRMSA97071"></a><div class="props_rev_3"><a id="GUID-D5EA754D-0EF9-4E63-B52D-8EBA4050EDBF" name="GUID-D5EA754D-0EF9-4E63-B52D-8EBA4050EDBF"></a><h3 id="BRMSA-GUID-D5EA754D-0EF9-4E63-B52D-8EBA4050EDBF" class="sect3">Configuring KeepAlive for EM Gateway</h3>
+               <div>
+                  <p>BRM Connection Manager (CM) and External Manager (EM Gateway) use a pool of connections to send/receive requests. When there were no requests exchanged between CM and EM Gateway for a defined period of time, the idle connections are closed by the firewall. To prevent this, the KeepAlive option is now enabled on the listening sockets. This allows EM Gateway to use the operating system's KeepAlive settings.</p>
+                  <div class="infoboxnote" id="GUID-D5EA754D-0EF9-4E63-B52D-8EBA4050EDBF__GUID-75BE3733-D246-406F-BEEF-9CC14D775246">
+                     <p class="notep1">Note:</p>
+                     <p>Before starting EM Gateway, ensure that the KeepAlive interval (<span class="bold">tcp_keepalive_interval</span>) configured for the operating system does not exceed the idle connection timeout configured in the firewall.
+                     </p>
+                     <p>By default, the KeepAlive interval for the operating system is set to 7200 seconds. You must reduce this interval so that it does not exceed the idle connection timeout. See your operating system documentation for information on reducing the KeepAlive interval.</p>
+                  </div>
+                  <p>By default, EM Gateway is enabled to use the operating system's KeepAlive settings. You can prevent EM Gateway from using the operating system's KeepAlive settings by setting the <span class="bold">socketKeepAlive</span> entry in the <span class="bold">emGatewayConfigurations.</span><span class="italic">Instance_Name</span> (where <span class="italic">Instance_Name</span> is the name of the EM Gateway instance; for example, emGateway1) section of the <span class="italic">ECE_home</span><span class="bold">/config/management/charging-settings.xml</span> file to <span class="bold">0</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

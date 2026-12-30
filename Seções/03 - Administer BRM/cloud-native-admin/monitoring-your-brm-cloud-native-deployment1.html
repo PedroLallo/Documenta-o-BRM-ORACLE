@@ -1,0 +1,2018 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Monitoring BRM Cloud Native Services">
+      <meta name="abstract" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) cloud native services by using Prometheus and Grafana.">
+      <meta name="description" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) cloud native services by using Prometheus and Grafana.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-5C3BAF9B-54EF-4DDA-8336-A018C1E315F0">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) cloud native services by using Prometheus and Grafana.">
+      <meta name="description" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) cloud native services by using Prometheus and Grafana.">
+      <title>Monitoring BRM Cloud Native Services</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) cloud native services by using Prometheus and Grafana.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="part---monitoring.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-business-operations-center-cloud-native-environment1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring BRM Cloud Native Services","description":"Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) cloud native services by using Prometheus and Grafana.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="part---monitoring.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-business-operations-center-cloud-native-environment1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-5C3BAF9B-54EF-4DDA-8336-A018C1E315F0" name="GUID-5C3BAF9B-54EF-4DDA-8336-A018C1E315F0"></a>
+         
+         <h2 id="BRMNS-GUID-5C3BAF9B-54EF-4DDA-8336-A018C1E315F0" class="sect2"><span class="enumeration_chapter">11 </span>Monitoring BRM Cloud Native
+        Services
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor your Oracle Communications Billing and Revenue
+        Management (BRM) cloud native services by using Prometheus and Grafana.</p>
+               <div class="section">
+                  
+                  <p>Topics in this document:</p>
+                  
+                  <ul style="list-style-type: disc;" id="GUID-5C3BAF9B-54EF-4DDA-8336-A018C1E315F0__UL_NX4_GPK_V3B">
+                     <li>
+                        
+                        <p><a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-9C777B12-CF07-4CA3-859D-B640CEA7D538">About Monitoring BRM Cloud Native Services</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-5B81F66E-2178-4921-AADA-C0FEE19863B0">Setting Up Monitoring for BRM Cloud Native Services</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-BA7E60DF-6725-4212-8244-282BE569647E">BRM Opcode Metric Group</a></p>
+                        
+                     </li>
+                  </ul>
+                  
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9C777B12-CF07-4CA3-859D-B640CEA7D538" name="GUID-9C777B12-CF07-4CA3-859D-B640CEA7D538"></a><h3 id="BRMNS-GUID-9C777B12-CF07-4CA3-859D-B640CEA7D538" class="sect3">About Monitoring BRM Cloud Native
+        Services</h3>
+               <div>
+                  <p>You can set up monitoring for the following BRM cloud native services:</p>
+                  <ul style="list-style-type: disc;" id="GUID-9C777B12-CF07-4CA3-859D-B640CEA7D538__UL_FTP_DNW_1QB">
+                     <li>
+                        
+                        <p>CM</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Oracle DM</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Oracle DM shared memory, front-end processes, and back-end processes</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>BRM Java Applications: RE Loader Daemon, Batch Controller, and EAI Java Server
+                    (JS)</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Web Services Manager</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>BRM database</p>
+                        
+                     </li>
+                  </ul>
+                  <p>The metrics for the database are generated by OracleDB_exporter, and the
+            metrics for all other BRM services are generated directly by BRM cloud native. You use
+            Prometheus to scrape and store the metric data and then use Grafana to display the data
+            in a graphical dashboard.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-5B81F66E-2178-4921-AADA-C0FEE19863B0" name="GUID-5B81F66E-2178-4921-AADA-C0FEE19863B0"></a><h3 id="BRMNS-GUID-5B81F66E-2178-4921-AADA-C0FEE19863B0" class="sect3">Setting Up Monitoring for BRM
+        Cloud Native Services</h3>
+               <div>
+                  <p>To set up monitoring for BRM cloud native services:</p>
+                  <ol id="GUID-5B81F66E-2178-4921-AADA-C0FEE19863B0__OL_MVK_P34_1QB">
+                     <li>
+                        
+                        <p>Deploy Prometheus in your Kubernetes Cluster in one of the following
+                    ways:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-5B81F66E-2178-4921-AADA-C0FEE19863B0__UL_WPK_HL4_1QB">
+                           <li>
+                              
+                              <p>Deploy a standalone version of Prometheus in your cloud
+                            native environment. See <span class="q">"<a href="https://prometheus.io/docs/prometheus/latest/installation/" target="_blank">Installation</a>"</span> in the Prometheus documentation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy Prometheus Operator. See <span class="q">"<a href="https://github.com/prometheus-operator/prometheus-operator" target="_blank">prometheus-operator</a>"</span> on the GitHub website.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment
+                            Software Compatibility</a>"</span> in <span class="italic">BRM Compatibility
+                    Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install Grafana. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/installation/" target="_blank">Install Grafana</a>"</span> in
+                    the Grafana documentation.
+                        </p>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment
+                            Software Compatibility</a>"</span> in <span class="italic">BRM Compatibility
+                    Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure BRM cloud native to collect metrics for its components and export them
+                    to Prometheus. See <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-F2E07624-FA90-47EB-8396-6E0A068172D7">Configuring BRM Cloud Native to Collect Metrics</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure how Perflib generates metric data for BRM opcodes. See <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84">Configuring Perflib for BRM Opcode Monitoring</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure OracleDB_exporter to scrape metrics from your Oracle database and
+                    export them to Prometheus. See <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-B14DFDEA-1B49-44EA-A421-9E67BDDD6899">Configuring OracleDB_Exporter to Scrape Database Metrics</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create Grafana Dashboards to view your metric data. See <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC">Configuring Grafana for BRM Cloud Native</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7" name="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7"></a><h4 id="BRMNS-GUID-F2E07624-FA90-47EB-8396-6E0A068172D7" class="sect4">Configuring BRM Cloud Native to
+        Collect Metrics</h4>
+                  <div>
+                     <p>To configure BRM cloud native to collect metrics for its components and then
+            expose them in Prometheus format:</p>
+                     <ol id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__OL_N5D_FGB_DQB">
+                        <li>
+                           
+                           <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>,
+                    set the <span class="bold">monitoring.prometheus.operator.enable</span> key to one of the
+                    following:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__UL_MTP_HJ1_FQB">
+                              <li>
+                                 
+                                 <p><span class="bold">true</span> if you are using Prometheus Operator.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">false</span> if you are using a standalone version of
+                            Prometheus. This is the default.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To collect metrics for the CM, do the following:</p>
+                           
+                           <ol type="a" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__OL_KB2_NTC_GQB">
+                              <li>
+                                 
+                                 <p>In your <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>, set the
+                                <span class="bold">ocbrm.cm.deployment.perflib_enabled</span> key to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In the <span class="bold">oms-cm-perflib-config</span> ConfigMap, review and
+                            update the Perflib configuration. For information about the possible
+                            values, see <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84">Configuring Perflib for BRM Opcode Monitoring</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In the <span class="bold">oms-cm-config</span> ConfigMap, review and update the
+                            Perflib configuration. For information about the possible values, see <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84">Configuring Perflib for BRM Opcode Monitoring</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To collect metrics for Oracle DM shared memory, front-end processes,
+                    and back-end processes, do the following:</p>
+                           
+                           <p>In the <span class="bold">oms-cm-perflib-config</span> ConfigMap, set the
+                        <span class="bold">data.ENABLE_PROCESS_METRICS</span> key to <span class="bold">true</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To collect metrics for the dm-oracle pod, do the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__UL_WGQ_FRC_GQB">
+                              <li>
+                                 
+                                 <p>In your <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>, set the
+                                <span class="bold">ocbrm.dm_oracle.deployment.perflib_enabled</span> key to
+                            <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In the <span class="bold">oms-dm-oracle-perflib-config</span> ConfigMap, review
+                            and update the Perflib configuration. For information about the possible
+                            values, see <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84">Configuring Perflib for BRM Opcode Monitoring</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In the <span class="bold">oms-dm-oracle-config</span> ConfigMap, review and
+                            update the Perflib configuration. For information about the possible
+                            values, see <span class="q">"<a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84">Configuring Perflib for BRM Opcode Monitoring</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To collect metrics for the BRM Java applications, REL Daemon, Batch Controller,
+                    and EAI Java Server, do the following:</p>
+                           
+                           <p>In your <span class="bold">override-values.yaml</span> file for
+                    <span class="bold">oc-cn-helm-chart</span>, set the
+                        <span class="bold">monitoring.prometheus.jmx_exporter.enable</span> key to <span class="bold">true</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To collect metrics for Web Services Manager, do the following:</p>
+                           
+                           <p>In your <span class="bold">override-values.yaml</span> file for
+                    <span class="bold">oc-cn-helm-chart</span>, set the
+                        <span class="bold">ocbrm.wsm.deployment.monitoring.isEnabled</span> key to <span class="bold">true</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To persist the Perflib timing files in your BRM database, do the following:</p>
+                           
+                           <ol type="a" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__OL_FLJ_23D_GQB">
+                              <li>
+                                 
+                                 <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set
+                            the <span class="bold">ocbrm.perflib.deployment.persistPerlibLogs</span> key to
+                            <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Check the values of these Perflib timing-related environment variables in
+                            your <span class="bold">oms-cm-perflib-config</span> and
+                                <span class="bold">oms-dm-oracle-perflib-config</span> ConfigMaps: PERFLIB_VAR_TIME,
+                            PERFLIB_VAR_FLIST, and PERFLIB_VAR_ALARM. See <a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__TABLE_ACR_MQY_FQB" title="This table describes the Perflib environment variables.">Table 11-1</a> for more information.
+                                 </p>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the BRM Helm
+                    release:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__UL_IMP_4GB_DQB">
+                              <li>
+                                 
+                                 <p><span class="italic">BrmReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-helm-chart</span> and is used to track this installation
+                            instance.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                <span class="bold">override-values.yaml</span> file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                     </ol>
+                     <p>After you update the Helm release, metrics will be exposed to Prometheus
+            through the CM pod at the <span class="bold">/metrics</span> endpoint with the following ports:
+                     </p>
+                     <ul style="list-style-type: disc;" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__UL_OFD_K32_GQB">
+                        <li>
+                           
+                           <p>CM: Port 11961</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Oracle DM shared memory, back-end processes, and front-end processes: Port 11961
+                    or Port 31961</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Oracle DM: Port 12951</p>
+                           
+                        </li>
+                     </ul>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__GUID-B1203138-CD45-4726-A8DB-0E29D79D486D">Example: Enabling Monitoring for
+                All BRM Components</p>
+                        
+                        
+                        <p>This shows sample <span class="bold">override-values.yaml</span> entries for enabling the
+                collection of the following metrics for Prometheus:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-F2E07624-FA90-47EB-8396-6E0A068172D7__UL_O55_WRD_GQB">
+                           <li>
+                              
+                              <p>CM</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle DM</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle DM shared memory, front-end processes, and back-end
+                        processes</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Web Services Manager</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>BRM Java applications: REL Daemon, Batch Controller, and EAI Java
+                        Server</p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>It also configures BRM to persist the Perflib timing files in your BRM
+                database.</p>
+                        <pre class="pre codeblock"><code>monitoring:
+    prometheus:
+    operator:
+        enable: false
+    jmx_exporter:
+        enable: true
+ocbrm:
+    cm:
+        deployment:
+            perflib_enabled: true
+    dm_oracle:    
+        deployment:        
+            perflib_enabled: true
+    perflib:
+        deployment:
+            persistPerflibLogs: true
+    wsm:
+        deployment:
+            monitoring:
+                isEnabled: true</code></pre>
+                        </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84" name="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84"></a><h4 id="BRMNS-GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84" class="sect4">Configuring Perflib for BRM Opcode
+        Monitoring</h4>
+                  <div>
+                     <p>The BRM cloud native deployment package includes the BRM Performance
+            Profiling Toolkit (Perflib), which the Connection Manager (CM), Oracle Data Manager
+            (DM), Synchronization Queue DM, and Account Synchronization DM depend on for generating
+            and exposing BRM opcode metrics.</p>
+                     <p>You configure how Perflib generates the metric data by setting environment
+            variables in the following:</p>
+                     <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_ON3_MSF_GQB">
+                        <li>
+                           
+                           <p>For the CM: The <span class="bold">oms-cm-perflib-config</span> ConfigMap
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>For the DMs: The <span class="bold">oms-dm-oracle-perflib-config</span> ConfigMap
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p><a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__TABLE_ACR_MQY_FQB" title="This table describes the Perflib environment variables.">Table 11-1</a> describes the environment variables you can use to configure Perflib
+            for the CM and DMs.
+                     </p>
+                     <div class="tblformal" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__TABLE_ACR_MQY_FQB">
+                        <p class="titleintable">Table 11-1 Perflib Environment
+                Variables</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Perflib Environment&#xA;                Variables" summary="This table describes the Perflib environment variables." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="35%" id="d15770e620">Environment Variable</th>
+                                 <th align="left" valign="bottom" width="65%" id="d15770e622">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e626" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_ENABLED</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e626 d15770e622 ">
+                                    
+                                    <p>Whether to enable opcode monitoring with Perflib.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_DGZ_XRY_FQB">
+                                       <li><span class="bold">0</span>: Disables Perflib.
+                                       </li>
+                                       <li><span class="bold">1</span>: Enables Perflib. This is the default.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e647" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_HOME</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e647 d15770e622 ">
+                                    
+                                    <p>The location of the Perflib Toolkit.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e658" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_DEBUG</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e658 d15770e622 ">
+                                    
+                                    <p>The debug log level for Perflib.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_BPS_ZRY_FQB">
+                                       <li><span class="bold">0</span>: Turn off debugging. This is the
+                                    default.
+                                       </li>
+                                       <li><span class="bold">1</span>: Log summary information to
+                                    <span class="bold">stderr</span>.
+                                       </li>
+                                       <li><span class="bold">2</span>: Log detailed opcode execution information
+                                    to <span class="bold">stderr</span>.
+                                       </li>
+                                       <li><span class="bold">4</span>: Log trace information to
+                                    <span class="bold">stderr</span>.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e696" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_MAX_LOG_SIZE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e696 d15770e622 ">
+                                    
+                                    <p>The maximum number of opcodes that can be logged in one
+                                log file. You can use this to prevent huge log files if detailed
+                                tracing is used for long periods.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_M31_GJC_GQB">
+                                       <li><span class="bold">0</span>: Creates a single file with no limits. This
+                                    is the default.
+                                       </li>
+                                       <li><span class="italic">Number</span>: Defines the maximum number of opcodes
+                                    to log before opening a new file.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e717" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_AGGREGATION_PERIOD</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e717 d15770e622 ">
+                                    
+                                    <p>The amount of time that data is recorded into a bucket,
+                                in minutes or hours. When the amount of time expires, Perflib
+                                creates a new bucket. For example, each bucket could record an
+                                hour's worth of data, 2 hours of data, or 5 minutes of data.</p>
+                                    
+                                    <p>The allowed values for hours: <span class="bold">1h</span>, <span class="bold">2h</span>,
+                                    <span class="bold">3h</span>, <span class="bold">4h</span>, <span class="bold">6h</span>, <span class="bold">8h</span>, <span class="bold">12h</span>, or
+                                    <span class="bold">24h</span>.
+                                    </p>
+                                    
+                                    <p>The allowed values for minutes: <span class="bold">1m</span>, <span class="bold">2m</span>,
+                                    <span class="bold">3m</span>, <span class="bold">4m</span>, <span class="bold">5m</span>, <span class="bold">6m</span>, <span class="bold">10m</span>,
+                                    <span class="bold">12m</span>, <span class="bold">15m</span>, <span class="bold">30m</span>, or <span class="bold">60m</span>.
+                                    </p>
+                                    
+                                    <p>The default is <span class="bold">1h</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e799" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_FLUSH_FREQUENCY</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e799 d15770e622 ">
+                                    
+                                    <p>How frequently, in seconds, to flush in-memory
+                                aggregation data to trace files on disk.</p>
+                                    
+                                    <p>The default is <span class="bold">3600</span> (1 hour).
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e816" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_LOG_SINGLE_FILE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e816 d15770e622 ">
+                                    <p>The prefix for tracing filenames, such as
+                                    <span class="bold">cm_batch</span>, <span class="bold">cm_aia</span>, or <span class="bold">cm_rt</span>. This allows you
+                                to distinguish the trace files for each type of application.
+                                    </p>The
+                            default is <span class="bold">perf_log</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e838" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_PIN_SHLIB</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e838 d15770e622 ">
+                                    
+                                    <p>The full path of the shared library that contains the
+                                BRM opcode functions being interposed.</p>
+                                    
+                                    <p>This environment variable is used for the CM only.</p>
+                                    
+                                    <p>The default is <span class="bold">/oms/lib/libcmpin.so</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e858" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_DATA_FILE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e858 d15770e622 ">
+                                    
+                                    <p>The full path name of the memory-mapped data file
+                                Perflib uses to store control variables and real-time trace
+                                data.</p>
+                                    
+                                    <p>The following special formatting characters can be used
+                                as part of the data file name and are substituted by Perflib when
+                                the data file is created:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_WQP_VHC_GQB">
+                                       <li><span class="bold">%p</span>: Substituted with the process ID of the
+                                    process using Perflib.
+                                       </li>
+                                       <li><span class="bold">%t</span>: Substituted with the current time stamp
+                                    (as a Linux time number).
+                                       </li>
+                                       <li><span class="bold">%T</span>: Substituted with the current time stamp
+                                    (as a <span class="italic">YYYYMMDDHHMMSS</span> string).
+                                       </li>
+                                    </ul>
+                                    
+                                    <p>The default is <span class="bold">/oms_logs/perflib_data.dat</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e895" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_LOG_DIR</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e895 d15770e622 ">
+                                    
+                                    <p>The directory where trace output is written.</p>
+                                    
+                                    <p>The default is <span class="bold">/oms_logs</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e912" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_DATA_FILE_RESET</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e912 d15770e622 ">
+                                    
+                                    <p>Whether real-time tracing data and variable settings are
+                                maintained between application executions. This enables statistics
+                                to continue to accumulate across an application restart.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_RLZ_PHC_GQB">
+                                       <li><span class="bold">Y</span>: All variables and trace data are destroyed
+                                    when the application starts. This is the default.
+                                       </li>
+                                       <li><span class="bold">N</span>: The existing data is retained.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e934" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_VAR_TIME</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e934 d15770e622 ">
+                                    
+                                    <p>Whether the Perflib tracing is activated immediately.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_K2Q_3HC_GQB">
+                                       <li>
+                                          
+                                          <p><span class="bold">0</span>: Timing is disabled at startup.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="bold">1</span>: Real-time timing is enabled at startup.
+                                        This is the default.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="bold">2</span>: File-based timing is enabled at
+                                        startup.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="bold">3</span>: File-based and real-time timing is
+                                        enabled at startup.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e975" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_VAR_FLIST</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e975 d15770e622 ">
+                                    
+                                    <p>Whether the Perflib flist tracing is activated
+                                immediately.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_OJX_DHC_GQB">
+                                       <li><span class="bold">0</span>: Flist logging is disabled. This is the
+                                    default.
+                                       </li>
+                                       <li><span class="bold">1</span>: Summary logging is enabled at
+                                    startup.
+                                       </li>
+                                       <li><span class="bold">2</span>: Full flist logging is enabled at
+                                    startup.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1000" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_VAR_ALARM</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1000 d15770e622 ">
+                                    
+                                    <p>Whether the Perflib alarm functionality is activated
+                                immediately.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_TCS_YGC_GQB">
+                                       <li><span class="bold">0</span>: Alarms are disabled at startup.
+                                       </li>
+                                       <li><span class="bold">1</span>: Alarms are enabled at startup. This is the
+                                    default.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1021" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_AUTO_FLUSH</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1021 d15770e622 ">
+                                    
+                                    <p>Whether the CM flushes data regularly (with the
+                                frequency set by PERFLIB_FLUSH_FREQUENCY).</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_BQJ_BND_GQB">
+                                       <li><span class="bold">0</span>: Disables flushing. In this case, if a CM does not
+                                    receive any opcode requests, flushing is not performed until the
+                                    CM terminates or an opcode arrives. This is the default.
+                                       </li>
+                                       <li><span class="bold">1</span>: Enables intra-opcode flushing. That is, flushing
+                                    occurs between different top-level opcodes.
+                                       </li>
+                                       <li><span class="bold">2</span>: Enables full flushing. Flushing occurs
+                                    within an opcode without waiting for it to complete. This can be
+                                    useful when tracing very long-running opcodes.
+                                       </li>
+                                    </ul>
+                                    
+                                    <p>This environment variable is used for the CM only.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1049" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_COLLECT_CPU_USAGE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1049 d15770e622 ">
+                                    
+                                    <p>Whether user and system CPU usage is tracked at the
+                                opcode level, allowing CPU hogs to be identified more easily.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_HRP_MND_GQB">
+                                       <li><span class="bold">0</span>: Collection is disabled.
+                                       </li>
+                                       <li><span class="italic">Positive value</span>: CPU data is collected for opcodes down to
+                                    that level. For example, setting it to <span class="bold">1</span> would collect
+                                    CPU data for the top-level opcodes, while setting it to <span class="bold">2</span>
+                                    would collect data for both the top-level opcodes and all the
+                                    children.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1076" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_LOCK_METHOD</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1076 d15770e622 ">
+                                    
+                                    <p>The method used to lock between processes.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_UGF_QGC_GQB">
+                                       <li><span class="bold">0</span>: Use POSIX shared-memory mutexes. This is the
+                                    default.
+                                       </li>
+                                       <li><span class="bold">1</span>: Use file-based advisory locks.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1097" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_ASYNC_FLUSHING</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1097 d15770e622 ">
+                                    
+                                    <p>Whether flushing to the trace file from memory is done
+                                within the opcode execution, or asynchronously in a separate
+                                thread.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_WNG_MGC_GQB">
+                                       <li><span class="bold">0</span>: Flush data to the trace file within the opcode
+                                    execution.
+                                       </li>
+                                       <li><span class="bold">1</span>: Flush data to the trace file in a separate processing
+                                    thread. This is the default.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1118" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_TRACE_OBJECT_TYPE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1118 d15770e622 ">
+                                    
+                                    <p>Whether Perflib records the BRM object type associated
+                                with different database operations, such as PCM_OP_SEARCH,
+                                PCM_OP_READ_FLDS, PCM_OP_WRITE_FLDS, and so on. This can help you
+                                understand which objects are being read or written most frequently
+                                and how much time is being spent on different objects. </p>
+                                    
+                                    <p>For PCM_OP_EXEC_SPROC, the latest versions of Perflib
+                                will record the name of the stored procedure that was run.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_XLV_H5Y_FQB">
+                                       <li><span class="bold">0</span>: Do not collect object type data.
+                                       </li>
+                                       <li><span class="bold">1</span>: Collect object type data and record it in
+                                    real time or batch trace files. This is the default.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1142" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_GROUP_TRANSACTIONS</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1142 d15770e622 ">
+                                    
+                                    <p>Whether Perflib tracks BRM transactions as a single unit.
+                                The opcodes run as part of a transaction are grouped under a virtual
+                                opcode, TRANSACTION_GROUP.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_MKC_C5Y_FQB">
+                                       <li><span class="bold">0</span>: Do not group transactions. This is the default.
+                                       </li>
+                                       <li><span class="bold">1</span>: Group transactions.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1163" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_LOG_MAX_SINGLE_FILE_SIZE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1163 d15770e622 ">
+                                    
+                                    <p>The threshold file size at which a new single log file
+                                is created (it only works with the <span class="bold">PERFLIB_LOG_SINGLE_FILE</span>
+                                parameter). Whenever a flush of aggregate timing data causes the
+                                configured size to be exceeded, the log file is renamed, and a new
+                                file is created for subsequent data.
+                                    </p>
+                                    
+                                    <p>The size is expressed in bytes. For example, 5242880 is
+                                equivalent to 512 Mb. If the parameter is not defined or set to 0,
+                                the file size defaults to 1 GB.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1180" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_ALARM_CONFIG_FILE</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1180 d15770e622 ">
+                                    
+                                    <p>How Perflib handles alarms.</p>
+                                    
+                                    <p>Perflib provides an example alarm file,
+                                    <span class="bold">alarm_config.lst</span>, which shows how operation-specific
+                                configurations may be done.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1198" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_ALARM</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1198 d15770e622 ">
+                                    
+                                    <p>The general alarm that triggers the logging of
+                                information regarding any opcode call that exceeds a particular
+                                elapsed time.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1209" headers="d15770e620 ">
+                                    
+                                    <p>ENABLE_PROCESS_METRICS</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1209 d15770e622 ">
+                                    
+                                    <p>Whether Prometheus generates metrics for the Oracle DM
+                                shared memory, front-end processes, and back-end processes.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_AGX_SRY_FQB">
+                                       <li><span class="bold">true</span>: Enables DM shared memory, front-end,
+                                    and back-end metrics in Prometheus format.
+                                       </li>
+                                       <li><span class="bold">false</span>: Disables DM shared memory, front end,
+                                    and back end metrics. This is the default.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1230" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_LOG_CORRELATION_IN_CALL_STACK</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1230 d15770e622 ">
+                                    
+                                    <p>Whether Perflib adds the BRM correlation ID to
+                                call-stack logs.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_EJC_NRY_FQB">
+                                       <li><span class="bold">0</span>: Do not add correlation IDs to call-stack
+                                    traces.
+                                       </li>
+                                       <li><span class="bold">1</span>: Add correlation IDs to call-stack traces.
+                                    This is the default.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="35%" id="d15770e1251" headers="d15770e620 ">
+                                    
+                                    <p>PERFLIB_FLIST_LOG_TO_STDOUT</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="65%" headers="d15770e1251 d15770e622 ">
+                                    
+                                    <p>Instructs Perflib to generate flist logs to standard
+                                output.</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-AE664D78-1ADB-4BEC-B719-7BD70252FB84__UL_NYH_JRY_FQB">
+                                       <li><span class="bold">0</span>: Writes opcode flists and stack trace logs
+                                    to files. This is the default.
+                                       </li>
+                                       <li><span class="bold">1</span>: Writes opcode flists and stack trace logs
+                                    to STDOUT.
+                                       </li>
+                                    </ul>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-B14DFDEA-1B49-44EA-A421-9E67BDDD6899" name="GUID-B14DFDEA-1B49-44EA-A421-9E67BDDD6899"></a><h4 id="BRMNS-GUID-B14DFDEA-1B49-44EA-A421-9E67BDDD6899" class="sect4">Configuring OracleDB_Exporter to
+        Scrape Database Metrics</h4>
+                  <div>
+                     <p>You use OracleDB_Exporter to scrape metrics from your BRM database and
+            export them to Prometheus. Prometheus can then read the metrics and display them in a
+            graphic format in Grafana.</p>
+                     <p>To configure OracleDB_Exporter to scrape and export metrics from your BRM database:</p>
+                     <ol id="GUID-B14DFDEA-1B49-44EA-A421-9E67BDDD6899__OL_HFY_5VD_GQB">
+                        <li>
+                           
+                           <p>Download and install the following external applications:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-B14DFDEA-1B49-44EA-A421-9E67BDDD6899__UL_MBL_DWD_GQB">
+                              <li>
+                                 
+                                 <p>OracleDB_exporter. See <a href="https://github.com/iamseth/oracledb_exporter" target="_blank">https://github.com/iamseth/oracledb_exporter</a> on the GitHub
+                            website.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Oracle database client.</p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment
+                            Software Compatibility</a>"</span> in <span class="italic">BRM Compatibility
+                    Matrix</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Specify the BRM database metrics to scrape and export in the
+                        <span class="italic">Exporter_home</span><span class="bold">/default-metrics.toml</span> file, where
+                        <span class="italic">Exporter_home</span> is the directory in which you deployed
+                    OracleDB_Exporter. 
+                           </p>
+                           
+                           <p>For more information, see <a href="https://github.com/iamseth/oracledb_exporter/blob/master/README.md" target="_blank">https://github.com/iamseth/oracledb_exporter/blob/master/README.md</a>
+                    on the GitHub website.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for Prometheus.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure Prometheus to fetch performance data from OracleDB_exporter. </p>
+                           
+                           <p>To do so, copy and paste the following into your
+                        <span class="bold">override-values.yaml</span> file, replacing <span class="italic">hostname</span> with the host
+                    name of the machine on which OracleDB_exporter is deployed:
+                           </p>
+                           <pre class="pre codeblock"><code>static_configs:
+- targets: [<span class="italic">hostname</span>:33775']
+- job_name: 'oracledbexporter'
+static_configs:
+- targets: ['<span class="italic">hostname</span>:9161']</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Save and close your file.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update your Prometheus Helm chart
+                    release.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <p>The metrics for your BRM database are available at
+                <span class="bold">http://</span><span class="italic">hostname</span><span class="bold">:9161/metrics</span>.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC" name="GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC"></a><h4 id="BRMNS-GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC" class="sect4">Configuring Grafana for BRM Cloud
+        Native</h4>
+                  <div>
+                     <p>You can create a dashboard in Grafana to display the metric data for your BRM
+            cloud native services.</p>
+                     <p>Alternatively, you can use the sample dashboards included in the
+                <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span> package. To use the sample
+            dashboards, import the dashboard files from the
+                <span class="bold">oc-cn-docker-files/samples/monitoring/</span> directory into Grafana. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/dashboards/export-import/" target="_blank">Export and Import</a>"</span> in the
+                <span class="italic">Grafana Dashboards</span> documentation. 
+                     </p>
+                     <p><a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC__TABLE_XFW_5RX_3QB" title="This table describes the sample Grafana dashboards that are included with the oc-cn-docker-files-15.0.x.0.0.tgz package.">Table 11-2</a> describes each sample dashboard.
+                     </p>
+                     <div class="tblformal" id="GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC__TABLE_XFW_5RX_3QB">
+                        <p class="titleintable">Table 11-2 Sample Grafana Dashboards</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Sample Grafana Dashboards" summary="This table describes the sample Grafana dashboards that are included&#xA;                with the oc-cn-docker-files-15.0.x.0.0.tgz package." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="50%" id="d15770e1464">File Name</th>
+                                 <th align="left" valign="bottom" width="50%" id="d15770e1466">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1470" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">oc-cn-applications-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1470 d15770e1466 ">
+                                    
+                                    <p>Provides a high-level view of all BRM components that have been
+                                installed, grouped by whether they are running or have failed.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1482" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-batch-controller-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1482 d15770e1466 ">
+                                    
+                                    <p>Allows you to view JVM-related metrics for the Batch
+                                Controller.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1494" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-cm-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1494 d15770e1466 ">
+                                    
+                                    <p>Allows you to view CPU and opcode-level metrics for the
+                                CM.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1506" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-dm-oracle-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1506 d15770e1466 ">
+                                    
+                                    <p>Allows you to view opcode-level, CPU usage, and memory
+                                usage metrics for the Oracle DM.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1518" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-dm-oracle-shm-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1518 d15770e1466 ">
+                                    
+                                    <p>Allows you to view shared memory, front-end process, and
+                                back-end process metrics for the Oracle DM.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1530" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-eai-js-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1530 d15770e1466 ">
+                                    
+                                    <p>Allows you to view JVM and opcode-related metrics for
+                                the EAI JS.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1542" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-overview-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1542 d15770e1466 ">
+                                    
+                                    <p>Allows you to view metrics for BRM services at the pod,
+                                container, network, and input-output level.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1554" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-rel-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1554 d15770e1466 ">
+                                    
+                                    <p>Allows you to view JVM-related metrics for Rated Event (RE)
+                                Loader.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1566" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-rem-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1566 d15770e1466 ">
+                                    
+                                    <p>Allows you to view metrics for Rated Event Manager (REM).</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1578" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold">ocbrm-remtable-dashboard.json</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1578 d15770e1466 ">
+                                    
+                                    <p>Allows you to view table metrics for Rated Event Manager (REM).</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d15770e1590" headers="d15770e1464 ">
+                                    
+                                    <p><span class="bold"><span class="bold">ocbrm-wsm-weblogic-server-dashboard.json</span></span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="50%" headers="d15770e1590 d15770e1466 ">
+                                    
+                                    <p>Allows you to view metrics for Web Services Manager.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <div class="infoboxnote" id="GUID-E113E5F4-D071-402B-BB40-1048D2C3FFFC__GUID-7A010E47-2F96-4240-881A-533089E90FD2">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>For the sample dashboard to work properly, the data source name for the
+                WebLogic Domain must be <span class="bold">Prometheus</span>.
+                        </p>
+                        
+                     </div>
+                     <p>You can also configure Grafana to send alerts to your dashboard, an email address, or
+            Slack when a problem occurs. For example, you could configure Grafana to send an alert
+            when an opcode exceeds a specified number of errors. For information about setting up
+            alerts, see <span class="q">"<a href="https://grafana.com/docs/grafana/latest/alerting/" target="_blank">Grafana Alerts</a>"</span> in the Grafana
+            documentation.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-BA7E60DF-6725-4212-8244-282BE569647E" name="GUID-BA7E60DF-6725-4212-8244-282BE569647E"></a><h3 id="BRMNS-GUID-BA7E60DF-6725-4212-8244-282BE569647E" class="sect3">BRM Opcode Metric Group</h3>
+               <div>
+                  <p>Use the BRM opcode metric group to retrieve runtime information for BRM opcodes.
+                <a href="monitoring-your-brm-cloud-native-deployment1.html#GUID-BA7E60DF-6725-4212-8244-282BE569647E__TABLE_Z1T_3WD_DQB" title="This table shows the BRM metrics.">Table 11-3</a> lists the metrics in this group.
+                  </p>
+                  <div class="tblformal" id="GUID-BA7E60DF-6725-4212-8244-282BE569647E__TABLE_Z1T_3WD_DQB">
+                     <p class="titleintable">Table 11-3 BRM Opcode Metrics</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="BRM Opcode Metrics" summary="This table shows the BRM metrics." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="20%" id="d15770e1651">Metric Name</th>
+                              <th align="left" valign="bottom" width="10%" id="d15770e1653">Metric Type</th>
+                              <th align="left" valign="bottom" width="50%" id="d15770e1655">Metric Description</th>
+                              <th align="left" valign="bottom" width="20%" id="d15770e1657">Pod</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1661" headers="d15770e1651 ">
+                                 
+                                 <p>brm_opcode_calls_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1661 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1661 d15770e1655 ">
+                                 
+                                 <p>The total number of calls for a BRM opcode.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1661 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                                 <p>dm-oracle</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1685" headers="d15770e1651 ">
+                                 
+                                 <p>brm_opcode_errors_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1685 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1685 d15770e1655 ">
+                                 
+                                 <p>The total number of errors when executing a BRM opcode.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1685 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                                 <p>dm-oracle</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1709" headers="d15770e1651 ">
+                                 
+                                 <p>brm_opcode_exec_time_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1709 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1709 d15770e1655 ">
+                                 
+                                 <p>The total time taken to run a BRM opcode.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1709 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                                 <p>dm-oracle</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1733" headers="d15770e1651 ">
+                                 
+                                 <p>brm_opcode_user_cpu_time_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1733 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1733 d15770e1655 ">
+                                 
+                                 <p>The total CPU time taken to run the BRM opcode in user
+                                space.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1733 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                                 <p>dm-oracle</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1757" headers="d15770e1651 ">
+                                 
+                                 <p>brm_opcode_system_cpu_time_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1757 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1757 d15770e1655 ">
+                                 
+                                 <p>The total CPU time taken to run the BRM opcode in OS
+                                Kernel space.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1757 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                                 <p>dm-oracle</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1781" headers="d15770e1651 ">
+                                 
+                                 <p>brm_opcode_records_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1781 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1781 d15770e1655 ">
+                                 
+                                 <p>The total number of records returned by the BRM opcode execution.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1781 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                                 <p>dm-oracle</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1805" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_used_current</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1805 d15770e1653 ">
+                                 
+                                 <p>Gauge</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1805 d15770e1655 ">
+                                 
+                                 <p>The total number of shared memory blocks currently used by
+                                dm_oracle.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1805 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1826" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_used_max</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1826 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1826 d15770e1655 ">
+                                 
+                                 <p>The maximum number of shared memory blocks currently used by
+                                dm_oracle.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1826 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1847" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_free_current</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1847 d15770e1653 ">
+                                 
+                                 <p>Gauge</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1847 d15770e1655 ">
+                                 
+                                 <p>The total number of free shared memory blocks available to
+                                dm_oracle.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1847 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1868" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_hwm</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1868 d15770e1653 ">
+                                 
+                                 <p>Gauge</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1868 d15770e1655 ">
+                                 
+                                 <p>The shared memory high watermark for dm_oracle.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1868 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1889" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_bigsize_used_max</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1889 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1889 d15770e1655 ">
+                                 
+                                 <p>The maximum big size shared memory used by dm_oracle in bytes.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1889 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1911" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_bigsize_used_current</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1911 d15770e1653 ">
+                                 
+                                 <p>Gauge</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1911 d15770e1655 ">
+                                 
+                                 <p>The total big size shared memory used by dm_oracle in bytes.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1911 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1932" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_shared_memory_bigsize_hwm</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1932 d15770e1653 ">
+                                 
+                                 <p>Gauge</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1932 d15770e1655 ">
+                                 
+                                 <p>Big size shared memory high water mark for dm_oracle in bytes.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1932 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1953" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_front_end_connections_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1953 d15770e1653 ">
+                                 
+                                 <p>Gauge</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1953 d15770e1655 ">
+                                 
+                                 <p>The total number of connections for a dm_oracle front-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1953 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1974" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_front_end_max_connections_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1974 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1974 d15770e1655 ">
+                                 
+                                 <p>The maximum number of connections for a dm_oracle front-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1974 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e1995" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_front_end_trans_done_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e1995 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e1995 d15770e1655 ">
+                                 
+                                 <p>The total number of transactions handled by the dm_oracle front-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e1995 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2016" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_front_end_ops_done_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2016 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2016 d15770e1655 ">
+                                 
+                                 <p>The total number of operations handled by the dm_oracle front-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2016 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2037" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_back_end_ops_done_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2037 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2037 d15770e1655 ">
+                                 
+                                 <p>The total number of operations done by the dm_oracle back-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2037 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2058" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_back_end_ops_error_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2058 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2058 d15770e1655 ">
+                                 
+                                 <p>The total number of errors encountered by the dm_oracle back-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2058 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2079" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_back_end_trans_done_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2079 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2079 d15770e1655 ">
+                                 
+                                 <p>The total number of transactions handled by the dm_oracle back-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2079 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2100" headers="d15770e1651 ">
+                                 
+                                 <p>brm_dmo_back_end_trans_error_total</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2100 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2100 d15770e1655 ">
+                                 
+                                 <p>The total number of transaction errors in the dm_oracle back-end
+                                process.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2100 d15770e1657 ">
+                                 
+                                 <p>cm</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2121" headers="d15770e1651 ">
+                                 
+                                 <p>com_portal_js_JSMetrics_CurrentConnectionCount</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2121 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2121 d15770e1655 ">
+                                 
+                                 <p>The current count of concurrent connections to the Java Server from
+                                the CM.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2121 d15770e1657 ">
+                                 
+                                 <p>cm (eai-java-server)</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2143" headers="d15770e1651 ">
+                                 
+                                 <p>com_portal_js_JSMetrics_MaxConnectionCount</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2143 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2143 d15770e1655 ">
+                                 
+                                 <p>The maximum concurrent connections to the Java Server from the
+                                CM.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2143 d15770e1657 ">
+                                 
+                                 <p>cm (eai-java-server)</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2164" headers="d15770e1651 ">
+                                 
+                                 <p>com_portal_js_JSMetrics_SuccessfulOpcodeCount</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2164 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2164 d15770e1655 ">
+                                 
+                                 <p>The count of opcodes called from the CM, the execution of which
+                                succeeded in the Java Server.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2164 d15770e1657 ">
+                                 
+                                 <p>cm (eai-java-server)</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2185" headers="d15770e1651 ">
+                                 
+                                 <p>com_portal_js_JSMetrics_FailedOpcodeCount</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2185 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2185 d15770e1655 ">
+                                 
+                                 <p>The count of opcodes called from the CM, the execution of which
+                                failed in the Java Server.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2185 d15770e1657 ">
+                                 
+                                 <p>cm (eai-java-server)</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2206" headers="d15770e1651 ">
+                                 
+                                 <p>com_portal_js_JSMetrics_TotalOpcodeCount</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2206 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2206 d15770e1655 ">
+                                 
+                                 <p>The total count of opcodes called from the CM.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2206 d15770e1657 ">
+                                 
+                                 <p>cm (eai-java-server)</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d15770e2227" headers="d15770e1651 ">
+                                 
+                                 <p>com_portal_js_JSMetrics_TotalOpcodeExecutionTime</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="10%" headers="d15770e2227 d15770e1653 ">
+                                 
+                                 <p>Counter</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d15770e2227 d15770e1655 ">
+                                 
+                                 <p>The total time taken in milliseconds across all
+                                opcodes.</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="20%" headers="d15770e2227 d15770e1657 ">
+                                 
+                                 <p>cm (eai-java-server)</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

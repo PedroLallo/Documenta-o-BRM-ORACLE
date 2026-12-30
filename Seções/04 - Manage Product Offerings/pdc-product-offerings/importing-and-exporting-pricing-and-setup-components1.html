@@ -1,0 +1,1273 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Importing and Exporting Pricing and Setup Components">
+      <meta name="abstract" content="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">
+      <meta name="description" content="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-3514A304-3DE4-4397-8218-456A114602D7">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">
+      <meta name="description" content="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">
+      <title>Importing and Exporting Pricing and Setup Components</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="PDC Creating Product Offerings">
+      <meta property="og:description" content="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="PDC Creating Product Offerings">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="pdc-creating-product-offerings.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:55:37-07:00">
+      <meta name="dcterms.title" content="PDC Creating Product Offerings">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86230-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="xml-pricing-interface-pdc.html" title="Previous" type="text/html">
+      <link rel="next" href="xml-examples-creating-pricing-components1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PDC-PRODUCT-OFFERINGS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Importing and Exporting Pricing and Setup Components","description":"Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="xml-pricing-interface-pdc.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="xml-examples-creating-pricing-components1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-3514A304-3DE4-4397-8218-456A114602D7" name="GUID-3514A304-3DE4-4397-8218-456A114602D7"></a><a id="BRMPR1526"></a><a id="BRMPR1526"></a>
+         
+         <h2 id="BRMPR-GUID-3514A304-3DE4-4397-8218-456A114602D7" class="sect2"><span class="enumeration_chapter">30 </span>Importing and Exporting Pricing and Setup Components
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to import and export pricing and setup components in Oracle
+        Communications Billing and Revenue Management (BRM) by using the <span class="bold">ImportExportPricing</span>
+        utility.
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-D561E217-B9BD-4CAA-9277-4EA6857A428C">About Using the XML Pricing Interface to Create Product Offerings</a></p>
+                  </li>
+                  <li>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-0890CB4D-0169-4CEF-B53E-89F20707703A">About the ImportExportPricing Utility</a></p>
+                  </li>
+                  <li>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211">Exporting Pricing and Setup Components from PDC</a></p>
+                  </li>
+                  <li>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8C5367A9-1149-4051-BD77-5F338AE38143">Importing Pricing and Setup Components</a></p>
+                  </li>
+                  <li>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-1E67EA18-BCC8-460F-86B1-193AC1E498C7">Listing Pricing or Setup Components</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-CB7689B3-ECF5-4806-BB49-67D40C61D8FC">Publishing Setup Components</a></p>
+                     
+                  </li>
+                  <li>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-15045E19-C85F-46C4-A30E-3B6B4096476E">Deleting Setup Components</a></p>
+                  </li>
+               </ul>
+               <div class="infoboxnote" id="GUID-3514A304-3DE4-4397-8218-456A114602D7__GUID-41B42A27-88E4-40EA-A163-C439D30D7AEA">
+                  <p class="notep1">Note:</p>
+                  
+                  <p>You can also use the PDC UI to import and export pricing and setup components. For
+                more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-660B83CF-A7DF-40AD-A3CA-0E26A1CC8DEE" target="_blank">Exporting and Importing Changesets</a>"</span> in <span class="italic">PDC
+                    Online Help</span>.
+                  </p>
+                  
+               </div>
+            </div><a id="BRMPR1228"></a><a id="BRMPR1228"></a><div class="props_rev_3"><a id="GUID-D561E217-B9BD-4CAA-9277-4EA6857A428C" name="GUID-D561E217-B9BD-4CAA-9277-4EA6857A428C"></a><h3 id="BRMPR-GUID-D561E217-B9BD-4CAA-9277-4EA6857A428C" class="sect3">About Using the XML Pricing Interface to Create Product Offerings</h3>
+               <div>
+                  <p>You can create and modify product offerings in an XML file and then use the
+        <span class="bold">ImportExportPricing</span> command-line utility or the PDC UI to do the following:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p>Import all or some product offerings configured in an XML file into the PDC
+          database.</p>
+                        
+                        <p>The utility creates any new pricing and setup components and modifies any
+          changed components in the PDC database.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Export all or some product offerings from the PDC database into an XML file
+          for editing.</p>
+                        
+                        <p>If you export the data into an existing XML file, the utility overwrites the
+          entire XML file.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>You can also use XML files to move product offerings from one PDC database to
+      another PDC database. </p>
+                  <p>To create or modify product offerings in an XML file, you use a text editor or
+      an XML editor. You define the pricing and setup components that you want to create by adding
+      XML tags to the file. See <span class="q">"<a href="pdc-xml-tags1.html#GUID-FC606698-9493-4063-B033-B81DC5928D8D" title="Learn about various PDC XML tags and what each tag means. This is useful when importing pricing or configuration data to and exporting pricing or configuration data from PDC using the ImportExportPricing utility.">PDC XML Tags</a>"</span> for information about the required and optional XML tags. You can add the XML tags
+      to:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-D561E217-B9BD-4CAA-9277-4EA6857A428C__UL_NYK_4YK_CMB">
+                     <li>
+                        
+                        <p>One consolidated XML file containing all of the pricing or setup components </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Separate XML files for each type of pricing or setup component</p>
+                        
+                     </li>
+                  </ul>
+                  <p>For information about the PDC XML tags that you use to create pricing and setup
+      components, see <span class="q">"<a href="pdc-xml-tags1.html#GUID-FC606698-9493-4063-B033-B81DC5928D8D" title="Learn about various PDC XML tags and what each tag means. This is useful when importing pricing or configuration data to and exporting pricing or configuration data from PDC using the ImportExportPricing utility.">PDC XML Tags</a>"</span>.
+                  </p>
+                  <p>The XML files that you create must conform to the format detailed in the XSD
+      files for pricing or setup components. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C">About the XSD Files</a>"</span> for more information.
+                  </p>
+                  <p>Some pricing components have dependencies on other pricing and setup components.
+      Before loading such pricing components, ensure that the prerequisite data is available in the
+      PDC database. See <a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637__BABJGBBI" title="This table provides the dependencies that exist between pricing components.">Table 30-1</a> for more information.
+                  </p>
+                  <p>If you create XML files for specific pricing or setup components, you must load
+      the XML files in the order based on the dependencies. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637">About Dependencies between Pricing and Setup Components</a>"</span> for more information. 
+                  </p>
+               </div>
+            </div><a id="BRMPR1527"></a><a id="BRMPR1527"></a><div class="props_rev_3"><a id="GUID-0890CB4D-0169-4CEF-B53E-89F20707703A" name="GUID-0890CB4D-0169-4CEF-B53E-89F20707703A"></a><h3 id="BRMPR-GUID-0890CB4D-0169-4CEF-B53E-89F20707703A" class="sect3">About the ImportExportPricing Utility</h3>
+               <div>
+                  <p>The <span class="bold">ImportExportPricing</span> utility is a command-line interface for importing pricing and setup components to and for exporting pricing and setup components from the PDC database by using XML files.
+                  </p>
+                  <p><span class="bold">ImportExportPricing</span> is a role-based utility that authenticates and authorizes
+            users based on their role. A user's role determines what tasks they can perform and what
+            information they can view. 
+                  </p>
+                  <p>Users of this utility can have the following roles:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Pricing Design Admin</span>: Users with this role can import and export all pricing
+                    and setup components.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Pricing Reviewer</span>: Users with this role can only export all pricing and setup
+                    components.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Pricing Analyst</span>: Users with this role can import only pricing components and
+                    cannot import setup components and profile data. Users can export all pricing
+                    and setup components.
+                        </p>
+                     </li>
+                  </ul>
+                  <p><span class="bold">ImportExportPricing</span> allows you to filter the data that you want to import to or export from PDC. For example, you can export all pricing and setup components from PDC or specify specific pricing and setup components to export.
+                  </p>
+                  <p>You can use <span class="bold">ImportExportPricing</span> to: 
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Export pricing and setup components from the PDC database to an XML file. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211">Exporting Pricing and Setup Components from PDC</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Import pricing and setup components defined in an XML file into the PDC database. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8C5367A9-1149-4051-BD77-5F338AE38143">Importing Pricing and Setup Components</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>List pricing or setup components available in the PDC database. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-1E67EA18-BCC8-460F-86B1-193AC1E498C7">Listing Pricing or Setup Components</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Delete setup components from the PDC database if it is not prerequisite data for any other component. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-15045E19-C85F-46C4-A30E-3B6B4096476E">Deleting Setup Components</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMPR1529"></a><a id="BRMPR1528"></a><a id="BRMPR1529"></a><a id="BRMPR1528"></a><div class="props_rev_3"><a id="GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637" name="GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637"></a><h4 id="BRMPR-GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637" class="sect4">About Dependencies between Pricing and Setup Components</h4>
+                  <div>
+                     <p>Before importing a pricing component, you must import the setup components that the pricing component references. You must ensure that the setup components referenced by the pricing components are either in the XML file or are already imported into PDC.</p>
+                     <p>For example, to import a charge, you must ensure that the balance elements that it references already exist in PDC.</p>
+                     <p>This section assumes that the following prerequisite data is already available in PDC: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>Service</li>
+                        <li>Event</li>
+                        <li>Account Attributes</li>
+                        <li>Service-Event Map</li>
+                        <li>Profiles</li>
+                     </ul>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637__BABJGBBI" title="This table provides the dependencies that exist between pricing components.">Table 30-1</a> lists the prerequisites for importing the pricing components into PDC. Some of the prerequisites are optional depending on your business functions.
+                     </p>
+                     <div class="tblformal" id="GUID-B707BDC4-5ACD-4896-9987-C8AFCB0D7637__BABJGBBI">
+                        <p class="titleintable">Table 30-1 Prerequisite Data for Importing Pricing Components</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Prerequisite Data for Importing Pricing Components" summary="This table provides the dependencies that exist between pricing components." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="20%" id="d49232e297">Pricing Component</th>
+                                 <th align="left" valign="bottom" width="37%" id="d49232e300">Prerequisite Pricing Component</th>
+                                 <th align="left" valign="bottom" width="42%" id="d49232e303">Prerequisite Setup Component</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e308" headers="d49232e297 ">
+                                    <p>Discount Filter</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e308 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e308 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e318" headers="d49232e297 ">
+                                    <p>Time Model</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e318 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e318 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e328" headers="d49232e297 ">
+                                    <p>APN Selector</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e328 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e328 d49232e303 ">
+                                    <p>Impact Categories and Zone Models</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e338" headers="d49232e297 ">
+                                    <p>Pricing </p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e338 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e338 d49232e303 ">
+                                    <p>RUMs, Balance Elements, G/L IDs, and Tax Codes</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e348" headers="d49232e297 ">
+                                    <p>USC Selector</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e348 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e348 d49232e303 ">
+                                    <p>Impact Categories and Zone Models</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e358" headers="d49232e297 ">
+                                    
+                                    <p>Tax Selector</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e358 d49232e300 ">
+                                    
+                                    <p>None</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e358 d49232e303 ">
+                                    
+                                    <p>Tax Codes</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e374" headers="d49232e297 ">
+                                    
+                                    <p>Tax Exemption Selector</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e374 d49232e300 ">
+                                    
+                                    <p>None</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e374 d49232e303 ">
+                                    
+                                    <p>Tax Exemption Codes</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e390" headers="d49232e297 ">
+                                    <p>Discount Trigger</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e390 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e390 d49232e303 ">
+                                    <p>Balance Elements</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e400" headers="d49232e297 ">
+                                    <p>Generic Selector</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e400 d49232e300 ">
+                                    <p>None</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e400 d49232e303 ">
+                                    <p>Custom Rules and Profile Attribute Specification</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e410" headers="d49232e297 ">
+                                    <p>Price Selector</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e410 d49232e300 ">
+                                    <p>Pricing</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e410 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e420" headers="d49232e297 ">
+                                    <p>Charge </p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e420 d49232e300 ">
+                                    <p>Time Models, Pricing, USC Selectors, APN Selectors, and Price Selectors </p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e420 d49232e303 ">
+                                    <p>RUMs, Balance Elements, Tax Codes, G/L IDs, and Zone Models</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e431" headers="d49232e297 ">
+                                    <p>Charge Selector</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e431 d49232e300 ">
+                                    <p>Charges</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e431 d49232e303 ">
+                                    <p>Value Maps and Zone Models</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e441" headers="d49232e297 ">
+                                    <p>Charge Offer</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e441 d49232e300 ">
+                                    <p>Charge Selectors and Charges </p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e441 d49232e303 ">
+                                    <p>RUMs, Deliverables, Tax Codes, Tax Suppliers, Provisioning Tags, and Extended
+                                Attribute Templates</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e451" headers="d49232e297 ">
+                                    <p>Discount</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e451 d49232e300 ">
+                                    <p>Pricing, Discount Trigger, and Discount Filter</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e451 d49232e303 ">
+                                    <p>Balance Elements, Tax Codes, and G/L IDs</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e461" headers="d49232e297 ">
+                                    <p>Discount Selector</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e461 d49232e300 ">
+                                    <p>Discounts</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e461 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e471" headers="d49232e297 ">
+                                    <p>Discount Offer</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e471 d49232e300 ">
+                                    <p>Discount Selectors and Discounts</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e471 d49232e303 ">
+                                    <p>Provisioning Tags and Extended Attribute Templates</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e481" headers="d49232e297 ">
+                                    <p>Discount Offer Exclusion </p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e481 d49232e300 ">
+                                    <p>Discount Offer</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e481 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e491" headers="d49232e297 ">
+                                    <p>Bundle</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e491 d49232e300 ">
+                                    <p>Charge Offers, Discount Offers, and Subscription Terms</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e491 d49232e303 ">
+                                    <p>Extended Attribute Templates</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e501" headers="d49232e297 ">
+                                    <p>Bundle Dependency</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e501 d49232e300 ">
+                                    <p>Bundles</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e501 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e511" headers="d49232e297 ">
+                                    <p>Bundle Transition</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e511 d49232e300 ">
+                                    <p>Bundles</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e511 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e521" headers="d49232e297 ">
+                                    <p>Package</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e521 d49232e300 ">
+                                    <p>Bundles and Subscription Terms</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e521 d49232e303 ">
+                                    <p>Balance Elements and Extended Attribute Templates</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e531" headers="d49232e297 ">
+                                    <p>Package Discount Restriction</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e531 d49232e300 ">
+                                    <p>Bundles</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e531 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e542" headers="d49232e297 ">
+                                    <p>Package List</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e542 d49232e300 ">
+                                    <p>Packages</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e542 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e552" headers="d49232e297 ">
+                                    <p>Package Transition</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e552 d49232e300 ">
+                                    <p>Packages</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e552 d49232e303 ">
+                                    <p>None</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e562" headers="d49232e297 ">
+                                    
+                                    <p>Subscription Terms</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e562 d49232e300 ">
+                                    
+                                    <p>None</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e562 d49232e303 ">
+                                    
+                                    <p>G/L IDs and Balance Elements</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e578" headers="d49232e297 ">
+                                    
+                                    <p>Subscription Terms Auto Renew</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e578 d49232e300 ">
+                                    
+                                    <p>Subscription Terms</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e578 d49232e303 ">
+                                    
+                                    <p>None</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e594" headers="d49232e297 ">
+                                    <p>Chargeshare</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e594 d49232e300 ">
+                                    <p>Pricing, Trigger, Filter, and Charge Selector Spec</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e594 d49232e303 ">
+                                    <p>Balance Elements, Tax Codes, and G/L IDs</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d49232e604" headers="d49232e297 ">
+                                    <p>Chargeshare Offer</p>
+                                 </td>
+                                 <td align="left" valign="top" width="37%" headers="d49232e604 d49232e300 ">
+                                    <p>Distribution Charge</p>
+                                 </td>
+                                 <td align="left" valign="top" width="42%" headers="d49232e604 d49232e303 ">
+                                    <p>Extended Attribute Templates</p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div><a id="BRMPR1530"></a><a id="BRMPR1530"></a><div class="props_rev_3"><a id="GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C" name="GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C"></a><h4 id="BRMPR-GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C" class="sect4">About the XSD Files</h4>
+                  <div>
+                     <p><span class="bold">ImportExportPricing</span> uses separate XSD files for importing or exporting pricing components, setup components, and profile data. The XSD files are available in their respective directories in the <span class="italic">PDC_home</span><span class="bold">/apps/xsd</span> directory, where <span class="italic">PDC_home</span> is the directory in which the PDC software is installed. The XSD files describe the structure of the XML document. The XML file you create must comply with the structure defined in the XSD. 
+                     </p>
+                     <p>The XSD defines the following items for an XML file: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The elements and attributes, their data types, and the default and fixed values for the elements and attributes.</p>
+                        </li>
+                        <li>
+                           <p>Elements that are child elements, and the number and order of the child elements.</p>
+                        </li>
+                        <li>
+                           <p>If an element can be empty or can include text. </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMPR1531"></a><a id="BRMPR1531"></a><div class="props_rev_3"><a id="GUID-1A2FD98D-2AE6-4F90-8B3E-311BD3ABAB89" name="GUID-1A2FD98D-2AE6-4F90-8B3E-311BD3ABAB89"></a><h4 id="BRMPR-GUID-1A2FD98D-2AE6-4F90-8B3E-311BD3ABAB89" class="sect4">Prerequisites for Using the ImportExportPricing Utility</h4>
+                  <div>
+                     <p>To use <span class="bold">ImportExportPricing</span>, you must: 
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Ensure that the XML files used by this utility conform to the format detailed in the corresponding XSD files. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C">About the XSD Files</a>"</span> for more information.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Ensure<span class="italic"> PDC_home</span><span class="bold">/apps/bin</span> is in your PATH environment variable.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMPR1532"></a><a id="BRMPR1532"></a><div class="sect2"><a id="GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211" name="GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211"></a><h3 id="BRMPR-GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211" class="sect3">Exporting Pricing and Setup Components from PDC</h3>
+               <div>
+                  <p>Exporting by using <span class="bold">ImportExportPricing</span> involves extracting the pricing and setup components from the PDC database into XML files.
+                  </p>
+                  <p>Before exporting pricing or setup components, consider the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>You can export all or a subset of pricing and setup components.</p>
+                     </li>
+                     <li>
+                        <p>When exporting pricing components, the utility does not export the setup component referenced by pricing components. You must export the setup components explicitly.</p>
+                     </li>
+                  </ul>
+                  <p><span class="bold">ImportExportPricing</span> enables you to export the following from a PDC database to an XML file:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>All pricing and setup components. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-0B9C0CC3-0F07-4CAC-B10E-D619BCD410BC">Exporting All Pricing and Setup Components</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>A subset of pricing and setup components. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-4B0652C9-B498-4420-9C47-D889F330286E">Exporting a Subset of Pricing and Setup Components</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMPR1533"></a><a id="BRMPR1533"></a><div class="sect3"><a id="GUID-0B9C0CC3-0F07-4CAC-B10E-D619BCD410BC" name="GUID-0B9C0CC3-0F07-4CAC-B10E-D619BCD410BC"></a><h4 id="BRMPR-GUID-0B9C0CC3-0F07-4CAC-B10E-D619BCD410BC" class="sect4">Exporting All Pricing and Setup
+        Components</h4>
+                  <div>
+                     <p>To export all pricing and setup components to XML files, enter the following
+            command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span>  <span class="bold">-export</span> [<span class="italic">Prefix</span>] <span class="bold">-appsvruser</span> <span class="italic">ApplicationServerUserName</span> <span class="bold">-pdcuser</span> <span class="italic">PdcUserName</span> </pre><p>See <span class="q">"<a href="pricing-utilities2.html#GUID-9075C43F-F702-4720-BA1A-66021E0CB97F">ImportExportPricing</a>"</span> for a description of the
+            parameters used in this command.
+                     </p>
+                     <p>For example, the following command exports all pricing components, setup components,
+            and profile data in the PDC database in a Linux environment to the
+                <span class="bold">MyData_export_pricing.xml</span>, <span class="bold">MyData_export_config.xml</span>, and
+                <span class="bold">MyData_export_profile.xml</span> files, respectively:
+                     </p><pre class="oac_no_warn" dir="ltr">ImportExportPricing -export MyData -appsvruser weblogic -pdcuser pdcuser</pre></div>
+               </div><a id="BRMPR1534"></a><a id="BRMPR1534"></a><div class="sect3"><a id="GUID-4B0652C9-B498-4420-9C47-D889F330286E" name="GUID-4B0652C9-B498-4420-9C47-D889F330286E"></a><h4 id="BRMPR-GUID-4B0652C9-B498-4420-9C47-D889F330286E" class="sect4">Exporting a Subset of Pricing and Setup Components</h4>
+                  <div>
+                     <p>You can export specific pricing and setup components based on the object type, modification time, and the user who modified the data. You can also filter the exported data based on the object name.</p>
+                     <p>For sample commands for exporting a subset of data, see the following:</p>
+                     <ul style="list-style-type: disc;" id="GUID-4B0652C9-B498-4420-9C47-D889F330286E__UL_RTC_GDP_YLB">
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-A20E4B29-15AB-4FB0-AC23-EF2497BEE1A4">Example 1: Exporting a Subset of Pricing Components</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-857E9655-9C32-4F11-9574-C7513F543C1C">Example 2: Exporting Only Setup Components Managed in BRM</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-18B08799-1361-4734-B710-9577DC3F910B">Example 3: Exporting Only G/L IDs</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-D8B32C7E-7752-43E9-B77E-0F4B54C050A4">Example 4: Exporting All Pricing Reference Objects</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-E623FB79-CC9E-4A8A-B401-1C0DE6EBD0B0">Example 5: Exporting Only Metadata Objects</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-DF2B196D-BEFE-4702-BD9C-A0AF9C2513B1">Example 6: Exporting Setup Components Modified After a Specific Time</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-E818E060-D538-426C-AF13-6AB6EC8E6D07">Example 7: Exporting Pricing Components Modified by Specific Users</a></li>
+                        <li><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-6D4B75C3-63CE-4372-A322-5D6C30D699BD">Example 8: Exporting Only Extended Attribute Template Objects</a></li>
+                     </ul>
+                  </div><a id="BRMPR1535"></a><a id="BRMPR1535"></a><div class="props_rev_3"><a id="GUID-A20E4B29-15AB-4FB0-AC23-EF2497BEE1A4" name="GUID-A20E4B29-15AB-4FB0-AC23-EF2497BEE1A4"></a><h5 id="BRMPR-GUID-A20E4B29-15AB-4FB0-AC23-EF2497BEE1A4" class="sect5">Example 1: Exporting a Subset of Pricing
+        Components</h5>
+                     <div>
+                        <p>The following example exports discount and charge pricing components from the PDC
+            database to the <span class="bold">MyPricingComponents_export_pricing.xml</span> file:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MyPricingComponents -pricing ALTERATION_RATE_PLAN,CHARGE_RATE_PLAN -appsvruser weblogic -pdcuser pdcuser</span></pre></div>
+                  </div><a id="BRMPR1746"></a><a id="BRMPR1746"></a><div class="props_rev_3"><a id="GUID-857E9655-9C32-4F11-9574-C7513F543C1C" name="GUID-857E9655-9C32-4F11-9574-C7513F543C1C"></a><h5 id="BRMPR-GUID-857E9655-9C32-4F11-9574-C7513F543C1C" class="sect5">Example 2: Exporting Only Setup Components
+                Managed in BRM</h5>
+                     <div>
+                        <p>The following example exports all BRM-managed setup components from the PDC database
+                                                into the <span class="bold">MySetupComponents_export_config.xml</span>
+                                                file:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MySetupComponents</span><span class="bold"> -brmObject </span></pre></div>
+                  </div><a id="BRMPR1747"></a><a id="BRMPR1747"></a><div class="props_rev_3"><a id="GUID-18B08799-1361-4734-B710-9577DC3F910B" name="GUID-18B08799-1361-4734-B710-9577DC3F910B"></a><h5 id="BRMPR-GUID-18B08799-1361-4734-B710-9577DC3F910B" class="sect5">Example 3: Exporting Only G/L IDs</h5>
+                     <div>
+                        <p>The following example exports G/L IDs into the <span class="bold">GL_IDs_export_config.xml</span>
+            file:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export GL_IDs -brmobject GLID</span></pre></div>
+                  </div><a id="BRMPR1748"></a><a id="BRMPR1748"></a><div class="props_rev_3"><a id="GUID-D8B32C7E-7752-43E9-B77E-0F4B54C050A4" name="GUID-D8B32C7E-7752-43E9-B77E-0F4B54C050A4"></a><h5 id="BRMPR-GUID-D8B32C7E-7752-43E9-B77E-0F4B54C050A4" class="sect5">Example 4: Exporting All Pricing Reference
+        Objects</h5>
+                     <div>
+                        <p>The following example exports the ChargeOffer-RealtimeUsage and ChargeOffer-Batch
+            reference objects, including the corresponding metadata and setup components, from the
+            PDC database to the <span class="bold">MyChargeOffers_export_pricing.xml</span>,
+                <span class="bold">MyChargeOffers_export_metadata.xml</span>, and
+                <span class="bold">MyChargeOffers_export_config.xml</span> files: 
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MyChargeOffers -pricing CHARGE_OFFERING -name "ChargeOffer-RealtimeUsage,ChargeOffer-Batch" -expAllRefs</span></pre></div>
+                  </div><a id="BRMPR1749"></a><a id="BRMPR1749"></a><div class="props_rev_3"><a id="GUID-E623FB79-CC9E-4A8A-B401-1C0DE6EBD0B0" name="GUID-E623FB79-CC9E-4A8A-B401-1C0DE6EBD0B0"></a><h5 id="BRMPR-GUID-E623FB79-CC9E-4A8A-B401-1C0DE6EBD0B0" class="sect5">Example 5: Exporting Only Metadata
+        Objects</h5>
+                     <div>
+                        <p>The following example exports all event, service, account, and profile attribute
+            specifications from the PDC database in a Linux environment to the
+                <span class="bold">MySetupComponents_export_meta_config.xml</span> file:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MySetupComponents -metadata</span></pre></div>
+                  </div><a id="BRMPR1536"></a><a id="BRMPR1536"></a><div class="props_rev_3"><a id="GUID-DF2B196D-BEFE-4702-BD9C-A0AF9C2513B1" name="GUID-DF2B196D-BEFE-4702-BD9C-A0AF9C2513B1"></a><h5 id="BRMPR-GUID-DF2B196D-BEFE-4702-BD9C-A0AF9C2513B1" class="sect5">Example 6: Exporting Setup Components Modified
+        After a Specific Time</h5>
+                     <div>
+                        <p>The following example exports all setup components modified after
+            2010-01-05T19:05:09GMT+05:30 from the PDC database in a Linux environment to the
+                <span class="bold">MySetupComponents_export_config.xml</span> file: 
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MySetupComponents -config -ma 2010-01-05T19:05:09GMT+05:30 -appsvruser weblogic -pdcuser pdcuser</span></pre></div>
+                  </div><a id="BRMPR1537"></a><a id="BRMPR1537"></a><div class="props_rev_3"><a id="GUID-E818E060-D538-426C-AF13-6AB6EC8E6D07" name="GUID-E818E060-D538-426C-AF13-6AB6EC8E6D07"></a><h5 id="BRMPR-GUID-E818E060-D538-426C-AF13-6AB6EC8E6D07" class="sect5">Example 7: Exporting Pricing Components
+        Modified by Specific Users</h5>
+                     <div>
+                        <p>The following example exports pricing components modified by User1 and User2
+            from the PDC database in a Linux environment to the
+                <span class="bold">MyPricingComponents_export_pricing.xml</span> file:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MyPricingComponents -pricing -mby User1, User2 -appsvruser weblogic -pdcuser pdcuser</span></pre></div>
+                  </div>
+                  <div class="props_rev_3"><a id="GUID-6D4B75C3-63CE-4372-A322-5D6C30D699BD" name="GUID-6D4B75C3-63CE-4372-A322-5D6C30D699BD"></a><h5 id="BRMPR-GUID-6D4B75C3-63CE-4372-A322-5D6C30D699BD" class="sect5">Example 8: Exporting Only Extended Attribute
+        Template Objects</h5>
+                     <div>
+                        <p>The following example exports all ProductSpecCharacteristicTemplate objects, which
+            define the extended attributes available to pricing components, from the PDC database in
+            a Linux environment to the <span class="bold">MyExtendedAttributes_export_config.xml</span> file:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MyExtendedAttributes -config PSCTEMPLATE</span></pre></div>
+                  </div>
+               </div><a id="BRMPR1750"></a><a id="BRMPR1750"></a><div class="props_rev_3"><a id="GUID-CC9CED55-1F54-4D03-BFE8-5E3632CD3DED" name="GUID-CC9CED55-1F54-4D03-BFE8-5E3632CD3DED"></a><h4 id="BRMPR-GUID-CC9CED55-1F54-4D03-BFE8-5E3632CD3DED" class="sect4">Exporting Promoted and Failed
+        Components</h4>
+                  <div>
+                     <p>By default, <span class="bold">ImportExportPricing</span> exports only successfully promoted and
+            transformed objects. Running the <span class="bold">ImportExportPricing</span> utility with the
+                <span class="bold">inclFailedObjs</span> parameter exports the most currently promoted components in
+            addition to the failed components.
+                     </p>
+                     <p>To export only successfully promoted and transformed pricing components, run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span> &nbsp;<span class="bold">-export &#x2013;pricing -inclFailedObjs</span> <span class="bold">-appsvruser</span> <span class="italic">ApplicationServerUserName</span> <span class="bold">-pdcuser</span> <span class="italic">PdcUserName</span> </pre></div>
+               </div><a id="BRMPR1751"></a><a id="BRMPR1751"></a><div class="props_rev_3"><a id="GUID-DBA1D255-D862-4727-A319-34537D24C8C7" name="GUID-DBA1D255-D862-4727-A319-34537D24C8C7"></a><h4 id="BRMPR-GUID-DBA1D255-D862-4727-A319-34537D24C8C7" class="sect4">Exporting Only Obsoleted Components</h4>
+                  <div>
+                     <p>You can export only obsoleted versions of pricing and setup components. For
+                        example, the following command exports all obsoleted pricing components
+                        (including metadata and setup components) from PDC in a Linux environment to
+                        the <span class="bold">MyPricingObsoleteComponents_export_pricing.xml</span> file: 
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export MyPricingObsoleteComponents -pricing -expObsolete -appsvruser weblogic -pdcuser pdcuser</span></pre></div>
+               </div><a id="BRMPR1539"></a><a id="BRMPR1540"></a><a id="BRMPR1538"></a><a id="BRMPR1539"></a><a id="BRMPR1540"></a><a id="BRMPR1538"></a><div class="props_rev_3"><a id="GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657" name="GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657"></a><h4 id="BRMPR-GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657" class="sect4">About Supported Pricing and Setup Components</h4>
+                  <div>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657__BABBJGFI" title="This table lists the type of pricing components and how they are represented in the command line and XML file that you can import or export from PDC by using ImportExportPricing.">Table 30-2</a> lists the type of pricing components you
+            can import to or export from PDC using the <span class="bold">ImportExportPricing</span> utility. 
+                     </p>
+                     <div class="tblformal" id="GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657__BABBJGFI">
+                        <p class="titleintable">Table 30-2 Supported Pricing Components and Their Representation in the Command Line and XML File</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Supported Pricing Components and Their Representation in the Command Line and XML File" summary="This table lists the type of pricing components and how they are represented in&#xA;                the command line and XML file that you can import or export from PDC by using&#xA;                ImportExportPricing." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="42%" id="d49232e1173">Pricing Component Type</th>
+                                 <th align="left" valign="bottom" width="58%" id="d49232e1175">Represented in the Command Line and XML File As ...</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1179" headers="d49232e1173 ">Charge</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1179 d49232e1175 ">CHARGE_RATE_PLAN</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1184" headers="d49232e1173 ">Discount</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1184 d49232e1175 ">ALTERATION_RATE_PLAN</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1189" headers="d49232e1173 ">Chargeshare</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1189 d49232e1175 ">DISTRIBUTION_RATE_PLAN</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1194" headers="d49232e1173 ">Rollover</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1194 d49232e1175 ">ROLLOVER_RATE_PLAN</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1199" headers="d49232e1173 ">Discount Selector</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1199 d49232e1175 ">ALTERATION_RATE_PLAN_SELECTOR</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1204" headers="d49232e1173 ">Generic Selector</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1204 d49232e1175 ">GENERIC_SELECTOR</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1209" headers="d49232e1173 ">Charge Selector</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1209 d49232e1175 ">CHARGE_RATE_PLAN_SELECTOR</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1214" headers="d49232e1173 ">Price Selector</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1214 d49232e1175 ">PRICE_MODEL_SELECTOR</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1219" headers="d49232e1173 ">APN Selector</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1219 d49232e1175 ">APN_MAP</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1224" headers="d49232e1173 ">USC Selector</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1224 d49232e1175 ">USC_MAP</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1229" headers="d49232e1173 ">
+                                    
+                                    <p>Tax Selector</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1229 d49232e1175 ">
+                                    
+                                    <p>TAX_SELECTOR</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1241" headers="d49232e1173 ">
+                                    
+                                    <p>Tax Exemption Selector</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1241 d49232e1175 ">
+                                    
+                                    <p>TAX_EXEMPTION_SELECTOR</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1252" headers="d49232e1173 ">Time Model</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1252 d49232e1175 ">TIME_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1257" headers="d49232e1173 ">Trigger</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1257 d49232e1175 ">TRIGGER_SPEC</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1262" headers="d49232e1173 ">Filter</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1262 d49232e1175 ">CHARGE_SELECTOR_SPEC</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1267" headers="d49232e1173 ">Discount Pricing</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1267 d49232e1175 ">ALTERATION_POP_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1272" headers="d49232e1173 ">Rollover Rules</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1272 d49232e1175 ">ROLLOVER_POP_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1277" headers="d49232e1173 ">Recurring Pricing</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1277 d49232e1175 ">RECURRING_POP_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1282" headers="d49232e1173 ">One-Time Pricing</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1282 d49232e1175 ">ONE_TIME_POP_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1287" headers="d49232e1173 ">Charge Offer</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1287 d49232e1175 ">CHARGE_OFFERING</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1292" headers="d49232e1173 ">Discount Offer</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1292 d49232e1175 ">ALTERATION_OFFERING</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1297" headers="d49232e1173 ">Chargeshare Offer</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1297 d49232e1175 ">DISTRIBUTION_OFFERING</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1303" headers="d49232e1173 ">Discount Exclusion</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1303 d49232e1175 ">ALTERATION_EXCLUSION</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1308" headers="d49232e1173 ">Subscription Terms</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1308 d49232e1175 ">SUBSCRIPTION_TERMS</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1313" headers="d49232e1173 ">Subscription Terms Auto Renew</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1313 d49232e1175 ">SUBSCRIPTION_TERMS_AUTO_RENEW</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1318" headers="d49232e1173 ">Bundle</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1318 d49232e1175 ">BUNDLED_PRODUCT_OFFERING</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1323" headers="d49232e1173 ">Bundle Transition</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1323 d49232e1175 ">BUNDLE_TRANSITION</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1328" headers="d49232e1173 ">Bundle Dependency</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1328 d49232e1175 ">BUNDLE_DEPENDENCY</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1333" headers="d49232e1173 ">Package</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1333 d49232e1175 ">PACKAGE_OBJ</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1338" headers="d49232e1173 ">Discount Restriction </td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1338 d49232e1175 ">PACKAGE_EXCLUSION</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1343" headers="d49232e1173 ">Package Transition</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1343 d49232e1175 ">PACKAGE_TRANSITION</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1348" headers="d49232e1173 ">Package List</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1348 d49232e1175 ">PACKAGE_LIST</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <p><a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657__BABCAEBJ" title="This table lists the type of setup components and how they are represented in the command line and XML file that you can import or export from PDC by using ImportExportPricing.">Table 30-3</a> lists the type of setup components you can
+            import to or export from PDC using <span class="bold">ImportExportPricing</span>.
+                     </p>
+                     <div class="tblformal" id="GUID-6FEE5176-8D9F-4B78-8127-5F4703C34657__BABCAEBJ">
+                        <p class="titleintable">Table 30-3 Supported Setup Components and their Representation in the Command Line and XML File</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Supported Setup Components and their Representation in the Command Line and XML File" summary="This table lists the type of setup components and how they are represented in the command line and XML file that you can import or export from PDC by using ImportExportPricing." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="42%" id="d49232e1371">Setup Component Type</th>
+                                 <th align="left" valign="bottom" width="58%" id="d49232e1373">Represented in the Command Line and XML File As ...</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1377" headers="d49232e1371 ">Value Map</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1377 d49232e1373 ">VALUE_MAP</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1382" headers="d49232e1371 ">Event</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1382 d49232e1373 ">EVENT_ATTRIBUTE_SPEC</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1387" headers="d49232e1371 ">Service</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1387 d49232e1373 ">PRODUCT_ATTRIBUTE_SPEC</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1392" headers="d49232e1371 ">Account Attribute</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1392 d49232e1373 ">CUSTOMER_ATTRIBUTE_SPEC</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1397" headers="d49232e1371 ">RUM</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1397 d49232e1373 ">RUM_CONFIGURATION</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1402" headers="d49232e1371 ">Impact Category for Zones</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1402 d49232e1373 ">ZONE_RESULT_CONFIGURATION</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1407" headers="d49232e1371 ">Service-Event Map</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1407 d49232e1373 ">ATTRIBUTE_SPEC_MAP</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1412" headers="d49232e1371 ">Balance Element</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1412 d49232e1373 ">BALANCE_ELEMENT</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1417" headers="d49232e1371 ">Deliverable</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1417 d49232e1373 ">DELIVERABLE</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1422" headers="d49232e1371 ">G/L ID</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1422 d49232e1373 ">GLID</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1427" headers="d49232e1371 ">Tax Code</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1427 d49232e1373 ">TAX_CODE</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1433" headers="d49232e1371 ">Tax Exemption Code</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1433 d49232e1373 ">TAX_EXEMPTION_CODE</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1438" headers="d49232e1371 ">Tax Supplier</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1438 d49232e1373 ">TAX_SUPPLIER</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1443" headers="d49232e1371 ">Geographical Zone Model</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1443 d49232e1373 ">GEO_ZONE_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1448" headers="d49232e1371 ">Standard Zone Model</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1448 d49232e1373 ">STANDARD_ZONE_MODEL</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1453" headers="d49232e1371 ">Provisioning Tag</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1453 d49232e1373 ">PROVISIONING_TAG</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1458" headers="d49232e1371 ">Special Day Calendar</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1458 d49232e1373 ">HOLIDAY_CALENDAR</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1463" headers="d49232e1371 ">Custom Rule</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1463 d49232e1373 ">CUSTOM_ANALYZER_RULE</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1468" headers="d49232e1371 ">Profile Attribute Specification</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1468 d49232e1373 ">PROFILE_ATTRIBUTE_SPEC</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="42%" id="d49232e1473" headers="d49232e1371 ">Extended Attribute Template</td>
+                                 <td align="left" valign="top" width="58%" headers="d49232e1473 d49232e1373 ">PSCTEMPLATE </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPR1541"></a><a id="BRMPR1541"></a><div class="sect2"><a id="GUID-8C5367A9-1149-4051-BD77-5F338AE38143" name="GUID-8C5367A9-1149-4051-BD77-5F338AE38143"></a><h3 id="BRMPR-GUID-8C5367A9-1149-4051-BD77-5F338AE38143" class="sect3">Importing Pricing and Setup Components</h3>
+               <div>
+                  <p>Importing pricing and setup components using the <span class="bold">ImportExportPricing</span> utility
+            involves retrieving data from one or more XML files and loading them into the PDC
+            database. Your XML files must conform to the format detailed in the XSD files for
+            pricing or setup components. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C">About the XSD Files</a>"</span> for more information.
+                  </p>
+                  <p>Before importing pricing and setup components, consider the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p>If you import pricing and setup components together, the utility
+                    imports setup components before importing the pricing components. If setup
+                    components are not imported successfully, the utility does not import the
+                    pricing components. When importing data, you must include the <span class="bold">-metadata</span>,
+                        <span class="bold">-config</span>, <span class="bold">-pricing</span>, <span class="bold">-profile</span>, or <span class="bold">-customfields</span>
+                    parameter at the command.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>During import, the utility modifies the objects in the database:</p>
+                        
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              
+                              <p>If the <span class="bold">-ow</span> parameter is used and the objects already
+                            exist in the database, the utility overwrites the existing objects. The
+                            utility generates an error if the <span class="bold">-ow</span> parameter is not used and
+                            the objects already exist in the database.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If the object does not exist in the database, the utility creates the
+                            object, regardless of the usage of the <span class="bold">-ow</span> parameter.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If the <span class="bold">-ignoreID</span> parameter is used, the utility
+                            ignores the internal IDs in the XML files. The utility looks up the
+                            internal IDs by object name or generates internal IDs for new objects.
+                            Use this option to avoid conflicts when importing data from another
+                            environment. 
+                              </p>
+                              
+                              <p>Use this parameter with the <span class="bold">-ow</span> parameter when importing existing
+                            data.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-8C5367A9-1149-4051-BD77-5F338AE38143__GUID-77026B6F-0228-44F3-97B3-BA4FAB49C665">
+                     <p class="notep1">Note:</p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-8C5367A9-1149-4051-BD77-5F338AE38143__UL_JL3_3LW_CBC">
+                        <li>
+                           
+                           <p>Importing charge selectors by ID may result in exceptions when attempting to
+                        view them. To address this issue, use names for referencing data between
+                        objects.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>If you encounter a <span class="bold">ModelData </span>failure while importing a Charge Selector
+                        or Generic Selector, remove all <span class="bold">&lt;modelData&gt;</span> entries from the
+                        XML file and re-import the data. 
+                           </p>
+                           
+                           <p>If the PDC UI displays "*" instead of the expected value in any rules within
+                        the Charge Selector or Generic Selector, export the selector, eliminate all
+                            <span class="bold">&lt;modelData&gt;</span> instances from the XML file, and re-import the
+                        data.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <p>For the list and description of parameters to use with <span class="bold">ImportExportPricing</span>
+            for importing components into PDC, see <span class="q">"<a href="pricing-utilities2.html#GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B">Import Mode</a>"</span>.
+                  </p>
+                  <p>You can import pricing and setup components from a single XML file or from a
+            directory containing multiple XML files.</p>
+               </div>
+               <div class="sect3"><a id="GUID-5927544F-545C-4F65-B8D4-4C8BCFDB97E0" name="GUID-5927544F-545C-4F65-B8D4-4C8BCFDB97E0"></a><h4 id="BRMPR-GUID-5927544F-545C-4F65-B8D4-4C8BCFDB97E0" class="sect4">Importing from a Single XML File</h4>
+                  <div>
+                     <p>You can import data from a single XML file that contains your pricing and setup
+            components.</p>
+                     <p>For example, to import metadata objects from an XML file into the PDC database, run the
+            following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -import -metadata</span> <span class="italic">FileName</span></pre><p>where <span class="italic">FileName</span> is the file name and path to your import XML file.
+                     </p>
+                     <p>The <span class="bold">ImportExportPricing</span> utility imports the data from the XML file
+            into the PDC database and commits the data. If there is an error, all data imported
+            before the error occurred is persisted in the database. 
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514" name="GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514"></a><h4 id="BRMPR-GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514" class="sect4">Importing Multiple XML Files from a
+        Directory</h4>
+                  <div>
+                     <p>The <span class="bold">ImportExportPricing</span> utility can import pricing and setup components from
+            multiple XML files located in a directory.
+                     </p>
+                     <div class="infoboxnote" id="GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514__GUID-42579872-5BB0-44D7-A7BE-946BC643422C">
+                        <p class="notep1">Note:</p>The XML files in the directory must
+            contain only one type of configuration object: only metadata objects, only setup
+            components, or only pricing components.
+                     </div>
+                     <p>To import data from multiple XML files in a directory:</p>
+                     <ol id="GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514__OL_YWQ_1PS_3XB">
+                        <li>
+                           
+                           <p>Create your import XML files. Ensure the files contain only one type of
+                    configuration object, such as only pricing components, only setup components, or
+                    only metadata objects.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>(Optional) Create an <span class="bold">import_order.cfg</span> file listing the order in which to
+                    import the XML files. For example, you could specify to import
+                        <span class="bold">chargeRatePlans.xml</span> before <span class="bold">chargeOffers.xml</span>. 
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514__GUID-32E074DF-AC42-498D-87F9-82F5C78057E0">
+                              <p class="notep1">Note:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514__UL_LLK_QTS_3XB">
+                                 <li>
+                                    
+                                    <p>Ensure <span class="bold">import_order.cfg</span> does not contain empty lines.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Without the file, <span class="bold">ImportExportPricing</span> imports your XML files
+                                in a random order.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy your import XML files and <span class="bold">import_order.cfg</span> file to your input
+                    directory. Your input directory can include one or more subdirectories, but the
+                        <span class="bold">import_order.cfg</span> file must be at the top level of your input
+                    directory.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the ownership and permissions of the input directory, its
+                    subdirectories, your import XML files, and <span class="bold">import_order.cfg</span> file to the
+                    PDC installation user and <span class="bold">chmod 755</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">ImportExportPricing</span> utility in <span class="bold">import</span> mode.
+                    For example, to import pricing setup components from multiple XML files in a
+                    directory into the PDC database:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -import -config </span><span class="italic">DirectoryName</span></pre>
+                           <p>where <span class="italic">DirectoryName</span> is a directory present in the current location. The
+                    input path can be an absolute or relative directory location.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <p>The <span class="bold">ImportExportPricing</span> utility imports the data from your XML files
+            into the PDC database and commits the data. If there is an error, all data imported
+            before the error occurred is persisted in the database. 
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPR1542"></a><a id="BRMPR1542"></a><div class="props_rev_3"><a id="GUID-1E67EA18-BCC8-460F-86B1-193AC1E498C7" name="GUID-1E67EA18-BCC8-460F-86B1-193AC1E498C7"></a><h3 id="BRMPR-GUID-1E67EA18-BCC8-460F-86B1-193AC1E498C7" class="sect3">Listing Pricing or Setup Components</h3>
+               <div>
+                  <p>You can use the <span class="bold">ImportExportPricing</span> utility to display components available
+                                    in the PDC database. For the list and description of parameters
+                                    to use, see <span class="q">"<a href="pricing-utilities2.html#GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18">Type Mode</a>"</span>.
+                  </p>
+                  <p>The following example command displays the metadata
+                                    components available in the PDC database:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span>&nbsp;<span class="bold">-type metadata</span></pre></div>
+            </div><a id="BRMPR1752"></a><a id="BRMPR1752"></a><div class="props_rev_3"><a id="GUID-CB7689B3-ECF5-4806-BB49-67D40C61D8FC" name="GUID-CB7689B3-ECF5-4806-BB49-67D40C61D8FC"></a><h3 id="BRMPR-GUID-CB7689B3-ECF5-4806-BB49-67D40C61D8FC" class="sect3">Publishing Setup Components</h3>
+               <div>
+                  <p>You can use the <span class="bold">ImportExportPricing</span> utility with the <span class="bold">-publish</span> and
+                                        <span class="bold">-target</span> parameters to publish components from PDC to
+                              the specified target engines, such as the batch rating engine,
+                              real-time rating engine, or ECE. For the list and description of
+                              parameters to use for publishing components, see <span class="q">"<a href="pricing-utilities2.html#GUID-380DBB68-4010-45B5-A3DD-3129659318B1">Publish Mode</a>"</span>.
+                  </p>
+                  <p>The following example command publishes all
+                              setup components from PDC to ECE: </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -publish config -target ece</span></pre></div>
+            </div><a id="BRMPR1543"></a><a id="BRMPR1543"></a><div class="sect2"><a id="GUID-15045E19-C85F-46C4-A30E-3B6B4096476E" name="GUID-15045E19-C85F-46C4-A30E-3B6B4096476E"></a><h3 id="BRMPR-GUID-15045E19-C85F-46C4-A30E-3B6B4096476E" class="sect3">Deleting Setup Components</h3>
+               <div>
+                  <p>You can use the <span class="bold">ImportExportPricing</span> utility with the <span class="bold">-delete</span>
+            parameter to delete setup components from the PDC database. See <span class="q">"<a href="pricing-utilities2.html#GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6">Delete Mode</a>"</span> for a description of parameters used in this command.
+                  </p>
+                  <p>For example, the following command deletes the setup components defined in the
+                <span class="bold">/Temp/ComponentsToDelete.xml </span>file from the PDC database: 
+                  </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -delete /Temp/ComponentsToDelete.xml</span></pre></div><a id="BRMPR1544"></a><a id="BRMPR1544"></a><div class="props_rev_3"><a id="GUID-4BD55D99-419B-41FE-B645-83EB3CD8EA30" name="GUID-4BD55D99-419B-41FE-B645-83EB3CD8EA30"></a><h4 id="BRMPR-GUID-4BD55D99-419B-41FE-B645-83EB3CD8EA30" class="sect4">Deleting Pricing Profiles</h4>
+                  <div>
+                     <p>You can also use the <span class="bold">ImportExportPricing</span> utility to delete pricing profiles
+            if they are not being used by any pricing component. For example, the following command
+            deletes the pricing profile data defined in the <span class="bold">/Temp/ProfilesToDelete.xml </span>file
+            from the PDC database:
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -delete /Temp/ProfilesToDelete.xml</span></pre></div>
+               </div><a id="BRMPR1753"></a><a id="BRMPR1753"></a><div class="props_rev_3"><a id="GUID-914BD22E-9943-4236-8E45-38C188C0AC43" name="GUID-914BD22E-9943-4236-8E45-38C188C0AC43"></a><h4 id="BRMPR-GUID-914BD22E-9943-4236-8E45-38C188C0AC43" class="sect4">Keeping Only the Latest Versions of
+                        Successfully Promoted PDC Components</h4>
+                  <div>
+                     <p>You can keep only the latest versions of successfully promoted PDC components and
+                                    delete all older versions in PDC or in the associated target
+                                    engines and by using the <span class="bold">-keep</span> parameter. For the list
+                                    and description of parameters to use for deleting older versions
+                                    of PDC components, see <span class="q">"<a href="pricing-utilities2.html#GUID-E48B5355-092E-4319-9300-3F66946E4E50">Keep Mode</a>"</span>. 
+                     </p>
+                     <p>For example, the following command keeps the last three
+                                    successfully promoted versions of pricing components in the PDC
+                                    database and deletes all older versions of the pricing
+                                    components:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span>&nbsp;<span class="bold">-keep</span> <span class="bold">pricing</span> <span class="bold">-numVersion</span> <span class="bold">3</span></pre><div class="infoboxnote" id="GUID-914BD22E-9943-4236-8E45-38C188C0AC43__GUID-E1C5F391-FEB5-4E2E-99EA-B4EE6F0EAFBF">
+                        <p class="notep1">Note:</p>
+                        <p>PDC keeps versions of the successfully promoted components if they are available in
+                                                the PDC database. For example, if you want to keep
+                                                the latest two versions of successfully promoted
+                                                components and there is only one version available
+                                                in the PDC database, PDC keeps only that one
+                                                version.</p>
+                     </div>
+                  </div>
+               </div><a id="BRMPR1754"></a><a id="BRMPR1754"></a><div class="props_rev_3"><a id="GUID-E43E79A1-D9A3-418A-9239-5A7E7618AFEB" name="GUID-E43E79A1-D9A3-418A-9239-5A7E7618AFEB"></a><h4 id="BRMPR-GUID-E43E79A1-D9A3-418A-9239-5A7E7618AFEB" class="sect4">Obsoleting PDC Components</h4>
+                  <div>
+                     <p>You can use the <span class="bold">ImportExportPricing</span> utility to obsolete PDC components with a
+            Promoted status if they are not referenced by any other pricing components.
+                     </p>
+                     <p>To obsolete PDC components:</p>
+                     <ol>
+                        <li>
+                           <p>Export the PDC component that you want to obsolete into an XML file. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-9D9B0DDA-D4E2-4BB4-8BC3-FD9C707AA211">Exporting Pricing and Setup Components from PDC</a>"</span> for more information.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In the XML file, set the <span class="bold">&lt;obsolete&gt;</span> element for the PDC component to <span class="bold">true</span>:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;obsolete&gt;true&lt;/obsolete&gt;</span></pre></li>
+                        <li>
+                           <p>Import the PDC component into the PDC database with the <span class="bold">-ow </span>parameter. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8C5367A9-1149-4051-BD77-5F338AE38143">Importing Pricing and Setup Components</a>"</span> for more information.
+                           </p>
+                           <p>For example:</p><pre class="oac_no_warn" dir="ltr">ImportExportPricing -import -pricing export_pricing.xml -ow</pre><p>The imported PDC component is obsoleted.</p>
+                           <div class="infoboxnote" id="GUID-E43E79A1-D9A3-418A-9239-5A7E7618AFEB__GUID-23AF0DCF-6123-4142-B180-2EC632A07A36">
+                              <p class="notep1">Note:</p>
+                              <p>If you want to reuse an obsoleted PDC component, set the <span class="bold">&lt;obsolete&gt;</span>
+                        element for that component to <span class="bold">false</span> and import it into the PDC
+                        database.
+                              </p>
+                           </div>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

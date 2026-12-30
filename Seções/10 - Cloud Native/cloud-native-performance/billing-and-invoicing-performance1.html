@@ -1,0 +1,364 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Billing and Invoicing Performance">
+      <meta name="abstract" content="This chapter provides an analysis of the performance of an Oracle Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing and invoicing. The performance focuses on the system's resource utilization and transaction processing speed.">
+      <meta name="description" content="This chapter provides an analysis of the performance of an Oracle Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing and invoicing. The performance focuses on the system's resource utilization and transaction processing speed.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-76DAF659-E51A-42F0-981A-562C01A20D27">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="This chapter provides an analysis of the performance of an Oracle Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing and invoicing. The performance focuses on the system's resource utilization and transaction processing speed.">
+      <meta name="description" content="This chapter provides an analysis of the performance of an Oracle Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing and invoicing. The performance focuses on the system's resource utilization and transaction processing speed.">
+      <title>Billing and Invoicing Performance</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Performance Test Summary ">
+      <meta property="og:description" content="This chapter provides an analysis of the performance of an Oracle Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing and invoicing. The performance focuses on the system's resource utilization and transaction processing speed.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Performance Test Summary">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-performance-test-summary.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:00:30-07:00">
+      <meta name="dcterms.title" content="Cloud Native Performance Test Summary ">
+      <meta name="dcterms.dateCopyrighted" content="2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="G30726-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="system-performance-benchmarking-metrics1.html" title="Previous" type="text/html">
+      <link rel="next" href="charging-efficiency1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CLOUD-NATIVE-PERFORMANCE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Billing and Invoicing Performance","description":"This chapter provides an analysis of the performance of an Oracle Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing and invoicing. The performance focuses on the system's resource utilization and transaction processing speed.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="system-performance-benchmarking-metrics1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="charging-efficiency1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-76DAF659-E51A-42F0-981A-562C01A20D27" name="GUID-76DAF659-E51A-42F0-981A-562C01A20D27"></a>
+         
+         <h2 id="BRMBG-GUID-76DAF659-E51A-42F0-981A-562C01A20D27" class="sect2"><span class="enumeration_chapter">4 </span>Billing and Invoicing Performance
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter provides an analysis of the performance of an Oracle
+        Communications Billing and Revenue Management (BRM) 15.0 cloud native system during billing
+        and invoicing. The performance focuses on the system's resource utilization and transaction
+        processing speed.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-76DAF659-E51A-42F0-981A-562C01A20D27__UL_L5H_LZP_W1C">
+                  <li>
+                     
+                     <p><a href="billing-and-invoicing-performance1.html#GUID-660F2F0B-B973-4BCB-8333-3578F9E1078B">Scenario 1: 14 Million Prepaid Accounts in 2 Schemas with Taxation Disabled</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="billing-and-invoicing-performance1.html#GUID-9F742BED-A356-426C-97EB-A1FD61715FA1">Scenario 2: 5 Million Wholesale Accounts in 1 Schema with Taxation Disabled</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="billing-and-invoicing-performance1.html#GUID-F360316B-3B5C-4DC5-B648-92724AD22391">Scenario 3: 6 Million Postpaid Accounts in 2 Schemas with Taxation Enabled</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="billing-and-invoicing-performance1.html#GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA">Performance Results</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-660F2F0B-B973-4BCB-8333-3578F9E1078B" name="GUID-660F2F0B-B973-4BCB-8333-3578F9E1078B"></a><h3 id="BRMBG-GUID-660F2F0B-B973-4BCB-8333-3578F9E1078B" class="sect3">Scenario 1: 14 Million Prepaid Accounts in 2
+        Schemas with Taxation Disabled</h3>
+               <div>
+                  <p>This scenario evaluates the billing and invoicing performance of a BRM 15.0.1 cloud
+            native system with 14 million prepaid accounts in 2 schemas and taxation disabled. </p>
+                  <p><a href="billing-and-invoicing-performance1.html#GUID-660F2F0B-B973-4BCB-8333-3578F9E1078B__TABLE_UGK_B1Q_W1C" title="This table lists the setup details for the test case">Table 4-1</a> shows the various parameters used for the test.
+                  </p>
+                  <div class="tblformalwide" id="GUID-660F2F0B-B973-4BCB-8333-3578F9E1078B__TABLE_UGK_B1Q_W1C">
+                     <p class="titleintable">Table 4-1 Scenario 1 Test Case and Setup
+                Details</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 1 Test Case and Setup&#xA;                Details" summary="This table lists the setup details for the test case" width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d2041e75">Parameter</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e77">Value</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e81" headers="d2041e75 ">Account Volume</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e81 d2041e77 ">14,000,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e86" headers="d2041e75 ">Subscribers per Schema</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e86 d2041e77 ">7,000,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e91" headers="d2041e75 ">Schemas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e91 d2041e77 ">2</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e96" headers="d2041e75 ">ECE Synchronization</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e96 d2041e77 ">Enabled</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e101" headers="d2041e75 ">Taxation</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e101 d2041e77 ">Disabled</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e106" headers="d2041e75 ">Billing Threads</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e106 d2041e77 ">100</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e111" headers="d2041e75 ">CM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e111 d2041e77 ">10</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e116" headers="d2041e75 ">Oracle DM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e116 d2041e77 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e121" headers="d2041e75 ">Oracle DM2 Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e121 d2041e77 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e126" headers="d2041e75 ">OKE Nodes</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e126 d2041e77 ">12 (10 OCPUs each)</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e131" headers="d2041e75 ">Shape</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e131 d2041e77 ">VM.Standard.E5.Flex</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9F742BED-A356-426C-97EB-A1FD61715FA1" name="GUID-9F742BED-A356-426C-97EB-A1FD61715FA1"></a><h3 id="BRMBG-GUID-9F742BED-A356-426C-97EB-A1FD61715FA1" class="sect3">Scenario 2: 5 Million Wholesale Accounts in 1
+        Schema with Taxation Disabled</h3>
+               <div>
+                  <p>This scenario evaluates the billing and invoicing performance of a BRM
+            15.0.1 cloud native system with 5 million wholesale accounts in 1 schema and taxation
+            disabled. </p>
+                  <p><a href="billing-and-invoicing-performance1.html#GUID-9F742BED-A356-426C-97EB-A1FD61715FA1__TABLE_UGK_B1Q_W1C" title="This table lists the setup details for the test case">Table 4-2</a> shows the various parameters used for the test.
+                  </p>
+                  <div class="tblformalwide" id="GUID-9F742BED-A356-426C-97EB-A1FD61715FA1__TABLE_UGK_B1Q_W1C">
+                     <p class="titleintable">Table 4-2 Scenario 2 Test Case and Setup
+                Details</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 2 Test Case and Setup&#xA;                Details" summary="This table lists the setup details for the test case" width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d2041e169">Parameter</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e171">Value</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e175" headers="d2041e169 ">Account Volume</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e175 d2041e171 ">5,063,896</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e180" headers="d2041e169 ">Schemas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e180 d2041e171 ">1</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e185" headers="d2041e169 ">ECE Synchronization</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e185 d2041e171 ">Disabled</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e190" headers="d2041e169 ">Taxation</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e190 d2041e171 ">Disabled</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e195" headers="d2041e169 ">Billing Threads</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e195 d2041e171 ">200</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e200" headers="d2041e169 ">CM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e200 d2041e171 ">10</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e205" headers="d2041e169 ">Oracle DM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e205 d2041e171 ">10</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e210" headers="d2041e169 ">OKE Nodes</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e210 d2041e171 ">12 (10 OCPUs each)</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e215" headers="d2041e169 ">Shape</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e215 d2041e171 ">VM.Standard.E4.Flex</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-F360316B-3B5C-4DC5-B648-92724AD22391" name="GUID-F360316B-3B5C-4DC5-B648-92724AD22391"></a><h3 id="BRMBG-GUID-F360316B-3B5C-4DC5-B648-92724AD22391" class="sect3">Scenario 3: 6 Million Postpaid Accounts in 2
+        Schemas with Taxation Enabled</h3>
+               <div>
+                  <p>This scenario evaluates the invoicing performance of a BRM 15.0 cloud native
+            system with 6 million accounts in 2 schemas and taxation enabled.</p>
+                  <p><a href="billing-and-invoicing-performance1.html#GUID-F360316B-3B5C-4DC5-B648-92724AD22391__TABLE_VMK_T3Q_W1C" title="This table lists the setup details for the test case.">Table 4-3</a> shows the various parameters used for the test.
+                  </p>
+                  <div class="tblformalwide" id="GUID-F360316B-3B5C-4DC5-B648-92724AD22391__TABLE_VMK_T3Q_W1C">
+                     <p class="titleintable">Table 4-3 Scenario 3 Test Case and Setup
+                Details</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Scenario 3 Test Case and Setup&#xA;                Details" summary="This table lists the setup details for the test case." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d2041e252">Parameter</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e254">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e258" headers="d2041e252 ">Account volume</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e258 d2041e254 ">6,000,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e263" headers="d2041e252 ">Subscribers per Schema</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e263 d2041e254 ">3,000,000</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e268" headers="d2041e252 ">Schemas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e268 d2041e254 ">2</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e273" headers="d2041e252 ">ECE Synchronization</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e273 d2041e254 ">Enabled</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e278" headers="d2041e252 ">Taxation</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e278 d2041e254 ">Enabled</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e283" headers="d2041e252 ">Billing Threads</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e283 d2041e254 ">100</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e288" headers="d2041e252 ">CM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e288 d2041e254 ">10</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e293" headers="d2041e252 ">Oracle DM Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e293 d2041e254 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e298" headers="d2041e252 ">Oracle DM2 Replicas</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e298 d2041e254 ">5</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e303" headers="d2041e252 ">OKE Nodes</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e303 d2041e254 ">12 (10 OCPUs each)</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e308" headers="d2041e252 ">Shape</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e308 d2041e254 ">VM.Standard.E4.Flex</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA" name="GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA"></a><h3 id="BRMBG-GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA" class="sect3">Performance Results</h3>
+               <div>
+                  <p><a href="billing-and-invoicing-performance1.html#GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA__TABLE_BDP_KJQ_W1C" title="Provides observation data for the billing performance test that you can use for benchmarking your system.">Table 4-4</a> provides observation data for the billing performance test.
+                  </p>
+                  <div class="tblformalwide" id="GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA__TABLE_BDP_KJQ_W1C">
+                     <p class="titleintable">Table 4-4 Results for Billing</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Results for Billing" summary="Provides observation data for the billing performance test that you&#xA;                can use for benchmarking your system." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d2041e347">Test</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e349">Number of Accounts</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e351">Throughput (bills/second)</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e353">App CPU Usage (Cores Consumed)</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e355">Database CPU Usage (Cores Consumed)</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e357">Billing Efficiency</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e361" headers="d2041e347 ">Scenario 1</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e361 d2041e349 ">14,000,000</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e361 d2041e351 ">2190</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e361 d2041e353 ">38</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e361 d2041e355 ">22</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e361 d2041e357 ">36</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e374" headers="d2041e347 ">Scenario 2</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e374 d2041e349 ">5,063,896</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e374 d2041e351 ">362</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e374 d2041e353 ">29</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e374 d2041e355 ">16</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e374 d2041e357 ">8</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>See <span class="q">"<a href="system-performance-benchmarking-metrics1.html#GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6">System Performance Benchmarking Metrics</a>"</span> for more information on how these metrics are calculated.
+                  </p>
+                  <p><a href="billing-and-invoicing-performance1.html#GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA__TABLE_Q52_ZZL_W2C" title="Provides observation data for the invoicing performance test that you can use for benchmarking your system.">Table 4-5</a> provides observation data for the invoicing performance test that you can use for
+            benchmarking your system.
+                  </p>
+                  <div class="tblformalwide" id="GUID-E0C780A4-C6E3-422C-8987-471398E2B6EA__TABLE_Q52_ZZL_W2C">
+                     <p class="titleintable">Table 4-5 Results for Invoicing</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Results for Invoicing" summary="Provides observation data for the invoicing performance test that you&#xA;                can use for benchmarking your system." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d2041e411">Test</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e413">Number of Accounts</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e415">Throughput (invoices/second)</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e417">App CPU Usage (Cores Consumed)</th>
+                              <th align="left" valign="bottom" width="0%" id="d2041e419">Database CPU Usage (Cores Consumed)</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d2041e423" headers="d2041e411 ">Scenario 3</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e423 d2041e413 "> 6,000,000</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e423 d2041e415 ">683</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e423 d2041e417 ">42</td>
+                              <td align="left" valign="top" width="0%" headers="d2041e423 d2041e419 ">8</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>See "<a href="system-performance-benchmarking-metrics1.html#GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6">System Performance Benchmarking Metrics</a>" for more information on how these metrics are calculated.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

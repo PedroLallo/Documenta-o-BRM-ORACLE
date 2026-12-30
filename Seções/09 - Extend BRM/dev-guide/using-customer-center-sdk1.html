@@ -1,0 +1,602 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Using Customer Center SDK">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer Center and Self-Care Manager client applications. While Customer Center and Self-Care Manager share many of the controllers for communicating with BRM, their client interfaces differ.">
+      <meta name="description" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer Center and Self-Care Manager client applications. While Customer Center and Self-Care Manager share many of the controllers for communicating with BRM, their client interfaces differ.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-ECE9F5B5-C55C-411E-ADA1-04009A4D99BE">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer Center and Self-Care Manager client applications. While Customer Center and Self-Care Manager share many of the controllers for communicating with BRM, their client interfaces differ.">
+      <meta name="description" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer Center and Self-Care Manager client applications. While Customer Center and Self-Care Manager share many of the controllers for communicating with BRM, their client interfaces differ.">
+      <title>Using Customer Center SDK</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Developer's Guide">
+      <meta property="og:description" content="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer Center and Self-Care Manager client applications. While Customer Center and Self-Care Manager share many of the controllers for communicating with BRM, their client interfaces differ.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Developer's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="developers-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T09:00:04-07:00">
+      <meta name="dcterms.title" content="Developer's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86242-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="customizing-customer-center-and-self-care-manager.html" title="Previous" type="text/html">
+      <link rel="next" href="customizing-self-care-manager-interface1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="DEV-GUIDE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Using Customer Center SDK","description":"Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer Center and Self-Care Manager client applications. While Customer Center and Self-Care Manager share many of the controllers for communicating with BRM, their client interfaces differ.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="customizing-customer-center-and-self-care-manager.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="customizing-self-care-manager-interface1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-ECE9F5B5-C55C-411E-ADA1-04009A4D99BE" name="GUID-ECE9F5B5-C55C-411E-ADA1-04009A4D99BE"></a><a id="BRMDR940"></a><a id="BRMDR940"></a>
+         
+         <h2 id="BRMDR-GUID-ECE9F5B5-C55C-411E-ADA1-04009A4D99BE" class="sect2"><span class="enumeration_chapter">45 </span>Using Customer Center SDK
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use the Oracle Communications Billing and Revenue
+        Management (BRM) Customer Center Software Development Kit (SDK) to customize the Customer
+        Center and Self-Care Manager client applications. While Customer Center and Self-Care
+        Manager share many of the controllers for communicating with BRM, their client interfaces
+        differ. </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-8B38C3B1-6C9E-45E0-B2A1-1207CBE5D606">About Customer Center SDK</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-4A1FBBF3-29A6-45B9-BE9E-8B9DDFC2A360">Contents of Customer Center SDK</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-5481C6A9-72A7-487E-A72E-98C663FD3900">Coding Your Customizations</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3">About Compiling and Packaging Your Customizations</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-10671B70-00FD-422E-8F43-877AB3A5848E">Syntax for the buildAll Script</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-C6D478C6-E074-4750-BC2D-332772045A69">Testing Your Customizations for Customer Center</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-C434E3A7-67E1-4ABE-820B-2AB80574CB68">Understanding the BRM Business Application SDK Framework</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-customer-center-sdk1.html#GUID-84F456C7-64AA-4E7E-9740-72ED64436808">Source Code Examples</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMDR941"></a><a id="BRMDR941"></a><div class="sect2"><a id="GUID-8B38C3B1-6C9E-45E0-B2A1-1207CBE5D606" name="GUID-8B38C3B1-6C9E-45E0-B2A1-1207CBE5D606"></a><h3 id="BRMDR-GUID-8B38C3B1-6C9E-45E0-B2A1-1207CBE5D606" class="sect3">About Customer Center SDK</h3>
+               <div>
+                  <p>Customer Center SDK provides the framework and toolkit you need to customize and configure the default implementations of Customer Center and Self-Care Manager. To install Customer Center SDK, see <span class="italic">BRM Installation Guide</span>.
+                  </p>
+               </div><a id="BRMDR942"></a><a id="BRMDR942"></a><div class="sect3"><a id="GUID-C5EDD0C2-7ABA-40EA-8D90-E2576535AFAF" name="GUID-C5EDD0C2-7ABA-40EA-8D90-E2576535AFAF"></a><h4 id="BRMDR-GUID-C5EDD0C2-7ABA-40EA-8D90-E2576535AFAF" class="sect4">About Using Customer Center SDK to Customize Customer Center</h4>
+                  <div>
+                     <p>Customer Center SDK allows you to modify the appearance and behavior of Customer Center to meet your business needs. You make these changes by using the customization APIs available for each screen of Customer Center.</p>
+                     <p>Customer Center SDK includes a client application called Configurator that provides a graphical user interface for making modifications and additions to the default Customer Center properties and resources. Configurator enables you to do the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Change Customer Center tab order or tab contents</p>
+                        </li>
+                        <li>
+                           <p>Remove certain Customer Center fields</p>
+                        </li>
+                        <li>
+                           <p>Change Customer Center behavior</p>
+                        </li>
+                        <li>
+                           <p>Change the fields displayed in account search results</p>
+                        </li>
+                     </ul>
+                     <p>For information on using Configurator to make these changes to Customer Center, see <span class="q">"<a href="customizing-customer-center-interface1.html#GUID-E004CD4A-D957-4BEA-89D7-ECF256F47DEE" title="Learn how to customize the Oracle Communications Billing and Revenue Management (BRM) Customer Center interface.">Customizing the Customer Center Interface</a>"</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-C5EDD0C2-7ABA-40EA-8D90-E2576535AFAF__GUID-8A758C9C-66F5-47F9-A4A7-AF724C6B4FDE">
+                        <p class="notep1">Note:</p>
+                        <p>Because of interdependencies between fields that reside on multiple panels, certain fields cannot be removed from the Customer Center interface. Additionally, existing fields cannot be rearranged.</p>
+                     </div>
+                     <p>The SDK also includes scripts, customized properties files, source code examples, and a utility for exploring and copying field definitions that you can use for extending or customizing Customer Center functionality. </p>
+                     <p>For customizing or modifying Customer Center Help, the SDK provides the online help in a compressed file. Scripts are provided for unpacking the file and creating a new custom help file for deployment from your Customer Center deployment servers.</p>
+                     <p>For information on deploying Customer Center changes you make using Customer Center SDK, see <span class="q">"<a href="using-customer-center-sdk1.html#GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3">About Compiling and Packaging Your Customizations</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMDR943"></a><a id="BRMDR943"></a><div class="sect3"><a id="GUID-19D77892-FD63-4F6A-8D1F-E65E10BE7687" name="GUID-19D77892-FD63-4F6A-8D1F-E65E10BE7687"></a><h4 id="BRMDR-GUID-19D77892-FD63-4F6A-8D1F-E65E10BE7687" class="sect4">About Using Customer Center SDK to Customize Self-Care Manager</h4>
+                  <div>
+                     <p>Self-Care Manager allows your customers to log into their accounts and view their account and product information by using a Web browser. Customer Center SDK allows you to modify the appearance and behavior of Self-Care Manager to meet your business needs.</p>
+                     <p>Customer Center SDK includes the following components for customizing Self-Care Manager:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>HTML code you can edit to change the appearance of the web pages.</p>
+                        </li>
+                        <li>
+                           <p>Java Server pages (JSPs) for changing the layout of the Self-Care Manager interface, removing elements included in the default JSPs, or using a different set of components.</p>
+                        </li>
+                        <li>
+                           <p>Examples of modified JSPs and custom controllers for extending Self-Care Manager functionality.</p>
+                        </li>
+                        <li>
+                           <p>Scripts that build and package a custom Self-Care Manager Web Application Archive (WAR) file for deploying your customized files. See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMCU269" target="_blank">"Modifying the Self-Care Manager WAR File"</a> in <span class="italic">BRM Managing Customers</span> for information about deploying an updated WAR file.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMDR944"></a><a id="BRMDR944"></a><div class="sect2"><a id="GUID-4A1FBBF3-29A6-45B9-BE9E-8B9DDFC2A360" name="GUID-4A1FBBF3-29A6-45B9-BE9E-8B9DDFC2A360"></a><h3 id="BRMDR-GUID-4A1FBBF3-29A6-45B9-BE9E-8B9DDFC2A360" class="sect3">Contents of Customer Center SDK</h3>
+               <div>
+                  <p>Customer Center SDK includes these components.</p>
+                  <p>For modifying Customer Center and Self-Care Manager:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">buildall</span>, a batch file for building your customized Customer Center and Self-Care Manager code. See <span class="q">"<a href="using-customer-center-sdk1.html#GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3">About Compiling and Packaging Your Customizations</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="q">"<a href="using-customer-center-sdk1.html#GUID-483CD8A5-41CB-49A5-A640-A22BE94F423E">Customer Care API Reference</a>"</span>, a set of JavaDocs describing the Customer Center SDK classes.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For modifying Customer Center only:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Configurator</span>, a graphical utility for implementing many common GUI modifications
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Scripts</span>, for testing your code.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMDR945"></a><a id="BRMDR945"></a><div class="sect3"><a id="GUID-483CD8A5-41CB-49A5-A640-A22BE94F423E" name="GUID-483CD8A5-41CB-49A5-A640-A22BE94F423E"></a><h4 id="BRMDR-GUID-483CD8A5-41CB-49A5-A640-A22BE94F423E" class="sect4">Customer Care API Reference</h4>
+                  <div>
+                     <p>See <span class="italic">Customer Care API reference</span> for JavaDocs describing Customer Care classes.
+                     </p>
+                     <p><span class="italic">Customer Care API reference</span> is also available in your <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK\docs</span> directory. To view the documentation, use a Web browser to open the<span class="bold"> index.html</span> file in this directory.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMDR946"></a><a id="BRMDR946"></a><div class="sect2"><a id="GUID-5481C6A9-72A7-487E-A72E-98C663FD3900" name="GUID-5481C6A9-72A7-487E-A72E-98C663FD3900"></a><h3 id="BRMDR-GUID-5481C6A9-72A7-487E-A72E-98C663FD3900" class="sect3">Coding Your Customizations</h3>
+               <div>
+                  <p>To design and code your customizations, see <span class="q">"<a href="customizing-customer-center-interface1.html#GUID-E004CD4A-D957-4BEA-89D7-ECF256F47DEE" title="Learn how to customize the Oracle Communications Billing and Revenue Management (BRM) Customer Center interface.">Customizing the Customer Center Interface</a>"</span> or <span class="q">"<a href="customizing-self-care-manager-interface1.html#GUID-C7F066AB-6042-4C82-AD4A-7C8ABDB5C04A" title="Learn how to customize the Self-Care Manager interface.">Customizing the Self-Care Manager Interface</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMDR1569"></a><a id="BRMDR1570"></a><a id="BRMDR947"></a><a id="BRMDR1569"></a><a id="BRMDR1570"></a><a id="BRMDR947"></a><div class="sect2"><a id="GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3" name="GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3"></a><h3 id="BRMDR-GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3" class="sect3">About Compiling and Packaging Your Customizations</h3>
+               <div>
+                  <p>You compile your customizations to Customer Center and Self-Care Manager by using the <span class="bold">buildall</span> script in the <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK</span> directory, where <span class="italic">CCSDK_home</span> is the directory in which the Customer Center SDK components are installed. This script calls other scripts to accomplish the following tasks:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For Customer Center:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Compiles any Java source code files encountered in the <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK\CustCntr\custom</span> directory.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Repackages the newly compiled class files and the <span class="bold">WizardCustomizations</span> and <span class="bold">Customized</span> properties files into a <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK\CustCntr\custom\ccCustom.jar</span> file.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Signs the new <span class="bold">ccCustom.jar</span> file with a Java Security Certificate.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>For Self-Care Manager:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Compiles any Java source code files encountered in the subdirectories under the <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK\WebKit\custom</span> directory.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Repackages the newly compiled class files into a <span class="bold">webkit_en.war</span> file.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Builds a new <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK\WebKit\custom\webkit_en.war</span> file.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ul>
+                  <p><a href="using-customer-center-sdk1.html#GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3__CHDBCIIB">Figure 45-1</a> and <a href="using-customer-center-sdk1.html#GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3__CHDHHJHB">Figure 45-2</a> show the relationships between the <span class="bold">buildall</span> script and the scripts it calls to accomplish these tasks:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For building a <span class="bold">ccCustom.jar</span> file for Customer Center:
+                        </p>
+                     </li>
+                  </ul>
+                  <div class="figure" id="GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3__CHDBCIIB">
+                     <p class="titleinfigure">Figure 45-1 Building Customer Center</p><img height="235" width="541" src="img/batch_files.gif" alt="Description of Figure 45-1 follows" title="Description of Figure 45-1 follows" longdesc="img_text/batch_files.html"><br><a href="img_text/batch_files.html">Description of "Figure 45-1 Building Customer Center"</a></div>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For building a <span class="bold">webkit_en.war</span> file for Self-Care Manager:
+                        </p>
+                     </li>
+                  </ul>
+                  <div class="figure" id="GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3__CHDHHJHB">
+                     <p class="titleinfigure">Figure 45-2 Building Self-Care Manager</p><img height="175" width="439" src="img/batch_files_webkit.gif" alt="Description of Figure 45-2 follows" title="Description of Figure 45-2 follows" longdesc="img_text/batch_files_webkit.html"><br><a href="img_text/batch_files_webkit.html">Description of "Figure 45-2 Building Self-Care Manager"</a></div>
+                  <p>This script calls the following scripts to process your files:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">custom</span> compiles any <span class="bold">.java</span> files found in the <span class="bold">CustCntr\custom</span> or <span class="bold">WebKit\custom</span> directories.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">signjar </span>(Customer Center only) signs the new <span class="bold">ccCustom.jar</span> distribution file with a security certificate, either a valid one obtained from an authorized provider or a self-signed certificate created with the <span class="bold">makecertificate</span> script. Before running the <span class="bold">buildAll</span> script, be sure to edit <span class="bold">signjar</span> to add values to the KEYPASSWORD and STOREPASSWORD entries.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">common</span> compiles any<span class="bold">.java</span> files for controllers used by both Customer Center and Self-Care Manager found in the <span class="bold">common_files </span>directory.
+                        </p>
+                        <div class="infoboxnote" id="GUID-4714066C-1F6A-4E43-B743-E8DFA9736CF3__GUID-0D7F7EC4-F586-42A0-BDDD-0C20BA727DBF">
+                           <p class="notep1">Note:</p>
+                           <p>Do not run the <span class="bold">custom</span>, <span class="bold">signjar</span>, or <span class="bold">common</span> scripts directly. They are designed to be called by <span class="bold">buildAll </span>only.
+                           </p>
+                        </div>
+                     </li>
+                  </ul>
+               </div><a id="BRMDR948"></a><a id="BRMDR948"></a><div class="sect3"><a id="GUID-1C1D4591-9777-40F3-9F09-BF356849D449" name="GUID-1C1D4591-9777-40F3-9F09-BF356849D449"></a><h4 id="BRMDR-GUID-1C1D4591-9777-40F3-9F09-BF356849D449" class="sect4">Coding, Building, and Deploying
+        Customizations</h4>
+                  <div>
+                     <p>To code, build, and deploy your customizations, see:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>For Customer Center, <span class="q">"<a href="customizing-customer-center-interface1.html#GUID-455F5EC2-2003-44B7-A44B-632FCC9336C0">Building Your Customer Center Customizations</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>For Self-Care Manager, <span class="q">"<a href="customizing-self-care-manager-interface1.html#GUID-8B9BD2B6-7604-4D77-91F1-1059EC79C147">Building the Self-Care Manager Components</a>"</span>.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMDR949"></a><a id="BRMDR949"></a><div class="sect2"><a id="GUID-10671B70-00FD-422E-8F43-877AB3A5848E" name="GUID-10671B70-00FD-422E-8F43-877AB3A5848E"></a><h3 id="BRMDR-GUID-10671B70-00FD-422E-8F43-877AB3A5848E" class="sect3">Syntax for the buildAll Script</h3>
+               <div>
+                  <p>The <span class="bold">buildAll</span> script is used to build the customized <span class="bold">jar</span> files for your Customer Center and Self-Care Manager customizations.
+                  </p>
+                  <p>This section describes the syntax for the <span class="bold">buildAll</span> script. For general information on how to use the <span class="bold">buildAll</span> script for the client applications, see: 
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For Customer Center, <span class="q">"<a href="customizing-customer-center-interface1.html#GUID-455F5EC2-2003-44B7-A44B-632FCC9336C0">Building Your Customer Center Customizations</a>"</span></p>
+                     </li>
+                     <li>
+                        <p>For Self-Care Manager, <span class="q">"<a href="customizing-self-care-manager-interface1.html#GUID-8B9BD2B6-7604-4D77-91F1-1059EC79C147">Building the Self-Care Manager Components</a>"</span></p>
+                     </li>
+                  </ul>
+               </div><a id="BRMDR950"></a><a id="BRMDR950"></a><div class="sect3"><a id="GUID-67FD14B9-CF5A-41F5-B519-310E8DAC6D70" name="GUID-67FD14B9-CF5A-41F5-B519-310E8DAC6D70"></a><h4 id="BRMDR-GUID-67FD14B9-CF5A-41F5-B519-310E8DAC6D70" class="sect4">Syntax</h4>
+                  <div><pre class="oac_no_warn" dir="ltr"><span class="bold">buildAll CustCntr|WebKit [clean]</span></pre></div>
+               </div><a id="BRMDR951"></a><a id="BRMDR951"></a><div class="sect3"><a id="GUID-4D325C73-A72F-401E-99AE-F4BE5E49E594" name="GUID-4D325C73-A72F-401E-99AE-F4BE5E49E594"></a><h4 id="BRMDR-GUID-4D325C73-A72F-401E-99AE-F4BE5E49E594" class="sect4">File Location</h4>
+                  <div>
+                     <p><span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK</span></p>
+                  </div>
+               </div><a id="BRMDR1571"></a><a id="BRMDR952"></a><a id="BRMDR1571"></a><a id="BRMDR952"></a><div class="sect3"><a id="GUID-9A25CE3F-B041-4212-B387-156C300CEDFC" name="GUID-9A25CE3F-B041-4212-B387-156C300CEDFC"></a><h4 id="BRMDR-GUID-9A25CE3F-B041-4212-B387-156C300CEDFC" class="sect4">Parameters</h4>
+                  <div>
+                     <p><a href="using-customer-center-sdk1.html#GUID-9A25CE3F-B041-4212-B387-156C300CEDFC__CHDHEIAG" title="This table shows syntax parameters for the buildAll script.">Table 45-1</a> lists the parameters for the <span class="bold">buildAll</span> script.
+                     </p>
+                     <div class="tblformal" id="GUID-9A25CE3F-B041-4212-B387-156C300CEDFC__CHDHEIAG">
+                        <p class="titleintable">Table 45-1 buildAll Script Parameters</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="buildAll Script Parameters" summary="This table shows syntax parameters for the buildAll script." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="20%" id="d82736e636">Parameter</th>
+                                 <th align="left" valign="bottom" width="80%" id="d82736e639">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d82736e644" headers="d82736e636 ">
+                                    <p><span class="bold">CustCntr</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="80%" headers="d82736e644 d82736e639 ">
+                                    <p>Use this parameter to compile any new source code you put in the <span class="italic">CCSDK_home</span>\<span class="bold">CustomerCareSDK\common_files</span> and <span class="bold">CustCntr\custom</span> directories.
+                                    </p>
+                                    <p>The <span class="bold">ccCustoml.jar</span> file is created and signed.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d82736e666" headers="d82736e636 ">
+                                    <p><span class="bold">WebKit</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="80%" headers="d82736e666 d82736e639 ">
+                                    <p>Use this parameter to compile any new source code you put in the <span class="italic">CCSDK_home</span>\<span class="bold">CustomerCareSDK\common_files</span> and <span class="bold">WebKit\custom</span> directories.
+                                    </p>
+                                    <p>The<span class="bold"> webkit_en.war</span> file is created.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d82736e688" headers="d82736e636 ">
+                                    <p><span class="bold">clean</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="80%" headers="d82736e688 d82736e639 ">
+                                    <p>Use the <span class="bold">clean</span> parameter with the <span class="bold">CustCntr</span> or <span class="bold">WebKit</span> parameters to verify that class files left from a previous build are removed before running <span class="bold">buildAll</span> again to rebuild the custom <span class="bold">jar</span> or <span class="bold">war</span> file.
+                                    </p>
+                                    <p>You must specify the <span class="bold">CustCntr</span> or <span class="bold">WebKit</span> parameters, not both, when you use the clean parameter.
+                                    </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMDR953"></a><a id="BRMDR953"></a><div class="sect2"><a id="GUID-C6D478C6-E074-4750-BC2D-332772045A69" name="GUID-C6D478C6-E074-4750-BC2D-332772045A69"></a><h3 id="BRMDR-GUID-C6D478C6-E074-4750-BC2D-332772045A69" class="sect3">Testing Your Customizations for Customer Center</h3>
+               <div>
+                  <p>To test the customizations you made to Customer Center:</p>
+                  <ol>
+                     <li>
+                        <p>Run the <span class="bold">runCustomerCenter</span> script, in the <span class="italic">CCSDK_home</span><span class="bold">\CustomerCareSDK\CustCntr\bin</span> directory.
+                        </p>
+                     </li>
+                     <li>
+                        <p>When the Login dialog box appears, enter your login information, and then click <span class="bold">OK</span>.
+                        </p>
+                     </li>
+                  </ol>
+                  <p>A local version of the Customer Center application starts. Any customizations you made are represented in this local version of Customer Center.</p>
+               </div>
+            </div><a id="BRMDR954"></a><a id="BRMDR954"></a><div class="sect2"><a id="GUID-C434E3A7-67E1-4ABE-820B-2AB80574CB68" name="GUID-C434E3A7-67E1-4ABE-820B-2AB80574CB68"></a><h3 id="BRMDR-GUID-C434E3A7-67E1-4ABE-820B-2AB80574CB68" class="sect3">Understanding the BRM Business Application SDK Framework</h3>
+               <div>
+                  <p>Customer Center and Self-Care Manager use the Business Application SDK (BAS)
+            framework. The BAS framework supports the construction of a set of distributed objects
+            and mutually independent Portal Infranet-aware (PIA) components.</p>
+               </div><a id="BRMDR1572"></a><a id="BRMDR955"></a><a id="BRMDR1572"></a><a id="BRMDR955"></a><div class="sect3"><a id="GUID-BA61DFD6-2BFD-4EF1-BA62-98BD7BC4EAF0" name="GUID-BA61DFD6-2BFD-4EF1-BA62-98BD7BC4EAF0"></a><h4 id="BRMDR-GUID-BA61DFD6-2BFD-4EF1-BA62-98BD7BC4EAF0" class="sect4">The Model-View-Controller Architecture</h4>
+                  <div>
+                     <p>The BRM business applications framework is based on the model-view-controller (MVC) paradigm. In this paradigm, a component's control logic is separated from its display:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The <span class="bold">model</span> component is the data. BRM data and BRM data types exist only in the controllers. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>The <span class="bold">view</span> component is the display of the data in the user interface. The view component handles only the Java data.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The <span class="bold">controller</span> component is the logic on the server that determines the behavior of the data and how the data is displayed. The controllers convert the BRM data into Java data such as <span class="bold">Vector</span>, <span class="bold">int</span>, <span class="bold">Date</span>, and <span class="bold">String</span>. 
+                           </p>
+                        </li>
+                     </ul>
+                     <p>In Customer Center and Self-Care Manager, the controller and view components are combined.</p>
+                     <p><a href="using-customer-center-sdk1.html#GUID-BA61DFD6-2BFD-4EF1-BA62-98BD7BC4EAF0__CHDFFGAH">Figure 45-3</a> shows the Customer Care architecture:
+                     </p>
+                     <div class="figure" id="GUID-BA61DFD6-2BFD-4EF1-BA62-98BD7BC4EAF0__CHDFFGAH">
+                        <p class="titleinfigure">Figure 45-3 Customer Care Architecture</p><img height="319" width="271" src="img/prg_cust_ccsdk_bas_arch.gif" alt="Description of Figure 45-3 follows" title="Description of Figure 45-3 follows" longdesc="img_text/prg_cust_ccsdk_bas_arch.html"><br><a href="img_text/prg_cust_ccsdk_bas_arch.html">Description of "Figure 45-3 Customer Care Architecture"</a></div>
+                  </div>
+               </div><a id="BRMDR956"></a><a id="BRMDR956"></a><div class="sect3"><a id="GUID-E2FB7324-66CE-4861-8663-477759AE9CA4" name="GUID-E2FB7324-66CE-4861-8663-477759AE9CA4"></a><h4 id="BRMDR-GUID-E2FB7324-66CE-4861-8663-477759AE9CA4" class="sect4">How the Controllers Work</h4>
+                  <div>
+                     <p>This section describes the basic controller process:</p>
+                     <ol>
+                        <li>
+                           <p>When users interact with a component, the component calls <span class="bold">setModelHandle</span>, which sets the appropriate property for the field and sends the model handle to the controller. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>The component calls the controller's <span class="bold">update</span> method. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>The controller communicates with BRM by calling the necessary opcodes.</p>
+                        </li>
+                        <li>
+                           <p>The opcodes get the fields specified in the field specification or they get data after performing calculations or other functions, depending on the component.</p>
+                        </li>
+                     </ol>
+                  </div><a id="BRMDR957"></a><a id="BRMDR957"></a><div class="sect4"><a id="GUID-24736928-F5B6-4CB9-8D30-7769932CF9A9" name="GUID-24736928-F5B6-4CB9-8D30-7769932CF9A9"></a><h5 id="BRMDR-GUID-24736928-F5B6-4CB9-8D30-7769932CF9A9" class="sect5">Example Data Flow between a Simple Field and BRM</h5>
+                     <div>
+                        <p>This example shows the data flow between the view component of a simple text field in the Account Maintenance panel, its controller, and BRM:</p>
+                        <ol>
+                           <li>
+                              <p>An external action, such as selecting an account in the Search Results panel, initiates a call to <span class="bold">setModelHandle</span> on a text field. 
+                              </p>
+                           </li>
+                           <li>
+                              <p>The text field view component calls its controller to get the data that corresponds to its <span class="bold">displayFieldDescription</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>The controller communicates with BRM by calling opcodes or reading objects.</p>
+                           </li>
+                           <li>
+                              <p>The controller reads the <span class="bold">/account</span> object in the database and gets the fields specified by the display field specification.
+                              </p>
+                           </li>
+                           <li>
+                              <p>The controller computes a new value and saves it in a property, for example, <span class="bold">mField=val</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>The view component calls a <span class="bold">get</span> method, for example, <span class="bold">getField()</span>, to get the previous property, and then sets this value in its display with <span class="bold">setText(getField())</span>.
+                              </p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div><a id="BRMDR958"></a><a id="BRMDR958"></a><div class="sect3"><a id="GUID-20422BA9-99D3-4465-84CA-CAB0156F3803" name="GUID-20422BA9-99D3-4465-84CA-CAB0156F3803"></a><h4 id="BRMDR-GUID-20422BA9-99D3-4465-84CA-CAB0156F3803" class="sect4">About Field Components</h4>
+                  <div>
+                     <p>Field components have model handles and the Customer Center SDK components contain references to field subclasses in the BRM database. These components have several properties, for example: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">Model field description</span> 
+                           </p>
+                           <p>Specifies the data that a field contains. For example, the first name field has this specification for model field: <span class="bold">FldNameInfo[1].FldFirstName</span>. 
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="bold">Display field description</span> 
+                           </p>
+                           <p>Specifies the data to display. For example, the read-only field of an <span class="bold">account</span> object might have this specification for the display field: <span class="bold">FldNameInfo[1].FldFirstName,FldNameInfo[1].FldLastName, FldAccountNo</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="bold">Display field format</span></p>
+                           <p>Specifies the display format for the data specified in the display field. An <span class="bold">/account</span> object might have this specification for the display field format: <span class="bold">{0}{1}</span> <span class="bold">-</span> <span class="bold">{2}</span> to display the account information in the "First name Last name - Account number" format or <span class="bold">{1}{0}</span> <span class="bold">-</span> <span class="bold">{2}</span> to display "Last name First name - Account number" format. The field numbers, such as <span class="bold">{0}</span>, <span class="bold">{1}</span>, correspond to the order in which they are specified in the display field specification.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>Every field component must have a specification for its <span class="bold">modelFieldDescription</span>, its <span class="bold">displayFieldDescription</span>, or both. The properties of the field depend on the type of the field. For example, a read-only field does not have a <span class="bold">modelFieldDescription</span> property, but it does have <span class="bold">displayFieldDescription</span> and <span class="bold">displayFieldFormat</span> properties. 
+                     </p>
+                     <div class="infoboxnote" id="GUID-20422BA9-99D3-4465-84CA-CAB0156F3803__GUID-F4A62A0D-9C16-49A7-B7D2-8620EC1C3CF9">
+                        <p class="notep1">Note:</p>
+                        <p>Field component names follow the Java class-naming conventions and use mixed case without the underscores. The Java field classes in the Java Portal Communication Module (PCM) package included in Customer Center SDK use the C <span class="bold">#define</span> name without the PIN_ prefix. For example, <span class="bold">PIN_FLD_NAME_INFO</span> in C becomes <span class="bold">FldNameInfo</span> in Java. See <span class="q">"<a href="creating-client-applications-using-java-pcm1.html#GUID-5C5040B1-79A6-485F-A88A-3F50C57CDB1E" title="Learn how to create Java client applications that communicate with Oracle Communications Billing and Revenue Management (BRM) by using the Java Portal Communication Module (Java PCM) Application Programming Interface (API).">Creating Client Applications by Using Java PCM</a>"</span> for information about Java PCM. See <span class="italic">Customer Care API reference</span> for the <span class="bold">com.portal.pcm.fields</span> package for information about the supported field subclasses.
+                        </p>
+                     </div>
+                  </div><a id="BRMDR959"></a><a id="BRMDR959"></a><div class="sect4"><a id="GUID-906590B1-62FB-48FE-89C9-2B58BAC6C329" name="GUID-906590B1-62FB-48FE-89C9-2B58BAC6C329"></a><h5 id="BRMDR-GUID-906590B1-62FB-48FE-89C9-2B58BAC6C329" class="sect5">Displaying Versus Saving Data in Fields</h5>
+                     <div>
+                        <p>You use fields in a panel to display data as well as to allow users to change data. When users change data, their changes must be saved in the database. To implement reading from and writing to the object field in the database, you need to understand the read and write functions in BRM. </p>
+                        <p>For information on BRM read and write fields functions, see <span class="q">"<a href="understanding-pcm-api1.html#GUID-024C4066-403F-47FD-B666-2AE3368446B8">Base Opcodes</a>"</span>.
+                        </p>
+                        <p>For most fields that you create, you use the <span class="bold">modelFieldDescription</span> property to display and save changes to the data. For example, to display as well as save changes to the first name in the <span class="bold">FldNameinfo</span> field for the billing contact, you can use the following property for both <span class="bold">modelFieldDescription </span>and <span class="bold">displayFieldDescription</span>: 
+                        </p><pre class="oac_no_warn" dir="ltr">FldNameinfo[1].FldFirstName 
+</pre><p>However, not all fields have the same string for their model and display field descriptors.</p>
+                        <p>In cases where reading the data is different from writing the data, such as the <span class="bold">FldPayinfo</span> data:
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>For reading the data, set the description in <span class="bold">displayFieldDescription</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>For writing the data, set the description in <span class="bold">modelFieldDescription</span>. 
+                              </p>
+                           </li>
+                        </ul>
+                        <p>For example, use the following <span class="bold">displayFieldDescription </span>to read the credit card number field:
+                        </p><pre class="oac_no_warn" dir="ltr">FldPayinfoObj.FldccInfo[0].FldDebitNum 
+</pre><p>And use the following <span class="bold">modelFieldDescription</span> to write the credit card number field:
+                        </p><pre class="oac_no_warn" dir="ltr">FldPayinfo[1].FldInheritedInfo[0].FldccInfo[0].FldDebitNum 
+</pre><p>See <span class="italic">Customer Care API reference</span> for <span class="bold">PCreditCardPanel.java</span> for examples of setting the description in this manner.
+                        </p>
+                        <p>Portal Infranet-aware (PIA) components:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Are Swing compatible.</p>
+                           </li>
+                           <li>
+                              <p>Have references to specific storable class fields.</p>
+                           </li>
+                           <li>
+                              <p>Contain APIs that allow you to map them to specific fields in BRM storable classes, such as <span class="bold">/account</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Have both client and server implementations, which allow individual components to encapsulate data retrieval and user interface (UI) display.</p>
+                           </li>
+                        </ul>
+                     </div>
+                  </div><a id="BRMDR960"></a><a id="BRMDR960"></a><div class="sect4"><a id="GUID-45BA2AA6-5437-45FB-8027-12242EF12B43" name="GUID-45BA2AA6-5437-45FB-8027-12242EF12B43"></a><h5 id="BRMDR-GUID-45BA2AA6-5437-45FB-8027-12242EF12B43" class="sect5">Display Fields and Controllers</h5>
+                     <div>
+                        <p>You can use properties, such as a <span class="bold">modelFieldDescription</span> and a <span class="bold">displayFieldDescription</span>, when there is a one-to-one correspondence between the fields in the Customer Center interface and the fields in the BRM object. For example, fields such as first name and last name have fields of type <span class="bold">String</span> in the <span class="bold">/account</span> object that map exactly to the display. Therefore, you can specify their data by specifying values for the <span class="bold">modelFieldDescription</span> and <span class="bold">displayFieldDescription</span> properties in a graphical IDE, such as JBuilder.
+                        </p>
+                        <p>To display fields that do not have one-to-one mapping in the object, you need to extend an existing controller or create a new one. For example, the currency field is an integer type in the <span class="bold">/account</span> object. To display it as a string such as "US Dollar" in the user interface, you need to write a controller that:
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Takes the integer.</p>
+                           </li>
+                           <li>
+                              <p>Looks it up in the balance element ID (BEID) table.</p>
+                           </li>
+                           <li>
+                              <p>Gets the appropriate string description or name of the currency represented by the integer.</p>
+                           </li>
+                        </ul>
+                        <p>You can write controllers that perform any number of functions. For example, a controller can:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Perform simple tasks, such as simple translations. For example, you can map an integer type to a string description and send it to the view component.</p>
+                           </li>
+                           <li>
+                              <p>Call opcodes and process information. </p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p>For example, to display the available payment methods, you can write a controller that calls the appropriate opcode, retrieves the data in a vector, and sends the vector to the view component. </p>
+                                 </li>
+                                 <li>
+                                    <p>You can initialize data (flists) for payment information.</p>
+                                    <div class="infoboxnote" id="GUID-45BA2AA6-5437-45FB-8027-12242EF12B43__GUID-247DF4A8-D2A9-4054-B934-E4DFD13D26B9">
+                                       <p class="notep1">Note:</p>
+                                       <p></p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p>If you create a new Infranet-aware field, you must create a controller for the field.</p>
+                                          </li>
+                                          <li>
+                                             <p>(Self-Care Manager only) If you add a field component to a JSP that has a controller, you might need to add code to the JSP controller for any special processing of the new field. This code is necessary, for example, when you add custom fields to BRM and use Self-Care Manager to access them. For example, <span class="bold">com.portal.app.comp.PIAPhoneTableBeanImpl</span> handles the special processing for the phone fields for account creation. If you create a new Infranet-aware field, you need to create a controller for the field.
+                                             </p>
+                                          </li>
+                                       </ul>
+                                    </div>
+                                 </li>
+                              </ul>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div><a id="BRMDR961"></a><a id="BRMDR961"></a><div class="sect3"><a id="GUID-B0442941-36DA-43B1-AA9D-6C248E4CEF05" name="GUID-B0442941-36DA-43B1-AA9D-6C248E4CEF05"></a><h4 id="BRMDR-GUID-B0442941-36DA-43B1-AA9D-6C248E4CEF05" class="sect4">About PModelHandle</h4>
+                  <div>
+                     <p>A <span class="bold">PModelHandle</span> is an object that passes a reference to a BRM data object. Because the view code does not have access to the PCM library, the BAS API creates this object for client applications to use. 
+                     </p>
+                     <p>The data referenced by a<span class="bold">PModelHandle </span>is converted from its specified <span class="bold">modelFieldDescription </span>to an flist or a storable class, such as <span class="bold">/account</span>, for the BRM opcodes to use. 
+                     </p>
+                     <p>When data is returned from BRM, the BAS API converts it into the format specified by the <span class="bold">displayFieldDescription </span>for that object and the results are displayed in the associated Customer Center field.
+                     </p>
+                  </div>
+               </div><a id="BRMDR962"></a><a id="BRMDR962"></a><div class="sect3"><a id="GUID-BFA90C68-E2B9-41A7-A9C6-C73CF9D23AE4" name="GUID-BFA90C68-E2B9-41A7-A9C6-C73CF9D23AE4"></a><h4 id="BRMDR-GUID-BFA90C68-E2B9-41A7-A9C6-C73CF9D23AE4" class="sect4">About Lightweight Components (Self-Care Manager Only)</h4>
+                  <div>
+                     <p>Lightweight components such as text field components are only view components. They are used for storing and displaying data. They do not contain control logic. The encapsulating parent component or the page controller handles the lightweight components. They do not each need a controller. </p>
+                     <p>Use lightweight components to map a UI field to a specific field in a BRM storable class, such as <span class="bold">/account</span>. The lightweight component used in Self-Care Manager is <span class="bold">PLightComponentHelper</span>. It is a wrapper for a field component (<span class="bold">PFieldBean</span>), which allows data to be retrieved from and passed to BRM. 
+                     </p>
+                     <p>For example, the credit card number UI field does not have a controller because it does not need information from the database; the "Choose service" UI field needs a controller to call the opcode to retrieve the list of available plans. So the credit card number is created as a lightweight component, but "Choose service" is not.</p>
+                  </div>
+               </div>
+            </div><a id="BRMDR963"></a><a id="BRMDR963"></a><div class="sect2"><a id="GUID-84F456C7-64AA-4E7E-9740-72ED64436808" name="GUID-84F456C7-64AA-4E7E-9740-72ED64436808"></a><h3 id="BRMDR-GUID-84F456C7-64AA-4E7E-9740-72ED64436808" class="sect3">Source Code Examples</h3>
+               <div>
+                  <p>Customer Center SDK provides scripts and applications for customizing Customer Center and Self-Care Manager. When you use Configurator or make entries or changes to the editable properties files, the <span class="bold">buildAll</span> script creates a new custom distribution file you copy to the appropriate directory to deploy your changes in a production environment. For Customer Center, the script creates a new <span class="bold">jar</span> file signed with a digital certificate. For Self-Care Manager, the script creates a new <span class="bold">war</span> file.
+                  </p>
+                  <p>Source code examples are provided with Customer Center SDK to show how to use some of the more useful public API available to you.</p>
+                  <p>For more information, see <span class="q">"<a href="customizing-customer-center-interface1.html#GUID-3E416CD1-36BA-4BFD-99C2-E2FD5D2CF161">Customer Center Customization Examples</a>"</span> and <span class="q">"<a href="customizing-self-care-manager-interface1.html#GUID-7E41FA3D-E3F3-4F30-B318-9D77C26A1C24">Self-Care Manager Customization Examples</a>"</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

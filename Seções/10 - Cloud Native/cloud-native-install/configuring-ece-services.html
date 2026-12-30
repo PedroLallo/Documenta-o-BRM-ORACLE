@@ -1,0 +1,3131 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Configuring ECE Services">
+      <meta name="abstract" content="Learn how to configure Oracle Communications Elastic Charging Engine (ECE) services by configuring and deploying the ECE Helm chart.">
+      <meta name="description" content="Learn how to configure Oracle Communications Elastic Charging Engine (ECE) services by configuring and deploying the ECE Helm chart.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-29225F84-DFA1-4CD7-AECD-ED023812088D">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to configure Oracle Communications Elastic Charging Engine (ECE) services by configuring and deploying the ECE Helm chart.">
+      <meta name="description" content="Learn how to configure Oracle Communications Elastic Charging Engine (ECE) services by configuring and deploying the ECE Helm chart.">
+      <title>Configuring ECE Services</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Deployment Guide">
+      <meta property="og:description" content="Learn how to configure Oracle Communications Elastic Charging Engine (ECE) services by configuring and deploying the ECE Helm chart.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Deployment Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-deployment-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:31-07:00">
+      <meta name="dcterms.title" content="Cloud Native Deployment Guide">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86189-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-brm-client-services.html" title="Previous" type="text/html">
+      <link rel="next" href="deploying-brm-cloud-native-services2.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNV">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Configuring ECE Services","description":"Learn how to configure Oracle Communications Elastic Charging Engine (ECE) services by configuring and deploying the ECE Helm chart.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-brm-client-services.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="deploying-brm-cloud-native-services2.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-29225F84-DFA1-4CD7-AECD-ED023812088D" name="GUID-29225F84-DFA1-4CD7-AECD-ED023812088D"></a>
+         
+         <h2 id="BRMNV-GUID-29225F84-DFA1-4CD7-AECD-ED023812088D" class="sect2"><span class="enumeration_chapter">10 </span>Configuring ECE Services
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to configure Oracle Communications Elastic Charging Engine
+                (ECE) services by configuring and deploying the ECE Helm chart.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-29225F84-DFA1-4CD7-AECD-ED023812088D__UL_CVH_TCV_4PB">
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-D764CCB5-9443-4409-9677-8674573BEC45">Adding Elastic Charging Engine Keys</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-A3B469FC-EEDC-4624-A903-22DE26F8B76E">Enabling SSL in Elastic Charging Engine</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A">Connecting ECE Cloud Native to an SSL-Enabled Database</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-C8B7FAAC-FF01-418F-8BFA-C58C56A838FF">About Elastic Charging Engine Volume Mounts</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-5BDB6874-CF0E-4692-AF96-E6639EDDE9B2">Loading Custom Diameter AVP</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1">Generating CDRs for Unrated Events</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-16DA870E-DE92-42D0-9029-B41F4945889D">Configuring ECE to Support Prepaid Usage Overage</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-752C26E4-C2E6-43BA-8D19-C98F2C72B6E1">Recording Failed ECE Usage Requests</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-FDBEF3FB-2553-48B3-992A-A3D5C22825AD">Loading BRM Configuration XML Files</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-6CDC8883-B61B-416B-BAA0-60939010C339">Setting Up Notification Handling in ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-ece-services.html#GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D">Configuring ECE for a Multischema BRM Environment</a></p>
+                     
+                  </li>
+               </ul>
+               <p>For information about performing administrative tasks on your ECE cloud native
+                        services, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMNS-GUID-7EC4224E-6BFF-486F-91EE-D8CF6B369B77" target="_blank">Administering ECE Cloud
+                                        Native Services</a>"</span> in <span class="italic">BRM Cloud Native System
+                                Administrator's Guide</span>.
+               </p>
+               <p>Before installing the ECE Helm chart, you must first publish the
+                        metadata, config, and pricing data from the PDC pod. </p>
+               <div class="infoboxnote" id="GUID-29225F84-DFA1-4CD7-AECD-ED023812088D__GUID-A77D22D4-85B9-4801-B8A0-1122DF7C6326">
+                  <p class="notep1">Note:</p>
+                  
+                  <p>Kubernetes looks for the CPU limit setting for pods. If it's
+                                not set, Kubernetes allocates a default value of 1 CPU per pod,
+                                which causes CPU overhead and Coherence scalability issues. To
+                                prevent this from happening, override each ECE pod's CPU limit to be
+                                the maximum CPU available on the node.</p>
+                  
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D764CCB5-9443-4409-9677-8674573BEC45" name="GUID-D764CCB5-9443-4409-9677-8674573BEC45"></a><h3 id="BRMNV-GUID-D764CCB5-9443-4409-9677-8674573BEC45" class="sect3">Adding Elastic Charging Engine
+        Keys</h3>
+               <div>
+                  <p><a href="configuring-ece-services.html#GUID-D764CCB5-9443-4409-9677-8674573BEC45__TABLE_MBW_JBL_T3B" title="This table lists the ECE keys to add to your override-values.yaml file.">Table 10-1</a> lists the keys that directly impact ECE deployment. Add these keys to
+            your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>. In the table,
+                <span class="italic">component-name</span> should be replaced with the name of the ECE component, such as
+                <span class="bold">emgateway</span>, <span class="bold">radiusgateway</span>, <span class="bold">diametergateway</span>, <span class="bold">httpgateway</span>,
+            and <span class="bold">ratedeventformatter</span>.
+                  </p>
+                  <div class="tblformal" id="GUID-D764CCB5-9443-4409-9677-8674573BEC45__TABLE_MBW_JBL_T3B">
+                     <p class="titleintable">Table 10-1 Elastic Charging Engine
+                Keys</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Elastic Charging Engine&#xA;                Keys" summary="This table lists the ECE keys to add to your&#xA;                    override-values.yaml file." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="25%" id="d65112e164">
+                            Key
+                        </th>
+                              <th align="left" valign="bottom" width="25%" id="d65112e169">
+                            Path in values.yaml File
+                        </th>
+                              <th align="left" valign="bottom" width="50%" id="d65112e174">
+                            Description
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e181" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">imagePullPolicy</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e181 d65112e169 ">
+                                 
+                                 <p><span class="bold">container</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e181 d65112e174 ">
+                                 
+                                 <p>The default value is <span class="bold">IfNotPresent</span>, which specifies to not pull
+                                the image if it's already present. Applicable values are
+                                    <span class="bold">IfNotPresent</span> and <span class="bold">Always</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e208" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">containerPort</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e208 d65112e169 ">
+                                 
+                                 <p><span class="bold">container</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e208 d65112e174 ">
+                                 
+                                 <p>The port number that is exposed by this container.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e226" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">chargingSettingManagementPath</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e226 d65112e169 ">
+                                 
+                                 <p><span class="bold">volume</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e226 d65112e174 ">
+                                 
+                                 <p>The location of the management folder, which contains
+                                the <span class="bold">charging-settings.xml</span>, <span class="bold">test-tools.xml</span>, and
+                                <span class="bold">migration-configuration.xml</span> files.
+                                 </p>
+                                 
+                                 <p>The default is
+                                <span class="bold">/home/charging/opt/ECE/oceceserver/config/management</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e259" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">chargingSettingPath</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e259 d65112e169 ">
+                                 
+                                 <p><span class="bold">volume</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e259 d65112e174 ">
+                                 
+                                 <p>The location of the configuration folder for ECE. The
+                                default is <span class="bold">/home/charging/opt/ECE/oceceserver/config</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e280" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">walletPassword</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e280 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e280 d65112e174 ">
+                                 
+                                 <p>The string password for opening the wallet.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e298" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">JMSQUEUEPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e298 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e298 d65112e174 ">
+                                 
+                                 <p>The password for the JMS queue, which is stored under
+                                the key <span class="bold">jms.queue.notif.pwd</span> in the wallet.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e319" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">RADIUSSHAREDSECRET</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e319 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e319 d65112e174 ">
+                                 
+                                 <p>The RADIUS secret password, which is stored as
+                                    <span class="bold">radius.secret.pwd</span> in the wallet.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e340" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">BRMGATEWAYPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e340 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e340 d65112e174 ">
+                                 
+                                 <p>The BRM Gateway password. This is the root user password for CM. </p>
+                                 <p><span class="bold">Note:</span> The password is not always of the root user and is dependent on its configuration in the loginName provided in the BRMConnectionConfiguration.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e362" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">PDCPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e362 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e362 d65112e174 ">
+                                 
+                                 <p>The PDC password, which is stored as <span class="bold">pdc.pwd</span> in
+                                the wallet.
+                                 </p>
+                                 
+                                 <p><span class="bold">Note</span>: This key must match the
+                                    <span class="bold">pdcAdminUserPassword</span> key in the
+                                    <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e397" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">PDCKEYSTOREPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e397 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e397 d65112e174 ">
+                                 
+                                 <p>The PDC KeyStore password, which is stored as
+                                <span class="bold">pdc.keystore.pwd</span> in the wallet.
+                                 </p>
+                                 
+                                 <p><span class="bold">Note</span>: This key must match the <span class="bold">keyStoreIdentityStorePass</span>
+                                key in the <span class="bold">override-values.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e432" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">PERSISTENCEDATABASEPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e432 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e432 d65112e174 ">
+                                 
+                                 <p>The database schema user password. This user is created
+                                using ece-persistence-job if it doesn't exist in the database.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e451" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">ECEHTTPGATEWAYSERVERSSLKEYSTOREPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e451 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e451 d65112e174 ">
+                                 
+                                 <p>The server SSL KeyStore password for the HTTP
+                                Gateway.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e469" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">BRM_SERVER_WALLET_PASSWD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e469 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e469 d65112e174 ">
+                                 
+                                 <p>The password to open the BRM server wallet.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e487" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">BRM_ROOT_WALLET_PASSWD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e487 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e487 d65112e174 ">
+                                 
+                                 <p>The root wallet password of the BRM wallet.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e505" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">BRMDATABASEPASSWORD</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e505 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e505 d65112e174 ">
+                                 
+                                 <p>The password for the BRM database.</p>
+                                 
+                                 <p>If you are connecting ECE to a BRM multischema database,
+                                use these entries instead:</p>
+                                 <pre class="oac_no_warn" dir="ltr">BRMDATABASEPASSWORD:  
+   - schema: 1     
+     PASSWORD: <span class="italic">Password</span>   
+   - schema: 2     
+     PASSWORD: <span class="italic">Password</span></pre>
+                                 <p>where:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-D764CCB5-9443-4409-9677-8674573BEC45__UL_SY3_FKB_4SB">
+                                    <li><span class="bold">schema</span> is the schema number. Enter <span class="bold">1</span> for the
+                                    primary schema, <span class="bold">2</span> for the secondary schema, and so
+                                    on.
+                                    </li>
+                                    <li><span class="bold">PASSWORD</span> is the schema password.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e553" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">SSLENABLED</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e553 d65112e169 ">
+                                 
+                                 <p><span class="bold">sslconnectioncertificates</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e553 d65112e174 ">
+                                 
+                                 <p>Whether SSL is enabled in ECE (<span class="bold">true</span>) or not
+                                (<span class="bold">false</span>).
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e577" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">DNAME</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e577 d65112e169 ">
+                                 
+                                 <p><span class="bold">sslconnectioncertificates</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e577 d65112e174 ">The domain name. For example: "CN=Admin, OU=Oracle Communication
+                            Application, O=Oracle Corporation, L=Redwood Shores, S=California,
+                            C=US"</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e592" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">SSLKEYSTOREVALIDITY</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e592 d65112e169 ">
+                                 
+                                 <p><span class="bold">sslconnectioncertificates</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e592 d65112e174 ">The validity of the KeyStore, in days. A value of <span class="bold">200</span>
+                            indicates that the validity is 200 days.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e610" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">runjob</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e610 d65112e169 ">
+                                 
+                                 <p><span class="bold">job.sdk</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e610 d65112e174 ">
+                                 
+                                 <p>Whether the SDK job needs to be run as part of the deployment
+                                (<span class="bold">true</span>) or not (<span class="bold">false</span>). The default value is
+                                <span class="bold">false</span>.
+                                 </p>
+                                 
+                                 <p>If set to <span class="bold">true</span>, a default SDK job is run as part of the Helm
+                                installation or upgrade.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e643" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">serviceFqdn</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e643 d65112e169 ">
+                                 
+                                 <p><span class="bold">emgateway</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e643 d65112e174 ">
+                                 
+                                 <p>The default is <span class="bold">ece-emg</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e664" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">tlsVersion</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e664 d65112e169 ">
+                                 
+                                 <p><span class="bold">customerUpdater.customerUpdaterList.oracleQueueConnectionConfiguration</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e664 d65112e174 ">
+                                 
+                                 <p>(Release 15.0.1 or later) The TLS version to support, such as 1.2 or
+                                1.3</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e682" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">replicas</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e682 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e682 d65112e174 ">
+                                 
+                                 <p>The number of replicas to be created while deploying the chart. The
+                                default replica count is 3 for ecs server, and 1 for all other
+                                components.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e707" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">coherenceMemberName</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e707 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e707 d65112e174 ">The Coherence member name under which this component will be added to
+                            the Coherence cluster.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e728" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">jmxEnabled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e728 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e728 d65112e174 ">Whether the component is JMX-enabled (<span class="bold">true</span>) or not
+                            (<span class="bold">false</span>). 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e755" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">coherencePort</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e755 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e755 d65112e174 ">The optional value indicating the Coherence port used by
+                            the component.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e776" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">jvmGCOpts</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e776 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e776 d65112e174 ">This field helps to provide the Java JVM options such as
+                            GC details, max memory, and min memory.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e797" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">jvmJMXOpts</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e797 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name</span><span class="italic"><span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e797 d65112e174 ">This field helps to provide the JMX-related
+                            option.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e819" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">jvmCoherenceOpts</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e819 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e819 d65112e174 ">This field helps to provide the Coherence-related
+                            options such as the override file and cache config file.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e840" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">jvmOpts</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e840 d65112e169 ">
+                                 
+                                 <p><span class="italic">component-name<span class="bold">.</span></span><span class="italic">component-name</span><span class="bold">List</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e840 d65112e174 ">This field is empty by default, and any additional JVM arguments
+                            can be provided here.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e861" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">labels</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e861 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e861 d65112e174 ">The label for all pods in the deployment. The default
+                            value is <span class="bold">ece</span>.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e879" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">jmxport</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e879 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e879 d65112e174 ">The JMX port exposed by ece, which can be used to log in
+                            to JConsole. The default is <span class="bold">31022</span>.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e897" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">terminationGracePeriodSeconds</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e897 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e897 d65112e174 ">Used for graceful shutdown of the pods. The default value
+                            is 180 seconds.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e912" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">persistenceEnabled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e912 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e912 d65112e174 ">
+                                 
+                                 <p>Whether to persist the ECE cache data into the Oracle database. The
+                                default is <span class="bold">true</span>.
+                                 </p>
+                                 
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMNS-GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6" target="_blank">Enabling Persistence in
+                                        ECE</a>"</span> in <span class="italic">BRM Cloud Native System Administrator's
+                                    Guide</span> for more information.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e945" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">hpaEnabled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e945 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e945 d65112e174 ">
+                                 
+                                 <p>Whether to enable autoscaling using Kubernetes Horizontal Pod
+                                Autoscaler.</p>
+                                 
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMNS-GUID-9F19C90B-F038-4265-89D8-C8C315A8B216" target="_blank">Setting Up Autoscaling of ECE
+                                        Pods</a>"</span> in <span class="italic">BRM Cloud Native System
+                                    Administrator's Guide</span> for more information.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e974" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">timeoutSurvivorQuorum</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e974 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e974 d65112e174 ">
+                                 
+                                 <p>The minimum number of cluster members that must remain in the cluster
+                                when the cluster service is terminating suspect members, without
+                                data loss. The default is <span class="bold">3</span>.
+                                 </p>
+                                 
+                                 <p>To calculate the minimum number, use this formula:</p>
+                                 
+                                 <p>(<span class="bold">chargingServerWorkerNodes</span> &#x2013; 1) * (sum of all ecs
+                                    pods/<span class="bold">chargingServerWorkerNodes</span>)
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1007" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">chargingServerWorkerNodes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1007 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1007 d65112e174 ">
+                                 
+                                 <p>The number of charging server worker nodes. The default is
+                                <span class="bold">3</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1028" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">primary.*</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1028 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging.cluster</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1028 d65112e174 ">The details about your primary cluster:
+                                 <ul style="list-style-type: disc;" id="GUID-D764CCB5-9443-4409-9677-8674573BEC45__UL_NLY_HQM_BZB">
+                                    <li><span class="bold">clusterName</span>: The name of the primary cluster.
+                                    </li>
+                                    <li><span class="bold">eceServiceName</span>: The ECE service name that creates the
+                                    Kubernetes cluster with all of the ECE components in the primary
+                                    cluster. The default is <span class="bold">ece-server</span>.
+                                    </li>
+                                    <li><span class="bold">eceServicefqdnOrExternalIP</span>: The fully qualified domain
+                                    name (FQDN) or external IP address of the ECE service running in
+                                    the primary cluster. For example:
+                                        <span class="bold">ece-server.</span><span class="italic">NameSpace</span><span class="bold">.svc.cluster.local</span>.
+                                
+                                    </li>
+                                 </ul>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1066" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">secondary.*</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1066 d65112e169 ">
+                                 
+                                 <p><span class="bold">charging.cluster</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1066 d65112e174 ">The details about your secondary cluster:
+                                 <ul style="list-style-type: disc;" id="GUID-D764CCB5-9443-4409-9677-8674573BEC45__UL_GMN_CRM_BZB">
+                                    <li><span class="bold">clusterName</span>: The name of the secondary cluster.
+                                    </li>
+                                    <li><span class="bold">eceServiceName</span>: The ECE service name that creates the
+                                    Kubernetes cluster with all of the ECE components in the
+                                    secondary cluster. The default is <span class="bold">ece-server</span>.
+                                    </li>
+                                    <li><span class="bold">eceServicefqdnOrExternalIP</span>: The fully qualified domain
+                                    name (FQDN) or external IP address of the ECE service running in
+                                    the secondary cluster. For example:
+                                        <span class="bold">ece-server.</span><span class="italic">NameSpace</span><span class="bold">.svc.cluster.local</span>.
+                                
+                                    </li>
+                                 </ul>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1104" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">&lt;tags&gt;</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1104 d65112e169 ">
+                                 
+                                 <p><span class="bold">migration</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1104 d65112e174 ">The different tags indicating the values that will be stored under
+                                <span class="bold">migration-configuration.xml</span>. The tag names are the same as
+                            the ones used in the <span class="bold">migration-configuration.xml</span> file for ease of
+                            mapping.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1125" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">&lt;tags&gt;</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1125 d65112e169 ">
+                                 
+                                 <p><span class="bold">testtools</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1125 d65112e174 ">The different tags indicating the values that will be stored under
+                                <span class="bold">test-tools.xml</span>. The tag names are the same as the ones used
+                            in the <span class="bold">test-tools.xml</span> file for ease of mapping.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1146" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">&lt;module&gt;</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1146 d65112e169 ">
+                                 
+                                 <p><span class="bold">log4j2.logger</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1146 d65112e174 ">The different log levels for each module represents the logging level
+                            for the corresponding module.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1161" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">&lt;tags&gt;</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1161 d65112e169 ">
+                                 
+                                 <p><span class="bold">eceproperties</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1161 d65112e174 ">The different tags indicating the values that will be stored under
+                                <span class="bold">ece.properties</span>. The tag names are the same as the ones used
+                            in the <span class="bold">ece.properties</span> file for ease of mapping.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1182" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">&lt;tags&gt;</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1182 d65112e169 ">
+                                 
+                                 <p><span class="bold">JMSConfiguration</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1182 d65112e174 ">The different tags indicating the values that will be stored under
+                                <span class="bold">JMSConfiguration.xml</span>. The tag names are the same as the ones
+                            used in the <span class="bold">JMSConfiguration.xml</span> file for ease of
+                            mapping.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1203" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1203 d65112e169 ">
+                                 
+                                 <p><span class="bold">secretEnv</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1203 d65112e174 ">The user-defined name to give for the Secrets. The default is
+                                <span class="bold">secret-env</span>.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1222" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">SSLENABLED</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1222 d65112e169 ">
+                                 
+                                 <p><span class="bold">sslconnectioncertificates</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1222 d65112e174 ">
+                                 
+                                 <p>Whether to install ECE under SSL mode (<span class="bold">true</span>) or not
+                                    (<span class="bold">false</span>). The default is <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1249" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1249 d65112e169 ">
+                                 
+                                 <p><span class="bold">pv.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1249 d65112e174 ">
+                                 
+                                 <p>The name of the external PV. The default is
+                                    <span class="bold">external-pv</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1270" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">hostpath</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1270 d65112e169 ">
+                                 
+                                 <p><span class="bold">pv.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1270 d65112e174 ">
+                                 
+                                 <p>The location on the host system of the external PV. The
+                                default is <span class="bold">/scratch/qa/ece_config/</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1291" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">accessModes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1291 d65112e169 ">
+                                 
+                                 <p><span class="bold">pv.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1291 d65112e174 ">
+                                 
+                                 <p>The access mode for the PV. The default is <span class="bold">ReadWriteMany</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1312" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">capacity</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1312 d65112e169 ">
+                                 
+                                 <p><span class="bold">pv.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1312 d65112e174 ">
+                                 
+                                 <p>The maximum capacity of the external PV.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1330" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1330 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.logs</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1330 d65112e174 ">
+                                 
+                                 <p>The name for the ECE log files. The default is
+                                    <span class="bold">logs-pv</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1351" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">hostPath</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1351 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.logs</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1351 d65112e174 ">
+                                 
+                                 <p>The location on the host system for the ECE log
+                                files.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1369" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">accessModes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1369 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.logs</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1369 d65112e174 ">The access mode for the PVC. The default is
+                                <span class="bold">ReadWriteMany</span>, since all of the different component pods will
+                            be writing their respective log files into a single logs
+                            directory.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1387" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">storage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1387 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.logs</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1387 d65112e174 ">The storage space required initially to create this PVC.
+                            If the storage specified here is not available in the machine, ensure
+                            that the PVC is not created and that the pods do not get
+                            initialized.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1402" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1402 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.brmconfig</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1402 d65112e174 ">The name of the BRM Config PVC, in which all BRM
+                            configuration files such as the payload config file are exposed outside
+                            of the pod.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1417" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">accessModes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1417 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.brmconfig</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1417 d65112e174 ">
+                                 
+                                 <p>The access mode for the PVC. The default is <span class="bold">ReadWriteMany</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1439" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">storage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1439 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.brmconfig</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1439 d65112e174 ">
+                                 
+                                 <p>The storage space required initially to create this PVC.
+                                If the storage specified here is not available in the machine,
+                                ensure that the PVC is not created and that the pods do not get
+                                initialized.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1457" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1457 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.sdk</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1457 d65112e174 ">The name for the SDK PVC, in which all of the SDK files such as the
+                            config, sample scripts, and source files are exposed to the
+                            user.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1472" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">accessModes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1472 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.sdk</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1472 d65112e174 ">The access mode for the PVC. The default is
+                            <span class="bold">ReadWriteMany</span>.
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1490" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">storage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1490 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.sdk</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1490 d65112e174 ">The storage space required initially to create this PVC.
+                            If the storage specified here is not available in the machine, ensure
+                            that the PVC is not created and that the pods do not get
+                            initialized.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1505" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1505 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.wallet</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1505 d65112e174 ">
+                                 
+                                 <p>The name for the wallet PVC, in which the wallet
+                                directory will be stored and shared by all of the ecs pods. The
+                                default is <span class="bold">ece-wallet-pvc</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1526" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">accessModes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1526 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.wallet</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1526 d65112e174 ">
+                                 
+                                 <p>The access mode for the PVC. The default is <span class="bold">ReadWriteMany</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1547" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">storage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1547 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.wallet</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1547 d65112e174 ">
+                                 
+                                 <p>The storage space required initially to create this PVC.
+                                If the storage specified here is not available in the machine,
+                                ensure that the PVC is not created and that the pods do not get
+                                initialized.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1565" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1565 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1565 d65112e174 ">
+                                 
+                                 <p>The name for the external PVC, in which the third-party
+                                JARs can be placed to share with the pods. The default is
+                                    <span class="bold">external-pvc</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1586" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">accessModes</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1586 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1586 d65112e174 ">
+                                 
+                                 <p>The access mode for the PVC. The default is <span class="bold">ReadWriteMany</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1607" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">storage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1607 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.external</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1607 d65112e174 ">
+                                 
+                                 <p>The storage space required initially to create this PVC.
+                                If the storage specified here is not available in the machine,
+                                ensure that the PVC is not created and that the pods do not get
+                                initialized.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1625" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1625 d65112e169 ">
+                                 
+                                 <p><span class="bold">pvc.rel</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1625 d65112e174 ">
+                                 
+                                 <p>The name of the RE Loader PVC as created in the BRM deployment.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d65112e1644" headers="d65112e164 ">
+                                 
+                                 <p><span class="bold">name</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d65112e1644 d65112e169 ">
+                                 
+                                 <p><span class="bold">storageClass</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="50%" headers="d65112e1644 d65112e174 ">
+                                 
+                                 <p>The name of the storage class.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A3B469FC-EEDC-4624-A903-22DE26F8B76E" name="GUID-A3B469FC-EEDC-4624-A903-22DE26F8B76E"></a><h3 id="BRMNV-GUID-A3B469FC-EEDC-4624-A903-22DE26F8B76E" class="sect3">Enabling SSL in Elastic Charging
+        Engine</h3>
+               <div>
+                  <p>To complete the configuration for SSL setup in ECE:</p>
+                  <ol id="GUID-A3B469FC-EEDC-4624-A903-22DE26F8B76E__OL_IW2_MGV_JLB">
+                     <li>
+                        
+                        <p>Set these keys in the <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A3B469FC-EEDC-4624-A903-22DE26F8B76E__UL_UQT_ZFV_JLB">
+                           <li>
+                              
+                              <p><span class="bold">sslconnectioncertificates.SSLENABLED</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">sslEnabled</span>: Set this to <span class="bold">true</span> in
+                                <span class="bold">emGatewayConfigurations</span>, <span class="bold">httpGatewayConfigurations</span>,
+                            and <span class="bold">BRMConnectionConfiguration</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">migration.pricingUpdater.keyStoreLocation</span>: Set this to
+                                <span class="bold">/home/charging/opt/ECE/oceceserver/config/client.jks</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.brmWalletServerLocation</span>: Set this to
+                                <span class="bold">/home/charging/wallet/brmwallet/server/cwallet.sso</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.brmWalletClientLocation</span>: Set this to
+                                <span class="bold">/home/charging/wallet/brmwallet/client/cwallet.sso</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.brmWalletLocation</span>: Set this to
+                                <span class="bold">/home/charging/wallet/brmwallet</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.emGatewayConfigurations.emGatewayConfigurationList.emGateway1Config.wallet</span>:
+                            Set this to the BRM wallet location.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.emGatewayConfigurations.emGatewayConfigurationList.emGateway2Config.wallet</span>:
+                            Set this to the BRM wallet location.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.radiusGatewayConfigurations.wallet</span>: Set this
+                            to the BRM wallet location.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.connectionConfigurations.BRMConnectionConfiguration.brmwallet</span>:
+                            Set this to the BRM wallet location.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Copy the SSL certificates, such as <span class="bold">client.jks</span> and
+                        <span class="bold">public-admin.cer</span>, generated from PDC to the <span class="bold">pdc_ssl_keystore</span>
+                    directory in the external PVC.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure the <span class="bold">connectionURL</span>, <span class="bold">port</span>, and <span class="bold">protocol</span>
+                    as per the PDC-configured t3s channel.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A" name="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A"></a><h3 id="BRMNV-GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A" class="sect3">Connecting ECE Cloud Native to an
+        SSL-Enabled Database</h3>
+               <div>
+                  <p>To connect your ECE cloud native services to an SSL-enabled Oracle database:</p>
+                  <ol id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__OL_WVD_LGS_BVB">
+                     <li>
+                        
+                        <p>Prepare for persistence schema creation.</p>
+                        
+                        <ol type="a" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__OL_DGV_X2R_FVB">
+                           <li>
+                              
+                              <p>Go to the <span class="bold">oc-cn-ece-helm-chart</span> directory, and then create a
+                            directory named <span class="bold">ece_ssl_db_wallet/schema1</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">cd oc-cn-ece-helm-chart</span>
+<span class="bold">mkdir -p ece_ssl_db_wallet/schema1</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Save the contents of the ECE SSL database wallet to the <span class="bold">schema1</span>
+                            directory.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Grant the necessary permissions to the <span class="bold">ece_ssl_db_wallet</span>
+                            directory:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">chmod -R 775 ece_ssl_db_wallet</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>For multischema systems only, create a directory named <span class="bold">schema2</span> in
+                            the <span class="bold">ece_ssl_db_wallet</span> directory and then copy the ECE SSL
+                            database wallet to the <span class="bold">schema2</span> directory.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure the SSL database wallets in the external volume mount.</p>
+                        
+                        <ol type="a" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__OL_WBQ_CFR_FVB">
+                           <li>
+                              
+                              <p>Go to the external volume mount location
+                                (<span class="bold">external-pvc</span>).
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Create a directory named <span class="bold">ece_ssl_db_wallet/schema1</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">mkdir -p ece_ssl_db_wallet/schema1</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Save the contents of the ECE SSL database wallet to the
+                                <span class="bold">ece_ssl_db_wallet/schema1</span> directory.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Create a directory named <span class="bold">brm_ssl_db_wallet/schema1</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">mkdir -p brm_ssl_db_wallet/schema1</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Save the contents of the BRM SSL database to the
+                                <span class="bold">brm_ssl_db_wallet/schema1</span> directory.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Grant the necessary permissions to both new directories:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">chmod -R 775 ece_ssl_db_wallet brm_ssl_db_wallet</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>For multischema systems only, create a <span class="bold">schema2</span> directory inside
+                            both <span class="bold">ece_ssl_db_wallet</span> and <span class="bold">brm_ssl_db_wallet</span> directories.
+                            Then, copy the contents of the ECE SSL database to the
+                                <span class="bold">ece_ssl_db_wallet/schema2</span> directory, and copy the contents of
+                            the BRM SSL database to the <span class="bold">brm_ssl_db_wallet/schema2</span>
+                            directory.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure ECE for an SSL-enabled Oracle persistence database. </p>
+                        
+                        <p>Under the
+                        <span class="bold">charging.connectionConfigurations.OraclePersistenceConnectionConfigurations</span>
+                    section, set the following keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__UL_SD1_WGS_BVB">
+                           <li>
+                              
+                              <p><span class="bold">dbSSLEnabled</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">dbSSLType</span>: Set this to the type of SSL connection required for
+                            connecting to the database: <span class="bold">oneway</span>, <span class="bold">twoway</span>, or
+                            <span class="bold">none</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">sslServerCertDN</span>: Set this to the SSL server certificate
+                            distinguished name (DN). The default is
+                                <span class="bold">DC=local,DC=oracle,CN=pindb</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">trustStoreLocation</span>: Set this to
+                                <span class="bold">/home/charging/ext/ece_ssl_db_wallet/schema1/cwallet.sso</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">trustStoreType</span>: Set this to the type of file specified as the
+                            TrustStore for SSL connections: <span class="bold">SSO</span> or <span class="bold">pkcs12</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure customerUpdater for an SSL-enabled Oracle AQ database queue.</p>
+                        
+                        <p>Under the
+                        <span class="bold">customerUpdater.customerUpdaterList.oracleQueueConnectionConfiguration</span>
+                    section, set the following keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__UL_J4B_TJS_BVB">
+                           <li>
+                              
+                              <p><span class="bold">dbSSLEnabled</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">dbSSLType</span>: Set this to the type of SSL connection required for
+                            connecting to the database: <span class="bold">oneway</span>, <span class="bold">twoway</span>, or
+                            <span class="bold">none</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">sslServerCertDN</span>: Set this to the SSL server certificate
+                            distinguished name (DN). The default is
+                                <span class="bold">DC=local,DC=oracle,CN=pindb</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">trustStoreLocation</span>: Set this to
+                                <span class="bold">/home/charging/ext/brm_ssl_db_wallet/schema1/cwallet.sso</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">trustStoreType</span>: Set this to the type of file specified as the
+                            TrustStore for SSL connections: <span class="bold">SSO</span> or <span class="bold">pkcs12</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <div class="infoboxnote" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__GUID-EE37CC96-D250-470F-97D6-9BB2D8166292">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>For database connectivity, ECE supports only the database
+                        service name and not the database service ID. Therefore, set the following
+                        keys to the database service name:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__UL_BV1_DKS_BVB">
+                              <li>
+                                 
+                                 <p><span class="bold">charging.connectionConfigurations.OraclePersistenceConnectionConfigurations.sid</span></p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">customerUpdater.customerUpdaterList.oracleQueueConnectionConfiguration.sid</span></p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure your Oracle database configuration files to connect to the SSL-enabled
+                    BRM and ECE databases:</p>
+                        
+                        <ol type="a" id="GUID-17EA973E-F656-4A4D-8251-66F7327EEA5A__OL_MZ1_WTG_ZYB">
+                           <li>
+                              
+                              <p>Copy the <span class="bold">tnsnames.ora</span> and <span class="bold">sqlnet.ora</span> files
+                            from your SSL database host to your ECE cloud native instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>On your ECE cloud native instance, go to the ECE Helm chart
+                            directory:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">cd oc-cn-ece-helm-chart</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Create the <span class="bold">ora_files/ece</span> and <span class="bold">ora_files/brm</span>
+                            directories:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">mkdir -p ora_files/ece/</span>
+<span class="bold">mkdir -p ora_files/brm/</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Copy the ECE database <span class="bold">tnsnames.ora</span> and
+                                <span class="bold">sqlnet.ora</span> files to the
+                                <span class="bold">oc-cn-ece-helm-chart/ora_files/ece/</span> directory.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the <span class="bold">oc-cn-ece-helm-chart/ora_files/ece/sqlnet.ora</span>
+                            file, set the wallet location to
+                                <span class="bold">/home/charging/opt/ECE/oceceserver/config/ece_ssl_db_wallet/schema1</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr">WALLET_LOCATION =
+   (SOURCE =
+     (METHOD = FILE)
+     (METHOD_DATA =
+       (<span class="bold">DIRECTORY = /home/charging/opt/ECE/oceceserver/config/ece_ssl_db_wallet/schema1</span>)
+       )
+   )</pre>
+                              </li>
+                           <li>
+                              
+                              <p>Copy the BRM database <span class="bold">tnsnames.ora</span> and
+                                <span class="bold">sqlnet.ora</span> files to the
+                                <span class="bold">oc-cn-ece-helm-chart/ora_files/brm</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In the <span class="bold">oc-cn-ece-helm-chart/ora_files/brm/sqlnet.ora</span>
+                            file, set the wallet location to
+                                <span class="bold">/home/charging/opt/ECE/oceceserver/config/brm_ssl_db_wallet/schema1</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr">WALLET_LOCATION =
+   (SOURCE =
+     (METHOD = FILE)
+     (METHOD_DATA =
+       (<span class="bold">DIRECTORY = /home/charging/opt/ECE/oceceserver/config/brm_ssl_db_wallet/schema1</span>)
+       )
+   )</pre>
+                              </li>
+                           <li>
+                              
+                              <p>Set the permissions for the <span class="bold">ora_files</span> directory:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">chmod -R 775 ora_files/</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Copy the <span class="bold">ora_files</span> directory to the external PV mount
+                            location:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">cp -rf ora_files</span> <span class="italic">externalPvMountLocation</span></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-C8B7FAAC-FF01-418F-8BFA-C58C56A838FF" name="GUID-C8B7FAAC-FF01-418F-8BFA-C58C56A838FF"></a><h3 id="BRMNV-GUID-C8B7FAAC-FF01-418F-8BFA-C58C56A838FF" class="sect3">About Elastic Charging Engine
+        Volume Mounts</h3>
+               <div>
+                  <div class="infoboxnote" id="GUID-C8B7FAAC-FF01-418F-8BFA-C58C56A838FF__GUID-234CA08D-5F1E-47CB-A364-73DB4DB60122">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>You must use a provisioner that has ReadWriteMany access and sharing
+                between pods.</p>
+                     
+                  </div>
+                  <p>The ECE container requires Kubernetes volume mounts for third-party
+            libraries. The third-party volume mount shares the third-party libraries required by ECE
+            from the host system with the container file system. For the list of third-party
+            libraries to download, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMCM-GUID-26D34283-F3E9-4D7F-ABA1-8AE84D5C9A0E" target="_blank">ECE Software Compatibility</a>"</span> in <span class="italic">BRM
+                Compatibility Matrix</span>. Place the library files under the third-party volume
+            mount.
+                  </p>
+                  <p>The default configuration comes with a hostPath PersistentVolume. For more
+            information, see <span class="q">"<a href="https://kubernetes.io/docs/tasks/configure-pod-container/configure-persistent-volume-storage/" target="_blank">Configure a Pod to Use a
+                    PersistentVolume for Storage</a>"</span> in <span class="italic">Kubernetes Tasks</span>. 
+                  </p>
+                  <p>To use a different type of PersistentVolume, modify the
+                <span class="bold">oc-cn-ece-helm-chart/templates/ece-pvc.yaml</span> file.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-5BDB6874-CF0E-4692-AF96-E6639EDDE9B2" name="GUID-5BDB6874-CF0E-4692-AF96-E6639EDDE9B2"></a><h3 id="BRMNV-GUID-5BDB6874-CF0E-4692-AF96-E6639EDDE9B2" class="sect3">Loading Custom Diameter
+        AVP</h3>
+               <div>
+                  <p>To load custom Diameter AVPs into your ECE cloud native environment:</p>
+                  <ol id="GUID-5BDB6874-CF0E-4692-AF96-E6639EDDE9B2__OL_BB1_4SN_2QB">
+                     <li>
+                        
+                        <p>Create a <span class="bold">diameter</span> directory inside <span class="bold">external-pvc</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Move the custom AVP file, such as <span class="bold">dictionary_custom.xml</span>, to the
+                        <span class="bold">diameter</span> directory.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>If you need to load a custom AVP after ECE is set up, restart the
+                    diametergateway pod by doing the following:</p>
+                        
+                        <ol type="a" id="GUID-5BDB6874-CF0E-4692-AF96-E6639EDDE9B2__OL_M1K_QTN_2QB">
+                           <li>
+                              
+                              <p>Increment the
+                                <span class="bold">diametergateway.diametergatewayList.</span><span class="bold">.restartCount</span> key
+                            by 1.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm upgrade</span> command to update the release.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1" name="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1"></a><h3 id="BRMNV-GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1" class="sect3">Generating CDRs for Unrated
+        Events</h3>
+               <div>
+                  <div class="section">
+                     
+                     <p>By default, the httpgateway pod sends all 5G usage requests to the ecs
+                pod for online and offline charging.</p>
+                     
+                     <p>You can configure httpgateway to convert some 5G usage requests into
+                call detail record (CDR) files based on the charging type. You can then send the CDR
+                files to roaming partners, a data warehousing system, or legacy billing systems for
+                rating. For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMCH-GUID-AD3DFE98-D873-40D5-8EBD-57004CCCC232" target="_blank">About Generating CDRs</a>"</span> in <span class="italic">ECE Implementing
+                    Charging</span>.
+                     </p>
+                     
+                     <p>You use the following to generate CDRs:</p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__UL_S1V_KDH_XWB">
+                        <li>
+                           
+                           <p>httpgateway pod</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>cdrgateway pod</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>cdrFormatter pod</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>CDR database</p>
+                           
+                        </li>
+                     </ul>
+                     
+                     <p>The cdrgateway and cdrFormatter pods can be scaled together, with one
+                each per schema, or independently of the schemas. For more information, see <span class="q">"<a href="configuring-ece-services.html#GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288">Scaling the cdrgateway and cdrFormatter Pods</a>"</span>.
+                     </p>
+                     
+                     <p>For details about the CDR format, see "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMCP-GUID-005316BF-5685-4EEC-B4C1-C149B7C28AA3" target="_blank">CHF-CDR Format</a>" in <span class="italic">ECE 5G CHF Protocol
+                    Implementation Conformance Statement</span>.
+                     </p>
+                     
+                  </div>
+                  <div class="section">
+                     
+                     <p>To set up ECE cloud native to generate CDRs:</p>
+                     
+                     <ol id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__OL_SCY_GVY_WWB">
+                        <li>
+                           
+                           <p>Configure your httpgateway pod to do the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__UL_DDB_LWY_WWB">
+                              <li>
+                                 
+                                 <p>Generate CDRs (set <span class="bold">cdrGenerationEnabled</span> to
+                                    <span class="bold">true</span>).
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Route offline charging requests to the ecs pod for
+                                rating (set <span class="bold">rateOfflineCDRinRealtime</span> to <span class="bold">true</span>) or to
+                                the cdrgateway pod for generating CDRs (set
+                                    <span class="bold">rateOfflineCDRinRealtime</span> to <span class="bold">false</span>).
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Route online charging requests to the ecs pod for rating
+                                (set <span class="bold">generateCDRsForOnlineRequests</span> to <span class="bold">false</span>) or to the
+                                cdrgateway pod for generating CDRs (set
+                                    <span class="bold">generateCDRsForOnlineRequests</span> to <span class="bold">true</span>).
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure the cdrgateway pod to connect to the CDR database and
+                        do the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__UL_LV4_GXY_WWB">
+                              <li>
+                                 
+                                 <p>Generate individual CDR records for each request (set
+                                    <span class="bold">individualCdr</span> to <span class="bold">true</span>) or aggregate multiple
+                                requests into a CDR record based on trigger criteria (set
+                                    <span class="bold">individualCdr</span> to <span class="bold">false</span>). For information about the
+                                trigger criteria, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMCH-GUID-BD27E851-EAAC-4DBE-B818-A6B7AF4CF686" target="_blank">About Trigger
+                                        Types</a>"</span> in <span class="italic">ECE Implementing Charging</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Store CDR records in an Oracle NoSQL database (set
+                                    <span class="bold">isNoSQLConnection</span> to <span class="bold">true</span>) or in an Oracle
+                                database (set <span class="bold">isNoSQLConnection</span> to <span class="bold">false</span>).
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure the cdrFormatter pod to do the following: </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__UL_XKF_CYY_WWB">
+                              <li>
+                                 
+                                 <p>Retrieve batches of CDR records from the CDR database and
+                                pass them to a specified cdrFormatter plug-in for processing.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Purge processed CDR records from the CDR database older
+                                than a specified number of days (configured in
+                                <span class="bold">retainDuration</span>).
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Purge orphan CDR records from the CDR database.</p>
+                                 
+                                 <p>Orphan CDR records are incomplete ones that are older
+                                than a specified number of seconds (configured in
+                                    <span class="bold">cdrOrphanRecordCleanupAgeInSec</span>). Orphan CDR records can
+                                be created when your ECE system goes down due to maintenance or
+                                failure.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure the cdrFormatter plug-in to do the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__UL_OJC_BVK_1XB">
+                              <li>
+                                 
+                                 <p>Write a specified number of CDR records to each CDR file (set
+                                    <span class="bold">maxCdrCount</span> to the maximum number).
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Create JSON-formatted CDR files and then store them in
+                                your file system (set <span class="bold">enableDiskPersistence</span> to <span class="bold">true</span>)
+                                or send them to your Kafka messaging service (set
+                                    <span class="bold">enableKafkaIntegration</span> to <span class="bold">true</span>).
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                     </ol>
+                     
+                  </div>
+                  <div class="section">
+                     
+                     <p>To generate CDRs in ECE cloud native, you configure the following entries
+                in your <span class="bold">override-values.yaml</span> file. This example configures:
+                     </p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-AA8CE0F8-2BB1-498A-85D8-548B4F0341D1__UL_QNT_NJZ_WWB">
+                        <li>
+                           
+                           <p>httpgateway to route both online and offline charging requests to
+                        cdrgateway. </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>cdrgateway to aggregate multiple requests into a CDR record and
+                        then store it in an Oracle NoSQL database. </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>cdrFormatter to retrieve CDR records in batches of 2500 from the
+                        Oracle NoSQL database and then send them to the default plug-in module.
+                        Immediately after CDR records are retrieved, cdrFormatter purges them from
+                        the database. It would also purge orphan records older than 200 seconds from
+                        the database.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The cdrFormatter plug-in to create CDR files with a maximum of
+                        20000 CDR records and an <span class="bold">.out</span> file name extension. It would store
+                        them in your file system in the path <span class="bold">/home/charging/cdr_input</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <pre class="oac_no_warn" dir="ltr">cdrFormatter:
+ cdrFormatterList:
+   - schemaNumber: "1"
+     replicas: 1
+     coherenceMemberName: "cdrformatter1"
+     jmxEnabled: true
+     jvmGCOpts: "-XX:+UnlockExperimentalVMOptions  -XX:+AlwaysPreTouch -XX:G1RSetRegionEntries=2048 -XX:ParallelGCThreads=10 -XX:+ParallelRefProcEnabled    -XX:MetaspaceSize=100M -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+PrintTenuringDistribution -XX:+PrintAdaptiveSizePolicy -XX:-UseGCLogFileRotation -XX:+UseG1GC -XX:NumberOfGCLogFiles=99"
+     jvmOpts: "-Xms16g -Xmx20g -Dece.metrics.http.service.enabled=true"
+     cdrFormatterConfiguration:
+       name: "cdrformatter1"
+       clusterName: "BRM"
+       primaryInstanceName: "cdrformatter1"
+       partition: "1"
+       isNoSQLConnection: "true"
+       noSQLConnectionName: "noSQLConnection"
+       connectionName: "oraclePersistence1brm"
+       threadPoolSize: "6"
+       retainDuration: "0"
+       ripeDuration: "60"
+       checkPointInterval: "6"
+       maxPersistenceCatchupTime: "0"
+       pluginPath: "ece-cdrformatter.jar"       
+       pluginType: "oracle.communication.brm.charging.cdr.formatterplugin.internal.SampleCdrFormatterCustomPlugin"       
+       pluginName: "cdrFormatterPlugin1"
+       noSQLBatchSize: "2500"
+       cdrStoreFetchSize: "2500"
+       cdrOrphanRecordCleanupAgeInSec:"200"
+       cdrOrphanRecordCleanupSleepIntervalInSec: "200"
+       enableIncompleteCdrDetection: "false"       
+ 
+cdrgateway:
+  cdrgatewayList:
+    - coherenceMemberName: "cdrgateway1"
+      replicas: 6
+      jmxEnabled: true
+      jvmGCOpts: "-XX:+UnlockExperimentalVMOptions  -XX:+AlwaysPreTouch -XX:G1RSetRegionEntries=2048 -XX:ParallelGCThreads=10 -XX:+ParallelRefProcEnabled    -XX:MetaspaceSize=100M -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+PrintTenuringDistribution -XX:+PrintAdaptiveSizePolicy -XX:-UseGCLogFileRotation -XX:+UseG1GC -XX:NumberOfGCLogFiles=99"
+      jvmJMXOpts: "-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.local.only=false"
+      jvmCoherenceOpts: "-Dpof.config=charging-pof-config.xml -Dcoherence.override=charging-coherence-override-dev.xml  -Dcoherence.security=false -Dsecure.access.name=admin"
+      jvmOpts: "-Xms6g -Xmx8g -Dece.metrics.http.service.enabled=true -DcdrServerCorePoolSize=64 -Dserver.sockets.metrics.bind-address=0.0.0.0 -Dece.metrics.http.port=19612"
+      restartCount: "0"
+      cdrGatewayConfiguration:
+        name: "cdrgateway1"
+        clusterName: "BRM"
+        primaryInstanceName: "cdrgateway1"
+        schemaNumber: "1"
+        isNoSQLConnection: "true"
+        noSQLConnectionName: "noSQLConnection"
+        connectionName: "oraclePersistence1"
+        cdrPort: "8084"
+        cdrHost: "ece-cdrgatewayservice"
+        individualCdr: "false"
+        cdrServerCorePoolSize: "32"
+        cdrServerMaxPoolSize: "256"
+        enableIncompleteCdrDetection: "false"
+        retransmissionDuplicateDetectionEnabled: "false"
+ 
+httpgateway:
+   cdrGenerationEnabled: "true"
+   cdrGenerationStandaloneMode: "true"
+   rateOfflineCDRinRealtime: "false"   
+   generateCDRsForOnlineRequests: "true"
+   httpgatewayList:
+      - coherenceMemberName: "httpgateway1"
+        replicas: 8
+        maxreplicas: 8
+        jvmGCOpts: "-XX:+AlwaysPreTouch -XX:G1RSetRegionEntries=2048 -XX:ParallelGCThreads=10 -XX:+ParallelRefProcEnabled    -XX:MetaspaceSize=100M -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+PrintTenuringDistribution -XX:+PrintAdaptiveSizePolicy -XX:-UseGCLogFileRotation -XX:+UseG1GC -XX:NumberOfGCLogFiles=99"
+        jvmOpts: "-Xms10g -Xmx14g -Djava.net.preferIPv4Addresses=true -Dece.metrics.http.service.enabled=true -Dserver.sockets.metrics.bind-address=0.0.0.0 -Dece.metrics.http.port=19612"
+        httpGatewayConfiguration:
+           name: "httpgateway1"
+           processingThreadPoolSize: "200"
+           processingQueueSize: "32768"
+           kafkaBatchSize: "10"
+ 
+   connectionConfigurations:
+         OraclePersistenceConnectionConfigurations:
+              retryCount: "1"
+              retryInterval: "1"
+              maxStmtCacheSize: "100"
+              connectionWaitTimeout: "3000"
+              timeoutConnectionCheckInterval: "3000"
+              inactiveConnectionTimeout: "3000"
+              databaseConnectionTimeout: "6000"
+              persistenceInitialPoolSize: "4"
+              persistenceMinPoolSize: "4"
+              persistenceMaxPoolSize: "20"
+              reloadInitialPoolSize: "0"
+              reloadMinPoolSize: "0"
+              reloadMaxPoolSize: "20"
+              ratedEventFormatterInitialPoolSize: "6"
+              ratedEventFormatterMinPoolSize: "6"
+              ratedEventFormatterMaxPoolSize: "24"
+
+charging:
+   cdrFormatterPlugins:
+     cdrFormatterPluginConfigurationList:
+       cdrFormatterPluginConfiguration:
+         name: "cdrFormatterPlugin1"
+         tempDirectoryPath: "/tmp/tmp"
+         doneDirectoryPath: "/home/charging/cdr_input"
+         doneFileExtension: ".out"
+         enableKafkaIntegration: "false"
+         enableDiskPersistence: "true"
+         maxCdrCount: "20000"
+         staleSessionCauseForRecordClosingString: "PARTIAL_RECORD"
+         enableStaleSessionCleanupCustomField: "false"</pre>
+                     </div>
+               </div>
+               <div class="sect3"><a id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288" name="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288"></a><h4 id="BRMNV-GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288" class="sect4">Scaling the cdrgateway and
+        cdrFormatter Pods</h4>
+                  <div>
+                     <p>To increase performance and throughput, you can scale the cdrgateway and
+            cdrFormatter pods together, with one each per schema, or scale them independently of the
+            schemas.</p>
+                     <p><a href="configuring-ece-services.html#GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__FIG_RL5_WRR_TWB">Figure 10-1</a> shows an example of scaled cdrgateway and cdrFormatter pods that have
+            CDR storage in an Oracle Database. This example contains: 
+                     </p>
+                     <ul style="list-style-type: disc;" id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__UL_GVQ_WNM_5WB">
+                        <li>
+                           
+                           <p>One cdrgateway multi-replica deployment for all ECE schemas. All
+                    cdrgateway replicas have a single CDR Gateway service acting as a front end to
+                    httpgateway. </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>One cdrFormatter single-replica deployment for each ECE schema. Each
+                    cdrFormatter reads persisted CDRs from its associated ECE schema. </p>
+                           
+                        </li>
+                     </ul>
+                     <p>httpgateway forwards CDR requests to cdrgateway replicas in round-robin
+            fashion. In this example, cdrgateway replicas 1-0, 1-1, and 1-2 persist CDRs in schema 1
+            tables, and replicas 1-3, 1-4, and 1-5 persist CDRs in schema 2 tables.</p>
+                     <div class="figure" id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__FIG_RL5_WRR_TWB">
+                        <p class="titleinfigure">Figure 10-1 Scaled Architecture with an Oracle
+                Database</p><br><div class="imageleft"><img class="imageleft" id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__IMAGE_CRT_ZRR_TWB" height="384" width="1203" src="img/cdr-gateway-scaledb.gif" alt="Description of Figure 10-1 follows" title="Description of Figure 10-1 follows" longdesc="img_text/cdr-gateway-scaledb.html"><br><a href="img_text/cdr-gateway-scaledb.html">Description of "Figure 10-1 Scaled Architecture with an Oracle
+                Database"</a></div><br></div>
+                     <p><a href="configuring-ece-services.html#GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__FIG_NV2_1JM_5WB">Figure 10-2</a> shows an example of scaled cdrgateway and cdrFormatter pods that have
+            CDR storage in an Oracle NoSQL Database. This example contains: 
+                     </p>
+                     <ul style="list-style-type: disc;" id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__UL_UTL_L4M_5WB">
+                        <li>
+                           
+                           <p>One cdrgateway multi-replica deployment for all ECE schemas. All
+                    cdrgateway replicas have a single CDR Gateway service acting as a front end to
+                    the httpgateway. </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>One cdrFormatter single-replica deployment for each major key
+                    partition in the ECE schema. Each cdrFormatter reads persisted CDRs from its
+                    associated partition.</p>
+                           
+                        </li>
+                     </ul>
+                     <div class="figure" id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__FIG_NV2_1JM_5WB">
+                        <p class="titleinfigure">Figure 10-2 Scaled Architecture with a NoSQL
+                Database</p><br><div class="imageleft"><img class="imageleft" id="GUID-6BB0371A-12C4-4084-BCEB-A1E3D7A43288__IMAGE_YWZ_1KM_5WB" height="340" width="1099" src="img/cdr-gateway-scale-nosql.gif" alt="Description of Figure 10-2 follows" title="Description of Figure 10-2 follows" longdesc="img_text/cdr-gateway-scale-nosql.html"><br><a href="img_text/cdr-gateway-scale-nosql.html">Description of "Figure 10-2 Scaled Architecture with a NoSQL
+                Database"</a></div><br></div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-16DA870E-DE92-42D0-9029-B41F4945889D" name="GUID-16DA870E-DE92-42D0-9029-B41F4945889D"></a><h3 id="BRMNV-GUID-16DA870E-DE92-42D0-9029-B41F4945889D" class="sect3">Configuring ECE to Support Prepaid
+        Usage Overage</h3>
+               <div>
+                  <p>You can configure ECE cloud native to capture any overage amounts by prepaid
+            customers during an active session, which can help you prevent revenue leakage. If the
+            network reports that the number of used units during a session is greater than a
+            customer's available allowance, ECE cloud native charges the customer up to the
+            available allowance. It then creates an overage record with information about the
+            overage amount and sends it to the ECE Overage topic. You can create a custom solution
+            for reprocessing the overage amount later on.</p>
+                  <p>For example, assume a customer has a prepaid balance of 100 minutes, but
+            uses 130 minutes during a session. ECE cloud native would charge the customer for 100
+            minutes, create an overage record for the remaining 30 minutes of usage, and then write
+            the overage topic to the ECE Overage Kafka topic.</p>
+                  <p>When the prepaid usage overage is disabled, ECE cloud native charges the customer for the
+            full amount regardless of the amount of funds in the customer's balance.</p>
+                  <p>To configure ECE cloud native to support prepaid usage overage, do the following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-16DA870E-DE92-42D0-9029-B41F4945889D__UL_FT4_BBG_GXB">
+                     <li>
+                        
+                        <p>Ensure that ECE cloud native is connected to your Kafka Server</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable ECE cloud native to support prepaid usage overage</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create an ECE Overage topic in your Kafka Server</p>
+                        
+                     </li>
+                  </ul>
+                  <div class="p">To do so, set the following keys in your <span class="bold">override-values.yaml</span> file for
+                <span class="bold">oc-cn-helm-chart</span>:
+                     <ul style="list-style-type: disc;" id="GUID-16DA870E-DE92-42D0-9029-B41F4945889D__UL_JB3_31G_GXB">
+                        <li>
+                           
+                           <p><span class="bold">charging.kafkaConfigurations.kafkaConfigurationList.*</span>: Specify how to
+                        connect ECE to your Kafka Server.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">charging.server.checkReservationOverImpact</span>: Set this to
+                        <span class="bold">true</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">charging.kafkaConfigurations.kafkaConfigurationList.overageTopicName</span>:
+                        Set this to the name of the Kafka topic where ECE will publish overage
+                        records.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-752C26E4-C2E6-43BA-8D19-C98F2C72B6E1" name="GUID-752C26E4-C2E6-43BA-8D19-C98F2C72B6E1"></a><h3 id="BRMNV-GUID-752C26E4-C2E6-43BA-8D19-C98F2C72B6E1" class="sect3">Recording Failed ECE Usage
+        Requests</h3>
+               <div>
+                  <p>ECE cloud native may occasionally fail to process usage requests. For
+            example, a data usage request could fail because a customer has insufficient funds. You
+            can configure ECE cloud native to publish details about failed usage requests, such as
+            the user ID and request payload, to the ECE failure topic in your Kafka server. Later
+            on, you can reprocess the usage requests or view the failure details for analysis and
+            reporting.</p>
+                  <p>To configure ECE cloud native to record failed ECE usage requests:</p>
+                  <ul style="list-style-type: disc;" id="GUID-752C26E4-C2E6-43BA-8D19-C98F2C72B6E1__UL_FT4_BBG_GXB">
+                     <li>
+                        
+                        <p>Ensure that ECE cloud native is connected your Kafka Server</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable the recording of failed ECE usage requests</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create an ECE failure topic in your Kafka Server</p>
+                        
+                     </li>
+                  </ul>
+                  <div class="p">To do so, set the following keys in your <span class="bold">override-values.yaml</span> file
+            for <span class="bold">oc-cn-helm-chart</span>:
+                     <ul style="list-style-type: disc;" id="GUID-752C26E4-C2E6-43BA-8D19-C98F2C72B6E1__UL_JB3_31G_GXB">
+                        <li>
+                           
+                           <p><span class="bold">charging.kafkaConfigurations.kafkaConfigurationList.*</span>:
+                        Specify how to connect ECE to your Kafka Server.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">charging.kafkaConfigurations.kafkaConfigurationList.persistFailedRequestsToKafkaTopic</span>:
+                        Set this to <span class="bold">true</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">charging.kafkaConfigurations.kafkaConfigurationList.failureTopicName</span>:
+                        Set this to the name of the topic that stores information about failed ECE
+                        usage requests.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-FDBEF3FB-2553-48B3-992A-A3D5C22825AD" name="GUID-FDBEF3FB-2553-48B3-992A-A3D5C22825AD"></a><h3 id="BRMNV-GUID-FDBEF3FB-2553-48B3-992A-A3D5C22825AD" class="sect3">Loading BRM Configuration XML
+        Files</h3>
+               <div>
+                  <p>BRM is configured by using the <span class="bold">pin_notify</span> and
+                                <span class="bold">payloadconfig_ece_sync.xml</span> files. To ensure that the BRM pod
+                        can access these files for configuring the EAI Java Server (eai_js), they
+                        are exposed through the brm_config PVC within the pricingupdater pod. When
+                        new metadata is synchronized with ECE, if there are updates to the payload
+                        configuration file, it will create a new file in the location which can be
+                        accessed and configured in BRM.
+                  </p>
+                  <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMCH-GUID-990B3EDA-0CE3-404D-856B-36CD3E06A9B5" target="_blank">Enabling Real-Time
+                                        Synchronization of BRM and ECE Customer Data
+                                Updates</a>"</span> in <span class="italic">ECE Implementing Charging</span>.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-6CDC8883-B61B-416B-BAA0-60939010C339" name="GUID-6CDC8883-B61B-416B-BAA0-60939010C339"></a><h3 id="BRMNV-GUID-6CDC8883-B61B-416B-BAA0-60939010C339" class="sect3">Setting Up Notification Handling
+        in ECE</h3>
+               <div>
+                  <p>You can configure ECE cloud native to send notifications to a client
+            application or an external application during an online charging session. For example,
+            ECE cloud native could send a notification when a customer has breached a credit
+            threshold or when a customer needs to request reauthorization.</p>
+                  <p>You can set up ECE cloud native to send notifications by using either Apache Kafka topics
+            or Oracle WebLogic queues:</p>
+                  <ul style="list-style-type: disc;" id="GUID-6CDC8883-B61B-416B-BAA0-60939010C339__UL_TSY_NZT_CPB">
+                     <li>
+                        
+                        <p><a href="configuring-ece-services.html#GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C">Creating an Apache Kafka Notification Topic</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="configuring-ece-services.html#GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A">Creating an Oracle WebLogic Notification Queue</a></p>
+                        
+                     </li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C" name="GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C"></a><h4 id="BRMNV-GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C" class="sect4">Creating an Apache Kafka
+        Notification Topic</h4>
+                  <div>
+                     <p>To create notification topics in Apache Kafka:</p>
+                     <ol id="GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C__OL_LYH_Y4X_KLB">
+                        <li>
+                           
+                           <p>Create these Kafka topics either in the Kafka <span class="bold">entrypoint.sh</span>
+                    script or after the Kafka pod is ready:
+                           </p>
+                           
+                           
+                           <ul style="list-style-type: disc;" id="GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C__UL_YKQ_BPX_KLB">
+                              <li>
+                                 
+                                 <p><span class="bold">kafka.topicName</span>: ECENotifications
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">kafka.suspenseTopicName</span>: ECESuspenseQueue
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the ZooKeeper runtime ConfigMap, set the
+                        <span class="bold">ece-zookeeper-0.ece-zookeeper.</span><span class="italic">ECENameSpace</span><span class="bold">.svc.cluster.local</span>
+                    key to the name of the Kafka Cluster.
+                           </p>
+                           
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set these Kafka and ZooKeeper-related environment variables appropriately:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C__UL_ENY_MPX_KLB">
+                              <li>
+                                 
+                                 <p><span class="bold">KAFKA_PORT</span>: Set this to the port number in which
+                            Apache Kafka is up and running.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">KAFKA_HOST_NAME</span>: Set this to the host name of the
+                            machine in which Apache Kafka is up and running. If it contains multiple
+                            Kafka brokers, create a comma-separated list.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">REPLICATION_FACTOR</span>: Set this to the number of topic
+                            replications to create.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">PARTITIONS</span>: Set this to the total number of Kafka
+                            partitions to create in your topics. The recommended number to create is
+                            calculated as follows: 
+                                 </p>
+                                 
+                                 <p>[(Max Diameter Gateways * Max Peers Per Gateway) + (1 for
+                            BRM Gateway) + Internal Notifications]</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">TOPIC_NAME</span>: Set this to <span class="bold">ECENotifications</span>. This
+                            is the name of the Kafka topic where ECE will publish notifications. 
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">SUSPENSE_TOPIC_NAME</span>: Set this to
+                                <span class="bold">ECESuspenseQueue</span>. This is the name of the Kafka topic where
+                            BRM will publish failed notifications and will retry later.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ZK_CLUSTER</span>: Set this to the name of your ZooKeeper
+                            cluster. This should match the value you set in step 2.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ZK_CLIENT_PORT</span>: Set this to the port number in which
+                            ZooKeeper listens for client connections.
+                                 </p>
+                                 
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ZK_SERVER_PORT</span>: Set this to the port number of the
+                            ZooKeeper server.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Ensure that the Kafka and ZooKeeper pods are in a READY state.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set these keys in your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-7C2D8D29-377F-4E7D-8F93-AF61AB18EA0C__UL_VRW_2QX_KLB">
+                              <li>
+                                 
+                                 <p><span class="bold">charging.server.kafkaEnabledForNotifications</span>: Set this to
+                                <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">charging.server.kafkaConfigurations.name</span>: Set this to the name of
+                            your ECE cluster.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold"><span class="bold">charging.server.kafkaConfigurations.</span>hostname</span>:
+                            Set this to the host name of the machine on which Kafka is up and
+                            running.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">charging.server.kafkaConfigurations.</span><span class="bold">topicName</span>:
+                            Set this to <span class="bold">ECENotifications</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold"><span class="bold">charging.server.kafkaConfigurations.</span>suspenseTopicName</span>:
+                            Set this to <span class="bold">ECESuspenseQueue</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Install the ECE cloud native service by entering this command from the
+                        <span class="bold">helmcharts</span> directory:
+                           </p>
+                           
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></pre>
+                           </li>
+                     </ol>
+                     <p>The notification topics are created in Apache Kafka.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A" name="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A"></a><h4 id="BRMNV-GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A" class="sect4">Creating an Oracle WebLogic
+        Notification Queue</h4>
+                  <div>
+                     <p> To create notification queues and topics in Oracle WebLogic:</p>
+                     <ol id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__OL_CC3_FXX_BPB">
+                        <li>
+                           
+                           <p>Ensure the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__UL_OYV_S3Y_BPB">
+                              <li>
+                                 
+                                 <p>Oracle WebLogic is running in your Kubernetes cluster.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>A separate WebLogic domain for the ECE Notification queues
+                            has been created.</p>
+                                 
+                                 <div class="infoboxnote" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__GUID-1DD00633-7277-4542-9307-3494E5DE9E61">
+                                    <p class="notep1">Note:</p>
+                                    
+                                    <p>Do not create your ECE notification queues in an existing WebLogic
+                                domain. For example, do not use the Billing Care, Business
+                                Operations Center, PDC, or Billing Care REST API domains.</p>
+                                    
+                                 </div>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>The following third-party libraries are in the <span class="bold">3rdparty_jars</span>
+                            directory inside <span class="bold">external-pvc</span>:
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__UL_G2R_QRN_2QB">
+                                    <li>
+                                       
+                                       <p><span class="bold">external-pvc</span>:
+                                        <span class="bold">com.oracle.weblogic.beangen.general.api.jar</span></p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">wlthint3client.jar</span></p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>For SSL-enabled WebLogic in a disaster recovery environment, move a
+                            common JKS certificate file for all sites to the <span class="bold">ece_ssl_keystore</span>
+                            directory inside <span class="bold">external-pvc</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Create an <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the following keys in your <span class="bold">override-values.yaml</span> file:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__UL_CM4_MXX_BPB">
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">secretEnv.JMSQUEUEPASSWORD</span> key to the WebLogic user
+                            password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>If WebLogic SSL is enabled, set the <span class="bold">secretEnv.NOTIFYEVENTKEYPASS</span>
+                            key to the KeyStore password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">job.jmsconfig.runjob </span>key<span class="bold"> </span>to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>If the job needs to create the ECE JMS module and subdeployment, set
+                                the<span class="bold"> job.jmsconfig.preCreateJmsServerAndModule</span> key to
+                                <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">charging.server.weblogic.jmsmodule</span> key to <span class="bold">ECE</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">charging.server.weblogic.subdeployment</span> key to
+                                <span class="bold">ECEQueue</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">charging.server.kafkaEnabledForNotifications</span> key to
+                                <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In the <span class="bold">JMSConfiguration</span> section, set the <span class="bold">HostName</span>,
+                                <span class="bold">Port</span>, <span class="bold">Protocol</span>, <span class="bold">ConnectionURL</span>, and
+                                <span class="bold">KeyStoreLocation</span> keys to the appropriate values for your
+                            system.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For more information about these keys, see <a href="configuring-ece-services.html#GUID-D764CCB5-9443-4409-9677-8674573BEC45__TABLE_MBW_JBL_T3B" title="This table lists the ECE keys to add to your override-values.yaml file.">Table 10-1</a>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy the SSL certificate file (<span class="bold">client.jks</span>) to the <span class="bold">ece_ssl_keystore</span>
+                    directory in the external PVC.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Install the ECE cloud native service by entering this command from the
+                        <span class="bold">helmcharts</span> directory:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></pre>
+                           </li>
+                     </ol>
+                     <p>The following are created in the ECE domain of your WebLogic Server:</p>
+                     <ul style="list-style-type: disc;" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__UL_S5L_YVR_2PB">
+                        <li>
+                           
+                           <p>A WebLogic notification topic named <span class="bold">NotificationTopic</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>A WebLogic notification queue named <span class="bold">SuspenseQueue</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>A WebLogic connection factory named <span class="bold">NotificationFactory</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p>Next, configure the connection factory resource so your clients can connect
+            to the ECE notification queues and topics in Oracle WebLogic.</p>
+                     <p>To configure the connection factory resource:</p>
+                     <ol id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__OL_Y3L_3YX_BPB">
+                        <li>
+                           
+                           <p>On the WebLogic Server in which the JMS ECE notification queue
+                    resides, sign in to WebLogic Server Administration Console.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the <span class="bold">Domain Structure</span> tree, expand <span class="bold">Services</span>, expand
+                        <span class="bold">Messaging</span>, and then click <span class="bold">JMS Modules</span>.
+                           </p>
+                           
+                           <p>The Summary of JMS Modules page appears.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the <span class="bold">JMS Modules</span> table, click on the name <span class="bold">ECE</span>.
+                           </p>
+                           
+                           <p>The Settings for ECE page appears.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the <span class="bold">Summary of Resources</span> table, click on the name
+                        <span class="bold">NotificationFactory</span>.
+                           </p>
+                           
+                           <p>The Settings for NotificationFactory page appears.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click the <span class="bold">Configuration</span> tab, and then click the <span class="bold">Client</span>
+                    tab.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>On the <span class="bold">Client</span> page, do the following:
+                           </p>
+                           
+                           <ol type="a" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__OL_QPT_JYX_BPB">
+                              <li>
+                                 
+                                 <p>In <span class="bold">Client ID Policy</span>, select <span class="bold">Unrestricted</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In <span class="bold">Subscription Sharing Policy</span>, select
+                            <span class="bold">Sharable</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In <span class="bold">Reconnect Policy</span>, select <span class="bold">None</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Click <span class="bold">Save</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Click the <span class="bold">Transactions</span> tab.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>On the <span class="bold">Transactions</span> page, do the following:
+                           </p>
+                           
+                           <ol type="a" id="GUID-0B6E3EE0-E3EF-42B8-A1E7-0DC7FF15537A__OL_OPB_4TR_2PB">
+                              <li>
+                                 
+                                 <p>In <span class="bold">Transaction Timeout</span>, enter <span class="bold">2147483647</span> which
+                            is the maximum timeout value.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Click <span class="bold">Save</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                     </ol>
+                     <p>For more information, see <span class="italic"><a href="https://docs.oracle.com/middleware/12213/wls/WLACH/index.html" target="_blank">Oracle WebLogic Administration
+                    Console Online Help</a></span>.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D" name="GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D"></a><h3 id="BRMNV-GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D" class="sect3">Configuring ECE for a Multischema
+        BRM Environment</h3>
+               <div>
+                  <p>If your BRM database contains multiple schemas, you must configure ECE to connect to each
+            schema.</p>
+                  <p>To configure ECE for a BRM multischema database:</p>
+                  <ol id="GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D__OL_CKD_LVM_QNB">
+                     <li>
+                        
+                        <p>Open your <span class="bold">override-values.yaml</span> file for the <span class="bold">oc-cn-ece-helm-chart</span>
+                    chart.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Specify the password for accessing each schema in the BRM database. To do so,
+                    configure these keys for each schema:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D__UL_DKD_LVM_QNB">
+                           <li>
+                              
+                              <p><span class="bold">secretEnv.BRMDATABASEPASSWORD.schema</span>: Set this to the schema
+                            number. Enter <span class="bold">1</span> for the primary schema, <span class="bold">2</span> for the
+                            secondary schema, and so on.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">secretEnv.BRMDATABASEPASSWORD.PASSWORD</span>: Set this to the schema
+                            password.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>This shows example settings for two schemas:</p>
+                        <pre class="oac_no_warn" dir="ltr">secretEnv:
+   BRMDATABASEPASSWORD:   
+      - schema: 1     
+        PASSWORD: <span class="italic">Password</span>   
+      - schema: 2     
+        PASSWORD: <span class="italic">Password</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Configure a customerUpdater pod for each schema. To do so, add a
+                        <span class="bold">-schemaNumber</span> list for each schema. In the list:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-D346D9FE-6B82-4BCC-BAAD-11515C5F8C5D__UL_AW2_XTS_QNB">
+                           <li>
+                              
+                              <p>Set the <span class="bold">SchemaNumber</span> key to <span class="bold">1</span> for the primary schema,
+                                <span class="bold">2</span> for the secondary schema, and so on.
+                              </p>
+                              
+                           </li>
+                           <li>Set the <span class="bold">amtAckQueueName</span> key to the fully qualified name of the
+                        acknowledgment queue to which the <span class="bold">pin_amt</span> utility listens to Account
+                        Migration Manager (AMM)-related acknowledgment events. The value is in the
+                        format <span class="italic">primarySchema</span><span class="bold">.ECE_AMT_ACK_QUEUE</span>, where
+                            <span class="italic">primarySchema</span> is the name of the primary schema. 
+                           </li>
+                           <li>
+                              
+                              <p>Set the <span class="bold">hostName</span> and <span class="bold">jdbcUrl</span> keys to their corresponding
+                            values for each schema.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>This shows example settings for two schemas:</p>
+                        <pre class="oac_no_warn" dir="ltr">customerUpdater:
+   customerUpdaterList:
+      - schemaNumber: "1"
+        coherenceMemberName: "customerupdater1"
+        replicas: 1
+        jmxEnabled: true
+        coherencePort: ""
+        jvmGCOpts: ""
+        jvmJMXOpts: ""
+        jvmCoherenceOpts: ""
+        jvmOpts: ""
+        jmxport: ""
+        restartCount: "0"
+        oracleQueueConnectionConfiguration:
+           name: "customerupdater1"
+           gatewayName: "customerupdater1"
+           hostName: ""
+           port: "1521"
+           sid: "pindb"
+           userName: "pin"
+           jdbcUrl: ""
+           queueName: "IFW_SYNC_QUEUE"
+           suspenseQueueName: "ECE_SUSPENSE_QUEUE"
+           ackQueueName: "ECE_ACK_QUEUE"
+           amtAckQueueName: "pin0101.ECE_AMT_ACK_QUEUE"
+           batchSize: "1"
+           dbTimeout: "900"
+           retryCount: "10"
+           retryInterval: "60"
+           walletLocation: "/home/charging/wallet/ecewallet/"
+ 
+      - schemaNumber: "2"
+        coherenceMemberName: "customerupdater2"
+        replicas: 1
+        jmxEnabled: true
+        coherencePort: ""
+        jvmGCOpts: ""
+        jvmJMXOpts: ""
+        jvmCoherenceOpts: ""
+        jvmOpts: ""
+        jmxport: ""
+        oracleQueueConnectionConfiguration:
+           name: "customerupdater2"
+           gatewayName: "customerupdater2"
+           hostName: ""
+           port: "1521"
+           sid: "pindb"
+           userName: "pin"
+           jdbcUrl: ""
+           queueName: "IFW_SYNC_QUEUE"
+           suspenseQueueName: "ECE_SUSPENSE_QUEUE"
+           ackQueueName: "ECE_ACK_QUEUE"
+           amtAckQueueName: "pin0101.ECE_AMT_ACK_QUEUE"
+           batchSize: "1"
+           dbTimeout: "900"
+           retryCount: "10"
+           retryInterval: "60"
+           walletLocation: "/home/charging/wallet/ecewallet/"</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Configure a ratedEventFormatter pod for processing rated events
+                    belonging to each BRM schema. To do so, add a <span class="bold">-schemaNumber</span> list for each
+                    schema. In the list, set the <span class="bold">schemaNumber</span> and <span class="bold">partition</span> keys to
+                        <span class="bold">1</span> for the primary schema, <span class="bold">2</span> for the secondary schema, and so
+                    on.
+                        </p>
+                        
+                        <p>This shows example settings for two schemas:</p>
+                        <pre class="oac_no_warn" dir="ltr">ratedEventFormatter:
+   ratedEventFormatterList:
+      - schemaNumber: "1"
+        replicas: 1
+        coherenceMemberName: "ratedeventformatter1"
+        jmxEnabled: true
+        coherencePort:
+        jvmGCOpts: ""
+        jvmJMXOpts: ""
+        jvmCoherenceOpts: ""
+        jvmOpts: ""
+        jmxport: ""
+        restartCount: "0"
+        ratedEventFormatterConfiguration:
+           name: "ratedeventformatter1"
+           primaryInstanceName: "ratedeventformatter1"
+           partition: "1"
+           noSQLConnectionName: "noSQLConnection"
+           connectionName: "oraclePersistence1"
+           threadPoolSize: "6"
+           retainDuration: "0"
+           ripeDuration: "600"
+           checkPointInterval: "6"
+           maxPersistenceCatchupTime: "60"
+           siteName: ""
+           pluginPath: "ece-ratedeventformatter.jar"
+           pluginType: "oracle.communication.brm.charging.ratedevent.formatterplugin.internal.BrmCdrPluginDirect"
+           pluginName: "brmCdrPlugin1"
+           noSQLBatchSize: "25"
+ 
+      - schemaNumber: "2"
+        replicas: 1
+        coherenceMemberName: "ratedeventformatter2"
+        jmxEnabled: true
+        coherencePort:
+        jvmGCOpts: ""
+        jvmJMXOpts: ""
+        jvmCoherenceOpts: ""
+        jvmOpts: ""
+        jmxport: ""
+        ratedEventFormatterConfiguration:
+           name: "ratedeventformatter2"
+           primaryInstanceName: "ratedeventformatter2"
+           partition: "2"
+           noSQLConnectionName: "noSQLConnection"
+           connectionName: "oraclePersistence1"
+           threadPoolSize: "6"
+           retainDuration: "0"
+           ripeDuration: "600"
+           checkPointInterval: "6"
+           maxPersistenceCatchupTime: "60"
+           siteName: ""
+           pluginPath: "ece-ratedeventformatter.jar"
+           pluginType: "oracle.communication.brm.charging.ratedevent.formatterplugin.internal.BrmCdrPluginDirect"
+           pluginName: "brmCdrPlugin1"
+           noSQLBatchSize: "25"</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Save and close your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In the <span class="bold">oc-cn-ece-helm-chart/templates/charging-settings.yaml</span>
+                    ConfigMap, add <span class="bold">poidIdConfiguration</span> in <span class="bold">itemAssignmentConfig</span> for
+                    each schema.
+                        </p>
+                        
+                        <p>This shows example settings for three schemas:</p>
+                        <pre class="oac_no_warn" dir="ltr">&lt;itemAssignmentConfigconfig-class="oracle.communication.brm.charging.appconfiguration.beans.item.ItemAssignmentConfig" itemAssignmentEnabled="true" delayToleranceIntervalInDays="0" poidPersistenceSafeCount="12000"&gt;
+   &lt;schemaConfigurationGroup config-class="java.util.ArrayList"&gt;                    
+      &lt;poidIdConfigurationconfig-class="oracle.communication.brm.charging.appconfiguration.beans.item.PoidIdConfiguration" schemaName="1" poidQuantity="2000000"&gt;
+      &lt;/poidIdConfiguration&gt;                    
+      &lt;poidIdConfigurationconfig-class="oracle.communication.brm.charging.appconfiguration.beans.item.PoidIdConfiguration" schemaName="2" poidQuantity="2000000"&gt;
+      &lt;/poidIdConfiguration&gt;                    
+      &lt;poidIdConfigurationconfig-class="oracle.communication.brm.charging.appconfiguration.beans.item.PoidIdConfiguration" schemaName="3" poidQuantity="2000000"&gt;
+      &lt;/poidIdConfiguration&gt;                
+   &lt;/schemaConfigurationGroup&gt;            
+&lt;/itemAssignmentConfig&gt;</pre>
+                        </li>
+                  </ol>
+                  <p>After you deploy <span class="bold">oc-cn-ece-helm-chart</span> in <span class="q">"<a href="deploying-brm-cloud-native-services2.html#GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606" title="Learn how to deploy Oracle Communications Billing and Revenue Management (BRM) cloud native services by running the Helm install command.">Deploying BRM Cloud Native Services</a>"</span>, the ECE pods will be connected to your BRM database
+            schemas.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

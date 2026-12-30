@@ -1,0 +1,265 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Understanding Conversion Manager">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-59628E4E-9D2D-4F5B-9FA0-32D00327BC72">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>Understanding Conversion Manager</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Migrating Accounts to the BRM Database ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Migrating Accounts to the BRM Database">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="migrating-accounts-brm-database.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T21:05:20-08:00">
+      <meta name="dcterms.title" content=" Migrating Accounts to the BRM Database ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86213-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-and-configuring-conversion-manager1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="MIGRATING-ACCOUNTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Understanding Conversion Manager","datePublished":"2023-12-19 05:27:01 GMT","dateModified":"2023-12-19 05:27:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-and-configuring-conversion-manager1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Migrating Accounts to the BRM Database </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Understanding Conversion Manager</li>
+            </ol>
+            <a id="GUID-59628E4E-9D2D-4F5B-9FA0-32D00327BC72" name="GUID-59628E4E-9D2D-4F5B-9FA0-32D00327BC72"></a><a id="BRMMD756"></a><a id="BRMMD756"></a>
+            
+            <h2 id="BRMMD-GUID-59628E4E-9D2D-4F5B-9FA0-32D00327BC72" class="sect2"><span class="enumeration_chapter">1 </span>Understanding Conversion Manager
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>This chapter provides an overview of Oracle Communications Billing and Revenue
+            Management (BRM) Conversion Manager. It describes the process of converting data from a
+            legacy database to the BRM database.</p>
+            </div><a id="BRMMD758"></a><a id="BRMMD758"></a><div class="sect2"><a id="GUID-1108E90F-3E0C-457A-A95D-1F459BBFE859" name="GUID-1108E90F-3E0C-457A-A95D-1F459BBFE859"></a><h3 id="BRMMD-GUID-1108E90F-3E0C-457A-A95D-1F459BBFE859" class="sect3">About Conversion Manager</h3>
+               <div>
+                  <p>You use Conversion Manager to load legacy data into BRM. Conversion Manager supports the following types of data:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Account data, such as the customer's name, address, profile, and discount information.</p>
+                     </li>
+                     <li>
+                        <p>Service data, such as the services subscribed to by the accounts.</p>
+                     </li>
+                     <li>
+                        <p>Charge offer data, such as charge offers purchased by the accounts.</p>
+                     </li>
+                     <li>
+                        <p>Billing data.</p>
+                     </li>
+                     <li>
+                        <p>Account hierarchy data.</p>
+                     </li>
+                     <li>
+                        <p>Balance data, including data for all balance elements. When data is migrated, rollover events can use the balance data to manage rollovers. </p>
+                     </li>
+                  </ul>
+                  <p>You can load account and balance data together, or you can load account data first and balance data second. All account data for an account must be loaded before loading balance data.</p>
+                  <p>Before migrating data, do the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Create a price list that applies to the migrated data before migrating account and balance data. Migrated data must reference the price list in the BRM database.</p>
+                     </li>
+                     <li>
+                        <p>Make sure that cycle arrears fees, billing-time discounts, and rollovers have been processed in the legacy system.</p>
+                     </li>
+                  </ul>
+                  <p>When the accounts are migrated, cycle forward fees and discount grants (for example, minutes) are applied. However, all delayed events are handled in the current bill.</p>
+                  <div class="infoboxnote" id="GUID-1108E90F-3E0C-457A-A95D-1F459BBFE859__GUID-5CEAA69C-5044-4D26-82C0-0073A0EDBB18">
+                     <p class="notep1">Note:</p>
+                     <p>Auditing is not supported by Conversion Manager. </p>
+                  </div>
+               </div>
+            </div><a id="BRMMD759"></a><a id="BRMMD759"></a><div class="sect2"><a id="GUID-F3634F87-C080-4EAA-88F3-7C9A54C285DF" name="GUID-F3634F87-C080-4EAA-88F3-7C9A54C285DF"></a><h3 id="BRMMD-GUID-F3634F87-C080-4EAA-88F3-7C9A54C285DF" class="sect3">Overview of the Data Conversion Process</h3>
+               <div>
+                  <p>Converting legacy data includes these tasks:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Understanding the data in the legacy system and deciding how to convert it to the BRM database.</p>
+                     </li>
+                     <li>
+                        <p>Mapping the data in the legacy database to the BRM database. To do so, you create XML files, which are validated by the Conversion Manager XSD schema files. </p>
+                     </li>
+                     <li>
+                        <p>Migrating the data to the BRM database by using the <span class="bold">pin_cmt</span> utility. To migrate data:
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Import data into the BRM database. The data is hidden from BRM processes.</p>
+                           </li>
+                           <li>
+                              <p>Deploy the staged data to the production area.</p>
+                           </li>
+                        </ul>
+                        <p>See <span class="q">"<a href="loading-legacy-data-brm-database1.html#GUID-70FFF0A8-1A91-444C-8865-8E84DFF747E4">Loading Legacy Data into the BRM Database</a>"</span> for more information.
+                        </p>
+                        <div class="infoboxnote" id="GUID-F3634F87-C080-4EAA-88F3-7C9A54C285DF__GUID-CFAAD5B8-6A61-4948-A8EB-9BB7AC898BF5">
+                           <p class="notep1">Note:</p>
+                           <p>BRM must be running when you import and deploy data.</p>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMMD760"></a><a id="BRMMD760"></a><div class="sect2"><a id="GUID-3F640A40-499D-488D-B064-3A10B4287A6F" name="GUID-3F640A40-499D-488D-B064-3A10B4287A6F"></a><h3 id="BRMMD-GUID-3F640A40-499D-488D-B064-3A10B4287A6F" class="sect3">About Testing Your Data Mapping</h3>
+               <div>
+                  <p>You test your data mapping by using a test database. To test the data mapping:</p>
+                  <ol>
+                     <li>
+                        <p>Create a subset of the data in an XML file. See <span class="q">"<a href="mapping-legacy-data-brm-data-schema1.html#GUID-0FF5ECAC-41DB-4DA1-8142-8C69C55C5156">Mapping Legacy Data to the BRM Data Schema</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Load the data into the test database. See <span class="q">"<a href="loading-legacy-data-brm-database1.html#GUID-70FFF0A8-1A91-444C-8865-8E84DFF747E4">Loading Legacy Data into the BRM Database</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Test the data. See <span class="q">"<a href="loading-legacy-data-brm-database1.html#GUID-AD84997C-29EF-4A92-B0B0-FA73909277A3">Testing the Imported Data</a>"</span>.
+                        </p>
+                     </li>
+                  </ol>
+                  <p>After you determine that the data mapping works, you import the data into the production database.</p>
+               </div>
+            </div><a id="BRMMD761"></a><a id="BRMMD761"></a><div class="sect2"><a id="GUID-EACCE224-B412-4715-A8D2-0FE427C0D492" name="GUID-EACCE224-B412-4715-A8D2-0FE427C0D492"></a><h3 id="BRMMD-GUID-EACCE224-B412-4715-A8D2-0FE427C0D492" class="sect3">About Mapping Data</h3>
+               <div>
+                  <p>You convert legacy data to XML format by using an extraction utility.</p>
+                  <div class="infoboxnote" id="GUID-EACCE224-B412-4715-A8D2-0FE427C0D492__GUID-4D6A4725-67CC-4D86-9DC7-D7E0020D1E96">
+                     <p class="notep1">Note:</p>
+                     <p>Conversion Manager does not include a utility for extracting legacy data into XML files. You need to develop your own extraction utility or obtain it from third-party sources.</p>
+                  </div>
+                  <p>Conversion Manager converts data from any type of legacy database; for example, Oracle.</p>
+                  <p>To map data from the legacy database to the BRM data schema, you need a thorough understanding of the legacy data and how BRM stores data.</p>
+                  <p>If your legacy data includes data not currently supported in BRM, you can create new storable classes, or extend storable classes, to support the custom data. You can then extend the Conversion Manager XML schema to migrate the data. See <span class="q">"<a href="migrating-data-using-new-and-extended-storable-classes2.html#GUID-CCAF179D-2056-42D1-BECB-A6763799BFBD">Migrating Data by Using New and Extended Storable Classes</a>"</span>.
+                  </p>
+                  <p>You can configure data enrichment to allow system-wide values to be bulk inserted and to provide batch controls for operational integrity.</p>
+               </div>
+            </div><a id="BRMMD762"></a><a id="BRMMD762"></a><div class="sect2"><a id="GUID-647742AD-D10C-4BFC-8252-E60ECE15DD7D" name="GUID-647742AD-D10C-4BFC-8252-E60ECE15DD7D"></a><h3 id="BRMMD-GUID-647742AD-D10C-4BFC-8252-E60ECE15DD7D" class="sect3">About Loading Data</h3>
+               <div>
+                  <p>You use the <span class="bold">pin_cmt</span> utility to load the converted data into the BRM database. Loading data includes two processes: importing accounts and deploying accounts.
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>First, you <span class="italic">import</span> the data into the BRM database. When the data is imported, it is hidden from BRM processes, so it is not part of your production system. (Data is hidden by changing the database number section in the Portal object ID (POID) of each imported object. The database number is set to a number defined in the <span class="bold">infranet.cmt.dbnumber</span> entry in the <span class="bold">Infranet.properties</span> file for the <span class="bold">pin_cmt</span> utility; for example, <span class="bold">0.0.0.12</span>.)
+                        </p>
+                        <p>When you import data, you specify a <span class="italic">stage ID</span>. This enables you to load data in stages; for example, you can load a specific type of account first. A single database schema can include multiple stages.
+                        </p>
+                     </li>
+                     <li>
+                        <p>After the data is imported, you <span class="italic">deploy</span> the data. When you deploy data, the imported data is exposed as production data. 
+                        </p>
+                        <p>You control which accounts are deployed by entering the stage ID that you used when importing the data. In addition, you specify the billing day of month (DOM). Therefore, only those accounts with the specified stage ID and DOM are deployed.</p>
+                        <p>After the data is deployed, the database number in the POID is changed to the actual database number, and the data becomes available for use by BRM processes.</p>
+                        <div class="infoboxnote" id="GUID-647742AD-D10C-4BFC-8252-E60ECE15DD7D__GUID-DAEA3676-FA36-44BE-810A-0956DE2C5C4C">
+                           <p class="notep1">Note:</p>
+                           <p></p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>Events that apply to a migrated account are <span class="italic">not</span> processed until the account is deployed.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>When data is deployed, the database number used is defined in the <span class="bold">infranet.cmt.targetdbnumber</span> entry in the <span class="bold">pin_cmt</span> utility <span class="bold">Infranet.properties</span> file. By default, the number is <span class="bold">0.0.0.1</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>File processing data, such as the file name and batch ID, is stored in the <span class="bold">/batch/cmt</span> object.
+                                 </p>
+                              </li>
+                           </ul>
+                        </div>
+                        <p>When accounts are deployed:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>The bill cycles are started.</p>
+                           </li>
+                           <li>
+                              <p>Cycle fees are applied.</p>
+                           </li>
+                           <li>
+                              <p>If you use a multischema system, the uniqueness table in the primary database schema is updated.</p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ul>
+               </div><a id="BRMMD763"></a><a id="BRMMD763"></a><div class="sect3"><a id="GUID-A35DA592-3651-4FFD-826B-DC7077FC758B" name="GUID-A35DA592-3651-4FFD-826B-DC7077FC758B"></a><h4 id="BRMMD-GUID-A35DA592-3651-4FFD-826B-DC7077FC758B" class="sect4">About Verifying Data before It Is Deployed</h4>
+                  <div>
+                     <p>You can look at data that is imported but not yet deployed by logging in to Billing Care connected to a scoped Oracle Data Manager (DM). See <span class="q">"<a href="installing-and-configuring-conversion-manager1.html#GUID-3E927CE8-940D-4A7F-BB20-9F9502C5F0D0">Viewing Data before Deploying</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMMD764"></a><a id="BRMMD764"></a><div class="sect3"><a id="GUID-8683DBA3-2721-471D-80CF-A0CB5F82EF22" name="GUID-8683DBA3-2721-471D-80CF-A0CB5F82EF22"></a><h4 id="BRMMD-GUID-8683DBA3-2721-471D-80CF-A0CB5F82EF22" class="sect4">About Migrating Data to Multischema Systems</h4>
+                  <div>
+                     <p>To load data into a multischema system, run a separate instance of the <span class="bold">pin_cmt</span> utility for each database schema. The <span class="bold">pin_cmt</span> utility connects to the primary schema and creates a <span class="bold">/uniqueness</span> object for every account and service migrated to BRM.
+                     </p>
+                     <div class="infoboxnote" id="GUID-8683DBA3-2721-471D-80CF-A0CB5F82EF22__GUID-D10247F3-432C-42C1-BD1C-70804049020D">
+                        <p class="notep1">Note:</p>
+                        <p>If you have a multischema system, make sure the stage IDs are larger than the database IDs for the schemas. For example, if you have a schema with the number 0.0.0.5, use stage IDs larger than 5.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMMD765"></a><a id="BRMMD765"></a><div class="sect2"><a id="GUID-74547CCE-A3B8-4120-9B5F-1729EDDE8BB9" name="GUID-74547CCE-A3B8-4120-9B5F-1729EDDE8BB9"></a><h3 id="BRMMD-GUID-74547CCE-A3B8-4120-9B5F-1729EDDE8BB9" class="sect3">About Loading Data by Using Multiple Files</h3>
+               <div>
+                  <p>You can use multiple XML files to load data. For example, you can load account information separately from balance data. You can use the same staging area for multiple files.</p>
+                  <div class="infoboxnote" id="GUID-74547CCE-A3B8-4120-9B5F-1729EDDE8BB9__GUID-743CB227-3E21-4EEE-A4C7-EC323CEB6580">
+                     <p class="notep1">Note:</p>
+                     <p></p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Load account data before loading balance data.</p>
+                        </li>
+                        <li>
+                           <p>Load parent accounts before loading child accounts.</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMMD766"></a><a id="BRMMD766"></a><div class="sect2"><a id="GUID-B4B9BDFC-595A-427E-A734-0A37E15D14AA" name="GUID-B4B9BDFC-595A-427E-A734-0A37E15D14AA"></a><h3 id="BRMMD-GUID-B4B9BDFC-595A-427E-A734-0A37E15D14AA" class="sect3">About Reloading Data</h3>
+               <div>
+                  <p>If the <span class="bold">pin_cmt</span> utility runs out of space in your BRM database for data rows, the loading process stops. Data that is not loaded can be loaded after more space is made available in the database. See <span class="q">"<a href="loading-legacy-data-brm-database1.html#GUID-ECE6FD3E-6C3C-4AC6-BEC5-7F20E94815AB">Reloading Data</a>"</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

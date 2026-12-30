@@ -1,0 +1,1036 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Deploying the BRM Database Schema">
+      <meta name="abstract" content="Learn how to deploy a new or existing database schema in the Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <meta name="description" content="Learn how to deploy a new or existing database schema in the Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-E6F71FB8-EE27-4053-8A3C-55E79FF12B5F">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to deploy a new or existing database schema in the Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <meta name="description" content="Learn how to deploy a new or existing database schema in the Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <title>Deploying the BRM Database Schema</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Deployment Guide">
+      <meta property="og:description" content="Learn how to deploy a new or existing database schema in the Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Deployment Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-deployment-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:31-07:00">
+      <meta name="dcterms.title" content="Cloud Native Deployment Guide">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86189-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-deploying-brm-cloud-native1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-brm-server-cloud-native.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNV">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Deploying the BRM Database Schema","description":"Learn how to deploy a new or existing database schema in the Oracle Communications Billing and Revenue Management (BRM) cloud native environment.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-deploying-brm-cloud-native1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-brm-server-cloud-native.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-E6F71FB8-EE27-4053-8A3C-55E79FF12B5F" name="GUID-E6F71FB8-EE27-4053-8A3C-55E79FF12B5F"></a>
+         
+         <h2 id="BRMNV-GUID-E6F71FB8-EE27-4053-8A3C-55E79FF12B5F" class="sect2"><span class="enumeration_chapter">6 </span>Deploying the BRM Database
+        Schema
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to deploy a new or existing database schema in the Oracle
+        Communications Billing and Revenue Management (BRM) cloud native environment.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-E6F71FB8-EE27-4053-8A3C-55E79FF12B5F__UL_IHM_5FL_X3B">
+                  <li>
+                     
+                     <p><a href="deploying-brm-database-schema1.html#GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6">Deploying BRM with a New Database Schema</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="deploying-brm-database-schema1.html#GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2">Deploying BRM with an Existing Schema</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6" name="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6"></a><h3 id="BRMNV-GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6" class="sect3">Deploying BRM with a New Database
+        Schema</h3>
+               <div>
+                  <p>To deploy BRM with a new BRM and pipeline database schema:</p>
+                  <ol id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__OL_D4F_BMD_SMB">
+                     <li>
+                        
+                        <p>If you have not already done so, create a BRM database and schema
+                    users for the BRM Server and pipeline. See <span class="q">"<a href="setting-prerequisite-software.html#GUID-74733B27-0E12-4035-A933-56BED67E4B9C">Creating and Configuring Your BRM Database</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create a new Kubernetes namespace for
+                    <span class="bold">oc-cn-init-db-helm-chart</span>:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl create namespace</span> <span class="italic">InitDbNameSpace</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Create an <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-init-db-helm-chart</span>, and add keys from <a href="deploying-brm-database-schema1.html#GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__TABLE_BZK_BN2_CLB" title="This table lists the oc-cn-init-db-helm-chart file keys that need to be added to the override-values.yaml file.">Table 6-1</a>.
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__GUID-9DC9FC19-4CC4-4F02-9B3D-558999B5D3EA">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>This documentation uses the <span class="bold">override-values.yaml</span> file name for ease of
+                        use, but you can name the file whatever you want.
+                           </p>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>If you want to deploy the BRM cloud native schema into a multischema
+                    database, do the following in your <span class="bold">override-values.yaml</span> file:
+                        </p>
+                        
+                        <ol type="a" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__OL_FDC_4KP_FPB">
+                           <li>
+                              
+                              <p>Set the <span class="bold">ocbrm.db.skipPrimary</span> key to <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>For each secondary schema in your system, add an
+                                <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span> block, where <span class="italic">N</span>
+                            is <span class="bold">1</span> for the first secondary schema, <span class="bold">2</span> for the next
+                            secondary schema, and so on.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In each <span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span>
+                            block, set the following keys:
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__GUID-5B5F6801-49E0-4844-8319-D891D45AE321">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>If the <span class="bold">host</span>, <span class="bold">port</span>, and <span class="bold">service</span> keys
+                                are not defined, the secondary schema uses the same host name,
+                                service, and port number as the primary schema.
+                                 </p>
+                                 
+                              </div>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_PKJ_PWP_KNB">
+                                 <li>
+                                    
+                                    <p><span class="bold">deploy</span>: Set this to <span class="bold">true</span> to deploy this secondary
+                                    schema.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">host</span>: Set this to the host name of the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">port</span>: Set this to the port number for the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">service</span>: Set this to the service name for the
+                                    secondary schema. This key is optional.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schemauser</span>: Set this to the schema user
+                                    name.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schemapass</span>: Set this to the schema
+                                    password.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">schematablespace</span>: Set this to the name of the
+                                    schema tablespace, such as pin01.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">indextablespace</span>: Set this to the name of the
+                                    index tablespace, such as pinx01.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Enable account migration between your schemas by setting the
+                                <span class="bold">ocbrm.isAmt</span> key to <span class="bold">true</span>.
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMMS1021" target="_blank">Understanding Account
+                                    Migration</a>"</span> in <span class="italic">BRM Moving Accounts Between Database
+                                Schemas</span> for more information.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                        <p>This shows example entries for a BRM database with one primary
+                    schema, two secondary schemas, and account migration enabled:</p>
+                        <pre class="oac_no_warn" dir="ltr">ocbrm:
+   isAmt: true
+ocbrm:
+   db:
+      host: <span class="italic">hostname</span>
+      port: 12345
+      service: <span class="italic">serviceName</span>
+      schemauser: pin01
+      schemapass: <span class="italic">password</span>
+      schematablespace: pin01
+      indextablespace: pinx01
+      skipPrimary: false
+      multiSchemas:    
+         secondary1:
+            deploy: true
+            schemauser: pin02    
+            schemapass: <span class="italic">password</span>    
+            schematablespace: pin02   
+            indextablespace: pinx02
+         secondary2:  
+            deploy: true  
+            schemauser: pin03   
+            schemapass: <span class="italic">password</span>   
+            schematablespace: pin03
+            indextablespace: pinx03</pre>
+                        </li>
+                     <li>
+                        
+                        <p>To commit seed data to the BRM database, modify the init-db
+                    container (<span class="bold">configmap_create_obj_2.yaml</span>) to add the corresponding
+                    PCM_OP_CREATE_OBJ input flist. For example:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr">&lt;PCM_OP $PIN_OPNAME=$PIN_CONF_INIT_OPNAME; $PIN_OPFLAGS=0&gt;
+0 PIN_FLD_POID           POID [0] $DB_NUMBER /config/recharge_card_type 0 0
+0 PIN_FLD_NAME            STR [0] "-"
+0 PIN_FLD_PROGRAM_NAME    STR [0] "load_pin_recharge_card_type"
+0 PIN_FLD_HOSTNAME        STR [0] "-"
+0 PIN_FLD_VERSION         STR [0] "1"
+0 PIN_FLD_ACCOUNT_OBJ    POID [0] 0.0.0.1 /account 1 0
+&lt;/PCM_OP&gt;</pre>
+                        </li>
+                     <li id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__LI_ZZM_VYV_KNB">
+                        
+                        <p>Initialize the BRM database schema by running this command from the
+                        <span class="bold">helmcharts</span> directory:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install</span> <span class="italic">InitDbReleaseName</span> <span class="bold">oc-cn-init-db-helm-chart</span> <span class="bold">--namespace</span> <span class="italic">InitDbNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_UC3_ZMD_SMB">
+                           <li>
+                              
+                              <p><span class="italic">InitDbReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-init-db-helm-chart</span> and is used to track this
+                            installation instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">InitDbNameSpace</span> is the namespace for
+                                <span class="bold">oc-cn-init-db-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the path to a YAML file that
+                            overrides the default configurations in the <span class="bold">values.yaml</span> file for
+                                <span class="bold">oc-cn-init-db-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>The init-db Helm chart creates an init-db pod and job for each
+                    schema.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>After the init-db Helm chart deploys successfully, delete the Helm
+                    chart from your namespace by running this command from the <span class="bold">helmcharts</span>
+                    directory:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">helm delete</span> <span class="italic">InitDbReleaseName</span> <span class="bold">-n</span> <span class="italic">InitDbNameSpace</span></pre>
+                        </li>
+                  </ol>
+                  <p><a href="deploying-brm-database-schema1.html#GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__TABLE_BZK_BN2_CLB" title="This table lists the oc-cn-init-db-helm-chart file keys that need to be added to the override-values.yaml file.">Table 6-1</a> lists the keys that directly impact the BRM database schema and pipeline database
+            schema. Add these keys to your <span class="bold">override-values.yaml</span> file with the same path
+            hierarchy.
+                  </p>
+                  <div class="infobox-caution" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__GUID-7F3E7C64-2ADC-48CD-BBA7-D157A12F18B7">
+                     <p class="notep1">Caution:</p>
+                     
+                     <p>Some keys hold sensitive data. They must be handled carefully with
+                controlled access to the file containing its values. Encode all of these values in
+                Base64. See <span class="q">"<a href="https://kubernetes.io/docs/concepts/configuration/secret/" target="_blank">Secrets</a>"</span> in
+                    <span class="italic">Kubernetes Concepts</span>.
+                     </p>
+                     
+                  </div>
+                  <div class="tblformal" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__TABLE_BZK_BN2_CLB">
+                     <p class="titleintable">Table 6-1 oc-cn-init-db-helm-chart
+                Keys</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="oc-cn-init-db-helm-chart&#xA;                Keys" summary="This table lists the oc-cn-init-db-helm-chart file keys that&#xA;                need to be added to the override-values.yaml file. " frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="30%" id="d17961e420">
+                            Key
+                        </th>
+                              <th align="left" valign="bottom" width="70%" id="d17961e425">
+                            Purpose
+                        </th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e432" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">imageRepository</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e432 d17961e425 ">
+                                 
+                                 <p>The registry server where you have pushed images.
+                                Typically, in the format “RepoHost:RepoPort/”. </p>
+                                 
+                                 <p>The value is added as a prefix to all image names when
+                                you install or upgrade Helm charts. </p>
+                                 
+                                 <p>This key is empty by default. </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e450" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">imagePullSecrets</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e450 d17961e425 ">
+                                 
+                                 <p>The name of the Secret containing credentials for
+                                accessing images from your private image server. </p>
+                                 
+                                 <p>This is added to each pod to give it permission to pull
+                                the image from your private registry server. See <span class="q">"<a href="configuring-brm-server-cloud-native.html#GUID-30B17968-2444-4CBB-9473-2324E9103B22">Creating Secrets for Docker Registry Authorization</a>"</span> for more information. 
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e469" headers="d17961e420 ">
+                                 
+                                 <p id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__P_O32_HG4_LZB"><span class="bold">uniPass</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e469 d17961e425 ">
+                                 
+                                 <p>Use this key to apply a uniform password to all BRM cloud
+                                native services, including:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_WWB_FSW_Y4B">
+                                    <li>Database Schemas</li>
+                                    <li>BRM Root Login</li>
+                                    <li>Oracle Wallets</li>
+                                    <li>WebLogic User</li>
+                                 </ul>
+                                 
+                                 <p>To override this password for a specific service,
+                                specify a different password in the service's key.</p>
+                                 
+                                 <p><span class="bold">Note</span>: Use this key for test or demonstration
+                                systems only.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e499" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">db.sslMode</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e499 d17961e425 ">
+                                 
+                                 <p>The type of SSL connection required for connecting to the database:
+                                    <span class="bold">TWO_WAY</span>, <span class="bold">ONE_WAY</span>, or <span class="bold">NO</span>. The default is
+                                    <span class="bold">ONE_WAY</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e523" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.imagePullPolicy</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e523 d17961e425 ">
+                                 
+                                 <p>Specify when to pull images:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_BJK_THR_5PB">
+                                    <li><span class="bold">IfNotPresent</span>: Pulls an image only if one is
+                                    not present locally. This is the default.
+                                    </li>
+                                    <li><span class="bold">Always</span>: Always pulls an image. 
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e545" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.isAmt</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e545 d17961e425 ">
+                                 
+                                 <p>Specify whether account migration is enabled in your BRM
+                                multischema database:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_BBZ_PQM_HPB">
+                                    <li><span class="bold">True</span>: Account migration is enabled.
+                                    </li>
+                                    <li><span class="bold">False</span>: Account migration is disabled. This
+                                    is the default.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e567" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.isIPV6Enabled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e567 d17961e425 ">
+                                 
+                                 <p>Specify whether IPV6 is enabled in your Kubernetes
+                                environment:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_VG2_3BR_HZB">
+                                    <li><span class="bold">True</span>: IPV6 is enabled.
+                                    </li>
+                                    <li><span class="bold">False</span>: IPV6 is disabled. This is the
+                                    default.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e589" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.ece_deployed</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e589 d17961e425 ">
+                                 
+                                 <p>Specify whether to deploy ECE in your BRM cloud native
+                                environment:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_JJ4_W4C_2LB">
+                                    <li><span class="bold">True</span>: ECE configurations will be loaded into
+                                    your environment. This is the default.
+                                    </li>
+                                    <li><span class="bold">False</span>: ECE configurations will not be loaded
+                                    into your environment.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e611" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.pdc_deployed</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e611 d17961e425 ">
+                                 
+                                 <p>Specify whether to deploy PDC in your BRM cloud native
+                                environment:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_BWJ_JXQ_HZB">
+                                    <li><span class="bold">True</span>: PDC configurations will be loaded into
+                                    your environment.
+                                    </li>
+                                    <li><span class="bold">False</span>: PDC configurations will not be loaded
+                                    into your environment. This is the default.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e633" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.existing_rootkey_wallet</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e633 d17961e425 ">
+                                 
+                                 <p>Specify whether you are using an existing BRM database
+                                or an existing root key wallet:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_GFR_GQN_HPB">
+                                    <li><span class="bold">True</span>: Uses your existing BRM database or root
+                                    key wallet. 
+                                    </li>
+                                    <li><span class="bold">False</span>: Performs a fresh database
+                                    initialization. This is the default.
+                                       <p>When set to
+                                            <span class="bold">false</span>, the init-db Helm chart runs
+                                            <span class="bold">lds-config-job</span> to load default strings into the
+                                        BRM database during deployment. Manually delete
+                                            <span class="bold">lds-config-job</span> after BRM deploys
+                                        successfully.
+                                       </p>
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e666" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.is_upgrade</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e666 d17961e425 ">
+                                 
+                                 <p>Specify whether to upgrade the existing database
+                                schema:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_O3H_45L_QKB">
+                                    <li><span class="bold">True:</span> Upgrades your existing database schema. 
+                                    </li>
+                                    <li><span class="bold">False:</span> Deploys a new BRM database schema.
+                                    This is the default.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e689" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.isSSLEnabled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e689 d17961e425 ">
+                                 
+                                 <p>Specify whether SSL is enabled in the BRM database. The
+                                default is <span class="bold">true</span>. 
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e704" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.cmSSLTermination</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e704 d17961e425 ">
+                                 
+                                 <p>Specify whether to disable SSL between the CM and DM/EM.</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_FZC_VLF_3ZB">
+                                    <li><span class="bold">true</span>: The CM is the SSL endpoint. Set it to <span class="bold">true</span>
+                                    when using a custom TLS certificate for the CM.
+                                       <p>When set to
+                                            <span class="bold">true</span>, also set the <span class="bold">isSSLEnabled</span> key to
+                                            <span class="bold">true</span>.
+                                       </p>
+                                    </li>
+                                    <li><span class="bold">false</span>: SSL is enabled across all components, from client
+                                    to CM to DMs and EMs. This is the default.
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e740" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.customSSLWallet</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e740 d17961e425 ">
+                                 
+                                 <p>Whether to use a custom TLS certificate for the CM.</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_B3R_LMF_3ZB">
+                                    <li>
+                                       
+                                       <p><span class="bold">true</span>: A custom TLS certificate is used for the CM.
+                                       </p>
+                                       
+                                       <p>When set to <span class="bold">true</span>, also set the <span class="bold">cmSSLTermination</span>
+                                        key to <span class="bold">true</span> and move the Oracle wallet
+                                        (brm_custom_wallet) containing the custom TLS certificate to
+                                        the top level of the Helm chart.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">false</span>: The default TLS certificate is used for the CM.
+                                        This is the default.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e780" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.root_key_rotate</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e780 d17961e425 ">
+                                 
+                                 <p>Whether to rotate the BRM root key. The default is <span class="bold">false</span>.
+                                 </p>
+                                 
+                                 <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMNS-GUID-B91942D8-9009-41CE-9362-1455E05AA2EE" target="_blank">Rotating the BRM Root
+                                        Key</a>"</span> in <span class="italic">BRM Cloud Native System Administrator's
+                                    Guide</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e806" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.brm_root_pass</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e806 d17961e425 ">
+                                 
+                                 <p>The BRM root password. The value can be per user.</p>
+                                 
+                                 <p>You must generate a Secret. Add this key to your
+                                    <span class="bold">override-values.yaml</span> file with the same path
+                                hierarchy.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e824" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.rotate_brm_role_passwords</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e824 d17961e425 ">
+                                 
+                                 <p>Whether to rotate the BRM role passwords. The default is
+                                    <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e839" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold"><span class="bold">ocbrm</span>.brm_role_pass.*</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e839 d17961e425 ">
+                                 
+                                 <p>The initial passwords for each BRM role. The roles grant
+                                users the permission to access different BRM components, such as
+                                Customer Center or Pipeline Configuration Center (PCC).</p>
+                                 
+                                 <p><span class="bold">Note:</span> You must set all of these passwords when
+                                the <span class="bold"><a href="deploying-brm-database-schema1.html#GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__P_O32_HG4_LZB">unipass</a></span> key is not set.
+                                 </p>
+                                 
+                                 <p>You set passwords for the following roles:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_GTD_HNR_HZB">
+                                    <li><span class="bold">acct_recv.0.0.0.1</span>: Accounts receivable
+                                    </li>
+                                    <li><span class="bold">bc_client.0.0.0.1</span>: Billing Care
+                                    </li>
+                                    <li><span class="bold">bill_inv_pymt_sub.0.0.0.1</span>: Invoice
+                                    payments
+                                    </li>
+                                    <li><span class="bold">billing.0.0.0.1</span>: Billing
+                                    </li>
+                                    <li><span class="bold">boc_client.0.0.0.1</span>: Business Operations
+                                    Center
+                                    </li>
+                                    <li><span class="bold">collections.0.0.0.1</span>: Collections
+                                    </li>
+                                    <li><span class="bold">crypt_utils.0.0.0.1</span>: Encryption utilities
+                                    </li>
+                                    <li><span class="bold">cust_center.0.0.0.1</span>: Customer Center
+                                    </li>
+                                    <li><span class="bold">cust_mgnt.0.0.0.1</span>: Customer management
+                                    </li>
+                                    <li><span class="bold">invoicing.0.0.0.1</span>: Invoicing
+                                    </li>
+                                    <li><span class="bold">java_client.0.0.0.1</span>: Java clients
+                                    </li>
+                                    <li><span class="bold">load_utils.0.0.0.1</span>: Load utilities 
+                                    </li>
+                                    <li><span class="bold">payments.0.0.0.1</span>: Payments
+                                    </li>
+                                    <li><span class="bold">pcc_client.0.0.0.1</span>: PCC
+                                    </li>
+                                    <li><span class="bold">rerating.0.0.0.1</span>: Rerating
+                                    </li>
+                                    <li><span class="bold">rsm.0.0.0.1</span>: BRM REST Services Manager
+                                    </li>
+                                    <li><span class="bold">super_user.0.0.0.1</span>: Super User
+                                    </li>
+                                    <li><span class="bold">ui_client.0.0.0.1</span>: All thick clients
+                                    </li>
+                                    <li><span class="bold">ece.0.0.0.1</span>: ECE
+                                    </li>
+                                 </ul>
+                                 
+                                 <p><span class="bold">Note</span>: After you deploy or upgrade the database
+                                schema, you should rotate the role passwords regularly to improve
+                                security. To do so, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMNS-GUID-37A18303-1A3C-4C16-8F6B-3917B02DE20C" target="_blank">Rotating BRM
+                                        Role Passwords</a>"</span> in <span class="italic">BRM Cloud Native System
+                                    Administrator's Guide</span>.
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e958" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.wallet.*</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e958 d17961e425 ">
+                                 
+                                 <p>Specify the passwords for these wallets:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_JGY_5DR_HZB">
+                                    <li>
+                                       
+                                       <p><span class="bold">client</span>: The password for the client
+                                        wallet.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">server</span>: The password for the server
+                                        wallet.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">root</span>: The password for the root
+                                        wallet.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                                 <p>You must generate Secrets for these keys.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d17961e996" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.db.*</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="70%" headers="d17961e996 d17961e425 ">
+                                 
+                                 <p>The details for connecting to a shared database. The keys
+                                in this section take precedence over other database connection
+                                keys.</p>
+                                 
+                                 <p>Add these keys only if your system uses a shared
+                                database:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__UL_LPC_WQK_ZPB">
+                                    <li><span class="bold">host</span>: The host name of the machine on which
+                                    the BRM database is configured.
+                                    </li>
+                                    <li><span class="bold">port</span>: The port on which the BRM database is
+                                    configured.
+                                    </li>
+                                    <li><span class="bold">service</span>: The BRM database service name.
+                                    </li>
+                                    <li><span class="bold">sslMode</span>: The type of SSL connection required
+                                    for connecting to the database: <span class="bold">TWO_WAY</span>, <span class="bold">ONE_WAY</span>,
+                                    or <span class="bold">NO</span>. The default is <span class="bold">ONE_WAY</span>.
+                                    </li>
+                                    <li><span class="bold">walletPassword</span>: The password for accessing
+                                    the database certificates from the TrustStore and KeyStore.
+                                    </li>
+                                    <li><span class="bold">walletType</span>: The type of file specified as the
+                                    TrustStore or KeyStore for database SSL connections: <span class="bold">SSO</span>
+                                    or <span class="bold">pkcs12</span>.
+                                    </li>
+                                    <li><span class="bold">enable_partition</span>: Whether partitioning is enabled in your
+                                    BRM database: <span class="bold">Yes</span> or <span class="bold">No</span>. The default is
+                                    <span class="bold">Yes</span>.
+                                    </li>
+                                    <li><span class="bold">storage_model</span>: The size of the BRM database tablespaces:
+                                        <span class="bold">Test</span> (less than 700 MB), <span class="bold">Small</span> (less than 1.5
+                                    GB), <span class="bold">Medium</span> (less than 30 GB), or <span class="bold">Large</span> (greater
+                                    than 30 GB).
+                                    </li>
+                                    <li><span class="bold">schemauser</span>: The user name for the primary
+                                    BRM schema. The user name should be pre-created with all of the
+                                    required grants.
+                                    </li>
+                                    <li><span class="bold">schemapass</span>: The password for the database
+                                    schema.
+                                    </li>
+                                    <li><span class="bold">schematablespace</span>: The name of the schema
+                                    tablespace.
+                                    </li>
+                                    <li><span class="bold">indextablespace</span>: The name of the index
+                                    tablespace.
+                                    </li>
+                                    <li><span class="bold">nls_lang</span>: The language, territory, and
+                                    character set. Set this to
+                                        <span class="bold">American_America.</span><span class="italic">characterset</span>, where
+                                        <span class="italic">characterset</span> is either <span class="bold">UTF8</span> or
+                                        <span class="bold">AL32UTF8</span>.
+                                       <p><span class="bold">Note:</span> You must use
+                                            <span class="bold">American_America</span> as the language and territory,
+                                        regardless of your locale.
+                                       </p>
+                                    </li>
+                                    <li><span class="bold">pipelineschemauser</span>: The BRM pipeline schema
+                                    user name, which should be pre-created with all of the required
+                                    grants.
+                                    </li>
+                                    <li><span class="bold">pipelineschemapass</span>: The BRM pipeline schema
+                                    password. You must generate a Secret. Add this key to your
+                                        <span class="bold">override-values.yaml</span> file with the same path
+                                    hierarchy.
+                                    </li>
+                                    <li><span class="bold">pipelineschematablespace</span>: The name of the
+                                    tablespace for the BRM pipeline schema. This field is
+                                    case-sensitive.
+                                    </li>
+                                    <li><span class="bold">pipelineindextablespace</span>: The name of the
+                                    index tablespace for the BRM pipeline schema. This field is
+                                    case-sensitive.
+                                    </li>
+                                    <li><span class="bold">skipPrimary</span>: Whether to skip the deployment of the
+                                    primary schema: <span class="bold">False</span> (deploy the primary schema) or
+                                        <span class="bold">True</span> (do not deploy the primary schema).
+                                       <p>Set
+                                            <span class="bold">skipPrimary</span> to <span class="bold">true</span> only if you are adding
+                                        a schema to an existing BRM multischema system. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMNS-GUID-A4FA7E07-F09B-4178-B51B-21BC94DC1588" target="_blank">Adding
+                                                Schemas to a Multischema System</a>"</span> in <span class="italic">BRM
+                                            Cloud Native System Administrator's Guide</span>.
+                                       </p>
+                                    </li>
+                                 </ul>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d17961e1172" align="left" valign="top" width="30%" headers="d17961e420 ">
+                                 
+                                 <p><span class="bold">ocbrm.db.multiSchemas.secondary</span><span class="italic">N</span></p>
+                                 
+                              </td>
+                              <td id="GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__ENTRY_SK2_35V_KNB" align="left" valign="top" width="70%" headers="d17961e1172 d17961e425 ">
+                                 
+                                 <p>The details for connecting to your secondary schemas,
+                                where <span class="italic">N</span> is <span class="bold">1</span> for the first secondary schema, <span class="bold">2</span>
+                                for the next secondary schema, and so on. 
+                                 </p>
+                                 
+                                 <p>Add this block only if your BRM database contains
+                                multiple schemas. This section will be commented out by default:</p>
+                                 <pre class="oac_no_warn" dir="ltr">multiSchemas: 
+   secondary1: 
+      deploy: true
+      host: localhost 
+      port: 1521 
+      service: pindb 
+      schemauser: 
+      schemapass: 
+      schematablespace: 
+      indextablespace:</pre>
+                                 </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2" name="GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2"></a><h3 id="BRMNV-GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2" class="sect3">Deploying BRM with an Existing
+        Schema</h3>
+               <div>
+                  <p>To deploy BRM with an existing schema and with default Oracle images:</p>
+                  <ol id="GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2__OL_W42_T51_5KB">
+                     <li>
+                        
+                        <p>Copy the root-key wallet files from the <span class="bold">$BRM_WALLET/client</span>
+                    directory to the <span class="bold">oc-cn-helm-chart/existing_wallet</span> directory.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>,
+                    set the <span class="bold">ocbrm.existing_rootkey_wallet</span> key to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Deploy <span class="bold">oc-cn-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+                  <p>Alternatively, you could deploy BRM with an existing schema by doing
+            this:</p>
+                  <ol id="GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2__OL_GCD_JXK_X3B">
+                     <li>
+                        
+                        <p>Create images for each BRM Server component in the installed BRM
+                    staging area (using the same staging area that initialized the database). </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for
+                    <span class="bold">oc-cn-helm-chart</span>, update the keys with the existing schema credentials
+                    and also set the following keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-463D4160-C28F-43BC-B5C9-719DC6148FC2__UL_M2J_FBH_WJB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.existing_rootkey_wallet:</span> Set this to
+                                <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.use_oracle_brm_images:</span> Set this to <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.db.queuename:</span> Set this to match the queue name in the
+                            existing database.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">obcrm.db.</span><span class="bold">roamqueuename</span>: If you want a database
+                            queue for Roaming Pipeline, create another queue in the Oracle database
+                            by following the instructions in <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-install&amp;id=BRMIG-GUID-CBCC0491-71D1-4B5B-9D0D-61A92E2FA268" target="_blank">Creating Additional
+                                    Queues for Multischema BRM Systems</a>"</span> in <span class="italic">BRM
+                                Installation Guide</span>. Then, set the <span class="bold">roamqueuename</span> key to
+                            the name of the queue you created.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Deploy <span class="bold">oc-cn-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

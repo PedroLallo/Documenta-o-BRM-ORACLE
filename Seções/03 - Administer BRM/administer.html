@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="en"><head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        <link rel="stylesheet" href="/sp_common/site-template/ohc-site-template/css/site.css">
+        
+        <script data-main="/sp_common/site-template/ohc-site-template/js/site-config" src="/sp_common/site-template/requirejs/require.js"></script>
+		<script>
+        if(window.require === undefined) {
+          document.write('<script data-main="sp_common/site-template/ohc-site-template/js/site-config" src="sp_common/site-template/requirejs/require.js"><\/script>');
+          document.write('<link href="sp_common/site-template/ohc-site-template/css/site.css" rel="stylesheet">');
+        }
+        </script>
+        <link rel="shortcut icon" href="/sp_common/site-template/ohc-common/img/favicon.ico">
+        
+                <title>Oracle Communications Billing and Revenue Management Documentation 15.0 - Administer BRM</title>
+                <meta name="description" content>
+                <meta property="og:description" content>
+                <meta property="og:site_name" content="Oracle Help Center">
+                <meta name="generator" content="Oracle Interface Page Generator 1.7.07.20">
+                <meta property="og:title" content="Oracle Communications Billing and Revenue Management Documentation 15.0 - Administer BRM">
+                
+                
+                <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+                <meta name="dcterms.created" content="2025-11-26T03:12:12.721Z">
+                
+                <meta name="dcterms.dateCopyrighted" content="2025">
+                <meta name="dcterms.category" content="industries">
+                <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+                
+        
+        		
+
+    
+    <meta name="dcterms.title" content="Oracle Communications Billing and Revenue Management Documentation 15.0">
+    <meta name="dcterms.identifier" content="en/industries/communications/billing-revenue/15.0">
+    <meta name="dcterms.release" content="15.0">
+  <script id="ssot-metadata" type="application/json">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Oracle Communications Billing and Revenue Management Documentation 15.0 - Administer BRM","description":"","datePublished":"2025-11-25 CST","dateModified":"2025-11-25 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+	<body>
+        <noscript>
+            <div>JavaScript must be enabled to correctly display this content</div>
+        </noscript>
+    
+        		<div class="ohc-grid">
+                    <div role="banner">
+                        <div>
+                            <a href="#" class="offscreen skipto-top skipto">Go to main content</a>
+                            <nav class="navbar navbar-default">
+                                <div class="container">
+                                    <div class="navbar-header">
+                                        <a class="navbar-brand" href="/">
+                                            <img alt="Oracle Help Center" src="https://docs.oracle.com/sp_common/site-template/ohc-common/img/ohc-logo.png" onerror="this.onerror='';this.src='sp_common/site-template/ohc-common/img/ohc-logo.png';">
+                                        </a>
+                                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1">
+                                            <span class="sr-only">Toggle navigation</span>
+                                            <span class="icon-bar"></span>
+                                            <span class="icon-bar"></span>
+                                            <span class="icon-bar"></span>
+                                        </button>
+                                    </div>
+        
+                                    <div class="collapse navbar-collapse" id="navbar-collapse-1">
+        
+                                        <p class="navbar-text navbar-right logged-in-content hidden"><span class="append-firstname-greeting"></span> <a class="logout-link" href="#">Sign Out</a></p>
+                                        <p class="navbar-text navbar-right logged-out-content hidden"><a class="login-link" href="#"><i class="fa fa-user"></i> Sign In</a></p>
+        
+                                        <form class="navbar-form ohc-search-form visible-xs-block" action="https://docs.oracle.com/apps/search/search.jsp" method="get">
+                                            <div class="form-group">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" name="q" aria-label="Search Query Field" placeholder="Search for...">
+                                                    <span class="input-group-btn">
+                                                        <button type="submit" class="btn btn-default" aria-label="Submit Search Query">
+                                                            <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+                                                            <span class="sr-only">Search</span>
+                                                        </button>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <input type="hidden" name="category" value="industries">
+                                            <input type="hidden" name="product" value="en/industries/communications/billing-revenue/15.0">
+                                        </form>
+        
+                                        <ul class="nav navbar-nav visible-xs-block">
+                                                <li><a href="index.html">Get Started</a></li>
+                                                
+                                                <li><span class="inactive">Tasks</span></li>
+                                                <li><a href="install.html">Install and Upgrade BRM</a></li><li><a href="administer.html">Administer BRM</a></li><li><a href="create.html">Manage Product Offerings</a></li><li><a href="charging.html">Manage Charging</a></li><li><a href="manage.html">Manage Customers</a></li><li><a href="billing.html">Manage Billing</a></li><li><a href="payments.html">Manage Accounts Receivable</a></li><li><a href="dev.html">Extend BRM</a></li>
+                                                <li><a href="cloud.html">Cloud Native</a></li>
+                                                
+                                                <li><a href="products.html">BRM Components</a></li>
+                                                
+                                                <li><a href="rest.html">REST APIs</a></li>
+                                                
+                                                <li><a href="books.html">Books</a></li>
+                                                
+                                        </ul>
+        
+                                    </div>
+                                </div>
+                            </nav>
+                        </div>
+                    </div>
+        
+                    <main>
+                        <div>
+                            <div class="ohc-grid">
+                                <div>
+                                    <div class="ohc-sidebar hidden-xs">
+                                        <form class="ohc-search-form" action="https://docs.oracle.com/apps/search/search.jsp" method="get">
+                                            <div class="form-group">
+                                                <div class="input-group">
+                                                    <input type="text" class="form-control" name="q" aria-label="Search Query Field" placeholder="Search for...">
+                                                    <span class="input-group-btn">
+                                                        <button type="submit" class="btn btn-default" aria-label="Submit Search Query">
+                                                            <span class="glyphicon glyphicon-search" aria-hidden="true"></span>
+                                                            <span class="sr-only">Search</span>
+                                                        </button>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <input type="hidden" name="category" value="industries">
+                                            <input type="hidden" name="product" value="en/industries/communications/billing-revenue/15.0">
+                                        </form>
+        
+                                        <ul class="up">
+                                            <li><a href="/"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"> </span>Help Center Home</a></li>
+                                        </ul>
+        
+        
+                                            
+                                            <ul class="links">
+                                                <li>  <a href="index.html">Get Started </a>
+        
+                                                </li>
+                                                <li>  <span>Tasks</span>
+        <ul>
+            <li>  <a href="install.html">Install and Upgrade BRM </a>
+        </li><li>  <a href="administer.html">Administer BRM </a>
+        </li><li>  <a href="create.html">Manage Product Offerings </a>
+        </li><li>  <a href="charging.html">Manage Charging </a>
+        </li><li>  <a href="manage.html">Manage Customers </a>
+        </li><li>  <a href="billing.html">Manage Billing </a>
+        </li><li>  <a href="payments.html">Manage Accounts Receivable </a>
+        </li><li>  <a href="dev.html">Extend BRM </a>
+        </li>
+        </ul>
+        
+                                                </li>
+                                                <li>  <a href="cloud.html">Cloud Native </a>
+        
+                                                </li>
+                                                <li>  <a href="products.html">BRM Components </a>
+        
+                                                </li>
+                                                <li>  <a href="rest.html">REST APIs </a>
+        
+                                                </li>
+                                            </ul>
+                                            <hr>
+                                            <ul class="links">
+                                                <li>  <a href="books.html">Books </a>
+        
+                                                </li>
+                                            </ul>
+        
+                                    </div>
+        
+                                    <article class="container-fluid learning-path" role="main">
+        
+                                            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+                                                <li property="itemListElement" typeof="ListItem"><a href="../../../../../../index.html" property="item" typeof="WebPage"><span property="name">Home</span></a><meta property="position" content="0"></li>
+                                                <li property="itemListElement" typeof="ListItem"><a href="../../../index.html" property="item" typeof="WebPage"><span property="name">Industries</span></a><meta property="position" content="1"></li>
+                                                <li property="itemListElement" typeof="ListItem"><a href="../../index.html" property="item" typeof="WebPage"><span property="name">Communications</span></a><meta property="position" content="2"></li>
+                                                <li property="itemListElement" typeof="ListItem"><a href="../index.html" property="item" typeof="WebPage"><span property="name">Billing and Revenue Management</span></a><meta property="position" content="3"></li>
+                                                <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">15.0</span></a><meta property="position" content="4"></li>
+                                            </ol>
+                                            <h1>Oracle Communications Billing and Revenue Management Documentation 15.0</h1>
+                                            
+                                            
+        
+        
+        
+        
+        
+                                            
+                                                <h2 id="AdministerBRM">Administer BRM</h2>
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            
+                                            <div class="section row">
+                                            
+                                                <div class="subsection col-md-6">
+                                            
+                                                    <header class="small-logo">
+                                                        <div class="bar"></div>
+                                                        <div class="outerlogo"><img class="logo" src="sp_common/shared-images/db-admin.png" alt></div>
+                                                        
+                                                    </header>
+                                                    <div class="section-border">
+                                            
+                                                    <h3>Basic BRM Administration</h3>
+                                            
+                                                    <!-- text block -->
+                                                    
+                                            		<ul class="topics">
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/basic-brm-system-administration.html">Common BRM System Administration Tasks </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/ldap-manager/ldap-manager1.html">Integrate BRM with LDAP Directory Servers </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/basic-system-administration-brm-cloud-native.html">Common BRM Cloud Native System Administration Tasks </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/security-guide/brm-security-overview1.html">Set Up Security for BRM </a>
+                                            </li>
+                                            		</ul>
+                                            
+                                            
+                                            
+                                                    </div>
+                                                </div>
+                                            
+                                            
+                                            
+                                                <div class="subsection col-md-6">
+                                            
+                                                    <header class="small-logo">
+                                                        <div class="bar"></div>
+                                                        <div class="outerlogo"><img class="logo" src="sp_common/shared-images/db-admin.png" alt></div>
+                                                        
+                                                    </header>
+                                                    <div class="section-border">
+                                            
+                                                    <h3>Administer BRM Components</h3>
+                                            
+                                                    <!-- text block -->
+                                                    
+                                            		<ul class="topics">
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/using-business-operations-center2.html">Administer On-Premises Business Operations Center </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/pdc-system-administration.html">Administer On-Premises PDC </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/ece-system-administration.html">Administer On-Premises ECE </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/part-administering-pricing-design-center.html">Administer PDC Cloud Native Services </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/administering-ece-cloud-native-services.html">Administer ECE Cloud Native Services </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/revenue-assurance/index.html">Collect Revenue Assurance Data </a>
+                                            </li>
+                                            		</ul>
+                                            
+                                            
+                                            
+                                                    </div>
+                                                </div>
+                                            
+                                                <div class="clearfix visible-md-block visible-lg-block"></div>
+                                            
+                                            
+                                                <div class="subsection col-md-6">
+                                            
+                                                    <header class="small-logo">
+                                                        <div class="bar"></div>
+                                                        <div class="outerlogo"><img class="logo" src="sp_common/shared-images/gs_64_corp_stan.png" alt></div>
+                                                        
+                                                    </header>
+                                                    <div class="section-border">
+                                            
+                                                    <h3>Monitor On-Premises BRM Components</h3>
+                                            
+                                                    <!-- text block -->
+                                                    
+                                            		<ul class="topics">
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-brm-components1.html">Monitor BRM Components with Prometheus and Grafana </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-business-operations-center2.html">Monitor Business Operations Center with Prometheus and Grafana </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-billing-care-and-billing-care-rest-api2.html">Monitor Billing Care and Billing Care REST API with Prometheus and Grafana </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-pdc-prometheus-and-grafana.html">Monitor PDC with Prometheus and Grafana </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-ece-components.html">Monitor ECE with Prometheus and Grafana </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-ece-using-monitoring-agent1.html">Monitor ECE with ECE Monitoring Agent </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-your-brm-system1.html">Monitor BRM with Standard Tools </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-data-manager-activity1.html">Monitor Data Manager Activity </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/using-logs-monitor-components1.html">Monitor BRM Components Using Log Files </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/monitoring-connection-manager-activity1.html">Monitor Connection Manager Activity </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/pdc-rest-guide/monitoring-and-maintaining-pdc-rest-services-manager.html">Monitor PDC REST Services Manager </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/reports/brm-reports2.html">Run Reports to Monitor Customer Activity and Billing </a>
+                                            </li>
+                                            		</ul>
+                                            
+                                            
+                                            
+                                                    </div>
+                                                </div>
+                                            
+                                            
+                                            
+                                                <div class="subsection col-md-6">
+                                            
+                                                    <header class="small-logo">
+                                                        <div class="bar"></div>
+                                                        <div class="outerlogo"><img class="logo" src="sp_common/shared-images/gs_64_compliance.png" alt></div>
+                                                        
+                                                    </header>
+                                                    <div class="section-border">
+                                            
+                                                    <h3>Monitor BRM Cloud Native Components</h3>
+                                            
+                                                    <!-- text block -->
+                                                    
+                                            		<ul class="topics">
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-your-brm-cloud-native-deployment1.html">Monitor BRM Cloud Native Services </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-business-operations-center-cloud-native-environment1.html">Monitor and Autoscale Business Operations Center Cloud Native </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-billing-care-cloud-native-environment1.html">Monitor and Autoscale Billing Care Cloud Native </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-brm-rest-services-manager-cloud-native2.html">Monitor BRM REST Services Manager Cloud Native </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-pdc-cloud-native-environment1.html">Monitor PDC Cloud Native </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-pdc-rest-services-manager1.html">Monitor PDC REST Services Cloud Native </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/cloud-native-admin/monitoring-ece-cloud-native-environment1.html">Monitor ECE Cloud Native </a>
+                                            </li>
+                                            		</ul>
+                                            
+                                            
+                                            
+                                                    </div>
+                                                </div>
+                                            
+                                                <div class="clearfix visible-md-block visible-lg-block"></div>
+                                            
+                                            
+                                                <div class="subsection col-md-6">
+                                            
+                                                    <header class="small-logo">
+                                                        <div class="bar"></div>
+                                                        <div class="outerlogo"><img class="logo" src="sp_common/shared-images/64_integration.png" alt></div>
+                                                        
+                                                    </header>
+                                                    <div class="section-border">
+                                            
+                                                    <h3>Synchronize BRM Data</h3>
+                                            
+                                                    <!-- text block -->
+                                                    
+                                            		<ul class="topics">
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/synchronizing-pricing-data-brm-database-and-external-crms1.html">Synchronize Pricing Data Between BRM and External CRMs </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/synchronizing-account-data-brm-and-ece1.html">Synchronize Account Data Between BRM and ECE </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/sys-admin/synchronizing-account-data-brm-and-pipeline-manager.html">Synchronize Account Data Between BRM and Pipeline Manager </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/pdc-product-offerings/synchronizing-pricing-setup-components1.html">Synchronize Pricing Setup Components Between BRM and PDC </a>
+                                            </li>
+                                            		</ul>
+                                            
+                                            
+                                            
+                                                    </div>
+                                                </div>
+                                            
+                                            
+                                            
+                                                <div class="subsection col-md-6">
+                                            
+                                                    <header class="small-logo">
+                                                        <div class="bar"></div>
+                                                        <div class="outerlogo"><img class="logo" src="sp_common/shared-images/gs_64_database_admin_gear.png" alt></div>
+                                                        
+                                                    </header>
+                                                    <div class="section-border">
+                                            
+                                                    <h3>Migrate Accounts and Data</h3>
+                                            
+                                                    <!-- text block -->
+                                                    
+                                            		<ul class="topics">
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/migrating-accounts/understanding-conversion-manager1.html">Migrate Data from Legacy Systems to BRM </a>
+                                            </li>
+                                            			<li>  <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/moving-accounts/understanding-account-migration1.html">Migrate Accounts Between BRM Database Schemas </a>
+                                            </li>
+                                            		</ul>
+                                            
+                                            
+                                            
+                                                    </div>
+                                                </div>
+                                            
+                                                <div class="clearfix visible-md-block visible-lg-block"></div>
+                                            
+                                            </div>
+                                            
+        
+        
+                                    </article>
+        
+                                    <div><div><!-- resizable column --></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                    <a href="#" class="offscreen skipto-bottom skipto">Back to main content</a>
+        
+                    <footer>
+                        <div>
+                            <div class="container">
+                                <div class="pull-left footer-left">
+                                    <ul class="footer-nav list-inline">
+                                        <li><a href="https://docs.oracle.com/pls/topic/lookup?ctx=en/legal&amp;id=about">About Oracle</a></li>
+                                        <li><a href="https://docs.oracle.com/pls/topic/lookup?ctx=en/legal&amp;id=contact">Contact Us</a></li>
+                                        <li><a href="https://docs.oracle.com/pls/topic/lookup?ctx=en/legal&amp;id=privacy">Terms of Use and Privacy</a></li>
+                                        <li><div id="teconsent" style="display: inline-block;"></div></li>
+                                    </ul>
+                                    <span class="copyright"><a href="https://docs.oracle.com/pls/topic/lookup?ctx=en/legal&amp;id=cpyr">Copyright © 2025, Oracle and/or its affiliates.</a></span>
+                                </div>
+                            </div>
+                        </div>
+                    </footer>
+                </div>
+        		
+
+    
+
+</body></html>

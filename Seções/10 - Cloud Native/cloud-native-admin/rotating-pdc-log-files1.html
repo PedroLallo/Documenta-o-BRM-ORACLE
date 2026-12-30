@@ -1,0 +1,366 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Rotating PDC Log Files">
+      <meta name="abstract" content="Learn how to rotate log files for your Oracle Communications Pricing Design Center application to prevent them from growing too large.">
+      <meta name="description" content="Learn how to rotate log files for your Oracle Communications Pricing Design Center application to prevent them from growing too large.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-88623CA3-E6BB-41CA-AA2A-673C0C557AAB">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to rotate log files for your Oracle Communications Pricing Design Center application to prevent them from growing too large.">
+      <meta name="description" content="Learn how to rotate log files for your Oracle Communications Pricing Design Center application to prevent them from growing too large.">
+      <title>Rotating PDC Log Files</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to rotate log files for your Oracle Communications Pricing Design Center application to prevent them from growing too large.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-pdc-rest-services-manager1.html" title="Previous" type="text/html">
+      <link rel="next" href="managing-language-packs-pdc-pods1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Rotating PDC Log Files","description":"Learn how to rotate log files for your Oracle Communications Pricing Design Center application to prevent them from growing too large.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-pdc-rest-services-manager1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="managing-language-packs-pdc-pods1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-88623CA3-E6BB-41CA-AA2A-673C0C557AAB" name="GUID-88623CA3-E6BB-41CA-AA2A-673C0C557AAB"></a>
+         
+         <h2 id="BRMNS-GUID-88623CA3-E6BB-41CA-AA2A-673C0C557AAB" class="sect2"><span class="enumeration_chapter">22 </span>Rotating PDC Log Files
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to rotate log files for your Oracle Communications Pricing Design
+        Center application to prevent them from growing too large.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-88623CA3-E6BB-41CA-AA2A-673C0C557AAB__UL_RJ2_JZW_CXB">
+                  <li>
+                     
+                     <p><a href="rotating-pdc-log-files1.html#GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977">About Rotating PDC Log Files</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977" name="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977"></a><h3 id="BRMNS-GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977" class="sect3">About Rotating PDC Log
+        Files</h3>
+               <div>
+                  <p>During log file rotation, PDC cloud native writes to a log file until it
+            reaches a maximum size. It then closes the log file and starts writing to a new log
+            file. Rotation prevents your log files from growing too large, making them slow to open
+            and search.</p>
+                  <p>You can set these log file rotation properties for PDC applications:</p>
+                  <ul style="list-style-type: disc;" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__UL_OQF_WPW_CXB">
+                     <li>
+                        
+                        <p><span class="bold">Log level</span>: Sets the logging level, which can be SEVERE, WARNING, INFO,
+                    CONFIG, FINE, FINER, or FINEST.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Log limit</span>: Sets the log files' maximum file size in bytes.
+                    After the log file meets the maximum, PDC closes the log file and creates a new
+                    log file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Log file count</span>: Specifies the maximum number of log files to retain for
+                    the application.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Persist log setting</span>: Specifies whether to persist log files in the
+                    database after they are closed.<span class="bold"> </span>Possible values are:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__UL_UQ1_C4W_CXB">
+                           <li>
+                              
+                              <p><span class="bold">enabled</span> or <span class="bold">all</span>: Persists all log files.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">disabled</span>: Does not persist log files.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">failed</span>: Persists failed log files only.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <div class="infoboxnote" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__GUID-DE57E0F1-3EBD-4AF8-9AFB-585781FE4949">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>Only Real-Time Rating Engine (RRE) and Batch Rating Engine (BRE) transaction
+                        log files and <span class="bold">ImportExportPricing</span> log files can be persisted.
+                           </p>
+                           
+                        </div>
+                        
+                     </li>
+                  </ul>
+                  <p><a href="rotating-pdc-log-files1.html#GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__TABLE_CWC_PMW_CXB" title="This table lists the PDC applications and their log level settings.">Table 22-1</a> lists the PDC application's default log file rotation settings.
+                  </p>
+                  <div class="tblformal" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__TABLE_CWC_PMW_CXB">
+                     <p class="titleintable">Table 22-1 PDC Application Log Files</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="PDC Application Log Files" summary="This table lists the PDC applications and their log level&#xA;                settings." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="30%" id="d33926e129">PDC Application Name or Log File</th>
+                              <th align="left" valign="bottom" width="18%" id="d33926e131">Default Log Level </th>
+                              <th align="left" valign="bottom" width="17%" id="d33926e133">Default Log Limit</th>
+                              <th align="left" valign="bottom" width="17%" id="d33926e135">Default Log File Count</th>
+                              <th align="left" valign="bottom" width="17%" id="d33926e137">Default Persist Log Setting</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d33926e141" headers="d33926e129 ">Pricing Server Log</td>
+                              <td align="left" valign="top" width="18%" headers="d33926e141 d33926e131 ">
+                                 
+                                 <p>WARNING</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e141 d33926e133 ">
+                                 
+                                 <p>500000</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e141 d33926e135 ">
+                                 
+                                 <p>50</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e141 d33926e137 ">
+                                 
+                                 <p>N/A</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d33926e164" headers="d33926e129 ">Pricing Server Trace Log</td>
+                              <td align="left" valign="top" width="18%" headers="d33926e164 d33926e131 ">
+                                 
+                                 <p>WARNING</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e164 d33926e133 ">
+                                 
+                                 <p>500000</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e164 d33926e135 ">
+                                 
+                                 <p>50</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e164 d33926e137 ">
+                                 
+                                 <p>N/A</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d33926e187" headers="d33926e129 ">
+                                 
+                                 <p><span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="18%" headers="d33926e187 d33926e131 ">
+                                 
+                                 <p>WARNING</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e187 d33926e133 ">
+                                 
+                                 <p>1048576 (1 MB)</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e187 d33926e135 ">100</td>
+                              <td align="left" valign="top" width="17%" headers="d33926e187 d33926e137 ">failed</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d33926e209" headers="d33926e129 ">
+                                 
+                                 <p><span class="bold">SyncPDC</span> utility
+                                 </p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="18%" headers="d33926e209 d33926e131 ">
+                                 
+                                 <p>WARNING</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e209 d33926e133 ">
+                                 
+                                 <p>20000</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e209 d33926e135 ">10</td>
+                              <td align="left" valign="top" width="17%" headers="d33926e209 d33926e137 ">
+                                 
+                                 <p>N/A</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d33926e234" headers="d33926e129 ">RRE/BRE Transformation Master Log</td>
+                              <td align="left" valign="top" width="18%" headers="d33926e234 d33926e131 ">
+                                 
+                                 <p>WARNING</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e234 d33926e133 ">
+                                 
+                                 <p>50000</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e234 d33926e135 ">50</td>
+                              <td align="left" valign="top" width="17%" headers="d33926e234 d33926e137 ">
+                                 
+                                 <p>N/A</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="30%" id="d33926e254" headers="d33926e129 ">RRE/BRE Transaction Logs</td>
+                              <td align="left" valign="top" width="18%" headers="d33926e254 d33926e131 ">
+                                 
+                                 <p>WARNING</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e254 d33926e133 ">
+                                 
+                                 <p>N/A</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="17%" headers="d33926e254 d33926e135 ">N/A</td>
+                              <td align="left" valign="top" width="17%" headers="d33926e254 d33926e137 ">
+                                 
+                                 <p>failed</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>The following sections show how to configure log file rotation for PDC cloud native
+            applications.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__GUID-F93A86EC-FE6B-4468-997C-13494FA96A81">Configuring Pricing Server Log File Rotation</p>
+                     
+                     
+                     <p>This shows sample <span class="bold">override-values.yaml</span> keys for
+                    <span class="bold">oc-cn-op-job-helm-chart</span>. It configures log file rotation for the Pricing
+                Server logs and tracer logs:
+                     </p>
+                     <pre class="oac_no_warn" dir="ltr">ocpdc:
+   configEnv:
+      pdcAppLogLevel: WARNING
+      pdcAppLogFileSize: 500000
+      pdcAppLogFileCount: 50</pre>
+                     </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__GUID-8A92C6DA-EDB7-482C-873C-203F8B4ECAA5">Configuring ImportExportPricing Log File Rotation</p>
+                     
+                     
+                     <p>This shows sample <span class="bold">override-values.yaml</span> keys for
+                    <span class="bold">oc-cn-helm-chart</span>. It configures log file rotation for the
+                    <span class="bold">ImportExportPricing</span> utility:
+                     </p>
+                     <pre class="oac_no_warn" dir="ltr">ocpdc:
+   configEnv:
+      importExport:
+         logLevel: SEVERE
+         logSize: 50000
+         logCount: 100
+         persistIELogs: true</pre>
+                     </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__GUID-08D21341-7DD6-40E8-94D4-F31FAE363F3C">Configuring SyncPDC Log File Rotation</p>
+                     
+                     
+                     <p>This shows sample <span class="bold">override-values.yaml</span> keys for
+                    <span class="bold">oc-cn-helm-chart</span>. It configures log file rotation for the <span class="bold">SyncPDC</span>
+                utility:
+                     </p>
+                     <pre class="oac_no_warn" dir="ltr">ocpdc:
+   configEnv:
+      syncPDC:
+         logLevel: INFO
+         logFileSize: 50000
+         logFileCount: 100</pre>
+                     </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-E146DC60-F8E5-49BC-BB0D-D6F88AEA1977__GUID-735D8959-81E8-4747-8D44-1A0D7755232D">Configuring RRE/BRE Log File
+                Rotation</p>
+                     
+                     
+                     <p>This shows sample <span class="bold">override-values.yaml</span> keys for
+                    <span class="bold">oc-cn-helm-chart</span>. It configures log file rotation for the RRE/BRE
+                transformation master log and transaction logs:
+                     </p>
+                     <pre class="oac_no_warn" dir="ltr">ocpdc:
+   configEnv:
+      transformation:
+         logLevel: INFO
+         logFileSize: 50000
+         logFileCount: 100
+         persistTransactionLogs: failed</pre>
+                     </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

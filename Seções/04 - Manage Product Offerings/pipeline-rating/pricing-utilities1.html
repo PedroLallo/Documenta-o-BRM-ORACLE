@@ -1,0 +1,1872 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Pricing Utilities">
+      <meta name="abstract" content="This chapter provides reference information for Oracle Communications Billing and Revenue Management (BRM) pricing utilities.">
+      <meta name="description" content="This chapter provides reference information for Oracle Communications Billing and Revenue Management (BRM) pricing utilities.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-4231F677-BA9C-435A-A716-47D9A9B56F53">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="This chapter provides reference information for Oracle Communications Billing and Revenue Management (BRM) pricing utilities.">
+      <meta name="description" content="This chapter provides reference information for Oracle Communications Billing and Revenue Management (BRM) pricing utilities.">
+      <title>Pricing Utilities</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Configuring Pipeline Rating and Discounting ">
+      <meta property="og:description" content="This chapter provides reference information for Oracle Communications Billing and Revenue Management (BRM) pricing utilities.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring Pipeline Rating and Discounting">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-pipeline-rating-and-discounting.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:35:11-07:00">
+      <meta name="dcterms.title" content=" Configuring Pipeline Rating and Discounting ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86233-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="improving-real-time-rating-performance2.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-pipeline-discounting.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PIPELINE-RATING">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Pricing Utilities","description":"This chapter provides reference information for Oracle Communications Billing and Revenue Management (BRM) pricing utilities.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="improving-real-time-rating-performance2.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-pipeline-discounting.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-4231F677-BA9C-435A-A716-47D9A9B56F53" name="GUID-4231F677-BA9C-435A-A716-47D9A9B56F53"></a><a id="BRMPI96693"></a><a id="BRMPI96693"></a>
+         
+         <h2 id="BRMPI-GUID-4231F677-BA9C-435A-A716-47D9A9B56F53" class="sect2"><span class="enumeration_chapter">36 </span>Pricing Utilities
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter provides reference information for Oracle Communications Billing and
+        Revenue Management (BRM) pricing utilities.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-4231F677-BA9C-435A-A716-47D9A9B56F53__UL_KGC_BGC_3SB">
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19">load_brm_pricing</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2">loadchangesets</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0">load_event_map</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6">load_pin_beid</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8">load_pin_impact_category</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7">load_pin_rum</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE">load_pin_spec_rates</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495">load_pin_sub_bal_contributor</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-03723A67-08A6-4D37-9790-E2091A623089">loadpricelist</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-645DAD59-33F9-4066-9A49-2A283E3508A6">load_usage_map</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A">pin_apply_promotion</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="pricing-utilities1.html#GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD">pin_clean_offer_override</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMPI96695"></a><a id="BRMPI96694"></a><a id="BRMPI96695"></a><a id="BRMPI96694"></a><div class="props_rev_3"><a id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19" name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19"></a><h3 id="BRMPI-GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19" class="sect3">load_brm_pricing</h3>
+               <div>
+                  <p>Use this utility to load real-time and pipeline pricing data into the database. It
+            runs the following utilities to load the pricing data:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">loadpricelist</span> loads the real-time pricing data into the BRM database. See
+                            <span class="q">"<a href="pricing-utilities1.html#GUID-03723A67-08A6-4D37-9790-E2091A623089">loadpricelist</a>"</span> for more
+                    information.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">LoadIfwConfig</span> loads the pipeline pricing data into the Pipeline Manager
+                    database. See <span class="q">"<a href="pipeline-manager-utilities1.html#GUID-BE3A92A5-AF13-476B-87CD-7CF94F8A2A8E">LoadIfwConfig</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-D86E344C-0302-4B36-82F4-3692DE879A34">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-4C5338FF-7FCE-4515-B7BA-EF8554DB3892">Syntax</p>
+                     <p>Load data:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_brm_pricing</span> [<span class="bold">-v</span>] [<span class="bold">-d</span>] [<span class="bold">-f</span>] <span class="bold">-c </span><span class="italic">Real_time_data_filename</span> <span class="bold">-F</span> <span class="italic">Pipeline_data_filename</span></pre><p>Retrieve data:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_brm_pricing</span> [<span class="bold">-v</span>] [<span class="bold">-d</span>] [<span class="bold">-f</span>] <span class="bold">-r</span> <span class="italic">Real_time_data_filename</span> <span class="bold">-F</span> <span class="italic">Pipeline_data_filename</span> 
+                 [<span class="bold">-P</span>] [<span class="bold">-D</span>] [<span class="bold">-S</span>][<span class="bold">-s</span> <span class="italic">ServiceType</span>] [<span class="bold">-t</span> <span class="italic">ModifiedTime</span>] [<span class="bold">-N</span> <span class="italic">name</span>]</pre><p>Get help:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_brm_pricing</span> <span class="bold">-h</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-184F7FD1-97AC-4F6A-984E-4390E1DDB6F6">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-C3C9149F-6FA3-4369-A68C-6474A9879F28">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-37B10C5D-E289-44AA-913C-EC13EDC88EE8">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands.</p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-C23042D2-F0F8-43A8-A9EE-445D7BBC6983">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for troubleshooting when the utility runs with no errors but the event map is not loaded into the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-17D5B530-F44B-4A15-A915-C4BCC205C756">
+                              <!-- --></a><span class="bold">-f</span></dt>
+                        <dd>
+                           <p>Runs the command without prompting for a confirmation.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-991421A8-7879-479B-B726-2FFDB3D303B1">
+                              <!-- --></a><span class="bold">-c</span> <span class="italic">Real_time_data_filename</span></dt>
+                        <dd>
+                           <p>Reads the pricing data from <span class="italic">Real_time_data_filename</span> and commits it to the BRM database.
+                           </p>
+                           <div class="infoboxnote" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-BDB79F60-38D9-4CAD-A046-39569D701F49">
+                              <p class="notep1">Note:</p>
+                              <p>When you use the <span class="bold">-c</span> parameter, it must immediately precede the file name. The <span class="bold">-v</span>, <span class="bold">-d</span>, and <span class="bold">-f</span> parameters can be used in any order, but must precede <span class="bold">-c</span> <span class="italic">Real_time_data_filename</span>.
+                              </p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-2C842BF6-D3EC-435D-AE24-9F104A26AAC8">
+                              <!-- --></a><span class="bold">-F</span> <span class="italic">Pipeline_data_filename</span></dt>
+                        <dd>
+                           <p>Reads the pricing data from or writes the pricing data to <span class="italic">Pipeline_data_filename</span>.
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>When used with the <span class="bold">-c</span> parameter, <span class="bold">-F</span>
+                                    <span class="italic">Pipeline_data_filename</span> reads the pricing data from
+                                        <span class="italic">Pipeline_data_filename</span> and commits it to the Pipeline
+                                    Manager database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>When used with the <span class="bold">-r</span> parameter, <span class="bold">-F</span>
+                                    <span class="italic">Pipeline_data_filename</span> retrieves the pricing data from
+                                    the Pipeline Manager database and writes it to
+                                        <span class="italic">Pipeline_data_filename</span>.
+                                 </p>
+                              </li>
+                           </ul>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-53CEC910-5B10-45EA-8F54-E99C926135F3">
+                              <!-- --></a><span class="bold">-r</span>
+                           <span class="italic">Real_time_data_filename</span> [<span class="bold">-P</span>] [<span class="bold">-D</span>] [<span class="bold">-S</span>]
+                            [<span class="bold">-s</span>
+                           <span class="italic">ServiceType</span>] [<span class="bold">-t</span>
+                           <span class="italic">ModifiedTime</span>] [<span class="bold">-N</span><span class="italic"> name</span>]
+                        </dt>
+                        <dd>
+                           <p>Retrieves pricing objects from the BRM database and writes the pricing data to <span class="italic">Real_time_data_filename</span>.
+                           </p>
+                           <div class="infoboxnote" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-525B356C-8D91-4DC0-9CB4-0A39413C6F4A">
+                              <p class="notep1">Note:</p>
+                              <p>When you use the <span class="bold">-r</span> parameter, it must immediately precede the file name. The <span class="bold">-v</span>, <span class="bold">-d</span>, and <span class="bold">-f</span> parameters can be used in any order, but must precede <span class="bold">-r</span> and the file name. The parameters for determining the subset of information can be used in any order <span class="italic">after</span> the file name.
+                              </p>
+                           </div>
+                           <p>Use <span class="bold">-r</span> <span class="italic">Real_time_data_filename</span> with no additional parameters to retrieve all types of pricing objects from the BRM database. 
+                           </p>
+                           <p>Use the following parameters with <span class="bold">-r</span> <span class="italic">Real_time_data_filename</span> to retrieve only a subset of pricing objects from the BRM database:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">-P</span> retrieves only the <span class="bold">/product</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-D</span> retrieves only the <span class="bold">/discount</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-S</span> retrieves only the <span class="bold">/sponsorship</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-s</span> <span class="italic">ServiceType</span> retrieves objects based on the specified service type. You can list multiple service types by using a comma (<span class="bold">,</span>) as a delimiter. For example: <span class="bold">-s /service/telco/gsm/telephony,</span>&nbsp;&nbsp;<span class="bold">/service/telco/gsm/data</span>.
+                                 </p>
+                                 <div class="infoboxnote" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-FD346D8A-74E9-498A-832E-2E1936ED5542">
+                                    <p class="notep1">Note:</p>
+                                    <p>Do not use <span class="bold">-s</span> <span class="italic">ServiceType</span> with the <span class="bold">-S</span> parameter.
+                                    </p>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-t</span> <span class="italic">ModifiedTime</span> retrieves objects that were modified after the specified timestamp. You specify time using the ISO-8601 standard. <a href="pricing-utilities1.html#GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__BABEIDBE" title="Supported Formats">Table 36-1</a> lists the supported formats.
+                                 </p>
+                                 <div class="tblformal" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__BABEIDBE">
+                                    <p class="titleintable">Table 36-1 Supported Formats</p>
+                                    <table cellpadding="4" cellspacing="0" class="Formal" title="Supported Formats" summary="Supported Formats" width="90%" frame="hsides" border="1" rules="rows">
+                                       <thead>
+                                          <tr align="left" valign="top">
+                                             <th align="left" valign="bottom" width="41%" id="d156369e497">Format</th>
+                                             <th align="left" valign="bottom" width="59%" id="d156369e500">Time Zone</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e505" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY</span></p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e505 d156369e500 ">
+                                                <p>Local time of system used to run <span class="bold">load_brm_pricing</span>.
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e516" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span></p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e516 d156369e500 ">
+                                                <p>Local time of system used to run <span class="bold">load_brm_pricing</span>.
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e530" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span></p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e530 d156369e500 ">
+                                                <p>Local time of system used to run <span class="bold">load_brm_pricing</span>. 
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e547" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>Z 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e547 d156369e500 ">
+                                                <p>UTC </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e568" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY-MM-DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>:<span class="italic">ss</span>Z 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e568 d156369e500 ">
+                                                <p>UTC </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e586" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>[+|-]<span class="italic">TZD</span></p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e586 d156369e500 ">
+                                                <p><span class="italic">TZD</span> is the time zone relative to UTC. You can use a negative or positive offset from 00:00 to 12:00 (for example, <span class="bold">-05:00</span> or <span class="bold">+10:00</span>). 
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="41%" id="d156369e617" headers="d156369e497 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh:mm:ss</span>[+|-]<span class="italic">TZD</span></p>
+                                             </td>
+                                             <td align="left" valign="top" width="59%" headers="d156369e617 d156369e500 ">
+                                                <p><span class="italic">TZD</span> is the time zone relative to UTC. You can use a negative or positive offset from 00:00 to 12:00 (for example, <span class="bold">-05:00</span> or <span class="bold">+10:00</span>). 
+                                                </p>
+                                             </td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-N</span> <span class="italic">name</span> retrieves objects based on the specified charge offer, discount offer, or sponsorship.
+                                 </p>
+                                 <div class="infoboxnote" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-CF2B6FB1-6FE6-4E8A-BD9F-CF0D6193B64E">
+                                    <p class="notep1">Note:</p>
+                                    <p> You can use an asterisk (*) as a wildcard character to match zero or more characters in the name (for example, <span class="bold">-N</span> *<span class="bold">GSM</span>*). Use <span class="bold">-N</span> with <span class="bold">-P</span>, <span class="bold">-D</span>, or <span class="bold">-S</span> to indicate the object type to be retrieved.
+                                    </p>
+                                 </div>
+                              </li>
+                           </ul>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-E87AFE02-FE95-4CFE-8A72-B3E1AD735D94">
+                              <!-- --></a><span class="bold">-h</span></dt>
+                        <dd>
+                           <p>Displays the syntax for the <span class="bold">load_brm_pricing</span> utility.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-014EC4F5-5802-4A36-9DA1-F3ED1827CD19__GUID-2DC9B95B-9DCC-418C-976B-E4961B98B895">Results</p>
+                     <p>The <span class="bold">load_brm_pricing</span> utility notifies you when it successfully completes a command. 
+                     </p>
+                     <p>If the utility does not notify you that it was successful, look in the utility log file to find any errors. The log file is either in the directory from which the utility was started or in a directory specified in the utility configuration file.</p>
+                     <p>If an error occurs, enter the command again. The <span class="bold">load_brm_pricing</span> utility does not commit the pricing data to the database until it completes the command.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPI96696"></a><a id="BRMPI96696"></a><div class="props_rev_3"><a id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2" name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2"></a><h3 id="BRMPI-GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2" class="sect3">loadchangesets</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to import or export pipeline pricing data change sets. You can use the utility in interactive mode or non-interactive mode. In interactive mode, you enter single-word commands to perform individual actions.</p>
+                     <p>You specify the BRM server to export from and the server to import to in a configuration file.</p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-08610835-2966-410F-BD12-BD3764D49657">Location</p>
+                     <p><span class="italic">Pricing_Center_home</span><span class="bold">/lib</span> 
+                     </p>
+                  </div>
+                  <div class="section" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__I484875">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-36586B64-8FFB-4315-B961-199FB3109CF2">Syntax: Non-Interactive Mode</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadchangesets</span>&nbsp;&nbsp;&nbsp;&nbsp;[<span class="bold">-v</span>]&nbsp;[<span class="bold">-fi</span> <span class="italic">change_set_file</span>]&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<span class="bold">-v</span>]&nbsp;[<span class="bold">-fx</span> <span class="italic">change_set_file</span>]</pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-9EA7051B-40D8-45D8-AA18-E9803FB5C1F6">Parameters: Non-Interactive Mode</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-CF757CA2-628D-4DCC-BB36-2E07410049F5">
+                              <!-- --></a><span class="bold">-v</span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-C59EB419-7088-4643-855A-D23EFABAE80B">
+                              <!-- --></a><span class="bold">-f</span> <span class="italic">change_set_file</span></dt>
+                        <dd>
+                           <p>Mandatory parameter that must precede <span class="bold">-i</span> and <span class="bold">-x</span>. Forces execution without prompting for confirmation.
+                           </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-A07F37D2-8ED7-403B-8CDF-56B381333C45">
+                              <!-- --></a><span class="bold">-i</span> <span class="italic">change_set_file</span></dt>
+                        <dd>
+                           <p>When used with the <span class="bold">-f</span> parameter, imports change sets from <span class="italic">change_set_file</span> to the database. The file name must include the extension <span class="bold">.exp</span>.
+                           </p>
+                           <p>When used alone, switches the utility to interactive mode. See <span class="q">"<a href="pricing-utilities1.html#GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__I484591">Syntax: Interactive Mode</a>"</span>.
+                           </p>
+                        </dd>
+                     </dl>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-B8B03564-6EAB-4FEF-8897-C64190AFD5F0">
+                              <!-- --></a><span class="bold">-x</span></dt>
+                        <dd>
+                           <p>When used with the <span class="bold">-f</span> parameter, exports the change sets from the database to <span class="italic">change_set_file</span>. Must be preceded with the <span class="bold">-f</span> parameter. The file name must include the extension <span class="bold">.exp</span>.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__I484591">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-61CCCD3A-8F3C-4CBA-AAE5-17E59B73736C">Syntax: Interactive Mode</p><pre class="oac_no_warn" dir="ltr">loadchangesets&nbsp;-i
+
+[read <span class="italic">change_set_file</span>]
+[export]
+[write <span class="italic">change_set_file</span>]
+[import] 
+[help]
+[quit]
+[list]</pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-E688729E-3D78-40E7-9A08-90CAFE4E2EAE">Parameters: Interactive Mode</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-8432F06A-F23A-463B-86CD-4C4810E3602A">
+                              <!-- --></a><span class="bold">-i</span></dt>
+                        <dd>
+                           <p>Switches the utility to interactive mode. After entering interactive mode, commands are single words without the utility name.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-1A8E77D5-D719-4956-AA3E-1F43F07CFC18">
+                              <!-- --></a><span class="bold">export</span></dt>
+                        <dd>
+                           <p>Exports change sets from the database into memory.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-F50F3909-94C9-4071-A5A7-1398A03A48E9">
+                              <!-- --></a><span class="bold">write</span> <span class="italic">change_set_file</span></dt>
+                        <dd>
+                           <p>Writes the change sets stored in memory to <span class="italic">change_set_file</span>. Be sure to include the file name extension <span class="bold">.exp</span>.
+                           </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-B946978A-507F-4D1D-9DEB-44E9E849BAD5">
+                              <!-- --></a><span class="bold">read</span> <span class="italic">change_set_file</span></dt>
+                        <dd>
+                           <p>Reads change sets from <span class="italic">change_set_file</span> and stores them in memory. The file name must include the extension <span class="bold">.exp</span>.
+                           </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-052F54F8-5D23-41EB-855C-1CA7988D6BF9">
+                              <!-- --></a><span class="bold">import</span></dt>
+                        <dd>
+                           <p>Imports the change sets stored in memory to the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-014076B9-0923-49A3-BAF6-15887EB39D60">
+                              <!-- --></a><span class="bold">list </span></dt>
+                        <dd>
+                           <p>Lists the change sets currently stored in memory.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-8C1C4BED-CBFA-4067-B803-94AF14978443">
+                              <!-- --></a><span class="bold">help</span></dt>
+                        <dd>
+                           <p>Displays help the syntax for the utility.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-574260E1-F656-44B7-AF60-3E17F18AB762">
+                              <!-- --></a><span class="bold">quit</span></dt>
+                        <dd>
+                           <p>Exits the utility.</p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-E1334B20-8773-45B3-880D-828F2ECF79F3">Results: Export</p>
+                     <p>Exported files are initially created in the <span class="italic">Pricing_Center_home</span><span class="bold">/export</span> directory. The status of the exported change sets changes to <span class="bold">Exported</span>. If all change sets are exported successfully, the file moves automatically into the <span class="bold">/export/done</span> directory.
+                     </p>
+                     <p>If there are any errors during export, the entire transaction is rolled back. In addition, the status of the change sets is automatically reset from <span class="bold">Exported</span> to <span class="bold">In Progress</span>.
+                     </p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__GUID-B1EEB390-7866-4153-B9F6-BB32E6DD4FC2">Results: Import</p>
+                     <p>The import process generates a log file called <span class="bold">import.log.0</span>. The log file contains information about validation errors, change sets that have passed validation, and change sets that have been imported successfully. 
+                     </p>
+                     <p>If all change sets are imported without any errors, the transaction is committed. If there are any errors, the entire transaction is rolled back. </p>
+                  </div>
+               </div>
+            </div><a id="BRMPI98204"></a><a id="BRMPI98204"></a><div class="props_rev_3"><a id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0" name="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0"></a><h3 id="BRMPI-GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0" class="sect3">load_event_map</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load the event maps into the BRM database. You define the event
+                maps in the <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_event_map</span> file.
+                     </p>
+                     <p>For more information about event maps, see <span class="q">"<a href="setting-real-time-and-pipeline-pricing-and-rating1.html#GUID-E5B4E508-658E-4F55-8AEE-DAD2588218D4">Mapping Events and Services</a>"</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-CA220CDF-5EA8-4C83-BD8C-EA1B1FA0B078">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__UL_ORH_ZMC_3SB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_event_map</span> utility overwrites the entire
+                            event map. If you are updating the event map, you cannot load new
+                            mappings only. You load the entire event map each time you run the
+                                <span class="bold">load_event_map</span> utility. The <span class="bold">load_event_map</span> utility
+                            does not restrict to load any particular event type with a service.
+                            However, if the service types and event pairs are duplicated, the
+                                <span class="bold">load_event_map</span> utility reports an error.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the <span class="bold">load_event_map</span>
+                            utility needs a configuration file in the directory from which you run
+                            the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-63BDBFDA-670E-4859-B91B-0D69764F6D7B">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-F3585209-A605-4E15-AAB2-1F8F849F4D06">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_event_map </span>[<span class="bold">-d</span>]<span class="bold"> </span>[<span class="bold">-v</span>] <span class="italic">pin_event_map_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-A95C230C-AD69-4D68-91A9-CA3CF890EF10">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-EC9E5744-290C-4567-BA2C-4FAE0F2DED37">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Logs messages to the <span class="bold">default.pinlog</span> file in the current directory, or in a directory specified in the utility configuration file. Use this parameter for troubleshooting when the utility runs with no errors, but the event map is not loaded into the database.
+                           </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-6EBDB0B4-6736-4B00-8250-A1D7CF777B71">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-8C77800E-06FD-48CC-BF6D-492A196A4BBC">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">load_event_map</span> <span class="italic">other_parameter</span> <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-8166CFBF-1548-4DA3-B7FA-1D2C8CFC1E4E">
+                              <!-- --></a><span class="italic">pin_event_map_file</span></dt>
+                        <dd>
+                           
+                           <p>The name and location of the file that defines event maps.
+                            The default is
+                                <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_event_map</span>.
+                           </p>
+                           
+                           <p>If you run the command from a different directory from the
+                            one in which <span class="italic">pin_event_map_file</span> is located, you must include the
+                            entire path for the file.
+                           </p>
+                           
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-CAE18933-D73C-432D-93B4-8B7FF88E9AE0__GUID-B809ABA4-A971-446C-99A4-716AA7403CEA">Results</p>
+                     <p>The <span class="bold">load_event_map </span>utility notifies you only if it encounters errors. Look in
+                the <span class="bold">default.pinlog</span> file for errors. This file is either in the directory from
+                which the utility was started, or in a directory specified in the utility
+                configuration file.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPI98205"></a><a id="BRMPI98205"></a><div class="props_rev_3"><a id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6" name="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6"></a><h3 id="BRMPI-GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6" class="sect3">load_pin_beid</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load resources into the BRM database. You define the resources
+                in the <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_beid</span> file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-28433710-11FC-4ECB-A69E-2ED034DBACC4">
+                        <p class="notep1">Note:</p>
+                        <p>It is easier to use the Resource Editor to define resources.</p>
+                     </div>
+                     <p>For more information about defining resources, see <span class="q">"<a href="creating-price-list1.html#GUID-A9E1B05F-94AB-46FA-BA6C-00805D1D2DB5">About Resources</a>"</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-D464D2AE-D189-400E-956E-C69F99EA858E">
+                        <p class="notep1">Note:</p>
+                        <p></p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>The <span class="bold">load_pin_beid</span> utility overwrites the existing resources. If you are updating resources, you cannot load new resources only. You load complete sets of resources each time you run the <span class="bold">load_pin_beid</span> utility.
+                              </p>
+                           </li>
+                           <li>
+                              <p>When you add or edit resources by using the Resource Editor, the Resource Editor does not update the <span class="bold">pin_beid</span> file. Therefore, if you want the <span class="bold">pin_beid</span> file to include all of your resources, you must edit it by hand.
+                              </p>
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the <span class="bold">load_pin_beid</span>
+                            utility needs a configuration file in the directory from which you run
+                            the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-EEC1697E-211D-4DD2-B7FC-5CAC28E664CE">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-0C065BFD-970A-4759-BF3E-63048FDCE7F2">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_beid</span> [<span class="bold">-d</span>] [<span class="bold">-v</span>] <span class="italic">pin_beid_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-3E6705CB-827C-4622-830D-66FD435E46BA">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-3D7194D9-B229-44A6-9D04-A78E91576F61">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Sends all flists used in creating the resources to a log file. Use this parameter for debugging when the utility appears to have run with no errors, but the resources do not appear in the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-F782FEEC-0006-4183-8349-AF0FE97D8163">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-C2980817-D523-4404-8344-0770DC079C2B">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">load_pin_beid </span><span class="italic">other_parameter</span> <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-F0AE13CB-4B1C-4915-AA14-D19863C49003">
+                              <!-- --></a><span class="italic">pin_beid_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that defines resources. The default is
+                                <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_beid</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_beid</span> file to the same directory from which you run the <span class="bold">load_pin_beid</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-845329F5-74B3-4AE2-939C-EFEC1EB9F16C">Results</p>
+                     
+                     
+                     <p>The <span class="bold">load_pin_beid</span> utility notifies you only if it encounters
+                errors.
+                     </p>
+                     
+                     <div class="infoboxnote" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-D342E4B3-BAD3-433B-A7F1-308AC1B307A0">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>You must restart the Connection Manager to make the new resources
+                    available.</p>
+                        
+                     </div>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6__GUID-C6181821-CC7E-44AF-8955-1AE90E24C3F4">Guideline for Defining Resource
+                Name</p>
+                     
+                     
+                     <p>When you define the resource name in the <span class="bold">pin_beid</span> file for the
+                    <span class="bold">load_pin_beid</span> utility, and if you use numeric values in the resource
+                name, do not separate the numeric values at the end with whitespace. If whitespace
+                is present, the numeric values will correspond to the resource's validity in
+                days.
+                     </p>
+                     
+                     <p>For example, consider the following resource definition in the
+                    <span class="bold">pin_beid</span> file:
+                     </p>
+                     
+                     <p>1000111 0 0 0.000000 0.000000 0.000000 GPRS VOLUM * 2 0 0 10 MB FREE FEB
+                2010</p>
+                     
+                     <p>This sets the <span class="bold">PIN_FLD_VALIDITY_IN_DAYS</span> field to 2010.
+                     </p>
+                     
+                     <p>If you use '10 MB FREE FEB2010' as the resource name instead of '10 MB
+                FREE FEB 2010', the <span class="bold">PIN_FLD_VALIDITY_IN_DAYS</span> field will not be set to 2010,
+                and it will remain as the resource name.
+                     </p>
+                     
+                  </div>
+               </div>
+            </div><a id="BRMPI98206"></a><a id="BRMPI98206"></a><div class="props_rev_3"><a id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8" name="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8"></a><h3 id="BRMPI-GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8" class="sect3">load_pin_impact_category</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load impact categories into the BRM database. You define the
+                impact categories for the rate plan selector charges in the
+                    <span class="italic">BRM_home</span><span class="bold">/sys/data/config/pin_impact_category</span> file.
+                     </p>
+                     <p>For information about impact categories, see <span class="q">"<a href="setting-zones-batch-pipeline-rating1.html#GUID-6F9E7C71-C326-49AD-9DB0-05929461B92F">About Impact Categories</a>"</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-88F66025-24BF-45BF-ADA0-3442E33CD82B">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__UL_LG2_LMC_3SB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_impact_category</span> overwrites the existing
+                            impact categories. If you are updating a set of impact categories, you
+                            cannot load new impact categories only. You load complete sets of impact
+                            categories each time you run the <span class="bold">load_pin_impact_category</span>
+                            utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the
+                                <span class="bold">load_pin_impact_category</span> utility needs a configuration file
+                            in the directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-49DFF66A-0B08-4CA7-B197-83EC74057777">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-D9C13188-4DA0-4E2A-B524-E3D89ECB45EA">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_impact_category</span> <span class="italic">pin_impact_category_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-3E2C2E3C-A5CC-4C6E-B35A-98EB14FF56A0">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-9C458224-F57F-4FAA-A1AD-1A77F21643B3">
+                              <!-- --></a><span class="italic">pin_impact_category_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that defines the impact categories. The default is
+                                <span class="italic">BRM_home</span><span class="bold">/sys/data/config/pin_impact_category</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_impact_category</span> file to the same directory from which you run the <span class="bold">load_pin_impact_category</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-D028C949-246E-4E73-AEAE-8F1957BB8D23">Results</p>
+                     <p>The <span class="bold">load_pin_impact_category</span> utility notifies you when it successfully creates the <span class="bold">/config/impact_category</span> storable object.
+                     </p>
+                     <p>If the <span class="bold">load_pin_impact_category</span> utility does not notify you that it was successful, look in the <span class="bold">default.pinlog</span> file to find any errors. This file is either in the directory from which the utility was started or in a directory specified in the utility configuration file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-C3C0D4EB-52C0-440B-9A94-6C3880BCA7A8__GUID-A86F7C2E-4FF7-4A98-BAD0-7EFACCF6B751">
+                        <p class="notep1">Note:</p>
+                        <p>You must restart the Connection Manager to make the new impact categories available.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPI98207"></a><a id="BRMPI98207"></a><div class="props_rev_3"><a id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7" name="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7"></a><h3 id="BRMPI-GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7" class="sect3">load_pin_rum</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load ratable usage metrics (RUMs) into the<span class="bold"> /config/rum
+                </span>storable object in the BRM database. You define RUMs in the
+                    <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_rum</span> file. 
+                     </p>
+                     <p>For information about RUMs, see <span class="q">"<a href="real-time-rating-based-multiple-rums1.html#GUID-C103D065-1180-46EF-B725-979DF08458ED" title="This chapter shows how to use Oracle Communications Billing and Revenue Management (BRM) to set up products to rate events based on multiple ratable usage metrics (RUMs) if you are using Pricing Center.">Real-Time Rating Based on Multiple RUMs</a>"</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-4832E882-0B11-4047-82EC-3FDDDB1A32AF">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__UL_JS2_1MC_3SB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_rum </span>utility overwrites the existing
+                            RUMs. If you are updating a set of RUMs, you cannot load new RUMs only.
+                            You load complete sets of RUMs each time you run the <span class="bold">load_pin_rum</span>
+                            utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the <span class="bold">load_pin_rum</span>
+                            utility needs a configuration file in the directory from which you run
+                            the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-42FB834F-57DF-441B-B792-78A9C81CEBE6">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-AD1BDE48-B7EE-4B63-A036-41F901B352AA">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_rum </span>[<span class="bold">-d</span>] [<span class="bold">-v</span>] <span class="italic">pin_rum_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-402D8522-53EA-499F-8ACC-A8D964FF5D33">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-0BE6CD22-C41F-4DA2-B883-7CD7C9B7506A">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for debugging when the utility appears to have run with no errors, but the RUMs do not appear in the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-7EAD092D-1E81-486C-862A-222AB672163B">
+                              <!-- --></a><span class="bold">-v</span> 
+                        </dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-752E231F-79AF-42E8-A229-0D023142F261">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">load_pin_rum </span><span class="italic">other_parameter</span>
+                                 <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-36ACBD4E-D40B-4AD7-85DD-C4F6EA6935A7">
+                              <!-- --></a><span class="italic">pin_rum_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that defines RUMs. The default is
+                                <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_rum</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_rum </span>file to the same directory from which you run the <span class="bold">load_pin_rum</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-3DAB40DF-3F4A-41BB-A84E-1FD71B28BF96">Results</p>
+                     <p>The <span class="bold">load_pin_rum </span>utility notifies you only if it encounters errors.
+                     </p>
+                     <div class="infoboxnote" id="GUID-C0A77B74-096E-4525-9EF8-4649F111A5C7__GUID-455E4AA5-CAB3-4A5E-BC19-DE71459B7BEE">
+                        <p class="notep1">Note:</p>
+                        <p>You must restart the Connection Manager to make the new RUMs available.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPI98208"></a><a id="BRMPI98208"></a><div class="props_rev_3"><a id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE" name="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE"></a><h3 id="BRMPI-GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE" class="sect3">load_pin_spec_rates</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to set up customized rating by loading the contents of the <span class="bold">pin_spec_rates</span> file into the BRM database. 
+                     </p>
+                     <p>For information about customizing rating, see <span class="italic">BRM Opcode Guide</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-C0B11412-C881-4E26-9245-C442FBD8A9BC">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__UL_XPK_QLC_3SB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_spec_rates</span> overwrites the existing setup
+                            for administrative events charges. If you are updating a set of
+                            administrative events charges, you cannot load new charges only. You
+                            load complete sets of charges each time you run the
+                                <span class="bold">load_pin_spec_rates</span> utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the
+                                <span class="bold">load_pin_spec_rates</span> utility needs a configuration file in the
+                            directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-3D74F6AF-0693-418F-9A8E-59446E59D59B">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-C647FCD1-0962-493D-90B0-169BB96565C3">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_spec_rates</span> <span class="italic">pin_spec_rates_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-6753D2F8-B518-4586-B8B5-5D1CDBB18B0D">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-E46EB596-9497-417E-A258-B76422DE908D">
+                              <!-- --></a><span class="italic">pin_spec_rates_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that maps opcodes to event types to be rated. The default is <span class="italic">BRM_home</span><span class="bold">/sys/data/config/pin_spec_rates</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_spec_rates</span> file to the same directory from which you run the <span class="bold">load_pin_spec_rates</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-CFDC9A2A-0B9D-45FD-91E3-269B80A4D553">Results</p>
+                     <p>If the <span class="bold">load_pin_spec_rates</span> utility does not notify you that it was successful, look in the <span class="bold">default.pinlog</span> file to find any errors. This file is either in the directory from which the utility was started or in a directory specified in the utility configuration file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-999ACAC2-20BD-405C-B921-4F8E0F9A48EE__GUID-702FBF9E-35B4-4069-83B2-9AE1CADCA6A8">
+                        <p class="notep1">Note:</p>
+                        <p>You must restart the Connection Manager for the new administrative event charges to take effect.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPI98209"></a><a id="BRMPI98209"></a><div class="props_rev_3"><a id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495" name="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495"></a><h3 id="BRMPI-GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495" class="sect3">load_pin_sub_bal_contributor</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load the configuration for contributor-based sub-balances into the BRM database. You define the sub-balance configuration in the <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_sub_bal_contributor</span> file.
+                     </p>
+                     <p>For information about contributor-based sub-balances, see "<a href="managing-sub-balances1.html#GUID-33D80B3D-FD41-4F09-83C5-283C7F272C4B" title="This document describes how to manage sub-balances in Oracle Communications Billing and Revenue Management (BRM) Pricing Center. It describes balance impacts, credit limits, and rollovers.">Managing Sub-Balances</a>".
+                     </p>
+                     <div class="infoboxnote" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-A1401CEA-25C6-4FE8-B654-2BEB90906D2F">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__UL_PTZ_1LC_3SB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_sub_bal_contributor</span> utility overwrites
+                            the existing sub-balance configurations. If you are updating a set of
+                            sub-balance configurations, you cannot load new configurations only. You
+                            load complete sets of sub-balance configurations each time you run the
+                                <span class="bold">load_pin_sub_bal_contributor</span> utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the
+                                <span class="bold">load_pin_sub_bal_contributor</span> utility needs a configuration
+                            file in the directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>The resources specified in the <span class="bold">pin_sub_bal_contributor</span>
+                            file must exist in the BRM database before running the
+                                <span class="bold">load_pin_sub_bal_contributor</span> utility. This includes any
+                            aggregation counters used to track consumption of resources that are
+                            shared among several accounts. Therefore, you must first load the
+                                <span class="bold">pin_beid</span> file by running the <span class="bold">load_pin_beid</span> utility.
+                            See <span class="q">"<a href="pricing-utilities1.html#GUID-5D2E2A73-F0EA-426F-9269-847A87DABAD6">load_pin_beid</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-6B5A4FB3-FB05-49FB-A57F-82A5EEE48B4D">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-61846BE0-4232-45CF-9FF6-A80D7239B119">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_sub_bal_contributor</span> [<span class="bold">-d</span>] [<span class="bold">-v</span>] <span class="italic">pin_sub_bal_contributor_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-CD972E61-C712-4ABB-9014-B9C2F1784084">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-6CAFA7A5-9AC3-41AD-A11E-0B94E7CABEBD">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for debugging when the utility appears to have run with no errors, but the sub-balance configurations have not been loaded into the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-9B300D94-7908-43F4-8D19-C6277812489D">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-C04CC1ED-3D37-413F-99F1-1AFF32697989">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">load_pin_sub_bal_contributor </span><span class="italic">other_parameter</span> <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-506C0246-2F43-459B-9ACD-AD31A3B202D9">
+                              <!-- --></a>pin_sub_bal_contributor_file
+                        </dt>
+                        <dd>
+                           <p>The name and location of the file that defines the configuration for contributor-based sub-balances. The default <span class="bold">pin_sub_bal_contributor</span> file is in <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/sample</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_sub_bal_contributor</span> file to the directory from which you run the <span class="bold">load_pin_sub_bal_contributor</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-0C5A911B-A53A-426C-A2E3-9934BC39796A">Results</p>
+                     <p>The <span class="bold">load_pin_sub_bal_contributor</span> utility notifies you when it successfully creates the <span class="bold">/config/sub_bal_contributor</span> object.
+                     </p>
+                     <p>If the <span class="bold">load_pin_sub_bal_contributor</span> utility does not notify you that it was successful, look in the <span class="bold">default.pinlog</span> file to find any errors. This log file is either in the directory from which the utility was started or in a directory specified in the utility configuration file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-9EADB57D-DBE7-48EA-A45E-EFA0BBDBF495__GUID-0D311746-E7CF-49C6-8FBA-B26FE97024CD">
+                        <p class="notep1">Note:</p>
+                        <p>You must restart the Connection Manager to make the new sub-balance configurations available.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPI98211"></a><a id="BRMPI98212"></a><a id="BRMPI98210"></a><a id="BRMPI98211"></a><a id="BRMPI98212"></a><a id="BRMPI98210"></a><div class="props_rev_3"><a id="GUID-03723A67-08A6-4D37-9790-E2091A623089" name="GUID-03723A67-08A6-4D37-9790-E2091A623089"></a><h3 id="BRMPI-GUID-03723A67-08A6-4D37-9790-E2091A623089" class="sect3">loadpricelist</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to prepare and commit price list information, such as products,
+    deals, plans, offer profiles, and plan lists, to your BRM database. You define the price list or
+    offer profile configurations by using the <span class="bold">price_list.xsd</span> file in the
+     <span class="italic">BRM_home</span><span class="bold">/PricingCenter</span> directory.
+                     </p>
+                     
+                     <p>The <span class="bold">loadpricelist </span>utility is the XML Pricing Interface.
+                     </p>
+                     <div class="infoboxnote" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-08BEFE64-8C82-4E32-8548-4054EF5E70A4">
+                        <p class="notep1">Note:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Do not use the <span class="bold">loadpricelist</span> utility to assign custom rateable usage metrics (RUMs) to fold events in any rate plans. Fold events cannot use custom RUMs; therefore, products configured with them are rated incorrectly.
+                              </p>
+                           </li>
+                           <li>
+                              <p>To connect to the BRM database, the CLASSPATH should point to an <span class="bold">Infranet.properties</span> file with the correct login information for the <span class="bold">loadpricelist</span> utility. The default <span class="bold">Infranet.properties</span> file is in the <span class="bold">/common</span> directory. To put the <span class="bold">Infranet.properties</span> file in the local directory with the <span class="bold">loadpricelist </span>utility, add period-slash (<span class="bold">./</span>) to the beginning of the CLASSPATH.
+                              </p>
+                           </li>
+                        </ul>
+                     </div>
+                     <p>For information, see <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-CF479A7A-B277-4E78-A5A4-26D0FDFD0E03" title="This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.">Using the XML Pricing Interface to Create a Price List</a>"</span>.
+                     </p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-B74F6222-A67F-45D0-8552-699F86F0BC26">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-6BAA2742-F93D-4D1E-9A00-D0FA7B220DBF">Syntax: Non-Interactive Mode</p>
+                     <p>Copy:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span> [<span class="bold">-v</span>] [<span class="bold">-d</span>] [<span class="bold">-f</span>] <span class="bold">-c</span> <span class="italic">PriceListFile</span></pre><p>Purge:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span> [<span class="bold">-v</span>] [<span class="bold">-d</span>] [<span class="bold">-f</span>] <span class="bold">-p</span></pre><p>Retrieve:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span> [<span class="bold">-v</span>] [<span class="bold">-d</span>] [<span class="bold">-f</span>] <span class="bold">-r</span> <span class="italic">PriceListFile</span> [<span class="bold">-P</span>] [<span class="bold">-D</span>] [<span class="bold">-S</span>] [<span class="bold">-z</span>] [<span class="bold">-s</span> <span class="italic">ServiceType</span>] [<span class="bold">-t</span> <span class="italic">ModifiedTime</span>] [<span class="bold">-N</span> <span class="italic">Name</span>]</pre><p>Get help:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span> <span class="bold">-h</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-9E87A79A-EBCE-42CF-B5A5-F2267A3E91FD">Parameters: Non-Interactive Mode</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-A6B293B6-197A-4907-9D42-A8DDCCF1D6AF">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-C24737BD-AAD5-406D-A332-C0BF01D8B6EB">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands.</p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-C929D962-CDB1-4B00-8979-738A6F0F21FA">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for debugging when the utility appears to have run with no errors but the data has not been loaded into the database. </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-6B5FE2CB-9A5D-4620-BBB6-5AFCDD4FEBE0">
+                              <!-- --></a><span class="bold">-f</span></dt>
+                        <dd>
+                           <p>Runs the command without prompting for a confirmation.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-45CBA82F-83EA-4274-8293-D15B3B9D9ECD">
+                              <!-- --></a><span class="bold">-c</span> <span class="italic">PriceListFile</span></dt>
+                        <dd>
+                           <p>Reads the price list information from <span class="italic">PriceListFile</span> and commits it to the BRM database.
+                           </p>
+                           <div class="infoboxnote" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-45C25316-DA21-4928-8F79-A6C758113D29">
+                              <p class="notep1">Note:</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p>When you use the <span class="bold">-c</span> parameter, it must immediately precede the file name. The <span class="bold">-v</span>, <span class="bold">-d</span>, and <span class="bold">-f</span> parameters can be used in any order, but must precede <span class="bold">-c </span>and the file name.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">PriceListFile</span> must be in the same directory as the <span class="bold">price_list.xsd</span>
+          file. If they are not in the same directory, edit the <span class="bold">noNamespaceSchemaLocation</span>
+          entry in <span class="italic">PriceListFile</span> to include the full path to <span class="bold">price_list.xsd</span>. By
+          default, <span class="bold">price_list.xsd</span> is in the <span class="italic">BRM_home</span><span class="bold">\PricingCenter</span> directory.
+          For example, if the XSD file is located in <span class="bold">C:\pricelists</span>, change the entry to: 
+                                    </p><pre class="pre codeblock"><code><span class="bold">xsi:noNamespaceSchemaLocation="C:\pricelists\price_list.xsd"</span></code></pre></li>
+                              </ul>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-C227BA7D-55BB-4A20-B98F-E1B33503BFF9">
+                              <!-- --></a><span class="bold">-p</span></dt>
+                        <dd>
+                           <p>Purges pricing objects from the BRM database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-F2CBDADF-4634-4406-86E5-BEAAF8142A8F">
+                              <!-- --></a><span class="bold">-r </span><span class="italic">PriceListFile</span> [<span class="bold">-P</span>] [<span class="bold">-D</span>] [<span class="bold">-S</span>] [-z] [<span class="bold">-s</span>
+                           <span class="italic">ServiceType</span>] [<span class="bold">-t</span>
+                           <span class="italic">ModifiedTime</span>] [-N <span class="italic">Name</span>]
+                        </dt>
+                        <dd>
+                           <p>Retrieves pricing objects from the BRM database and writes them to <span class="italic">PriceListFile</span>. When the <span class="bold">infranet.batchsize</span> entry is present in the <span class="bold">loadpricelist</span> <span class="bold">Infranet.properties</span> file, the utility retrieves objects in batches based on the value of the entry. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-F5A2B989-20B4-4A74-8F22-76E02828139B">Downloading Price Lists in Batches</a>"</span>.
+                           </p>
+                           <p>Use <span class="bold">-r</span> <span class="italic">PriceListFile</span> with no additional parameters to retrieve all types of pricing objects from the BRM database. 
+                           </p>
+                           <p>Use the following parameters with <span class="bold">-r</span> <span class="italic">PriceListFile</span> to retrieve only a subset of pricing objects from the BRM database:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">-P</span> retrieves only the <span class="bold">/product</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-D</span> retrieves only the <span class="bold">/discount</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-S</span> retrieves only the <span class="bold">/sponsorship</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">-z</span> retrieves only the <span class="bold">/zonemap</span> objects from the database.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 <p><span class="bold">-s</span> <span class="italic">ServiceType</span> retrieves objects based on the specified service type. You can list multiple service types by using a comma (<span class="bold">,</span>) as a delimiter. For example: <span class="bold">-s /service/telco/gsm/telephony,</span>&nbsp;&nbsp;<span class="bold">/service/telco/gsm/data</span>.
+                                 </p>
+                                 <div class="infoboxnote" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-A0E2AA01-8AD2-45C0-9968-DFFFC9AA1A0D">
+                                    <p class="notep1">Note:</p>
+                                    <p>Do not use <span class="bold">-s</span> <span class="italic">ServiceType</span> with the <span class="bold">-S</span> parameter.
+                                    </p>
+                                 </div>
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">-N</span>
+                                    <span class="italic">Name</span> retrieves the product, discount, or sponsorship based on its name. The
+                  name can contain * to match any character zero or more times anywhere in the
+                  name.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 <p><span class="bold">-t</span> <span class="italic">ModifiedTime</span> retrieves objects that were modified after the specified timestamp. You specify time using the ISO-8601 standard. <a href="pricing-utilities1.html#GUID-03723A67-08A6-4D37-9790-E2091A623089__BABCIIEE" title="Table Summary Missing">Table 36-2</a> lists the supported formats: 
+                                 </p>
+                              </li>
+                           </ul>
+                           <div class="tblformal" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__BABCIIEE">
+                              <p class="titleintable">Table 36-2 Supported Formats</p>
+                              <table cellpadding="4" cellspacing="0" class="Formal" title="Supported Formats" summary="Table Summary Missing" width="90%" frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th align="left" valign="bottom" width="47%" id="d156369e2388">Format</th>
+                                       <th align="left" valign="bottom" width="53%" id="d156369e2391">Time Zone</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2396" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY</span> 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2396 d156369e2391 ">
+                                          <p>Local time of system used to run <span class="bold">loadpricelist</span>.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2408" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY</span>-<span class="italic">MM</span> 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2408 d156369e2391 ">
+                                          <p>Local time of system used to run <span class="bold">loadpricelist</span>.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2423" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span> 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2423 d156369e2391 ">
+                                          <p>Local time of system used to run <span class="bold">loadpricelist</span>. 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2441" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>Z 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2441 d156369e2391 ">
+                                          <p>UTC </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2462" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY-MM-DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>:<span class="italic">ss</span>Z 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2462 d156369e2391 ">
+                                          <p>UTC </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2480" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>[+|-]<span class="italic">TZD</span> 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2480 d156369e2391 ">
+                                          <p><span class="italic">TZD</span> is the time zone relative to UTC. You can use a negative or positive offset from 00:00 to 12:00 (for example, <span class="bold">-05:00</span> or <span class="bold">+10:00</span>). 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="47%" id="d156369e2512" headers="d156369e2388 ">
+                                          <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh:mm:ss</span>[+|-]<span class="italic">TZD</span> 
+                                          </p>
+                                       </td>
+                                       <td align="left" valign="top" width="53%" headers="d156369e2512 d156369e2391 ">
+                                          <p><span class="italic">TZD</span> is the time zone relative to UTC. You can use a negative or positive offset from 00:00 to 12:00 (for example, <span class="bold">-05:00</span> or <span class="bold">+10:00</span>). 
+                                          </p>
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                           <div class="infoboxnote" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-F6615EED-25C8-4AE9-B15E-B7AAA3589EF3">
+                              <p class="notep1">Note:</p>
+                              <p>When you use the <span class="bold">-r</span> parameter, it must immediately precede the file name. The <span class="bold">-v</span>, <span class="bold">-d</span>, and <span class="bold">-f</span> parameters can be used in any order, but must precede <span class="bold">-r </span>and the file name. The parameters for determining the subset of information can be used in any order <span class="italic">after</span> the file name.
+                              </p>
+                           </div>
+                        </dd>
+                     </dl>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-62BAE1DD-52CD-418C-82CC-82A3DD7F4D4B">
+                              <!-- --></a><span class="bold">-h</span></dt>
+                        <dd>
+                           <p>Displays the syntax for the <span class="bold">loadpricelist</span> utility.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-28DB96F4-D656-466A-B4CA-08AC5FCF143E">Syntax: Interactive Mode</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">read</span> <span class="italic">PriceListFile</span> 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">write </span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="italic">PriceListFile</span> [<span class="bold">planlist </span>[<span class="italic">type</span>] <span class="bold">|</span> <span class="bold">plan</span> <span class="bold">|</span> <span class="bold">subscriptionterm</span> |
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">|</span> <span class="bold">bestpricing</span> <span class="bold">|</span> <span class="bold">deal</span> <span class="bold">|</span> <span class="bold">product</span> <span class="bold">|</span> <span class="bold">discount</span> <span class="bold">|</span> <span class="bold">sponsorship |</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| <span class="bold">offerprofile</span>] [<span class="italic">PriceObjectName</span>]
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">write </span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="italic">PriceListFile</span> [<span class="bold">dependency</span><span class="bold"> | </span><span class="bold">transition</span>]
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">delete</span>&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<span class="bold">planlist </span>[<span class="italic">type</span>] <span class="bold">|</span> <span class="bold">plan</span> <span class="bold">|</span> <span class="bold">bestpricing</span> <span class="bold">|</span> <span class="bold">deal</span> <span class="bold">|</span> <span class="bold">subscriptionterm</span> |
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">|</span> <span class="bold">product |</span> <span class="bold">discount</span> <span class="bold">|</span> <span class="bold">sponsorship</span> <span class="bold">|</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| <span class="bold">offerprofile</span>] [<span class="italic">PriceObjectName</span>]
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">delete</span>&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<span class="bold">dependency</span> <span class="bold">|</span> <span class="bold">transition</span>]
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">retrieve</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<span class="bold">-s</span> <span class="italic">ServiceType</span>] [<span class="bold">-t</span> <span class="italic">ModifiedTime</span>] [<span class="bold">product</span>]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [<span class="bold">discount</span>] [<span class="bold">sponsorship</span>]
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">commit</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">purge</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">help</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">quit</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">verbose</span> [<span class="bold">on | off | debug</span>]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">list</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-350D9817-CBF2-4298-84C3-4AB30B4FEFCC">Parameters: Interactive Mode</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-2ED87299-D47C-4B30-9EFD-95F33A94BFB5">
+                              <!-- --></a><span class="bold">read</span> <span class="italic">PriceListFile</span></dt>
+                        <dd>
+                           <p>Reads the price list information from <span class="italic">PriceListFile</span> and stores it in internal memory as an flist. 
+                           </p>
+                           <div class="infoboxnote" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-D81B569D-ECF2-483E-9FE3-AD8A40930BA4">
+                              <p class="notep1">Note:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__UL_CQQ_TKC_3SB">
+                                 <li>
+                                    
+                                    <p><span class="bold">loadpricelist</span> maintains only one flist. When you load the price list
+          information from your database, <span class="bold">loadpricelist</span> removes the current flist and creates
+          a new flist.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">PriceListFile</span> must be in the same directory as the
+           <span class="bold">price_list.xsd</span> file. If they are not in the same directory, edit the
+           <span class="bold">noNamespaceSchemaLocation</span> entry in <span class="italic">PriceListFile</span> to include the full path
+          to <span class="bold">price_list.xsd</span>. By default, <span class="bold">price_list.xsd</span> is in the
+           <span class="italic">BRM_home</span><span class="bold">\PricingCenter</span> directory. For example, if the XSD file is located
+          in <span class="bold">C:\pricelists</span>, change the entry to:
+           <span class="bold">xsi:noNamespaceSchemaLocation="C:\pricelists\price_list.xsd"</span></p>
+                                    
+                                 </li>
+                              </ul>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-86C2DACD-D637-4F66-962D-880E910FEDEA">
+                              <!-- --></a><span class="bold">write</span></dt>
+                        <dd>
+                           <p>Writes the price list information from the in-memory internal flist into <span class="italic">PriceListFile</span>.
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">write </span><span class="italic">PriceListFile</span> [<span class="bold">planlist </span>[<span class="italic">type</span>] <span class="bold">|</span> <span class="bold">plan</span> <span class="bold">|</span> <span class="bold">bestpricing</span> <span class="bold">|</span> <span class="bold">deal</span> <span class="bold">|</span> <span class="bold">subscriptionterm</span> <span class="bold">|</span> <span class="bold">product</span> <span class="bold">|</span> <span class="bold">discount</span> <span class="bold">|</span> <span class="bold">sponsorship</span> | <span class="bold">offerprofile</span>] [<span class="italic">PriceObjectName</span>]
+
+<span class="bold">write </span><span class="italic">PriceListFile</span> [<span class="bold">dependency</span><span class="bold"> | </span><span class="bold">transition</span>]</pre><p>Use <span class="bold">write</span> <span class="italic">PriceListFile</span> without any other parameters to write <span class="italic">all</span> pricing objects from the in-memory internal flist into <span class="italic">PriceListFile</span>. 
+                           </p>
+                           <p>Use the following parameters to write only a subset of pricing objects from the in-memory internal flist into <span class="italic">PriceListFile</span>:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">planlist</span> [<span class="italic">type</span>] specifies to write only plan list information into <span class="italic">PriceListFile</span>. You can optionally specify to write only a plan list object of a particular type into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">plan</span> specifies to write only the <span class="bold">/plan</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">bestpricing</span> specifies to write only the <span class="bold">/bestpricing</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">deal</span> specifies to write only the <span class="bold">/deal</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">subscriptionterm</span> specifies to write only the <span class="bold">/subscription_terms</span>
+                  objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 <p><span class="bold">product</span> specifies to write only the <span class="bold">/product</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">discount</span> specifies to write only the <span class="bold">/discount</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">sponsorship</span> specifies to write only the <span class="bold">/sponsorship</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">offerprofile</span> specifies to write only the <span class="bold">/offer_profile</span> objects into
+                    <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="italic">PriceObject</span> specifies to write only the specified pricing object into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">dependency</span> specifies to write only <span class="bold">/dependency</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">transition</span> specifies to write only <span class="bold">/transition information</span> objects into <span class="italic">PriceListFile</span>.
+                                 </p>
+                              </li>
+                           </ul>
+                        </dd>
+                     </dl>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-1B006F88-A4D7-46A7-95CB-3D021F72A115">
+                              <!-- --></a><span class="bold">delete</span></dt>
+                        <dd>
+                           <p>Deletes in-memory price list information from the BRM database.</p><pre class="oac_no_warn" dir="ltr"><span class="bold">delete</span>&nbsp;[<span class="bold">planlist </span>[<span class="italic">type</span>] <span class="bold">|</span> <span class="bold">plan</span> <span class="bold">|</span> <span class="bold">bestpricing</span> <span class="bold">|</span> <span class="bold">deal</span> <span class="bold">|</span> <span class="bold">subscriptionterms |</span> <span class="bold">product |</span> <span class="bold">discount</span> <span class="bold">|</span> <span class="bold">sponsorship</span> <span class="bold">|</span> <span class="bold">offerprofile</span>]
+       [<span class="italic">PriceObject</span>] 
+
+<span class="bold">delete</span> [<span class="bold">dependency</span> <span class="bold">|</span> <span class="bold">transition</span>]</pre><p>Use <span class="bold">delete</span> without any other parameters to delete <span class="italic">all</span> in-memory pricing information from the database. 
+                           </p>
+                           <p>Use the following parameters to delete only a subset of in-memory pricing information from the database:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">planlist</span> [<span class="italic">type</span>] specifies to delete the plan list information of a particular type.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">plan</span> specifies to delete only the <span class="bold">/plan</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">bestpricing</span> specifies to delete only the <span class="bold">/bestpricing</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">deal</span> specifies to delete only the <span class="bold">/deal</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">subscriptionterms</span> specifies to delete only the <span class="bold">/subscription_terms</span>
+                  objects from the database.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 <p><span class="bold">product</span> specifies to delete only the <span class="bold">/product</span> objects and all related product information, such as the rate plan, rate, rate tier, and balance impact, from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">discount</span> specifies to delete only the <span class="bold">/discount</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">sponsorship</span> specifies to delete only the <span class="bold">/sponsorship</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">offerprofile</span> specifies to delete only the <span class="bold">/offer_profile</span> objects from
+                  the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="italic">PriceObject</span> specifies to delete only the specified pricing object from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">dependency</span> specifies to delete only <span class="bold">/dependency</span> objects.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">transition</span> specifies to delete only <span class="bold">/transition</span> objects.
+                                 </p>
+                              </li>
+                           </ul>
+                        </dd>
+                     </dl>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-2237D19E-6692-46D1-BC93-1E6E818014D0">
+                              <!-- --></a><span class="bold">retrieve</span></dt>
+                        <dd>
+                           <p>Retrieves the specified price list objects from the BRM database and stores it in internal memory as an flist.</p><pre class="oac_no_warn" dir="ltr"><span class="bold">retrieve</span>&nbsp;&nbsp;[<span class="bold">-s</span> <span class="italic">ServiceType</span>] [<span class="bold">-t</span> <span class="italic">ModifiedTime</span>] [<span class="bold">product</span>] [<span class="bold">discount</span>] [<span class="bold">sponsorship</span>]</pre><p>Use <span class="bold">retrieve</span> without any other parameters to retrieve <span class="italic">all</span> pricing objects from the BRM database. 
+                           </p>
+                           <p>Use the following parameters to retrieve only a subset of pricing objects from the BRM database:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">-s</span> <span class="italic">ServiceType</span> retrieves objects based on the specified service type. Multiple service types are delimited with a comma (<span class="bold">,</span>). 
+                                 </p>
+                                 <p>Do not use this parameter with the <span class="bold">sponsorship</span> parameter.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-t</span>
+                                    <span class="italic">ModifiedTime</span> retrieves objects that were modified after the specified time. You
+         specify time using the ISO-8601 standard. <a href="pricing-utilities1.html#GUID-03723A67-08A6-4D37-9790-E2091A623089__BABJGHGD" title="This table lists the formats for the variables used with the -t parameter. The first column (left) lists the format. The second column (right) lists the timezone it refers to.">Table 36-3</a> lists the supported formats.
+                                 </p>
+                                 <div class="tblformal" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__BABJGHGD">
+                                    <p class="titleintable">Table 36-3 Supported Formats</p>
+                                    <table cellpadding="4" cellspacing="0" class="Formal" title="Supported Formats" summary="This table lists the formats for the variables used with the -t parameter. The first column (left) lists the format. The second column (right) lists the timezone it refers to." width="90%" frame="hsides" border="1" rules="rows">
+                                       <thead>
+                                          <tr align="left" valign="top">
+                                             <th align="left" valign="bottom" width="48%" id="d156369e3354">Format</th>
+                                             <th align="left" valign="bottom" width="52%" id="d156369e3357">Time Zone</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3362" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY</span> 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3362 d156369e3357 ">
+                                                <p>Local time of system used to run <span class="bold">loadpricelist</span>.
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3374" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span> 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3374 d156369e3357 ">
+                                                <p>Local time of system used to run <span class="bold">loadpricelist</span>.
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3389" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span> 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3389 d156369e3357 ">
+                                                <p>Local time of system used to run <span class="bold">loadpricelist</span>. 
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3407" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>Z 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3407 d156369e3357 ">
+                                                <p>UTC </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3428" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY-MM-DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>:<span class="italic">ss</span>Z 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3428 d156369e3357 ">
+                                                <p>UTC </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3446" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh</span>:<span class="italic">mm</span>[+|-]<span class="italic">TZD</span> 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3446 d156369e3357 ">
+                                                <p><span class="italic">TZD</span> is the time zone relative to UTC. You can use a negative or positive offset from 00:00 to 12:00 (for example, <span class="bold">-05:00</span> or <span class="bold">+10:00</span>). 
+                                                </p>
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="48%" id="d156369e3478" headers="d156369e3354 ">
+                                                <p><span class="italic">YYYY</span>-<span class="italic">MM</span>-<span class="italic">DD</span>T<span class="italic">hh:mm:ss</span>[+|-]<span class="italic">TZD</span> 
+                                                </p>
+                                             </td>
+                                             <td align="left" valign="top" width="52%" headers="d156369e3478 d156369e3357 ">
+                                                <p><span class="italic">TZD</span> is the time zone relative to UTC. You can use a negative or positive offset from 00:00 to 12:00 (for example, <span class="bold">-05:00</span> or <span class="bold">+10:00</span>). 
+                                                </p>
+                                             </td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p><span class="bold">product</span> retrieves only the <span class="bold">/product</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">discount</span> retrieves only the <span class="bold">/discount</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">sponsorship</span> retrieves only the <span class="bold">/sponsorship</span> objects from the database.
+                                 </p>
+                              </li>
+                           </ul>
+                        </dd>
+                     </dl>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-910DD14E-FB64-406B-B327-7432D311534E">
+                              <!-- --></a><span class="bold">commit</span></dt>
+                        <dd>
+                           <p>Commits the pricing information to the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-38D894F0-1682-40DA-BE80-2AC742E03343">
+                              <!-- --></a><span class="bold">purge</span></dt>
+                        <dd>
+                           <p>Removes all price objects from the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-ED7DE2B6-1839-4D3E-B5DC-79821A59AAD3">
+                              <!-- --></a><span class="bold">help</span></dt>
+                        <dd>
+                           <p>Displays the syntax for the <span class="bold">loadpricelist</span> utility.
+                           </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-FA019AA3-03E1-4DA1-ADA0-CB6519C5AACA">
+                              <!-- --></a><span class="bold">quit</span></dt>
+                        <dd>
+                           <p>Exits the utility.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-6C18F29E-646D-47F5-9D24-5B088BE4B1EE">
+                              <!-- --></a><span class="bold">verbose on | off | debug</span></dt>
+                        <dd>
+                           <p>Sets verbose information:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">verbose</span>
+                                    <span class="bold">on</span> displays the status of the command most recently run.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">verbose</span> <span class="bold">off</span> displays the status only if there is an error.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">verbose</span> <span class="bold">debug</span> logs the status of the command to the log file specified in the <span class="bold">Infranet.properties </span>file. The default log file is <span class="bold">javapcm.log</span>.
+                                 </p>
+                              </li>
+                           </ul>
+                        </dd>
+                     </dl>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-A59F8068-872C-46BF-AB1D-55139505F197">
+                              <!-- --></a><span class="bold">list</span></dt>
+                        <dd>
+                           <p>Prints to the screen all price list information currently stored in internal memory. Because the in-memory price list is in flist format, the utility displays the price list in flist format.</p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-03723A67-08A6-4D37-9790-E2091A623089__GUID-0942C7F2-02B1-4E96-9CC3-9F3DDAFE1A48">Results</p>
+                     <p>The <span class="bold">loadpricelist</span> utility notifies you when it successfully completes a command. 
+                     </p>
+                     <p>If the utility does not notify you that it was successful, look in the <span class="bold">javapcm.log</span> file to find any errors. This log file is either in the directory from which the utility was started or in a directory specified in the Java property file.
+                     </p>
+                     <p>If an error occurs, enter the command again. The <span class="bold">loadpricelist</span> utility does not save changes until it completes the command.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPI98213"></a><a id="BRMPI98213"></a><div class="props_rev_3"><a id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6" name="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6"></a><h3 id="BRMPI-GUID-645DAD59-33F9-4066-9A49-2A283E3508A6" class="sect3">load_usage_map</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load the usage map into the <span class="bold">/config/usage_map/system</span>
+                storable object in the BRM database. You define the usage map in the
+                    <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_usage_map</span> file.
+                     </p>
+                     <p>For more information, see "<a href="setting-real-time-and-pipeline-pricing-and-rating1.html#GUID-25DA4004-97B6-49BA-93A6-637DCB6A7E54">Mapping Event Types to RUMs</a>".
+                     </p>
+                     <div class="infoboxnote" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-1DA3A965-DE7B-4EA1-9C68-E859B06AE059">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__UL_AP4_53C_3SB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_usage_map</span> overwrites the existing usage maps.
+                            If you are updating a set of usage maps, you cannot load new usage maps
+                            only. You load complete sets of usage maps each time you run the
+                                <span class="bold">load_usage_map</span> utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the <span class="bold">load_usage_map</span>
+                            utility needs a configuration file in the directory from which you run
+                            the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-F79ED047-BEFA-48D1-B252-C983D1A6B5C2">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-BEDA1A34-2032-4318-B328-A9281654A48D">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_usage_map </span>[<span class="bold">-d</span>] [<span class="bold">-v</span>] <span class="italic">pin_usage_map_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-9CB52D18-65E0-4BF2-9E3C-C8B2EBB2015D">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-A4BBD7B6-998F-4AA6-ADB1-0AE6233E51DB">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for debugging when the utility appears to have run with no errors, but the usage maps do not appear in the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-0E24F487-D64B-4A4C-9587-394D7F953097">
+                              <!-- --></a><span class="bold">-v</span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-2175D0C2-39D2-44E3-8D06-D6A9278B1465">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">load_usage_map </span><span class="italic">other_parameter</span> <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-4C4E6A4A-5C9E-4716-9AC4-BC1EFA306A52">
+                              <!-- --></a><span class="italic">pin_usage_map_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that defines usage maps. The default is
+                                <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_usage_map</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_usage_map </span>file to the same directory from which you run the <span class="bold">load_usage_map </span>utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-645DAD59-33F9-4066-9A49-2A283E3508A6__GUID-D24F8537-3FC4-463D-AC58-AB5DF809309B">Results</p>
+                     <p>The <span class="bold">load_usage_map</span> utility notifies you only if it encounters errors.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="props_rev_3"><a id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A" name="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A"></a><h3 id="BRMPI-GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A" class="sect3">pin_apply_promotion</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to apply promotions, such as free data or minutes, to accounts
+                based on special dates. This utility:</p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__UL_MDW_XQD_3SB">
+                        <li>
+                           
+                           <p>Searches through all <span class="bold">/profile/specialdates</span> objects for a
+                        PIN_FLD_NEXT_DATE that is less than or equal to the current date and then
+                        applies the promotion.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Sets the PIN_FLD_NEXT_DATE field in the <span class="bold">/profile/specialdates</span> object
+                        to the next occurrence of the special date.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p>For more information, see <span class="q">"<a href="working-promotions1.html#GUID-D8CA8D1C-29BB-4F56-88B3-4E5C27CC344E" title="This chapter describes how to implement promotions in Oracle Communications Billing and Revenue Management (BRM).">Working with Promotions</a>"</span>.
+                     </p>
+                     
+                     <div class="infoboxnote" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-2669BF32-368C-4599-AEC0-4817A3573C95">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__UL_ZF3_W5V_HSB">
+                           <li>
+                              
+                              <p>To access the BRM database, this utility requires a
+                            configuration file (<span class="italic">BRM_home</span><span class="bold">/apps/pin_billd/pin.conf</span>) in
+                            the directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>You can tune the performance of this multithreaded application (MTA)
+                            utility by using the MTA configuration file entries. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43E986CF-214C-4196-AF23-2684B0AA59BD" target="_blank">Improving Billing
+                                    Performance</a>"</span> in <span class="italic">BRM System Administrator's
+                                Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-42FB834F-57DF-441B-B792-78A9C81CEBE6">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-AD1BDE48-B7EE-4B63-A036-41F901B352AA">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_apply_promotion</span><span class="bold"> </span>[<span class="bold">-verbose</span>] [<span class="bold">-help</span>]</pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-402D8522-53EA-499F-8ACC-A8D964FF5D33">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-7EAD092D-1E81-486C-862A-222AB672163B">
+                              <!-- --></a><span class="bold">-verbose</span>
+                           
+                        </dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-4E76D70C-C724-4A15-92AF-D631273AD16B">
+                              <!-- --></a>-help
+                        </dt>
+                        <dd>
+                           
+                           <p>Displays the syntax for the <span class="bold">pin_apply_promotion</span> utility.
+                           </p>
+                           
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-00ADE05F-E7FE-46C8-9E22-7CDC5DC1BE8A__GUID-3DAB40DF-3F4A-41BB-A84E-1FD71B28BF96">Results</p>
+                     <p>The <span class="bold">pin_apply_promotion </span>utility writes the results to a log file, which is
+                located in the path you specified in the utility's <span class="bold">pin.conf</span> configuration
+                file.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="props_rev_3"><a id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD" name="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD"></a><h3 id="BRMPI-GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD" class="sect3">pin_clean_offer_override</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to remove expired date range and pricing tag combinations from the
+                    <span class="bold">/offering_override_values</span> object.
+                     </p>
+                     <p>For more information, see <span class="q">"<a href="real-time-rating-based-date-and-time1.html#GUID-098D4207-5D34-43BD-B7A1-7A72CA960779">Dynamically Changing One-Time and Recurring Fees Based On the Date</a>"</span>.
+                     </p>
+                     
+                     <div class="infoboxnote" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-2669BF32-368C-4599-AEC0-4817A3573C95">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__UL_ZF3_W5V_HSB">
+                           <li>
+                              
+                              <p>To access the BRM database, this utility requires a
+                            configuration file
+                                (<span class="italic">BRM_home</span><span class="bold">/apps/pin_subscription/pin.conf</span>) in the
+                            directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                    Utilities</a>"</span> in <span class="italic">BRM System Administrator's
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>You can tune the performance of this multithreaded application (MTA)
+                            utility by using the MTA configuration file entries. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMSA-GUID-43E986CF-214C-4196-AF23-2684B0AA59BD" target="_blank">Improving Billing
+                                    Performance</a>"</span> in <span class="italic">BRM System Administrator's
+                                Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-42FB834F-57DF-441B-B792-78A9C81CEBE6">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-AD1BDE48-B7EE-4B63-A036-41F901B352AA">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_clean_offer_override</span><span class="bold"> </span>[<span class="bold">-end</span> <span class="italic">date</span>] [<span class="bold">-event</span> <span class="italic">event</span><span class="italic">Type</span>] [<span class="bold">-verbose</span>] [<span class="bold">-help</span>]</pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-402D8522-53EA-499F-8ACC-A8D964FF5D33">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-AF85155D-6067-4E4D-A6C6-5F2FFA8025B9">
+                              <!-- --></a>-end <span class="italic">date</span></dt>
+                        <dd>
+                           
+                           <p>Removes all date range and pricing tag combinations that
+                            expired prior to the specified date. The date must be in the format
+                                <span class="italic">MM</span><span class="bold">/</span><span class="italic">DD</span><span class="bold">/</span><span class="italic">YYYY</span>. If the date is not
+                            specified, the utility uses the current date.
+                           </p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-FB2141CB-AA83-4CA5-A815-4D1C54E47193">
+                              <!-- --></a>-event <span class="italic">event</span><span class="italic">Type</span></dt>
+                        <dd>
+                           
+                           <p>Removes all date range and pricing tag combinations
+                            associated with the specified event type. </p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-7EAD092D-1E81-486C-862A-222AB672163B">
+                              <!-- --></a><span class="bold">-verbose</span>
+                           
+                        </dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-752E231F-79AF-42E8-A229-0D023142F261">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">pin_clean_offer_override</span><span class="italic"> other_parameter</span>
+                                 <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-4E76D70C-C724-4A15-92AF-D631273AD16B">
+                              <!-- --></a>-help
+                        </dt>
+                        <dd>
+                           
+                           <p>Displays the syntax for the utility.</p>
+                           
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-4E4E1BA5-478D-48BB-BE27-BE521FFE1ADD__GUID-3DAB40DF-3F4A-41BB-A84E-1FD71B28BF96">Results</p>
+                     <p>The <span class="bold">pin_clean_offer_override </span>utility notifies you only if it encounters
+                errors. Look in the <span class="bold">default.pinlog</span> file for errors. This file is either in
+                the directory from which the utility was started or in a directory specified in the
+                utility configuration file.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Creating Client Applications by Using Perl PCM">
+      <meta name="abstract" content="Learn about the Perl extension to the Oracle Communications Billing and Revenue Management (BRM) Portal Communications Module (PCM) library.">
+      <meta name="description" content="Learn about the Perl extension to the Oracle Communications Billing and Revenue Management (BRM) Portal Communications Module (PCM) library.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-4119B8BB-4C4E-45D5-9D4E-20C69EA9F03E">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about the Perl extension to the Oracle Communications Billing and Revenue Management (BRM) Portal Communications Module (PCM) library.">
+      <meta name="description" content="Learn about the Perl extension to the Oracle Communications Billing and Revenue Management (BRM) Portal Communications Module (PCM) library.">
+      <title>Creating Client Applications by Using Perl PCM</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Developer's Guide">
+      <meta property="og:description" content="Learn about the Perl extension to the Oracle Communications Billing and Revenue Management (BRM) Portal Communications Module (PCM) library.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Developer's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="developers-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T09:00:04-07:00">
+      <meta name="dcterms.title" content="Developer's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86242-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="creating-client-applications-using-java-pcm1.html" title="Previous" type="text/html">
+      <link rel="next" href="creating-client-applications-using-pcm-c1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="DEV-GUIDE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Creating Client Applications by Using Perl PCM","description":"Learn about the Perl extension to the Oracle Communications Billing and Revenue Management (BRM) Portal Communications Module (PCM) library.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="creating-client-applications-using-java-pcm1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="creating-client-applications-using-pcm-c1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-4119B8BB-4C4E-45D5-9D4E-20C69EA9F03E" name="GUID-4119B8BB-4C4E-45D5-9D4E-20C69EA9F03E"></a><a id="BRMDR792"></a><a id="BRMDR792"></a>
+         
+         <h2 id="BRMDR-GUID-4119B8BB-4C4E-45D5-9D4E-20C69EA9F03E" class="sect2"><span class="enumeration_chapter">43 </span>Creating Client Applications by Using Perl PCM
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn about the Perl extension to the Oracle Communications Billing and Revenue
+        Management (BRM) Portal Communications Module (PCM) library.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-4119B8BB-4C4E-45D5-9D4E-20C69EA9F03E__UL_Y33_NXZ_ZRB">
+                  <li>
+                     
+                     <p><a href="creating-client-applications-using-perl-pcm1.html#GUID-D5E0375D-A7C5-4701-ADC5-61240972B7B0">About the Perl API</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-client-applications-using-perl-pcm1.html#GUID-F3EB2E92-F75D-4280-8714-9C109A9F013C">Differences between the Perl API and the C API</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-client-applications-using-perl-pcm1.html#GUID-F120DC6C-50E9-4F9E-9E5A-CFEA6A7E9106">Guidelines for Using the Pcmif Module</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-client-applications-using-perl-pcm1.html#GUID-F0771F69-7EF3-49BF-BCAC-0214BA76DB29">Performing PCM Operations</a></p>
+                     
+                  </li>
+               </ul>
+               <p>See also:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="customizing-brm1.html#GUID-0CE83C2D-38EA-4EC4-AB5F-200026F5DF02">About Customizing BRM</a></p>
+                  </li>
+                  <li>
+                     <p><a href="understanding-pcm-api1.html#GUID-93214BDC-7587-4902-A7E2-0B88160820CD" title="Learn about the Oracle Communications Billing and Revenue Management (BRM) Portal Communication Module (PCM) Application Programming Interface (API), which you use to interact with the BRM database.">Understanding the PCM API</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMDR793"></a><a id="BRMDR793"></a><div class="sect2"><a id="GUID-D5E0375D-A7C5-4701-ADC5-61240972B7B0" name="GUID-D5E0375D-A7C5-4701-ADC5-61240972B7B0"></a><h3 id="BRMDR-GUID-D5E0375D-A7C5-4701-ADC5-61240972B7B0" class="sect3">About the Perl API</h3>
+               <div>
+                  <p>The Perl extension to the PCM library, pcmif, allows you to use Perl scripts to perform the following PCM operations:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Connect to PCM.</p>
+                     </li>
+                     <li>
+                        <p>Perform PCM opcode operations, such as creating an object, searching for objects, deleting an object. </p>
+                     </li>
+                     <li>
+                        <p>Convert flists (field lists) between text and binary formats.</p>
+                     </li>
+                     <li>
+                        <p>Generate error reports.</p>
+                     </li>
+                  </ul>
+                  <p>For more information, see the following documents:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For a description of the Application Programming Interface (API), see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1411" target="_blank">"Perl Extensions to the PCM Libraries"</a> in <span class="italic">BRM Developer's Reference</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For sample scripts, see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1416" target="_blank">"Example Perl Scripts"</a> in <span class="italic">BRM Developer's Reference</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For the latest information on the Perl extension, see <span class="bold">pod2text</span> (text format) or <span class="bold">pod2html</span> (HTML format) in the <span class="variable" translate="no">BRM_SDK_home</span><span class="bold">/lib/pcmif.pm</span>. 
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMDR794"></a><a id="BRMDR794"></a><div class="sect2"><a id="GUID-F3EB2E92-F75D-4280-8714-9C109A9F013C" name="GUID-F3EB2E92-F75D-4280-8714-9C109A9F013C"></a><h3 id="BRMDR-GUID-F3EB2E92-F75D-4280-8714-9C109A9F013C" class="sect3">Differences between the Perl API and the C API</h3>
+               <div>
+                  <p>The API functions in pcmif are wrappers for a subset of the underlying C functions. You can use the Perl API functions to perform any BRM PCM opcode operation. </p>
+                  <p>The pcmif API functions use the following naming conventions:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If the C function and its corresponding Perl function use exactly the same arguments, they have the same name.</p>
+                     </li>
+                     <li>
+                        <p>If the arguments are different, the Perl equivalent to the C function <span class="bold">pin_function()</span> is named <span class="bold">pin_perl_function()</span> to differentiate them. 
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMDR795"></a><a id="BRMDR795"></a><div class="sect2"><a id="GUID-F120DC6C-50E9-4F9E-9E5A-CFEA6A7E9106" name="GUID-F120DC6C-50E9-4F9E-9E5A-CFEA6A7E9106"></a><h3 id="BRMDR-GUID-F120DC6C-50E9-4F9E-9E5A-CFEA6A7E9106" class="sect3">Guidelines for Using the Pcmif Module </h3>
+               <div>
+                  <p>To perform PCM operations by using Perl scripts, follow these guidelines:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Make sure your scripts include the following information:</p>
+                        <p>The path to the Perl binaries in the first line:</p><pre class="oac_no_warn" dir="ltr">#!/<span class="variable" translate="no">BRM_SDK_home</span>/perl/bin/perl; 
+&nbsp;&nbsp;</pre><p>The Perl module to use:</p><pre class="oac_no_warn" dir="ltr">use pcmif;
+&nbsp;&nbsp;</pre></li>
+                     <li>
+                        <p>Use Perl 5.0004, included with BRM. </p>
+                        <p>If you use a different version of Perl, make sure you specify the path to the pcmif files in the Perl command line or by including the <span class="bold">use lib &lt;path&gt;</span> line in the beginning of your Perl scripts. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>Add the class prefix <span class="bold">pcmif::</span> to the functions, which specifies that these functions are from the pcmif package. For example:
+                        </p><pre class="oac_no_warn" dir="ltr">pcmif::pcm_perl_new_ebuf();
+&nbsp;&nbsp;</pre></li>
+                     <li>
+                        <p>Make sure you use the <span class="italic">PerlScriptName</span>.<span class="bold">bat</span> instead of the <span class="italic">PerlScriptName</span><span class="bold">.pl</span>. 
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMDR796"></a><a id="BRMDR796"></a><div class="sect2"><a id="GUID-F0771F69-7EF3-49BF-BCAC-0214BA76DB29" name="GUID-F0771F69-7EF3-49BF-BCAC-0214BA76DB29"></a><h3 id="BRMDR-GUID-F0771F69-7EF3-49BF-BCAC-0214BA76DB29" class="sect3">Performing PCM Operations</h3>
+               <div>
+                  <p>To write Perl scripts that perform BRM operations, follow these guidelines:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Connect to PCM by opening a PCM connection and a PCM context to the BRM.</p>
+                        <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1412" target="_blank">"Connection Functions"</a> in <span class="italic">BRM Developer's Reference</span> for a description of the API. 
+                        </p>
+                        <p>If your custom application supports multiple database schemas, you must use the database number returned by PCM_CONNECT() or PCM_CONTEXT_OPEN() for all transactions within the context you open. </p>
+                     </li>
+                     <li>
+                        <p>Check for errors after each action.</p>
+                        <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1413" target="_blank">"Error-Handling Functions"</a> in <span class="italic">BRM Developer's Reference</span> for a description of the API.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Convert flists between text and binary formats:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Convert strings that you create in your Perl script to flist format before performing PCM operations.</p>
+                              <p>For example, if you use a "here" document to assign an flist string to a variable in your Perl scripts, convert the variable to flist format before searching for an object by using PCM_OP_SEARCH. </p>
+                           </li>
+                           <li>
+                              <p>Convert flists to string format before using them in Perl functions. For example, to pass an flist as input to Perl functions such as string matching, first convert the flist to a string.</p>
+                              <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1414" target="_blank">"Flist Conversion Functions"</a> in <span class="italic">BRM Developer's Reference</span> for a description of the flist conversion functions.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Perform the PCM operations.</p>
+                              <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1413" target="_blank">"Error-Handling Functions"</a> in <span class="italic">BRM Developer's Reference</span> for a description of the API.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Delete the flists and error buffers you no longer need.</p>
+                        <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1413" target="_blank">"Error-Handling Functions"</a> and<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1414" target="_blank"> "Flist Conversion Functions"</a> in <span class="italic">BRM Developer's Reference</span> for a description of the functions to use.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Disconnect from PCM by closing the PCM context.</p>
+                        <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMRF1412" target="_blank">"Connection Functions"</a> in <span class="italic">BRM Developer's Reference</span> for a description of the API.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

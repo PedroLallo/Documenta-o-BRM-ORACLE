@@ -1,0 +1,701 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Configuring Loans">
+      <meta name="abstract" content="Learn how to configure and implement loans in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to configure and implement loans in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-C09C64E6-9B72-4A51-8577-CBE1F99AD75A">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to configure and implement loans in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to configure and implement loans in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Configuring Loans</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Configuring and Collecting Payments ">
+      <meta property="og:description" content="Learn how to configure and implement loans in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring and Collecting Payments">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-and-collecting-payments.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T14:12:07-07:00">
+      <meta name="dcterms.title" content="Configuring and Collecting Payments ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86229-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-top-ups1.html" title="Previous" type="text/html">
+      <link rel="next" href="managing-suspended-payments1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PAYMENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Configuring Loans","description":"Learn how to configure and implement loans in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2024-02-09 06:02:16 GMT","dateModified":"2024-09-11 21:15:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-top-ups1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="managing-suspended-payments1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Configuring and Collecting Payments </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Configuring Loans</li>
+            </ol>
+            <a id="GUID-C09C64E6-9B72-4A51-8577-CBE1F99AD75A" name="GUID-C09C64E6-9B72-4A51-8577-CBE1F99AD75A"></a>
+            
+            <h2 id="BRMPY-GUID-C09C64E6-9B72-4A51-8577-CBE1F99AD75A" class="sect2"><span class="enumeration_chapter">20 </span>Configuring Loans
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to configure and implement loans in Oracle Communications
+        Billing and Revenue Management (BRM).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="configuring-loans2.html#GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC">About Loans</a></li>
+                  <li><a href="configuring-loans2.html#GUID-1CD0C9BE-C140-46AD-9AA1-A179AD0C72DD">About Loan Thresholds</a></li>
+                  <li><a href="configuring-loans2.html#GUID-3AB6D2AF-AE1C-4D0D-A2D7-9FE6DD279C9C">About Recovering Loans</a></li>
+                  <li><a href="configuring-loans2.html#GUID-3CBBC9C1-EE41-4A90-86FC-230DDA27EE1D">Configuring Loans</a></li>
+                  <li><a href="configuring-loans2.html#GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F">Loan Configuration Examples</a></li>
+               </ul>
+               <div class="infoboxnote" id="GUID-C09C64E6-9B72-4A51-8577-CBE1F99AD75A__GUID-0079F160-003D-4AD9-A4DF-620D12A75D1E">
+                  <p class="notep1">Note:</p>Most loan implementation tasks require
+            a custom application. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-2A1308F6-7B10-47B5-91CC-CFEEC7290AF6" target="_blank">Loan Opcode Workflows</a>"</span> in <span class="italic">BRM Opcode
+            Guide.</span></div>
+            </div>
+            <div class="sect2"><a id="GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC" name="GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC"></a><h3 id="BRMPY-GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC" class="sect3">About Loans</h3>
+               <div>
+                  <p>Prepaid customers can opt-in to receive the following types of loan:</p>
+                  <ul style="list-style-type: disc;" id="GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC__UL_JDT_MSV_TRB">
+                     <li><span class="bold">Dynamic loans</span> are granted when a customer's credit limit is
+                crossed during rating. For example, if a customer's balance is $5, their credit
+                limit is set to $0, and they try to purchase a subscription for $10, they can be
+                granted a loan for the remaining $5. You enable dynamic loans when configuring
+                subscription charge offers in PDC.
+                     </li>
+                     <li><span class="bold">Offered loans</span> are offered when a customer's balance falls below a
+                threshold set in their credit profile and are granted after the customer confirms.
+                Loans can be offered either when the threshold is crossed during subscription or
+                usage charging.
+                     </li>
+                     <li><span class="bold">Channel loans</span> are granted when a customer uses an external
+                purchase channel, such as an external app, an Unstructured Supplementary Service
+                Data (USSD) gateway, or interactive voice response (IVR) system to use a loan to
+                purchase a package. These channels send the purchase and loan request to BRM, and
+                BRM checks eligibility and grants the loan without considering or consuming the
+                customer's current balance.
+                        <p>You must configure a policy opcode to
+                    grant channel loans after rating is complete. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-F89702E8-E2A8-47D1-8D6B-4019675E2BA3" target="_blank">Granting a Channel Loan</a>"</span> in
+                        <span class="italic">BRM Opcode Guide</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>You recover loans from customers from the next top-up or balance transfer
+            they make.</p>
+                  <p>When configuring loans and customer loan profiles, you can:</p>
+                  <ul style="list-style-type: disc;" id="GUID-514D9C8B-ACA4-4A9F-9F79-B62DFC733DAC__UL_DGB_ZYW_YSB">
+                     <li>Charge service fees, taxes, and late repayment fees.</li>
+                     <li>Configure loan offer thresholds.</li>
+                     <li>Set the number of days before repayment is considered late and specify
+                what happens after; you can charge a late fee or pull the amount due from the
+                customer's available balance.</li>
+                     <li>Configure what happens if a top-up amount is less than the full amount due for the
+                loan, including service fees, taxes, and late fees.</li>
+                     <li>Set the maximum number of active loans for a customer.</li>
+                  </ul>
+                  <p>Although loans are always for currency resources, you can optionally grant
+            noncurrency resources along with the currency loan. You can also calculate the maximum
+            amount to loan based on the previous month's consumption of a noncurrency resource.</p>
+                  <p>Loan amounts are temporarily added to the customer's credit limit so that
+            they do not count against them in credit checks.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-1CD0C9BE-C140-46AD-9AA1-A179AD0C72DD" name="GUID-1CD0C9BE-C140-46AD-9AA1-A179AD0C72DD"></a><h3 id="BRMPY-GUID-1CD0C9BE-C140-46AD-9AA1-A179AD0C72DD" class="sect3">About Loan Thresholds</h3>
+               <div>
+                  <p>You can set loan thresholds either as a percent of the balance, or a fixed
+            amount. When the customer's balance falls below their loan threshold, the
+                <span class="bold">/event/notification/threshold_loan</span> event is generated and a notification is
+            sent to the customer to offer a loan. The notification is then resent each day until the
+            balance is no longer below the threshold.
+                  </p>
+                  <div class="p">You configure loan thresholds for all customers when creating packages in PDC
+            or plans in BRM using the XML Pricing Interface. When a customer purchases the package,
+            the thresholds are stored in the <span class="bold">/config/credit_profile</span> associated with the
+            customer's balance group. You can update the loan offer thresholds for individual
+            customers when creating or modifying the customer's loan profile. See:
+                     <ul style="list-style-type: disc;" id="GUID-1CD0C9BE-C140-46AD-9AA1-A179AD0C72DD__UL_DWK_H3M_CTB">
+                        <li><span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-9AF4FC5B-EB65-4DB3-AFDF-A7361E3EB2B3" target="_blank">Setting Loan Thresholds for
+                            Packages</a>"</span> in <span class="italic">PDC Creating Product Offerings</span></li>
+                        <li><span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPI-GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19" target="_blank">Setting Loan Thresholds for
+                            Plans</a>"</span> in <span class="italic">BRM Configuring Pipeline Rating and
+                        Discounting</span></li>
+                        <li><span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-B0715559-E266-4034-81D8-F8437B24DE9E" target="_blank">Creating and Modifying a
+                            Customer's Loan Profile</a>"</span> in <span class="italic">BRM Opcode Guide</span></li>
+                     </ul>
+                  </div>
+                  <p>You must configure your charging application to send the notification
+            generated for the <span class="bold">/event/notification/threshold_loan</span> event, manage the customer's
+            response by USSD, IVR, or other self-care application, and request the loan from BRM
+            with the PCM_OP_LOAN_APPLY_LOAN opcode or BRM REST APIs if the customer accepts the
+            loan.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-3AB6D2AF-AE1C-4D0D-A2D7-9FE6DD279C9C" name="GUID-3AB6D2AF-AE1C-4D0D-A2D7-9FE6DD279C9C"></a><h3 id="BRMPY-GUID-3AB6D2AF-AE1C-4D0D-A2D7-9FE6DD279C9C" class="sect3">About Recovering Loans</h3>
+               <div>
+                  <p>You automatically recover loans granted to your customers the next time they top up
+            their balance, either by making a standard or sponsored top-up. You can also customize
+            the events for recurring charges or adjustments to call the PCM_OP_LOAN_RECOVER_LOAN
+            opcode in the <span class="bold">pin_notify</span> file.
+                  </p>
+                  <p>Any top-up balance remaining after the loan and all associated service fees and taxes
+            have been recovered is credited to the main account balance.</p>
+                  <div class="p">If the top-up amount is less than the amount due for the loan, you can:
+                     <ul style="list-style-type: disc;" id="GUID-3AB6D2AF-AE1C-4D0D-A2D7-9FE6DD279C9C__UL_YS4_ZD2_ZSB">
+                        <li>Partially recover the loan using a percentage of the top-up
+                    balance, credit the remaining amount to the main account balance, and notify the
+                    customer of the remaining amount due.</li>
+                        <li>Reject the top-up and notify the customer that they must pay the
+                    full amount. </li>
+                     </ul>
+                  </div>
+                  <p>If the payment associated with a top-up is reversed, the loan recovery is also
+            reversed.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-3CBBC9C1-EE41-4A90-86FC-230DDA27EE1D" name="GUID-3CBBC9C1-EE41-4A90-86FC-230DDA27EE1D"></a><h3 id="BRMPY-GUID-3CBBC9C1-EE41-4A90-86FC-230DDA27EE1D" class="sect3">Configuring Loans</h3>
+               <div>
+                  <p>At a high level, configuring loans involves the following:</p>
+                  <ol id="GUID-3CBBC9C1-EE41-4A90-86FC-230DDA27EE1D__OL_SYV_3PK_5RB">
+                     <li>Configure loans in <span class="bold">/config/loan</span> configuration objects and load
+                them to the BRM database by using the <span class="bold">load_config</span> utility. See <span class="q">"<a href="configuring-loans2.html#GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6">Loading Your Loan Information into the BRM Database</a>."</span></li>
+                     <li>To grant noncurrency resources with loans, create charge offers for the
+                    <span class="bold">/event/billing/loan_grant</span> event. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-C2EA4172-5A21-4B1B-B9CF-85D0666A3419" target="_blank">Configuring Charge Offers</a>"</span> in <span class="italic">PDC Creating
+                    Product Offerings</span>.
+                     </li>
+                     <li>To apply loan service fees, if you did not configure the amount in the
+                    <span class="bold">/config/loan</span> object, create charge offers for the
+                    <span class="bold">/event/billing/loan_fee</span> event. You can use the loan amount as a RUM for
+                the charge. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-C2EA4172-5A21-4B1B-B9CF-85D0666A3419" target="_blank">Configuring Charge Offers</a>"</span> in <span class="italic">PDC
+                    Creating Product Offerings</span>.
+                     </li>
+                     <li>Configure what happens during loan recovery if the top-up amount is less than the
+                loan amount due:
+                        <ul style="list-style-type: disc;" id="GUID-3CBBC9C1-EE41-4A90-86FC-230DDA27EE1D__UL_HYJ_JB4_1TB">
+                           <li>To allocate a percentage of a top-up to loan repayment, set the
+                            <span class="bold">loan_repayment_percent</span> subscription business parameter. Set this
+                        parameter to a number between 0 (none of the top-up goes to repaying the
+                        loan) and 100 (all of the top-up goes to repaying the loan). The default is
+                        100. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMSA-GUID-8AEE43D8-53BD-4841-8CED-A8DCD2CA98CB" target="_blank">Configuring BRM by Using
+                                the pin_bus_params Utility</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMSA-GUID-2B2A3157-8847-4332-8EA1-DDF60E853AD2" target="_blank">business_params
+                                Reference</a>"</span> in <span class="italic">BRM System Administrator's Guide</span> for
+                        more information about configuring business parameters. 
+                           </li>
+                           <li>To reject the top-up completely and notify the customer of the
+                        amount due, customize the PCM_OP_LOAN_POL_PRE_RECOVER_LOAN policy opcode.
+                        This is an empty policy hook that can be called during payment and balance
+                        transfer flows for top-ups.</li>
+                        </ul>
+                     </li>
+                     <li>When creating subscription charge offers in PDC, specify that a loan
+                can be applied if the customer has insufficient credit. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-1C676D9B-9F61-49FD-A7BB-1D71F004AEFF" target="_blank">Allowing Customers to Exceed Their Credit
+                        Limit</a>"</span> in <span class="italic">PDC Creating Product Offerings</span>.
+                     </li>
+                     <li>When using the XML Pricing Interface to create packages in PDC or plans
+                in BRM, set balance thresholds for offering loans to customers. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-9AF4FC5B-EB65-4DB3-AFDF-A7361E3EB2B3" target="_blank">Setting Loan Thresholds for
+                    Packages</a>"</span> in <span class="italic">PDC Creating Product Offerings</span> or <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPI-GUID-0EBA3217-C573-4500-8379-C17A9DEE9E19" target="_blank">Setting Loan Thresholds for Plans</a>"</span>
+                in <span class="italic">BRM Configuring Pipeline Rating and Discounting</span>.
+                     </li>
+                     <li>Configure whether customers want to receive loans, and how loans are
+                implemented for the customer by creating loan profiles (<span class="bold">/profile/loan</span>
+                objects). Loan profiles store the details for the current loan cycle. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-B0715559-E266-4034-81D8-F8437B24DE9E" target="_blank">Creating a Customer's Loan
+                        Profile</a>"</span> in <span class="italic">BRM Opcode Guide</span>.
+                     </li>
+                     <li>Set loan thresholds for customers in <span class="bold">/config/credit_profile</span> objects. See
+                        <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-FE9E7CC3-A3BF-4640-BC0F-7ECF0F9F2CB2" target="_blank">Setting a Customer's Automatic Loan
+                        Threshold</a>"</span> in <span class="italic">BRM Opcode Guide</span>.
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6" name="GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6"></a><h4 id="BRMPY-GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6" class="sect4">Loading Your Loan Information
+        into the BRM Database</h4>
+                  <div>
+                     <p>Your loan information includes parameters such as maximum and minimum
+            amounts, minimum eligible account age, eligible locations, service fees, and tax codes.
+            You load the loan information into <span class="bold">/config/loan</span> objects in the BRM database. You
+            can create new <span class="bold">/config/loan</span> objects, or update existing ones.
+                     </p>
+                     <p>To set up and load loan information:</p>
+                     <ol id="GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6__OL_NZP_1RH_TRB">
+                        <li>Open the <span class="italic">BRM_home</span><span class="bold">/sys/data/config/config_loan.xml</span> file in
+                an XML or text editor, where <span class="italic">BRM_home</span> is the directory in which the BRM
+                server software is installed. 
+                        </li>
+                        <li>Provide the values listed in <a href="configuring-loans2.html#GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6__TABLE_EYC_2SH_TRB" title="Describes the fields in the loan configuration object.">Table 20-1</a>.
+                           <div class="tblformal" id="GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6__TABLE_EYC_2SH_TRB">
+                              <p class="titleintable">Table 20-1 Fields in the Loan
+                        Configuration Object</p>
+                              <table cellpadding="4" cellspacing="0" class="Formal" title="Fields in the Loan&#xA;                        Configuration Object" summary="Describes the fields in the loan configuration object." frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th align="left" valign="bottom" width="0%" id="d21765e377">Field</th>
+                                       <th align="left" valign="bottom" width="0%" id="d21765e379">Description</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e383" headers="d21765e377 ">DESCR</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e383 d21765e379 ">(Optional) The loan configuration object's
+                                    description.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e388" headers="d21765e377 ">NAME</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e388 d21765e379 ">(Required) The name of the loan configuration
+                                    object. If a <span class="bold">/config/loan</span> object with this name already
+                                    exists, its fields are updated with the new values provided. If
+                                    it doesn't exist, a new object is created.
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e396" headers="d21765e377 ">CREDIT_AMOUNT</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e396 d21765e379 ">(Required) The default loan amount to grant. The
+                                    account's primary currency is used.
+                                          <p>If there is
+                                        no amount specified on a loan request, this value is
+                                        used.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e404" headers="d21765e377 ">LOAN_FIXED_FEE</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e404 d21765e379 ">(Optional) The fixed amount to charge as service
+                                        fee.
+                                          <p>If you specify this, you cannot specify
+                                        LOAN_PERCENT_FEE.</p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e411" headers="d21765e377 ">LOAN_PERCENT_FEE</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e411 d21765e379 ">(Optional) The percent of the loan to charge as
+                                    a service fee. For example, if the requested amount is 10, and
+                                    you set PERCENT_FEE to 10, the service fee will be $1.
+                                          <p>If you specify this, you cannot specify
+                                        LOAN_FIXED_FEE.</p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e418" headers="d21765e377 ">AGE</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e418 d21765e379 ">(Optional) The minimum number of days, months,
+                                    or years the account must be active to be eligible for a
+                                    loan.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e423" headers="d21765e377 ">UNIT</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e423 d21765e379 ">(Optional) The unit for the <span class="bold">AGE</span> field.
+                                    Can be:
+                                          <ul style="list-style-type: disc;" id="GUID-D050EA6D-7A6C-4262-95A2-189DB68668C6__UL_MVY_XL5_TRB">
+                                             <li><span class="bold">4</span> (days)
+                                             </li>
+                                             <li><span class="bold">5</span> (months)
+                                             </li>
+                                             <li><span class="bold">6</span> (years)
+                                             </li>
+                                          </ul>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e444" headers="d21765e377 ">LOAN_MINIMUM</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e444 d21765e379 ">(Optional) The minimum amount for the loan. Used
+                                    only for dynamic loans. If the specified amount on the loan
+                                    request is less than the minimum, the loan is rejected.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e449" headers="d21765e377 ">FIXED_MAXIMUM</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e449 d21765e379 ">
+                                          
+                                          <p>(Optional) The maximum fixed amount to grant for
+                                        each loan cycle. This amount can represent a total amount
+                                        from multiple loans.</p>
+                                          
+                                          <p>For example, if the amount specified in a loan
+                                        request is 10, and FIXED_MAXIMUM is set to 30, that loan
+                                        could be granted a maximum of three times in the cycle.</p>
+                                          
+                                          <p>You configure the loan cycle in the
+                                            <span class="bold">/profile/loan</span> object. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-B0715559-E266-4034-81D8-F8437B24DE9E" target="_blank">Creating
+                                                a Customer's Loan Profile</a>"</span> in <span class="italic">BRM
+                                            Opcode Guide</span>.
+                                          </p>
+                                          
+                                          <p>If you specify this, you cannot specify
+                                        SCALED_MAXIMUM.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e477" headers="d21765e377 ">SCALED_MAXIMUM</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e477 d21765e379 ">(Optional) The maximum scaled amount to grant.
+                                    This is a percent of the resource specified in RESOURCE_ID,
+                                    which represents consumption of a noncurrency resource in the
+                                    previous calendar month.
+                                          <p>For example, if you set
+                                        SCALED_MAXIMUM to 50% and use the resource ID for GB of
+                                        data, the maximum loan amount is calculated by determining
+                                        the cost of 50% of the GB used by the customer in the
+                                        previous month. If a customer pays $20 monthly for 10GB of
+                                        data, and used the full 10GB in the previous month, the
+                                        maximum loan amount would be $10.</p>
+                                          <p>If you
+                                        specify this, you cannot specify FIXED_MAXIMUM.</p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e486" headers="d21765e377 ">RESOURCE_ID</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e486 d21765e379 ">(Optional) The ID of a noncurrency resource to
+                                    use when calculating the loan when SCALED_MAXIMUM is
+                                        specified.
+                                          <p>This resource ID is unrelated to
+                                        noncurrency resources you can grant with loans by the
+                                            <span class="bold">/event/billing/loan_grant</span> event. Those are
+                                        specified in the loan request.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e497" headers="d21765e377 ">MAX_QUANTITY</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e497 d21765e379 ">(Optional) The maximum number of times the loan
+                                    can be granted in each loan cycle.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e502" headers="d21765e377 ">TAX_CODE</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e502 d21765e379 ">(Optional) The tax code for the loan service
+                                    fee.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e507" headers="d21765e377 ">LOAN_TAX_CODE</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e507 d21765e379 ">(Optional) The tax code for the loan.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e512" headers="d21765e377 ">REASON_ID</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e512 d21765e379 ">(Optional) The A/R reason code to map to the G/L
+                                    ID.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e517" headers="d21765e377 ">REASON_DOMAIN_ID</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e517 d21765e379 ">(Optional) The A/R reason domain to map to the
+                                    G/L ID.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e522" headers="d21765e377 ">LOCATION_MODE</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e522 d21765e379 ">(Optional) Whether the locations specified in
+                                    the LOCATIONS array are eligible for the loan (<span class="bold">0</span>) or
+                                    ineligible (<span class="bold">1</span>).
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e533" headers="d21765e377 ">LOCATIONS</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e533 d21765e379 ">(Optional) An array of locations.
+                                          <p>If LOCATION_MODE is set to 0, only the locations specified
+                                        in the array are eligible for the loan. If you don't specify
+                                        any locations in the array, all locations are
+                                        eligible.</p>
+                                          <p>If LOCATION_MODE is set to 1,
+                                        the array is required. The locations specified in the array
+                                        are not eligible for the loan.</p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="0%" id="d21765e542" headers="d21765e377 ">LOCATION</td>
+                                       <td align="left" valign="top" width="0%" headers="d21765e542 d21765e379 ">(Optional) A location, specified in an array
+                                    under LOCATIONS.
+                                          <p>This can be a ZIP code, city,
+                                        state, or ISO-3166 country code.</p>
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                           <!-- class="inftblhruleinformal" -->
+                        </li>
+                        <li>Save and close the file.</li>
+                        <li> Run the following command, which loads the contents of the file into
+                the <span class="bold">/config/loan</span>
+                    object:<pre class="oac_no_warn" dir="ltr"><span class="italic">BRM_home</span><span class="bold">/apps/</span><span class="bold">load_config/load_config -v config_loan.xml</span></pre><p>The <span class="bold">load_config</span> utility validates the contents using the
+                        <span class="bold">config_loan.xsd</span> file before loading the data.
+                           </p>
+                           <p>See
+                            <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMDR1470" target="_blank">load_config</a>"</span> in <span class="italic">BRM Developer's Guide</span> for
+                    more information about the utility's syntax and parameters.
+                           </p>
+                        </li>
+                        <li>Read the object by using the <span class="bold">robj</span> command with the
+                    <span class="bold">testnap</span> utility or by using Object Browser in Developer Center to verify
+                that the creditor configurations are loaded.
+                           <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMDR-GUID-D761BEB2-432C-4B40-986E-C9CDE970384B" target="_blank">Using the testnap Utility to
+                            Test BRM</a>"</span> in <span class="italic">BRM Developer's Guide</span> for general
+                    instructions on using the <span class="bold">testnap</span> utility.
+                           </p>
+                        </li>
+                        <li>Stop and restart the Connection Manager (CM).</li>
+                     </ol>
+                     <p>See <span class="q">"<a href="configuring-loans2.html#GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F">Loan Configuration Examples</a>"</span> for examples of how to use the loan configuration fields.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F" name="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F"></a><h3 id="BRMPY-GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F" class="sect3">Loan Configuration
+        Examples</h3>
+               <div>
+                  <p>The following examples show how to configure different kinds of loan.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__GUID-9EC50186-CD82-473D-87C3-F2E274CB423A">Example: Configuring an offered
+                loan</p>
+                     
+                     
+                     <p>This example shows how to configure a loan for $10 and: </p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__UL_OFK_LW5_TRB">
+                        <li>Charge a fixed fee of $0.50</li>
+                        <li>Grant the loan only to accounts in the USA that have been active for
+                    at least 6 months</li>
+                        <li>Grant a maximum worth 50% of the data used from the previous
+                    month</li>
+                        <li>Restrict customers to one loan per cycle</li>
+                        <li>Grant 1GB of data with the loan</li>
+                     </ul>
+                     
+                     <p>It also shows how to set up the customer's loan profile to:</p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__UL_QWD_NDW_1TB">
+                        <li>Resets the loan cycle every 30 days.</li>
+                        <li>Offer a loan when the customer's balance reaches 5. </li>
+                        <li>Require the customer to pay the loan back 14 days after it is
+                    granted. <span class="bold">Repayment details</span>: 
+                        </li>
+                        <li>Pull any outstanding balance after 14 days from the customer's available
+                    balance.</li>
+                        <li>Have a maximum of 3 active loans at a time.</li>
+                     </ul>
+                     
+                     <p>To do this:</p>
+                     
+                     <ol id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__OL_TCT_555_TRB">
+                        <li>Create a <span class="bold">/config/config_loan</span> object and import it using the
+                        <span class="bold">load_config</span> utility. The following shows the sample XML for the
+                        <span class="bold">/config/config_loan</span> object:<pre class="pre codeblock"><code>&lt;ConfigObject&gt;
+    &lt;DESCR&gt;Loan for $10&lt;/DESCR&gt;
+    &lt;NAME&gt;10DollarLoan&lt;/NAME&gt;
+    &lt;LOAN_INFO&gt;
+        &lt;CREDIT_AMOUNT&gt;10&lt;/CREDIT_AMOUNT&gt;
+        &lt;LOAN_FIXED_FEE&gt;.50&lt;/LOAN_FIXED_FEE&gt;
+        &lt;AGE&gt;6&lt;/AGE&gt;
+        &lt;UNIT&gt;5&lt;/UNIT&gt;
+        &lt;RESOURCE_ID&gt;1000100&lt;/RESOURCE_ID&gt;
+        &lt;MAX_QUANTITY&gt;1&lt;/MAX_QUANTITY&gt;
+        &lt;SCALED_MAXIMUM&gt;50&lt;/SCALED_MAXIMUM&gt;
+        &lt;TAX_CODE&gt;purchase&lt;/TAX_CODE&gt;
+        &lt;LOAN_TAX_CODE&gt;usage&lt;/LOAN_TAX_CODE&gt;
+        &lt;REASON_ID&gt;2&lt;/REASON_ID&gt;
+        &lt;REASON_DOMAIN_ID&gt;Reason Codes - Loan Reasons&lt;/REASON_DOMAIN_ID&gt;
+        &lt;LOCATION_MODE&gt;0&lt;/LOCATION_MODE&gt;
+        &lt;LOCATIONS&gt;
+            &lt;LOCATION&gt;US&lt;/LOCATION&gt;
+        &lt;/LOCATIONS&gt;
+    &lt;/LOAN_INFO&gt;
+&lt;/ConfigObject&gt;</code></pre></li>
+                        <li>When creating subscription charge offers in PDC, specify that a
+                    loan can be applied if the customer has insufficient credit. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-1C676D9B-9F61-49FD-A7BB-1D71F004AEFF" target="_blank">Allowing Customers to Exceed
+                            Their Credit Limit</a>"</span> in <span class="italic">PDC Creating Product
+                    Offerings</span>.
+                        </li>
+                        <li>Create a charge offer with a charge for the
+                        <span class="bold">/event/billing/loan_grant</span> event that has a credit balance impact of
+                    1GB of data.
+                        </li>
+                        <li>Create the customer's loan profile to opt-in for loans, define loan
+                    thresholds, and other settings by using the following input flist for the
+                    PCM_OP_CUST_CREATE_PROFILE
+                        opcode:<pre class="pre codeblock"><code>0 PIN_FLD_POID                     POID      [0] 0.0.0.1 /profile/loan -1 0
+0 PIN_FLD_ACCOUNT_OBJ                       POID      [0] 0.0.0.0 /account 235101 0
+0 PIN_FLD_SERVICE_OBJ                       POID      [0] 0.0.0.0 /service/telco/gsm -1 0
+0 PIN_FLD_SERVICE_ID                        STR       [0] "0049100098"
+0 PIN_FLD_PROFILES                          ARRAY     [0] allocated 20, used 7
+1    PIN_FLD_PROFILE_OBJ                    POID      [0] 0.0.0.1 /profile/loan -1 0
+1    PIN_FLD_INHERITED_INFO                 SUBSTRUCT [0] allocated 20, used 5
+2        PIN_FLD_LOAN_INFO                  SUBSTRUCT [0] allocated 20,used 4
+3            PIN_FLD_EXTERNAL_ELIGIBILITY   INT       [0] 1
+3            PIN_FLD_PROFILE_NAME           STR       [0] "Loan Configuration 1"
+3            PIN_FLD_FREQUENCY              INT       [0] 30
+3            PIN_FLD_UNIT                   ENUM      [0] 4
+3            PIN_FLD_OPT_LOAN               INT       [0] 1
+3            PIN_FLD_MAX_ACTIVE_LOANS       INT       [0] 3
+3            PIN_FLD_REPAYMENT_DAYS         INT       [0] 14
+3            PIN_FLD_PULLBACK               INT       [0] 1
+3            PIN_FLD_LOAN_THRESHOLDS_FIXED  STR       [0] "5"</code></pre><p>See <span class="italic">BRM Opcode Guide</span> for more information about using
+                        opcodes.
+                           </p>
+                        </li>
+                     </ol>
+                     
+                     <p>When the customer's balance drops below $5, they are automatically sent a
+                notification offering them the loan. If they accept and the charging system sends
+                the request to BRM, the following happens:</p>
+                     
+                     <ol id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__OL_RJZ_H2V_TRB">
+                        <li>If the current date is later than the reset date specified in the
+                    loan profile for the loan cycle, the number of loans and credit amount for the
+                    loan cycle in the loan profile is reset.</li>
+                        <li>BRM checks whether the customer is eligible for the loan. In this
+                    scenario, it confirms that: 
+                           <ul style="list-style-type: disc;" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__UL_TT3_X2V_TRB">
+                              <li>The customer has opted in to receive loans</li>
+                              <li>The customer's maximum number of active loans hasn't been met</li>
+                              <li>The amount requested does not make the CREDIT_AMOUNT in the
+                            loan profile exceed the scaled maximum amount for this loan cycle. In
+                            this example, the amount must be less than the value of half of the
+                            customer's data for the previous month. If the customer currently pays
+                            $20 a month for 10GB of data, and they used all of their data in the
+                            previous month, the maximum amount of loans they can receive for this
+                            cycle is $10.</li>
+                              <li>The number of times the loan can be granted for this cycle
+                            is not exceeded.</li>
+                              <li>The customer's location is eligible.</li>
+                              <li>The customer's account has been active long enough.</li>
+                              <li>The customer's account status is active.</li>
+                              <li>There is no missing or incorrect information, such as an
+                            incorrect resource ID.</li>
+                           </ul>
+                        </li>
+                        <li>The loan is granted to the eligible customer. A $10 credit is added
+                    to their account balance. Their credit limit is temporarily raised to include
+                    the credit, the fee, and tax.</li>
+                        <li>A non-billable open item is created for the $0.50 fee.</li>
+                        <li>General ledger information is recorded.</li>
+                        <li>Because the request input flist contained a noncurrency resource ID,
+                    an <span class="bold">/event/billing/loan_grant</span> event is generated, and the charge offer
+                    granting the 1GB of data is purchased.
+                        </li>
+                        <li>The customer's credit profile is updated to reflect the loan amount
+                    and number of loans granted this cycle.</li>
+                     </ol>
+                     
+                  </div>
+                  <!-- class="section" -->
+                  <div class="section">
+                     <p class="subhead2" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__GUID-307634A4-E6B5-42E7-B6BD-557B62172EFA">Example: Configuring a dynamic
+                loan</p>
+                     
+                     
+                     <p>This example shows how to configure a dynamic loan for a currency
+                resource and: </p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__UL_JTM_RNV_TRB">
+                        <li>Charge a fee of 10%</li>
+                        <li>Grant the loan to accounts that have been active for at least 10
+                    days in all locations other than Alaska</li>
+                        <li>Restrict customers to two loans per cycle</li>
+                     </ul>
+                     
+                     <p>To do this:</p>
+                     
+                     <ol id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__OL_KTM_RNV_TRB">
+                        <li>Create a <span class="bold">/config/loan</span> object and import it using the
+                        <span class="bold">load_config</span> utility. The following shows the sample XML for the
+                        <span class="bold">/config/loan</span>
+                    object:<pre class="pre codeblock"><code>&lt;LOAN_INFO&gt;
+    &lt;CREDIT_AMOUNT&gt;10&lt;/CREDIT_AMOUNT&gt;
+    &lt;LOAN_PERCENT_FEE&gt;10&lt;/LOAN_PERCENT_FEE&gt;
+    &lt;AGE&gt;10&lt;/AGE&gt;
+    &lt;UNIT&gt;4&lt;/UNIT&gt;
+    &lt;LOAN_MINIMUM&gt;2&lt;/LOAN_MINIMUM&gt;
+    &lt;LOAN_MAXIMUM&gt;20&lt;/LOAN_MAXIMUM&gt;
+    &lt;MAX_QUANTITY&gt;2&lt;/MAX_QUANTITY&gt;
+    &lt;TAX_CODE&gt;PURCHASE&lt;/TAX_CODE&gt;
+    &lt;LOAN_TAX_CODE&gt;RECURRING&lt;/LOAN_TAX_CODE&gt;
+    &lt;REASON_ID&gt;2&lt;/REASON_ID&gt;
+    &lt;REASON_DOMAIN_ID&gt;Reason Codes - Loan Reasons&lt;/REASON_DOMAIN_ID&gt;
+    &lt;LOCATION_MODE&gt;1&lt;/LOCATION_MODE&gt;
+    &lt;LOCATIONS&gt;
+        &lt;LOCATION&gt;ALASKA&lt;/LOCATION&gt;
+    &lt;/LOCATIONS&gt;
+&lt;/LOAN_INFO&gt;</code></pre></li>
+                        <li>When creating subscription charge offers in PDC, specify that a
+                    loan can be applied if the customer has insufficient credit. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMPR-GUID-1C676D9B-9F61-49FD-A7BB-1D71F004AEFF" target="_blank">Allowing Customers to Exceed Their Credit
+                            Limit</a>"</span> in <span class="italic">PDC Creating Product Offerings</span>.
+                        </li>
+                     </ol>
+                     
+                     <p>When a customer is charged for a subscription that costs $20, but only
+                has $12 in their account, the following happens:</p>
+                     
+                     <ol id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__OL_IHW_2QV_TRB">
+                        <li>If the current date is later than the reset date specified in the
+                    loan profile for the loan cycle, the number of loans and credit amount for the
+                    loan cycle in the loan profile is reset.</li>
+                        <li>BRM checks whether the customer is eligible for the loan. In this
+                    scenario, it confirms that: 
+                           <ul style="list-style-type: disc;" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__UL_JHW_2QV_TRB">
+                              <li>The customer has opted in to receiving loans</li>
+                              <li>The customer's maximum number of active loans hasn't been met</li>
+                              <li>The amount requested does not make the CREDIT_AMOUNT in the
+                            loan profile exceed the fixed maximum amount for this loan cycle.</li>
+                              <li>The number of times the loan can be granted for this cycle
+                            is not exceeded.</li>
+                              <li>The customer's location is eligible.</li>
+                              <li>The loan requested is more than the minimum amount.</li>
+                              <li>The customer's account has been active long enough.</li>
+                              <li>The customer's account status is active.</li>
+                              <li>There is no missing or incorrect information.</li>
+                           </ul>
+                        </li>
+                        <li>The loan is granted to the eligible customer. An $8 credit is added
+                    to their account balance. Their credit limit is temporarily raised to include
+                    the credit, the fee, and tax.
+                           <div class="infoboxnote" id="GUID-F914F1EF-27D7-4F1C-9851-FA153BD69C1F__GUID-697EFA9E-E5B5-4DF6-B351-4364207C1EB5">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>Even though the CREDIT_AMOUNT configured for the loan was $10, the
+                            requested amount was only $8, so only $8 is granted. If the request did
+                            not contain an amount, the CREDIT_AMOUNT would have been used.</p>
+                              
+                           </div>
+                        </li>
+                        <li>A non-billable open item is created for the $0.80 fee.</li>
+                        <li>General ledger information is recorded.</li>
+                        <li>The customer's credit profile is updated to reflect the loan amount
+                    and number of loans granted this cycle.</li>
+                     </ol>
+                     
+                  </div>
+                  <!-- class="section" -->
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

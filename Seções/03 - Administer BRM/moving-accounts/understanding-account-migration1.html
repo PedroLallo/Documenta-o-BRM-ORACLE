@@ -1,0 +1,501 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Understanding Account Migration">
+      <meta name="abstract" content="Learn about account migration which is the process of transferring data associated with selected accounts from the source database schema to a destination schema. In Oracle Communications Billing and Revenue Management (BRM) you use Account Migration Manager (AMM) to migrate accounts.">
+      <meta name="description" content="Learn about account migration which is the process of transferring data associated with selected accounts from the source database schema to a destination schema. In Oracle Communications Billing and Revenue Management (BRM) you use Account Migration Manager (AMM) to migrate accounts.">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-B7FAF46A-D75C-4CDA-898C-BB3F739776BB">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about account migration which is the process of transferring data associated with selected accounts from the source database schema to a destination schema. In Oracle Communications Billing and Revenue Management (BRM) you use Account Migration Manager (AMM) to migrate accounts.">
+      <meta name="description" content="Learn about account migration which is the process of transferring data associated with selected accounts from the source database schema to a destination schema. In Oracle Communications Billing and Revenue Management (BRM) you use Account Migration Manager (AMM) to migrate accounts.">
+      <title>Understanding Account Migration</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Moving Accounts Between Database Schemas">
+      <meta property="og:description" content="Learn about account migration which is the process of transferring data associated with selected accounts from the source database schema to a destination schema. In Oracle Communications Billing and Revenue Management (BRM) you use Account Migration Manager (AMM) to migrate accounts.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Moving Accounts Between Database Schemas">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="moving-accounts-database-schemas.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T08:09:24-08:00">
+      <meta name="dcterms.title" content="Moving Accounts Between Database Schemas">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86212-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="migrating-hierarchical-and-sharing-accounts1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="MOVING-ACCOUNTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Understanding Account Migration","description":"Learn about account migration which is the process of transferring data associated with selected accounts from the source database schema to a destination schema. In Oracle Communications Billing and Revenue Management (BRM) you use Account Migration Manager (AMM) to migrate accounts.","datePublished":"2023-12-18 16:12:43 GMT","dateModified":"2023-12-18 16:12:43 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="migrating-hierarchical-and-sharing-accounts1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Moving Accounts Between Database Schemas</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Understanding Account Migration</li>
+            </ol>
+            <a id="GUID-B7FAF46A-D75C-4CDA-898C-BB3F739776BB" name="GUID-B7FAF46A-D75C-4CDA-898C-BB3F739776BB"></a><a id="BRMMS1021"></a><a id="BRMMS1021"></a>
+            
+            <h2 id="BRMMS-GUID-B7FAF46A-D75C-4CDA-898C-BB3F739776BB" class="sect2"><span class="enumeration_chapter">1 </span>Understanding Account Migration
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn about account migration which is the process of
+                        transferring data associated with selected accounts from the source database
+                        schema to a destination schema. In Oracle Communications Billing and Revenue
+                        Management (BRM) you use Account Migration Manager (AMM) to migrate
+                        accounts.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="understanding-account-migration1.html#GUID-BBCB654F-209B-4D68-A82D-B34C87CA8E0F">About Account Migration</a></p>
+                  </li>
+                  <li>
+                     <p><a href="understanding-account-migration1.html#GUID-7DA170D7-E41E-4FA1-A21C-51C3B0A1D2B4">About the AMM Application</a></p>
+                  </li>
+                  <li>
+                     <p><a href="understanding-account-migration1.html#GUID-0AC54F17-EBB0-497D-AB65-840C597B81F8">AMM Process Overview</a></p>
+                  </li>
+                  <li>
+                     <p><a href="understanding-account-migration1.html#GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5">About Distributed Transactions</a></p>
+                  </li>
+                  <li>
+                     <p><a href="understanding-account-migration1.html#GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D">About Using Multiple AMM Controllers</a></p>
+                  </li>
+                  <li>
+                     <p><a href="understanding-account-migration1.html#GUID-5CD797E4-A85E-4BB3-AD25-CCBBE6ABF993">Account Migration Performance</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMMS96296"></a><a id="BRMMS96296"></a><div class="props_rev_3"><a id="GUID-BBCB654F-209B-4D68-A82D-B34C87CA8E0F" name="GUID-BBCB654F-209B-4D68-A82D-B34C87CA8E0F"></a><h3 id="BRMMS-GUID-BBCB654F-209B-4D68-A82D-B34C87CA8E0F" class="sect3">About Account Migration</h3>
+               <div>
+                  <p>Account migration is the process of transferring data associated with selected accounts from the data's source database schema to a destination schema. </p>
+                  <p>You use the AMM application to perform all account migration tasks. You provide
+            information on the accounts to migrate and how to access the source and destination
+            database schemas. See <span class="q">"<a href="understanding-account-migration1.html#GUID-7DA170D7-E41E-4FA1-A21C-51C3B0A1D2B4">About the AMM Application</a>"</span>.
+                  </p>
+                  <p>You migrate account objects to redistribute the data in the following situations:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>One BRM database schema contains significantly more or fewer accounts than other BRM database schemas (for example, when you add a schema to an existing multischema system).</p>
+                     </li>
+                     <li>
+                        <p>The number of events per account is significantly greater in one schema than
+                    another.</p>
+                     </li>
+                     <li>
+                        <p>The time it takes to complete a billing run becomes erratic.</p>
+                     </li>
+                  </ul>
+                  <p>You achieve optimal migration performance and the smallest impact on your operations
+            if you schedule migrations for maintenance windows. If you need to migrate a large
+            number of accounts, but your maintenance window is only a couple of hours, you can
+            perform migrations over several days. The AMM software processes jobs in stages,
+            enabling you to pause and resume account migration without affecting database
+            integrity.</p>
+                  <p>For information on scheduling migration, see <span class="q">"<a href="using-account-migration-manager1.html#GUID-87979CF7-FE70-4F33-B9DC-24A8211AA1C5">Automating Account Migration</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMMS96301"></a><a id="BRMMS96301"></a><div class="props_rev_3"><a id="GUID-7DA170D7-E41E-4FA1-A21C-51C3B0A1D2B4" name="GUID-7DA170D7-E41E-4FA1-A21C-51C3B0A1D2B4"></a><h3 id="BRMMS-GUID-7DA170D7-E41E-4FA1-A21C-51C3B0A1D2B4" class="sect3">About the AMM Application</h3>
+               <div>
+                  <p>AMM is an application that migrates accounts and their associated objects from a
+            source schema in a BRM database to a destination schema in the same database. </p>
+                  <p>The AMM software migrates accounts based on the information you provide in the
+            account search configuration file for that migration task. In this file, you specify a
+            group of accounts to migrate based on specific criteria, such as account creation date
+            or account status. The accounts and associated objects that meet these criteria form a
+                <span class="italic">job</span>.
+                  </p>
+                  <p>Jobs are processed by the AMM software through a queue system, with each job
+            processed in the order received. To improve migration performance, AMM subdivides jobs
+            into <span class="italic">batches</span> containing a configurable number of accounts. 
+                  </p>
+                  <p>Batches are assigned to a configurable number of threads, which process the batches
+            in parallel. Each batch is migrated in a single distributed transaction, during which
+            activity is prevented on the accounts in the batch. Depending on the success of the
+            batch migration, changes to the database are either committed or rolled back.</p>
+                  <p>The AMM software does not automatically remove migrated objects from the source
+            database schema for performance reasons. Instead, it flags the migrated objects as
+                <span class="italic">invalid</span> to prevent BRM applications from accessing them. You can use the AMM
+            software to purge invalid objects from the database at any time.
+                  </p>
+               </div>
+            </div><a id="BRMMS96305"></a><a id="BRMMS1033"></a><a id="BRMMS96305"></a><a id="BRMMS1033"></a><div class="sect2"><a id="GUID-0AC54F17-EBB0-497D-AB65-840C597B81F8" name="GUID-0AC54F17-EBB0-497D-AB65-840C597B81F8"></a><h3 id="BRMMS-GUID-0AC54F17-EBB0-497D-AB65-840C597B81F8" class="sect3">AMM Process Overview</h3>
+               <div>
+                  <p><a href="understanding-account-migration1.html#GUID-0AC54F17-EBB0-497D-AB65-840C597B81F8__BABJADGF">Figure 1-1</a> shows the AMM process overview.
+                  </p>
+                  <div class="figure" id="GUID-0AC54F17-EBB0-497D-AB65-840C597B81F8__BABJADGF">
+                     <p class="titleinfigure">Figure 1-1 AMM Process Overview</p><img height="296" width="705" src="img/amt_understanding_process.gif" alt="Description of Figure 1-1 follows" title="Description of Figure 1-1 follows" longdesc="img_text/amt_understanding_process.html"><br><a href="img_text/amt_understanding_process.html">Description of "Figure 1-1 AMM Process Overview"</a></div>
+                  <!-- class="figure" -->
+                  <p>The account migration process can be divided into the following stages:</p>
+                  <ol>
+                     <li>
+                        <p>The account search configuration file containing information on the accounts to migrate and access information for the source and destination database schemas is provided as input to the <span class="bold">pin_amt</span> utility. See <span class="q">"<a href="understanding-account-migration1.html#GUID-7F4D406D-DEC3-4A53-937D-9DEDE663253D">About the Account Search Configuration File</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The <span class="bold">pin_amt</span> utility processes the account search configuration file. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>Every account to be migrated is set up as an individual job. The jobs are divided into batches and placed in the queue. See <span class="q">"<a href="understanding-account-migration1.html#GUID-386E55E9-333C-423F-BB9C-21F5DD78192E">About the pin_amt Utility</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The AMM Controller allocates batches to threads and passes batches to the AMM Mover. See <span class="q">"<a href="understanding-account-migration1.html#GUID-39538AAD-C659-448E-ACE7-E9DEF799FC33">About the AMM Controller</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The AMM Mover migrates the batch of accounts by moving the associated data from the source schema to the destination schema. See <span class="q">"<a href="understanding-account-migration1.html#GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E">About the AMM Mover</a>"</span>.
+                        </p>
+                     </li>
+                  </ol>
+               </div><a id="BRMMS1034"></a><a id="BRMMS1034"></a><div class="sect3"><a id="GUID-7F4D406D-DEC3-4A53-937D-9DEDE663253D" name="GUID-7F4D406D-DEC3-4A53-937D-9DEDE663253D"></a><h4 id="BRMMS-GUID-7F4D406D-DEC3-4A53-937D-9DEDE663253D" class="sect4">About the Account Search Configuration File</h4>
+                  <div>
+                     <p>The account search configuration file provides the details on which accounts to migrate, their source and destination storage locations, and the size of each batch. </p>
+                     <p>You can also migrate accounts based on custom criteria. See <span class="q">"<a href="modifying-account-migration-manager1.html#GUID-411D0AC8-3F31-49B2-AC02-90FF20BC8B21">Creating Custom Account Search Criteria</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMMS1035"></a><a id="BRMMS1035"></a><div class="sect3"><a id="GUID-386E55E9-333C-423F-BB9C-21F5DD78192E" name="GUID-386E55E9-333C-423F-BB9C-21F5DD78192E"></a><h4 id="BRMMS-GUID-386E55E9-333C-423F-BB9C-21F5DD78192E" class="sect4">About the pin_amt Utility</h4>
+                  <div>
+                     <p>The <span class="bold">pin_amt</span> utility is a standalone utility that generates account migration
+            jobs for the AMM Controller to process. This utility can perform all its functions, such
+            as finding accounts to migrate and submitting and enabling jobs, whether the AMM
+            Controller is online or offline.
+                     </p>
+                     <p>You use the <span class="bold">pin_amt</span> utility to perform the following tasks:
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Start, stop, resume, and monitor the AMM Controller</p>
+                        </li>
+                        <li>
+                           <p>Find all accounts in the source database schema that meet your search criteria</p>
+                        </li>
+                        <li>
+                           <p>Enable account migration jobs in the queue</p>
+                        </li>
+                        <li>
+                           <p>Delete jobs from the job management tables</p>
+                        </li>
+                        <li>
+                           <p>Purge invalid objects from the source schema</p>
+                        </li>
+                     </ul>
+                     <p>When you submit an account search configuration file, the <span class="bold">pin_amt</span> utility does the following:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Searches the source database schema for all accounts that meet the criteria in the
+                    account search configuration file, excluding all accounts that are part of
+                    hierarchical and sharing groups.</p>
+                        </li>
+                        <li>
+                           <p>Divides the list of account POIDs into batches.</p>
+                        </li>
+                        <li>
+                           <p>Populates the job management tables in the primary, source, and destination schemas with the list of account POIDs to migrate. See <span class="q">"<a href="amm-job-management-tables2.html#GUID-0F7216F8-56DB-414F-9357-DD53679C36F8" title="This appendix describes the tables used for account migration in Oracle Communications Billing and Revenue Management (BRM).">AMM Job Management Tables</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Determines whether group migration is enabled.</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If group migration is enabled, <span class="bold">pin_amt</span> proceeds with steps 5 through 10.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>If group migration is disabled, the account search is complete. The AMM Controller
+                            can begin processing the job when the job is enabled in the queue. See
+                                <span class="q">"<a href="understanding-account-migration1.html#GUID-39538AAD-C659-448E-ACE7-E9DEF799FC33">About the AMM Controller</a>"</span>.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>Searches all hierarchical accounts and sharing groups in the source schema for
+                    accounts that meet the search criteria.</p>
+                        </li>
+                        <li>
+                           
+                           <p>Determines whether to search for and exclude accounts belonging to cross-schema
+                    sharing groups from migration.</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-386E55E9-333C-423F-BB9C-21F5DD78192E__UL_NKK_VCF_NXB">
+                              <li>
+                                 
+                                 <p>When cross-schema sharing groups are disabled, <span class="bold">pin_amt</span> does not
+                            search for cross-schema sharing group members.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>When cross-schema sharing groups are enabled, <span class="bold">pin_amt</span>
+                            finds accounts that are members of cross-schema sharing groups and
+                            excludes them from migration.
+                                 </p>
+                                 
+                                 <div class="infoboxnote" id="GUID-386E55E9-333C-423F-BB9C-21F5DD78192E__GUID-2151FD26-671C-41E0-B419-FA4916CDB5A7">
+                                    <p class="notep1">Note:</p>
+                                    
+                                    <p>AMM performs a check on an account and only its immediate child
+                                account. Ensure you perform extra validation to ensure accounts
+                                picked by AMM are not part of a cross-schema sharing group.</p>
+                                    
+                                 </div>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           <p>When an account meets the search criteria, <span class="bold">pin_amt</span> finds all other accounts
+                    related to it and organizes them into an account group.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Determines whether the size of the account group exceeds the maximum. If it does, AMM excludes the account group from the job.</p>
+                           <div class="infoboxnote" id="GUID-386E55E9-333C-423F-BB9C-21F5DD78192E__GUID-3A1D602B-BFEF-494C-861F-42A9F846DA33">
+                              <p class="notep1">Note:</p>
+                              <p>You specify the maximum size of an account group by using the account search configuration file. See <span class="q">"<a href="using-account-migration-manager1.html#GUID-026301FE-6BB0-417C-B4E9-3C6FE2D6766C">Creating the Account Search Configuration File</a>"</span>.
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Divides all members of one account group into batches. All batches in the group are assigned the same group ID and flagged as containing account group members.</p>
+                        </li>
+                        <li>
+                           <p>Populates the job management tables in the primary, source, and destination schemas with the list of account POIDs to migrate. See <span class="q">"<a href="amm-job-management-tables2.html#GUID-0F7216F8-56DB-414F-9357-DD53679C36F8" title="This appendix describes the tables used for account migration in Oracle Communications Billing and Revenue Management (BRM).">AMM Job Management Tables</a>"</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMMS1036"></a><a id="BRMMS1036"></a><div class="sect3"><a id="GUID-39538AAD-C659-448E-ACE7-E9DEF799FC33" name="GUID-39538AAD-C659-448E-ACE7-E9DEF799FC33"></a><h4 id="BRMMS-GUID-39538AAD-C659-448E-ACE7-E9DEF799FC33" class="sect4">About the AMM Controller</h4>
+                  <div>
+                     <p>The AMM Controller is a server process that checks the queue for jobs to process. By default, your system contains one AMM Controller, which processes one job at a time. For information about using multiple AMM Controllers, see <span class="q">"<a href="understanding-account-migration1.html#GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D">About Using Multiple AMM Controllers</a>"</span>.
+                     </p>
+                     <p>The AMM Controller processes group member and nongroup member batches in different ways:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><a href="understanding-account-migration1.html#GUID-08BDF26D-402B-407D-B1CA-AF5FC7ECD72B">How AMM Controller Processes Batches with Nongroup Members</a></p>
+                        </li>
+                        <li>
+                           <p><a href="understanding-account-migration1.html#GUID-A1076224-E871-47AB-B49B-173A7A0A154D">How AMM Controller Processes Batches with Account Group Members</a></p>
+                        </li>
+                     </ul>
+                  </div><a id="BRMMS1037"></a><a id="BRMMS1037"></a><div class="sect4"><a id="GUID-08BDF26D-402B-407D-B1CA-AF5FC7ECD72B" name="GUID-08BDF26D-402B-407D-B1CA-AF5FC7ECD72B"></a><h5 id="BRMMS-GUID-08BDF26D-402B-407D-B1CA-AF5FC7ECD72B" class="sect5">How AMM Controller Processes Batches with Nongroup Members</h5>
+                     <div>
+                        <p>When processing batches that contain nongroup members, the AMM Controller does the following:</p>
+                        <ol>
+                           <li>
+                              <p>Assigns batches to threads, which run in parallel. Each thread processes one batch at a time. If there are more batches than threads, each thread must process multiple batches in sequence. You use a configuration file to configure the number of AMM Controller threads. See <span class="q">"<a href="installing-and-configuring-brm-account-migration1.html#GUID-74237A76-A729-44C6-B74F-D937A031EC43">Connecting AMM to Your Database Schemas</a>"</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Changes the batch status to IN_PROGRESS. See <span class="q">"<a href="account-migration-flags1.html#GUID-1F7501D1-E505-47A6-916F-6CED87C966F8">About Batch Status Flags</a>"</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Passes the job ID, batch number, and schema qualifications to the AMM Mover on the destination database schema for processing. See <span class="q">"<a href="understanding-account-migration1.html#GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E">About the AMM Mover</a>"</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Determines whether the AMM Mover successfully migrated accounts.</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p>If migration is successful, the AMM Controller commits the changes to all database schemas and changes the batch status to FINISHED. See <span class="q">"<a href="account-migration-flags1.html#GUID-1F7501D1-E505-47A6-916F-6CED87C966F8">About Batch Status Flags</a>"</span>.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>If migration fails, the AMM Controller rolls back the changes and updates the batch status to FAILED. See <span class="q">"<a href="account-migration-flags1.html#GUID-1F7501D1-E505-47A6-916F-6CED87C966F8">About Batch Status Flags</a>"</span>.
+                                    </p>
+                                 </li>
+                              </ul>
+                           </li>
+                        </ol>
+                     </div>
+                  </div><a id="BRMMS1038"></a><a id="BRMMS1038"></a><div class="sect4"><a id="GUID-A1076224-E871-47AB-B49B-173A7A0A154D" name="GUID-A1076224-E871-47AB-B49B-173A7A0A154D"></a><h5 id="BRMMS-GUID-A1076224-E871-47AB-B49B-173A7A0A154D" class="sect5">How AMM Controller Processes Batches with Account Group Members</h5>
+                     <div>
+                        <p>When processing batches that contain account group members, the AMM Controller does the following:</p>
+                        <ol>
+                           <li>
+                              <p>Changes the account group status to GROUP_DISABLING. See <span class="q">"<a href="account-migration-flags1.html#GUID-01E0C1F8-A1DA-45E9-B794-2982465D2B70">About Group Status Flags</a>"</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Locks the appropriate base table records in the source database schema so that applications cannot access group member accounts during migration.</p>
+                           </li>
+                           <li>
+                              <p>Marks all account group members in the source schema as invalid. </p>
+                           </li>
+                           <li>
+                              <p>Determines whether all account group members were disabled in the source schema.</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p>If all accounts were successfully disabled, the AMM Controller changes the account group status to GROUP_READY. See <span class="q">"<a href="account-migration-flags1.html#GUID-01E0C1F8-A1DA-45E9-B794-2982465D2B70">About Group Status Flags</a>"</span>.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>If any accounts were not disabled, the AMM Controller changes the account group status to FAILED. See <span class="q">"<a href="account-migration-flags1.html#GUID-01E0C1F8-A1DA-45E9-B794-2982465D2B70">About Group Status Flags</a>"</span>.
+                                    </p>
+                                 </li>
+                              </ul>
+                           </li>
+                           <li>
+                              <p>Changes the account group status to GROUP_IN_PROGRESS.</p>
+                           </li>
+                           <li>
+                              <p>Passes individual batches in the account group to the AMM Mover for processing.</p>
+                              <ol type="a">
+                                 <li>
+                                    <p>Assigns an individual batch in the group to a thread.</p>
+                                 </li>
+                                 <li>
+                                    <p>Changes the batch status to IN_PROGRESS.</p>
+                                 </li>
+                                 <li>
+                                    <p>Passes the job ID, batch number, and schema qualifications to the AMM Mover. See <span class="q">"<a href="understanding-account-migration1.html#GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E">About the AMM Mover</a>"</span>.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>Determines whether the AMM Mover successfully migrated the batch and sets the batch status to FINISHED or FAILED.</p>
+                                 </li>
+                              </ol>
+                           </li>
+                           <li>
+                              <p>Determines whether all batches in the account group migrated successfully.</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p>If all batches migrated successfully, the AMM Controller enables all account group members in the destination database schema and changes the account group status to GROUP_FINISHED. See <span class="q">"<a href="account-migration-flags1.html#GUID-01E0C1F8-A1DA-45E9-B794-2982465D2B70">About Group Status Flags</a>"</span>.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>If any batch failed to migrate, the AMM Controller changes the account group status to GROUP_FAILED. See <span class="q">"<a href="account-migration-flags1.html#GUID-01E0C1F8-A1DA-45E9-B794-2982465D2B70">About Group Status Flags</a>"</span>.
+                                    </p>
+                                    <div class="infoboxnote" id="GUID-A1076224-E871-47AB-B49B-173A7A0A154D__GUID-81EEB501-A5A6-4864-9DE0-8FB9D4A4AA21">
+                                       <p class="notep1">Note:</p>
+                                       <p>When an account group fails to migrate, all its accounts remain disabled in the source and destination schemas. You must fix the error and migrate the job again before your BRM system can access the accounts.</p>
+                                    </div>
+                                 </li>
+                              </ul>
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div><a id="BRMMS1039"></a><a id="BRMMS1039"></a><div class="sect3"><a id="GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E" name="GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E"></a><h4 id="BRMMS-GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E" class="sect4">About the AMM Mover</h4>
+                  <div>
+                     <p>The AMM Mover is the process that actually moves accounts from one database schema to another. Each schema contains at least one AMM Mover.</p>
+                     <div class="infoboxnote" id="GUID-A8F3B659-A3A0-4104-9DCB-CF5ED078AD6E__GUID-7F648FE9-C8AA-4D2D-95C0-2391F465D202">
+                        <p class="notep1">Note:</p>
+                        <p>The AMM Mover performs the following functions regardless of whether a batch contains group-member or nongroup member accounts.</p>
+                     </div>
+                     <p>When the AMM Mover receives a batch, it does the following:</p>
+                     <ol>
+                        <li>
+                           <p>Locks the appropriate base table records in the source database schema so that applications cannot access accounts during migration.</p>
+                        </li>
+                        <li>
+                           <p>Migrates the objects for an account batch from the source schema to the destination schema in a single distributed transaction. See <span class="q">"<a href="understanding-account-migration1.html#GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5">About Distributed Transactions</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Marks all migrated objects in the source schema as invalid.</p>
+                        </li>
+                        <li>
+                           <p>Updates the account POIDs in the uniqueness table to reflect the account's new location. For example, if an account is migrated from schema <span class="bold">0.0.0.1</span> to schema <span class="bold">0.0.0.2</span>, the account POID changes from <span class="bold">0.0.0.1 /account 2286 0</span> to <span class="bold">0.0.0.2 /account 2286 0</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMMS96306"></a><a id="BRMMS1040"></a><a id="BRMMS96306"></a><a id="BRMMS1040"></a><div class="sect2"><a id="GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5" name="GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5"></a><h3 id="BRMMS-GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5" class="sect3">About Distributed Transactions</h3>
+               <div>
+                  <p>The AMM software migrates each batch of accounts as a single distributed transaction by using schema qualifications. This means that changes can be made to the primary, source, and destination database schemas and then committed or rolled back in one transaction, ensuring the integrity of the database.</p>
+                  <p><a href="understanding-account-migration1.html#GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5__BABIHIGC">Figure 1-2</a> shows the schema qualifications for a multischema system with three database schemas, one AMM Controller, and two threads:
+                  </p>
+                  <div class="figure" id="GUID-83E70BD9-AAA5-4A5D-97F1-5BDDC5C9ECA5__BABIHIGC">
+                     <p class="titleinfigure">Figure 1-2 AMM Database Schema Connections</p><img height="308" width="395" src="img/amt_understanding_links.gif" alt="Description of Figure 1-2 follows" title="Description of Figure 1-2 follows" longdesc="img_text/amt_understanding_links.html"><br><a href="img_text/amt_understanding_links.html">Description of "Figure 1-2 AMM Database Schema Connections"</a></div>
+                  <!-- class="figure" -->
+               </div>
+            </div><a id="BRMMS96308"></a><a id="BRMMS1051"></a><a id="BRMMS96308"></a><a id="BRMMS1051"></a><div class="sect2"><a id="GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D" name="GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D"></a><h3 id="BRMMS-GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D" class="sect3">About Using Multiple AMM Controllers</h3>
+               <div>
+                  <div class="infoboxnote" id="GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D__GUID-8CA3FA7F-0B62-4557-89FC-9C10C2E7A9C3">
+                     <p class="notep1">Note:</p>
+                     <p>Implementing multiple AMM Controllers is for advanced users only. Use multiple AMM Controllers only if you understand the impact to migration performance. </p>
+                  </div>
+                  <p>Using multiple AMM Controllers enables you to process multiple account migration jobs in parallel. However, you receive performance improvements only in the following situations: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Your system contains more than three database schemas.</p>
+                     </li>
+                     <li>
+                        <p>No two migration jobs use the same schema at the same time. </p>
+                     </li>
+                  </ul>
+                  <p>When multiple jobs use the same schema, as shown in <a href="understanding-account-migration1.html#GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D__BABHJCIG">Figure 1-3</a>, migration performance degrades significantly. 
+                  </p>
+                  <div class="figure" id="GUID-CC89B271-CA9E-46D7-BBCF-4311DA144A2D__BABHJCIG">
+                     <p class="titleinfigure">Figure 1-3 Concurrent Database Use Performance Degradation</p><img height="204" width="408" src="img/amt_num_amtcontrollers.gif" alt="Description of Figure 1-3 follows" title="Description of Figure 1-3 follows" longdesc="img_text/amt_num_amtcontrollers.html"><br><a href="img_text/amt_num_amtcontrollers.html">Description of "Figure 1-3 Concurrent Database Use Performance Degradation"</a></div>
+                  <!-- class="figure" -->
+                  <p>For more information, contact your Oracle BRM representative.</p>
+               </div>
+            </div><a id="BRMMS1052"></a><a id="BRMMS1052"></a><div class="sect2"><a id="GUID-5CD797E4-A85E-4BB3-AD25-CCBBE6ABF993" name="GUID-5CD797E4-A85E-4BB3-AD25-CCBBE6ABF993"></a><h3 id="BRMMS-GUID-5CD797E4-A85E-4BB3-AD25-CCBBE6ABF993" class="sect3">Account Migration Performance</h3>
+               <div>
+                  <p>Account migration is resource intensive and can overload your BRM system. </p>
+                  <p>Signs that your system is overloaded during account migration:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Batch processing times steadily increase, without returning to their initial processing times.</p>
+                     </li>
+                     <li>
+                        <p>The AMM software is processing fewer than five accounts per second.</p>
+                     </li>
+                     <li>
+                        <p>You receive a distributed transaction time-out error (Oracle error 2049).</p>
+                     </li>
+                     <li>
+                        <p>There are a high number of waits for undo segment extension and latch free operations.</p>
+                     </li>
+                  </ul>
+                  <p>If your system exhibits any of these signs, you need to tune your Oracle database. For guidelines, see <span class="q">"<a href="installing-and-configuring-brm-account-migration1.html#GUID-3AD0472D-3E9D-4BC5-80E7-29379AB99190">Tuning Your Database for Optimal Account Migration Performance</a>"</span> or contact your Oracle BRM representative.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

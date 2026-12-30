@@ -1,0 +1,1297 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Installing BRM REST Services Manager">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Billing and Revenue Manager (BRM) REST Services Manager package to install both the BRM REST Services Manager API and the BRM REST Services Manager SDK on your system.">
+      <meta name="description" content="Learn how to use the Oracle Communications Billing and Revenue Manager (BRM) REST Services Manager package to install both the BRM REST Services Manager API and the BRM REST Services Manager SDK on your system.">
+      <meta name="DC.Publisher" content="September2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-1FBB59EA-7FC2-4161-9F7C-F66425F7AA5C">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use the Oracle Communications Billing and Revenue Manager (BRM) REST Services Manager package to install both the BRM REST Services Manager API and the BRM REST Services Manager SDK on your system.">
+      <meta name="description" content="Learn how to use the Oracle Communications Billing and Revenue Manager (BRM) REST Services Manager package to install both the BRM REST Services Manager API and the BRM REST Services Manager SDK on your system.">
+      <title>Installing BRM REST Services Manager</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Installation Guide">
+      <meta property="og:description" content="Learn how to use the Oracle Communications Billing and Revenue Manager (BRM) REST Services Manager package to install both the BRM REST Services Manager API and the BRM REST Services Manager SDK on your system.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Installation Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="installation-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-09-30T08:42:28-07:00">
+      <meta name="dcterms.title" content="Installation Guide">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86238-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="installing-pipeline-configuration-center1.html" title="Previous" type="text/html">
+      <link rel="next" href="troubleshooting-brm-installation1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMIG">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Installing BRM REST Services Manager","description":"Learn how to use the Oracle Communications Billing and Revenue Manager (BRM) REST Services Manager package to install both the BRM REST Services Manager API and the BRM REST Services Manager SDK on your system.","datePublished":"2025-09-30 CST","dateModified":"2025-09-30 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="installing-pipeline-configuration-center1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="troubleshooting-brm-installation1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-1FBB59EA-7FC2-4161-9F7C-F66425F7AA5C" name="GUID-1FBB59EA-7FC2-4161-9F7C-F66425F7AA5C"></a>
+         
+         <h2 id="BRMIG-GUID-1FBB59EA-7FC2-4161-9F7C-F66425F7AA5C" class="sect2"><span class="enumeration_chapter">10 </span>Installing BRM REST Services
+        Manager
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use the Oracle Communications Billing and Revenue Manager
+        (BRM) REST Services Manager package to install both the BRM REST Services Manager API and
+        the BRM REST Services Manager SDK on your system.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-1FBB59EA-7FC2-4161-9F7C-F66425F7AA5C__UL_XY1_YVZ_NNB">
+                  <li>
+                     
+                     <p><a href="installing-brm-rest-services-manager1.html#GUID-6EB45514-085E-4562-8AEA-5453C3D7CBE3">Downloading the BRM REST Services Manager Package</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-rest-services-manager1.html#GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB">Generating an SSL Certificate for BRM REST Services Manager</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-rest-services-manager1.html#GUID-3410D4E5-1CEF-4332-8DDF-660BBF3DA3D8">Installing BRM REST Services Manager</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-rest-services-manager1.html#GUID-E4CE717D-CCE3-4BAA-9AF7-B99C6E5CD8E4" title="You can optionally configure BRM REST Services Manager for high availability.">BRM REST Services Manager Postinstallation Tasks</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-rest-services-manager1.html#GUID-1DABC70B-8087-412A-9E3B-5BF406370CC1">Troubleshooting SSL Connection Errors</a></p>
+                     
+                  </li>
+               </ul>
+               <p>For more information about the BRM REST Services Manager API and SDK, see
+                    <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=brm-rest-services-manager-api" target="_blank">REST Services Manager API for Billing and Revenue
+                    Management</a></span>.
+               </p>
+            </div>
+            <div class="sect2"><a id="GUID-6EB45514-085E-4562-8AEA-5453C3D7CBE3" name="GUID-6EB45514-085E-4562-8AEA-5453C3D7CBE3"></a><h3 id="BRMIG-GUID-6EB45514-085E-4562-8AEA-5453C3D7CBE3" class="sect3">Downloading the BRM REST Services
+                                        Manager Package</h3>
+               <div>
+                  <p>You can download and install the BRM REST Services Manager
+                              software from one of the following locations:</p>
+                  <ul style="list-style-type: disc;" id="GUID-6EB45514-085E-4562-8AEA-5453C3D7CBE3__UL_OC3_SQN_TPB">
+                     <li>
+                        
+                        <p>For BRM 15.0.0 or any 15.0.<span class="italic">x</span>
+                                                  maintenance release: From the Oracle software
+                                                  delivery website (<a href="https://edelivery.oracle.com/" target="_blank">https://edelivery.oracle.com</a>)
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>For any 15.0.<span class="italic">x</span>.<span class="italic">y</span> patch set
+                                                  release: From the Oracle support website (<a href="https://support.oracle.com/" target="_blank">https://support.oracle.com</a>)
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>Search for and download the <span class="bold">Oracle Communications Billing and
+                                        Revenue Management
+                                        15.0.</span><span class="italic">x</span><span class="bold">.</span><span class="italic">y</span><span class="bold">.0</span> software, where
+                                        <span class="italic">x</span> refers to the maintenance release and <span class="italic">y</span>
+                              refers to the patch set release of BRM that you are installing.
+                  </p>
+                  <p>The Zip archive includes the BRM REST Services Manager
+                              installer:
+                                        <span class="bold">BRM_REST_Services_Manager-15.0.</span><span class="italic">x</span><span class="bold">.</span><span class="italic">y</span><span class="bold">.0.jar</span></p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB" name="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB"></a><h3 id="BRMIG-GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB" class="sect3">Generating an SSL Certificate for
+        BRM REST Services Manager</h3>
+               <div>
+                  <p id="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB__P_IXY_QDY_ZNB">The following shows the steps for generating a sample SSL
+            certificate:</p>
+                  <ol id="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB__OL_ZZB_F1Y_KMB">
+                     <li id="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB__LI_GZQ_2RX_FZB">
+                        
+                        <p>Create a directory named <span class="bold">rsm_keystore</span> under the
+                        <span class="bold">oc-cn-helm-chart/rsm</span> directory.
+                        </p>
+                        
+                     </li>
+                     <li id="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB__LI_LRZ_42Y_ZNB">
+                        
+                        <p>Generate an SSL certificate. For example:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">openssl req -x509 -newkey rsa:4096 -keyout openSSLKey.pem -out cert.pem -days 365 -nodes</span></pre>
+                        </li>
+                     <li id="GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB__LI_PLH_P2Y_ZNB">
+                        
+                        <p>Generate a <span class="bold">PKCS</span><span class="bold">12</span> KeyStore file. For example, this
+                    creates a KeyStore file named <span class="bold">keystore.p12</span>:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">openssl pkcs12 -export -out keyStore.p12 -inkey openSSLKey.pem -in cert.pem</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Copy your SSL certificate file to the
+                        <span class="bold">oc-cn-helm-chart/rsm/rsm_keystore</span> directory.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-3410D4E5-1CEF-4332-8DDF-660BBF3DA3D8" name="GUID-3410D4E5-1CEF-4332-8DDF-660BBF3DA3D8"></a><h3 id="BRMIG-GUID-3410D4E5-1CEF-4332-8DDF-660BBF3DA3D8" class="sect3">Installing BRM REST Services Manager</h3>
+               <div>
+                  <p>The BRM REST Services Manager package installs both the BRM REST Services
+            Manager API and the BRM REST Services Manager SDK on your system. </p>
+                  <p>You can install BRM REST Services Manager in the following modes:</p>
+                  <ul style="list-style-type: disc;" id="GUID-3410D4E5-1CEF-4332-8DDF-660BBF3DA3D8__UL_AKH_KXB_HMB">
+                     <li>
+                        <p><span class="bold">GUI mode</span>: Use GUI mode when you want to interact with the BRM REST Services
+                    Manager installer GUI during installation. See <span class="q">"<a href="installing-brm-rest-services-manager1.html#GUID-C2431554-6888-4C7E-9E8E-D144CD250406">Installing BRM REST Services Manager in GUI Mode</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Silent mode</span>: Use silent mode when you install BRM REST Services Manager using
+                                        the same configuration repeatedly. Silent install mode does
+                                        not use the GUI, and it runs in the background. See <span class="q">"<a href="installing-brm-rest-services-manager1.html#GUID-C8F6554A-134C-41E5-8CF8-2A32B52C732C">Installing BRM REST Services Manager in Silent Mode</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406" name="GUID-C2431554-6888-4C7E-9E8E-D144CD250406"></a><h4 id="BRMIG-GUID-C2431554-6888-4C7E-9E8E-D144CD250406" class="sect4">Installing BRM REST Services Manager in GUI Mode</h4>
+                  <div>
+                     <p>To install BRM REST Services Manager in GUI mode:</p>
+                     <ol id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__OL_DBP_DRC_HMB">
+                        <li>
+                           <p>Go to the <span class="italic">temp_dir</span> directory and run one of these commands:
+                           </p>
+                           <div class="p">
+                              <ul style="list-style-type: disc;" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__UL_BQV_CTC_HMB">
+                                 <li>
+                                    <p>To start the GUI installer:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar</span> <span class="italic">jarFile</span></pre>
+                                    <p>where: </p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__UL_H3Z_WTF_LLB">
+                                       <li>
+                                          
+                                          <p><span class="italic">Java_home</span> is the directory in which you
+                                        installed the latest compatible Java version.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">jarFile</span> is the BRM installer file. For
+                                        example:
+                                          </p>
+                                          <pre class="oac_no_warn" dir="ltr"><span class="bold">BRM_REST_Services_Manager-15.0.0.0.0.jar</span></pre>
+                                          </li>
+                                    </ul>
+                                 </li>
+                                 <li>
+                                    <p>To start the GUI installer and install BRM REST Services Manager using the <span class="bold">oraInventory</span> directory in a different location:
+                                    </p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar</span> <span class="italic">jarFile</span> <span class="bold">-invPtrLoc</span> <span class="italic">FilePath</span><span class="bold">/oraInst.loc</span></pre><p>where <span class="italic">FilePath</span> is the path to the directory in which the <span class="bold">oraInst.loc</span> file is located.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    
+                                    <p>To start the GUI installer and create a silent installer response
+                                file during the installation:</p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar</span> <span class="italic">jarFile</span> <span class="bold">-record -destinationFile</span> <span class="italic">path</span></pre>
+                                    <p>where <span class="italic">path</span> is the absolute path to the response
+                                file.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                           </div>
+                           
+                           <div class="infobox-tip" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__NOTE_DWS_3QG_YNB">
+                              <p class="notep1">Tip:</p>
+                              
+                              <p>You can run the following command to get more details about the
+                        options.</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar </span><span class="italic">jarFile</span><span class="bold"> -help</span>
+</pre>
+                              </div>
+                        </li>
+                        <li>
+                           
+                           <p>In the Welcome window, click <span class="bold">Next</span>.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__GUID-2D85B708-DC32-41A5-9609-FE4EF167D127">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>If the <span class="bold">oraInst.loc</span> file is corrupt or not present, the
+                        Specify Inventory Directory and Credentials window appears next. Otherwise,
+                        the Installation Location window appears.
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           <p>(Optional) In the Specify Inventory Directory and Credentials window, enter the
+                    details listed in <a href="installing-brm-rest-services-manager1.html#GUID-C2431554-6888-4C7E-9E8E-D144CD250406__TABLE_L2D_DNX_T5B" title="This table lists the fields in the Specify Inventory Directory and Credentials window.">Table 10-1</a> and then click <span class="bold">Next</span>.
+                           </p>
+                           
+                           <div class="tblformal" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__TABLE_L2D_DNX_T5B">
+                              <p class="titleintable">Table 10-1 Specify Inventory Directory and Credentials</p>
+                              <table cellpadding="4" cellspacing="0" class="Formal" title="Specify Inventory Directory and Credentials" summary="This table lists the fields in the Specify Inventory Directory&#xA;                        and Credentials window." frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th align="left" valign="bottom" width="30%" id="d43410e408">Field</th>
+                                       <th align="left" valign="bottom" width="70%" id="d43410e410">Description</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e414" headers="d43410e408 ">
+                                          
+                                          <p><span class="bold">Inventory Directory</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e414 d43410e410 ">
+                                          
+                                          <p>The full path of the inventory directory. </p>
+                                          
+                                          <p>The default <span class="bold">oraInventory</span> directory is
+                                        located in the <span class="bold">/etc/oraInst.loc</span> (Linux) file.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e435" headers="d43410e408 ">
+                                          
+                                          <p><span class="bold">Operating System Group Name</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e435 d43410e410 ">
+                                          
+                                          <p>The name of the operating system group that has
+                                        write permission to the inventory directory.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                        </li>
+                        <li>
+                           
+                           <p>In the Installation Location window, enter the full path or browse to
+                    the directory in which you want to install BRM REST Services Manager and then
+                    click <span class="bold">Next</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Feature Sets Selection window, select the feature set options
+                    that you want to install and then click <span class="bold">Next</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Server Details window, enter the details listed in <a href="installing-brm-rest-services-manager1.html#GUID-C2431554-6888-4C7E-9E8E-D144CD250406__TABLE_QL2_RY5_S5B" title="This table lists the fields in the Server Details window.">Table 10-2</a> for the server on which you want to deploy BRM REST Services
+                    Manager and then click <span class="bold">Next</span>.
+                           </p>
+                           
+                           <div class="tblformal" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__TABLE_QL2_RY5_S5B">
+                              <p class="titleintable">Table 10-2 Server Details</p>
+                              <table cellpadding="4" cellspacing="0" class="Formal" title="Server Details" summary="This table lists the fields in the Server Details&#xA;                        window." frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th align="left" valign="bottom" width="30%" id="d43410e485">Field</th>
+                                       <th align="left" valign="bottom" width="70%" id="d43410e487">Description</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e491" headers="d43410e485 ">
+                                          
+                                          <p><span class="bold">Host Name</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e491 d43410e487 ">
+                                          
+                                          <p>The host name of the computer on which the server
+                                        is configured.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e503" headers="d43410e485 ">
+                                          
+                                          <p><span class="bold">Port Number</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e503 d43410e487 ">
+                                          
+                                          <p>The port number available on the host.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e515" headers="d43410e485 ">
+                                          
+                                          <p><span class="bold">SSL Port Number</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e515 d43410e487 ">
+                                          
+                                          <p>The SSL port number on which you want to install
+                                        BRM REST Services Manager.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e527" headers="d43410e485 ">
+                                          
+                                          <p><span class="bold">KeyStore Location</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e527 d43410e487 ">
+                                          
+                                          <p>The path of the client-side KeyStore file you
+                                        generated in <span class="q">"<a href="installing-brm-rest-services-manager1.html#GUID-462AE9C4-E8EB-4203-B4E5-F6D1510561DB">Generating an SSL Certificate for BRM REST Services Manager</a>"</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e543" headers="d43410e485 ">
+                                          
+                                          <p><span class="bold">KeyStore Password</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e543 d43410e487 ">
+                                          
+                                          <p>The password used for accessing the KeyStore
+                                        file.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Base URL Details window, enter the base URL to include in the
+                    response of BRM REST Services Manager requests. Click <span class="bold">Next</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the BRM Connection Details window, enter the details listed in
+                        <a href="installing-brm-rest-services-manager1.html#GUID-C2431554-6888-4C7E-9E8E-D144CD250406__TABLE_XW4_GZ5_S5B" title="This table lists the fields in the BRM Connection Details window.">Table 10-3</a> for connecting to the BRM server and then click
+                    <span class="bold">Next</span>.
+                           </p>
+                           
+                           <div class="tblformal" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__TABLE_XW4_GZ5_S5B">
+                              <p class="titleintable">Table 10-3 BRM Connection Details</p>
+                              <table cellpadding="4" cellspacing="0" class="Formal" title="BRM Connection Details" summary="This table lists the fields in the BRM Connection Details&#xA;                        window." frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th align="left" valign="bottom" width="30%" id="d43410e586">Field</th>
+                                       <th align="left" valign="bottom" width="70%" id="d43410e588">Description</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e592" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">User Name</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e592 d43410e588 ">
+                                          
+                                          <p>The user name for connecting to BRM.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e604" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Password</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e604 d43410e588 ">
+                                          
+                                          <p>The password of the BRM user.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e616" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Host Name</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e616 d43410e588 ">
+                                          
+                                          <p>The host name of the computer on which the
+                                        primary BRM Connection Manager (CM) or CM Master Process
+                                        (CMMP) is running.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e628" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Port Number</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e628 d43410e588 ">
+                                          
+                                          <p>The TCP port number of the CM or CMMP on the host
+                                        computer. The default value is <span class="bold">11960</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e643" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Service Type</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e643 d43410e588 ">
+                                          
+                                          <p>The BRM service type. The default value is
+                                            <span class="bold">/service/pcm_client</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e658" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Service POID Id</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e658 d43410e588 ">
+                                          
+                                          <p>The POID of the BRM service. The default value
+                                        is <span class="bold">1</span>.
+                                          </p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e673" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Use SSL?</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e673 d43410e588 ">
+                                          
+                                          <p>Do one of the following:</p>
+                                          
+                                          <ul style="list-style-type: disc;" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__UL_UTX_J1J_KMB">
+                                             <li>
+                                                
+                                                <p>If you have not enabled SSL for BRM,
+                                                deselect this check box.</p>
+                                                
+                                             </li>
+                                             <li>
+                                                
+                                                <p>If you have enabled SSL for BRM, select
+                                                this check box.</p>
+                                                
+                                             </li>
+                                          </ul>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e697" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Wallet Password</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e697 d43410e588 ">
+                                          
+                                          <p>The password for the BRM wallet.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td align="left" valign="top" width="30%" id="d43410e709" headers="d43410e586 ">
+                                          
+                                          <p><span class="bold">Confirm Wallet Password</span></p>
+                                          
+                                       </td>
+                                       <td align="left" valign="top" width="70%" headers="d43410e709 d43410e588 ">
+                                          
+                                          <p>Enter the password for the BRM wallet again.</p>
+                                          
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Security Details window, do one of the following for the
+                        <span class="bold">Configure Security</span> option and then click <span class="bold">Next</span>.
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__UL_GTH_FVG_14B">
+                              <li>If you want to configure BRM REST Services Manager securely,
+                        select <span class="bold">Yes</span>, select the <span class="bold">IDCS</span> or <span class="bold">OAM</span> option based on your
+                        security requirements, and then click <span class="bold">Next</span>.
+                                 <p>If you
+                            select <span class="bold">IDCS</span>, the IDCS Details window appears. Enter the following
+                            details for authorizing with Oracle Identity Cloud Service
+                            (IDCS):
+                                 </p>
+                                 <ul style="list-style-type: disc;" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__UL_KYZ_J4G_MMB">
+                                    <li>
+                                       
+                                       <p><span class="bold">Client ID</span>: The client ID of the
+                                    application.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">Client Secret</span>: The client secret of the
+                                    application.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">Identity URL</span>: The base URL of the IDCS
+                                    server. For example, https://tenant-base-url.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">Scope Audience</span>: The primary audience
+                                    registered for the application which is appended for scopes.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">Audience</span>: The primary audience registered for
+                                    the application.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 <p>If you select <span class="bold">OAM</span>, the OAM Details window
+                            appears. Enter the following details for authorizing with Oracle Access
+                            Management:
+                                 </p>
+                                 <ul style="list-style-type: disc;" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__UL_UDQ_K4G_MMB">
+                                    <li>
+                                       
+                                       <p><span class="bold">OAuth Identity Domain Name</span>: The OAuth
+                                    identity domain name hosting artifacts such as the resource
+                                    server and client.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OAuth Resource Server Name</span>: The OAuth server
+                                    name hosting protected resources.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OAuth Token Introspection Endpoint</span>: The OAuth
+                                    REST endpoint that validates the access token.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD Host Name</span>: The host name where the Oracle
+                                    Unified Directory server is installed.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD Root User DN</span>: The <span class="bold">root</span> user
+                                    assigned with read and write access to all data in the server.
+                                    For example: cn=Directory Manager.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD Root user password</span>: The password for the
+                                        <span class="bold">root</span> user.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD HTTP Port</span>: The HTTP port where Oracle
+                                    Unified Directory is configured to listen. This port hosts the
+                                    Oracle Unified Directory REST endpoints.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD HTTPS Port</span>: The HTTPS port where Oracle
+                                    Unified Directory is configured to listen. This port hosts the
+                                    Oracle Unified Directory REST endpoints with HTTPS protocol.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD users directory base DN</span>: The base
+                                    directory name where users are created in Oracle Unified
+                                    Directory. Example: ou=people,dc=tmf,dc=com.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">OUD groups directory base DN</span>: The base
+                                    directory name where roles or groups are created in Oracle
+                                    Unified Directory. For example: ou=Groups,dc=tmf,dc=com.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                              </li>
+                              <li>If you want to configure BRM REST Services Manager in a test
+                        installation mode, select <span class="bold">No</span>.
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the Installation Summary window, review the selections you made
+                    in the preceding windows and then click <span class="bold">Install</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The Installation Progress window appears. When the installation
+                    completes, click <span class="bold">Next</span>.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__GUID-F3DD5EF3-4DB2-412D-86EE-90248D0148DC">
+                              <p class="notep1">Note:</p>After the installation begins,
+                    you cannot stop or cancel the installation.
+                           </div>
+                           
+                        </li>
+                        <li>
+                           <p>The Installation Complete window appears. Make note of the BRM REST Services Manager
+                    base URL. You use this URL to access BRM REST Services Manager.</p>
+                           <div class="infoboxnote" id="GUID-C2431554-6888-4C7E-9E8E-D144CD250406__GUID-4B85233F-9AFA-4A15-8A67-42D0BEF2D7E9">
+                              <p class="notep1">Note:</p>You can find the BRM REST Services Manager logs in the <span class="italic">REST_home</span>/<span class="bold">logs</span> directory, where <span class="italic">REST_home</span> is the BRM REST Services Manager installation directory.
+                           </div>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Finish</span> to complete the installation.
+                           </p>
+                           
+                           <p>The BRM REST Services Manager installer exits.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-C8F6554A-134C-41E5-8CF8-2A32B52C732C" name="GUID-C8F6554A-134C-41E5-8CF8-2A32B52C732C"></a><h4 id="BRMIG-GUID-C8F6554A-134C-41E5-8CF8-2A32B52C732C" class="sect4">Installing BRM REST Services Manager in Silent Mode</h4>
+                  <div>
+                     <p>The silent installation uses a response file in which you have set installation information. To obtain the response file, you run the GUI installer for the first install. The GUI installer generates a response file that contains the key-value pairs based on the values that you specify during the GUI installation. You can then copy and edit the response file to create additional response files for installing the BRM REST Services Manager on different machines.</p>
+                  </div>
+                  <div class="sect4"><a id="GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A" name="GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A"></a><h5 id="BRMIG-GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A" class="sect5">Creating a Response File</h5>
+                     <div>
+                        <p>To create a response file:</p>
+                        <ol id="GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A__OL_MB1_1GP_GMB">
+                           <li>
+                              
+                              <p>Create a copy of the response file that was generated during the GUI
+                    installation. See <span class="q">"<a href="installing-brm-rest-services-manager1.html#GUID-C2431554-6888-4C7E-9E8E-D144CD250406">Installing BRM REST Services Manager in GUI Mode</a>"</span> for more information.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A__GUID-6D9D9CDA-9D9B-4F33-8329-8F0AFB633604">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>A response file was created only if you ran the GUI installer with this
+                        command:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar</span> <span class="italic">jarFile</span> <span class="bold">-record -destinationFile</span> <span class="italic">path</span></pre>
+                                 </div>
+                           </li>
+                           <li>
+                              
+                              <p>Open the response file in a text editor.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Manually add all passwords to the response file. The GUI Installer
+                    does not store the passwords that you provided during installation in the
+                    response file.</p>
+                              
+                           </li>
+                           <li>
+                              <p>Modify the key-value information for the parameters you want in your
+                    installation.</p>
+                              <div class="infoboxnote" id="GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A__GUID-A0EEEE28-2904-4602-8C18-AC63E0FE53EA">
+                                 <p class="notep1">Note:</p>
+                                 <p>The Installer treats incorrect context, format, and type values in a response file as if no value were specified.</p>
+                              </div>
+                           </li>
+                           <li>
+                              <p>Save and close the response file.</p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-643F7547-E7EE-4D2C-89FA-D682B7BA7ACF" name="GUID-643F7547-E7EE-4D2C-89FA-D682B7BA7ACF"></a><h5 id="BRMIG-GUID-643F7547-E7EE-4D2C-89FA-D682B7BA7ACF" class="sect5">Installing BRM REST Services Manager in Silent Mode</h5>
+                     <div>
+                        <p>To install BRM REST Services Manager in silent mode:</p>
+                        <ol id="GUID-643F7547-E7EE-4D2C-89FA-D682B7BA7ACF__OL_UXD_BLW_GMB">
+                           <li>
+                              <p>Create a response file. See <span class="q">"<a href="installing-brm-rest-services-manager1.html#GUID-54E018B7-9854-4096-9C83-1BC91BF0D49A">Creating a Response File</a>"</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Copy the response file you created to the machine on which you run the silent installation.</p> 
+                           </li>
+                           <li>
+                              <p>On the machine on which you run the silent installation, go to the <span class="italic">temp_dir</span> directory and run the following command:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar</span> <span class="italic">jarFile</span> <span class="bold">-debug -invPtrLoc</span> <span class="italic">Inventory_home</span>/<span class="bold">oraInventory/oraInst.loc</span> <span class="italic">[parameter=value]</span> <span class="bold">-responseFile</span> <span class="italic">path</span> <span class="bold">-silent</span></pre><p>where:</p>
+                              <ul style="list-style-type: disc;" id="GUID-643F7547-E7EE-4D2C-89FA-D682B7BA7ACF__UL_HC1_YLW_GMB">
+                                 <li>
+                                    <p><span class="italic">Java_home</span> is the directory in which you installed the latest supported Java version.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">jarFile</span> is the BRM installer
+                                                  file. For example:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">BRM_REST_Services_Manager-15.0.0.0.0.jar</span></pre>
+                                    </li>
+                                 <li>
+                                    <p><span class="italic">parameter</span> refers to the installation parameters in the response file. You can override these parameters with any of the available parameters in the response file. For example, <span class="bold">INSTALL_TYPE</span>.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">value</span> is the value of the installation parameter. The value allows to override the response file entries at run time. For example, you can set <span class="bold">INSTALL_TYPE=Custom</span>. This value overrides the existing value in the response file for the same parameter.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="italic">path</span> is the absolute path to the response file.
+                                    </p>
+                                 </li>
+                              </ul>
+                              <p>For example:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span>/bin/java -jar BRM_REST_Services_Manager-15.0.0.0.0.jar -debug -invPtrLoc Inventory_home/oraInventory/oraInst.loc INSTALL_TYPE=Complete -responseFile /tmp/BRM_REST_Services_Manager.rsp -silent</pre><p>The installation runs silently in the background.</p>
+                              
+                              <div class="infobox-tip" id="GUID-643F7547-E7EE-4D2C-89FA-D682B7BA7ACF__GUID-918BB4D5-BC95-4FDB-B448-C31CF133E45D">
+                                 <p class="notep1">Tip:</p>
+                                 
+                                 <p>You can run the following command to get more
+                                                details about the options.</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar </span><span class="italic">jarFile</span><span class="bold"> -help</span>
+</pre>
+                                 </div>
+                           </li>
+                           <li>
+                              <p>Open the <span class="italic">REST_home</span>/<span class="bold">install/readme.txt</span> file, where <span class="italic">REST_home </span>is the directory in which you installed BRM REST Services Manager.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Copy the URL and paste it in your browser's address field.</p>
+                              <p>You can now access the BRM REST Services Manager.</p>
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-E4CE717D-CCE3-4BAA-9AF7-B99C6E5CD8E4" name="GUID-E4CE717D-CCE3-4BAA-9AF7-B99C6E5CD8E4"></a><h3 id="BRMIG-GUID-E4CE717D-CCE3-4BAA-9AF7-B99C6E5CD8E4" class="sect3">BRM REST Services Manager
+        Postinstallation Tasks</h3>
+               <div>
+                  <p>After you install BRM REST Services Manager, perform these postinstallation
+            tasks:</p>
+                  <ol id="GUID-E4CE717D-CCE3-4BAA-9AF7-B99C6E5CD8E4__OL_Q5V_SQ3_PPB">
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-D000B4E1-2581-4CD3-9BC8-42F05E5F1F83">Excluding the BRM REST Services Manager SDK</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D">Importing Java KeyStore Certificates</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-EEF19F81-AA2C-4B6D-AF20-ACF15A397986">Updating BRM Connection Details</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-58E11C91-073C-4128-8148-8B2B75D3B8E2">Updating the Base URL</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-4314EEEF-462B-41C0-B017-DAE7C971E9D7">Modifying BRM REST Services Manager Properties</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-85929C33-13F7-4455-BB22-B77625CE3F86">Setting Up Zipkin Tracing in BRM REST Services Manager</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-05989313-4754-45E0-B89F-275D017EC8F6">Connecting BRM REST Services Manager to Oracle Analytics Publisher</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-1BF0F193-8551-4013-8A2D-8426317D4108" title="You can optionally configure BRM REST Services Manager for high availability.">Configuring BRM REST Services Manager for High Availability</a></li>
+                     <li><a href="installing-brm-rest-services-manager1.html#GUID-D975E77E-A680-4726-87AD-D1F3A31B1F60">Allowing the Use of Deprecated Cyphers</a></li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-D000B4E1-2581-4CD3-9BC8-42F05E5F1F83" name="GUID-D000B4E1-2581-4CD3-9BC8-42F05E5F1F83"></a><h4 id="BRMIG-GUID-D000B4E1-2581-4CD3-9BC8-42F05E5F1F83" class="sect4">Excluding the BRM REST Services
+        Manager SDK</h4>
+                  <div>
+                     <p>The BRM REST Services Manager package installs both the BRM REST Services Manager API
+            and the BRM REST Services Manager SDK on your system. </p>
+                     <p>If you do not want to include the BRM REST Services Manager SDK in your
+            deployment, remove this entry from the
+                <span class="italic">REST_home</span><span class="bold">/scripts/brm_rsm.properties</span> file:
+            <span class="bold">EXTENSION_LIB_PATH</span>.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D" name="GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D"></a><h4 id="BRMIG-GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D" class="sect4">Importing Java KeyStore Certificates</h4>
+                  <div>
+                     <p>When installing BRM REST Services Manager, if you select <span class="bold">OUD HTTPS Port</span>, you must import the Java KeyStore certificates in the Java KeyStore for a secure connection to Oracle Unified Directory.
+                     </p>
+                     <p>To import the Java KeyStore certificates into the Java KeyStore:</p>
+                     <ol id="GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D__OL_DK2_THL_KMB">
+                        <li>
+                           <p>Log on to the machine where you have installed BRM REST Services Manager.</p>
+                        </li>
+                        <li>
+                           <p>Go to the <span class="italic">Java_home</span>/<span class="bold">bin</span> directory, where <span class="italic">Java_home</span> is the directory in which you installed the latest supported Java version.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">keytool -import -alias</span> <span class="italic">AliasName</span> <span class="bold">-file</span> <span class="italic">CertificateFileLocation</span> <span class="bold">-keystore</span> <span class="bold">cacerts</span></pre><p>where:</p>
+                           <ul style="list-style-type: disc;" id="GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D__UL_ZZM_1JL_KMB">
+                              <li>
+                                 <p><span class="italic">AliasName</span> is a unique name of an entity.
+                                 </p>
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">CertificateFileLocation</span> is the path where you have stored the
+                            Oracle Unified Directory SSL Certificate.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>The <span class="bold">keytool</span> command prompts you for a Java KeyStore password.
+                    When prompted whether to trust the certificate, enter <span class="bold">yes</span>.
+                           </p>
+                        </li>
+                     </ol>
+                     <p>The Java KeyStore certificates are imported into the default Java KeyStore.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-EEF19F81-AA2C-4B6D-AF20-ACF15A397986" name="GUID-EEF19F81-AA2C-4B6D-AF20-ACF15A397986"></a><h4 id="BRMIG-GUID-EEF19F81-AA2C-4B6D-AF20-ACF15A397986" class="sect4">Updating BRM Connection Details</h4>
+                  <div>
+                     <p>By default, the BRM REST Services Manager installer stores sensitive information such as passwords in the Oracle wallet, and BRM REST Services Manager retrieves the passwords from the Oracle wallet. However, you can update this sensitive information after the installation.</p>
+                     <p>To update the BRM connection details:</p>
+                     <ol id="GUID-EEF19F81-AA2C-4B6D-AF20-ACF15A397986__OL_ZTQ_N4W_GMB">
+                        <li>
+                           <p>Navigate to the <span class="italic">REST</span><span class="italic">_home</span>/<span class="bold">Wallet</span> directory, where <span class="italic">REST</span>_<span class="italic">home</span> is the BRM REST Services Manager installation directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the following command to update the BRM connection details:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">java -cp ".;oraclepkijarLocation;osdtcertjarlocation;osdtcorejarLocation;cetjarLocation
+com.portal.cet.ConfigEditor -setconf -wallet</span> <span class="italic">clientWalletLocation</span> <span class="bold">&#x2013;
+parameter</span> <span class="italic">configEntry</span> <span class="bold">-value</span> <span class="italic">value</span></pre><div class="p">where:
+                              <ul style="list-style-type: disc;" id="GUID-EEF19F81-AA2C-4B6D-AF20-ACF15A397986__UL_DZW_WJJ_KMB">
+                                 <li><span class="italic">clientWalletLocation</span> is the path to the client wallet.
+                                 </li>
+                                 <li><span class="italic">configEntry</span> is the configuration entry in the client wallet.
+                                 </li>
+                                 <li><span class="italic">value</span> is the appropriate value for the respective entry in the client wallet.
+                                 </li>
+                              </ul>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Stop BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span>/<span class="bold">scripts</span>/<span class="bold">stop_brm_rsm.sh</span></pre></li>
+                        <li>
+                           <p>Start BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span>/<span class="bold">scripts</span>/<span class="bold">start_brm_rsm.sh</span></pre></li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-58E11C91-073C-4128-8148-8B2B75D3B8E2" name="GUID-58E11C91-073C-4128-8148-8B2B75D3B8E2"></a><h4 id="BRMIG-GUID-58E11C91-073C-4128-8148-8B2B75D3B8E2" class="sect4">Updating the Base URL</h4>
+                  <div>
+                     <p>After installation, you can update the base URL with the resource details to return
+            in the response of BRM REST Services Manager requests. To do so, edit the
+                <span class="italic">BRM_home</span><span class="bold">/scripts/app_external.properties</span> file. 
+                     </p>
+                     <div class="infoboxnote" id="GUID-58E11C91-073C-4128-8148-8B2B75D3B8E2__GUID-EFC0E668-EE2C-4E2F-9916-C5DC722411BC">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>You don't need to restart the BRM REST Services Manager server after
+                editing the <span class="bold">app_external.properties</span> file.
+                        </p>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-4314EEEF-462B-41C0-B017-DAE7C971E9D7" name="GUID-4314EEEF-462B-41C0-B017-DAE7C971E9D7"></a><h4 id="BRMIG-GUID-4314EEEF-462B-41C0-B017-DAE7C971E9D7" class="sect4">Modifying BRM REST Services Manager Properties</h4>
+                  <div>
+                     <p>To modify the BRM REST Services Manager properties:</p>
+                     <ol id="GUID-4314EEEF-462B-41C0-B017-DAE7C971E9D7__OL_WFG_C35_KMB">
+                        <li>
+                           <p>Stop BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/stop_brm_rsm.sh</span></pre></li>
+                        <li>
+                           <p>Open the <span class="italic">REST_home</span><span class="bold">/scripts/brm_rsm.properties</span> file in a text
+                    editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Modify the properties based on your requirements. For example, changing the port number and log level.</p>
+                        </li>
+                        <li>
+                           <p>Save the <span class="bold">brm_rsm.properties</span> file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/start_brm_rsm.sh</span></pre></li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-85929C33-13F7-4455-BB22-B77625CE3F86" name="GUID-85929C33-13F7-4455-BB22-B77625CE3F86"></a><h4 id="BRMIG-GUID-85929C33-13F7-4455-BB22-B77625CE3F86" class="sect4">Setting Up Zipkin Tracing in BRM
+        REST Services Manager</h4>
+                  <div>
+                     <p>You can trace the flow of API calls made to BRM REST Services Manager by using
+            Zipkin, which is an open-source tracing system. For more information, see the Zipkin
+            website: <a href="https://zipkin.io/" target="_blank">https://zipkin.io/</a>.
+                     </p>
+                     <p>To set up Zipkin tracing for BRM REST Services Manager:</p>
+                     <ol id="GUID-85929C33-13F7-4455-BB22-B77625CE3F86__OL_WFG_C35_KMB">
+                        <li>
+                           
+                           <p>Install Zipkin. See the Zipkin Quickstart documentation: <a href="https://zipkin.io/pages/quickstart.html" target="_blank">https://zipkin.io/pages/quickstart.html</a>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>(Optional) To use secure SSL Zipkin, perform these steps:</p>
+                           
+                           <ol type="a" id="GUID-85929C33-13F7-4455-BB22-B77625CE3F86__OL_GLK_2MQ_FVB">
+                              <li>
+                                 
+                                 <p>Generate a client SSL Certificate for connecting BRM REST Services
+                            Manager to Zipkin.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Use the client SSL Certificate to create a PKCS12 TrustStore
+                            file.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Go to the <span class="italic">REST_home</span><span class="bold">/Wallet</span> directory, where
+                                <span class="italic">REST_home</span> is the BRM REST Services Manager installation
+                            directory.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To use secure Zipkin, pass the TrustStore file you created
+                            with the TRUST_STORE_FILE_PATH key and set the password in your client
+                            wallet: </p>
+                                 <pre class="pre codeblock"><code><span class="bold">java -cp '.:oraclepki.jar:osdt_cert.jar:osdt_core.jar:cet.jar' com.portal.cet.ConfigEditor -setconf -wallet</span> <span class="italic">clientWalletLocation</span><span class="bold">/wallet</span> <span class="bold">-parameter TRUST_STORE_PASSPHRASE -value</span> <span class="italic">password</span></code></pre>
+                                 <p>where:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-85929C33-13F7-4455-BB22-B77625CE3F86__UL_PZ2_JFP_CVB">
+                                    <li>
+                                       
+                                       <p><span class="italic">clientWalletLocation</span> is the path to the
+                                    client wallet.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">password</span> is the TrustStore password in Base64
+                                    format.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           <p>Stop BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/stop_brm_rsm.sh</span></pre></li>
+                        <li>
+                           <p>Open the <span class="italic">REST_home</span><span class="bold">/scripts/brm_rsm.properties</span> file in a text
+                    editor.
+                           </p>
+                        </li>
+                        <li>
+                           
+                           <p>Enable tracing in BRM REST Services Manager by setting the following
+                    parameter:</p>
+                           <pre class="pre codeblock"><code><span class="bold">TRACING_ENABLED=true</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Set the following parameters to the host name and port number of the
+                    machine on which Zipkin tracing collector is installed:</p>
+                           <pre class="pre codeblock"><code><span class="bold">ZIPKIN_HOST_NAME=</span><span class="italic">hostname</span>
+<span class="bold">ZIPKIN_PORT=</span><span class="italic">portNumber</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Set the following parameter to the protocol of the Zipkin tracing
+                    collector, which is either HTTP or HTTPS:</p>
+                           <pre class="pre codeblock"><code><span class="bold">ZIPKIN_PROTOCOL=HTTPS</span></code></pre>
+                           </li>
+                        <li>
+                           <p>Save the <span class="bold">brm_rsm.properties</span> file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/start_brm_rsm.sh</span></pre></li>
+                     </ol>
+                     <p>Afterward, you can start tracing the flow of API calls to BRM REST Services
+            Manager by using the Zipkin UI or Zipkin API.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-05989313-4754-45E0-B89F-275D017EC8F6" name="GUID-05989313-4754-45E0-B89F-275D017EC8F6"></a><h4 id="BRMIG-GUID-05989313-4754-45E0-B89F-275D017EC8F6" class="sect4">Connecting BRM REST Services
+        Manager to Oracle Analytics Publisher</h4>
+                  <div>
+                     <p>To enable BRM REST Services Manager to retrieve PDF invoices generated by
+            Oracle Analytics Publisher, do one of the following:</p>
+                     <ul style="list-style-type: disc;" id="GUID-05989313-4754-45E0-B89F-275D017EC8F6__UL_FGB_253_PPB">
+                        <li>
+                           
+                           <p>Create an <span class="bold">Infranet.properties</span> file in your user's home directory
+                        (<span class="italic">User_home</span>) and then add these parameters:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-05989313-4754-45E0-B89F-275D017EC8F6__UL_PYJ_J53_PPB">
+                              <li>
+                                 
+                                 <p><span class="bold">BIP_USERID</span>: Set this to the Oracle Analytics
+                            Publisher user that has web access.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">BIP_PASSWORD</span>: Set this to the password for the Oracle
+                            Analytics Publisher user password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">BIP_URL</span>: Set this to the URL for accessing the Oracle
+                            Analytics Publisher instance. For example:
+                                <span class="bold">http://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span><span class="bold">/xmlpserver/services/PublicReportService_v11</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Update the Oracle Analytics Publisher connection details in the BRM
+                    REST Services Manager wallet. For more information, see the
+                        <span class="italic">REST_home</span><span class="bold">/Wallet/README</span> file.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-1BF0F193-8551-4013-8A2D-8426317D4108" name="GUID-1BF0F193-8551-4013-8A2D-8426317D4108"></a><h4 id="BRMIG-GUID-1BF0F193-8551-4013-8A2D-8426317D4108" class="sect4">Configuring BRM REST Services
+        Manager for High Availability</h4>
+                  <div>
+                     <p>You can optionally configure BRM REST Services Manager for high
+        availability.</p>
+                     <p>Because BRM REST Services Manager is a relatively simple API service, you can
+            support high availability by using the open-source load balancer of your choice, such as
+            Apache HTTP Server or HAProxy. The load balancer automatically routes requests to
+            whichever server is available, which enables greater scalability by sharing the traffic
+            among servers, and also lets processing continue if an instance is down.</p>
+                     <p>The basic steps for configuring BRM REST Services Manager for high availability are:</p>
+                     <ol id="GUID-1BF0F193-8551-4013-8A2D-8426317D4108__OL_UZR_D4F_4QB">
+                        <li>Install and configure BRM REST Services Manager. You can install
+                multiple instances on the same server by using a different port, or install
+                different instances on different servers.</li>
+                        <li>Install a load balancer. You can install the load balancer on the same server as one
+                of your BRM REST Services Manager instances, or a different server with access to
+                the BRM REST Services Manager servers.</li>
+                        <li>Add the details of the BRM REST Services Manager servers to the load
+                balancer, using a proxy to pass traffic to the group of servers. </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D975E77E-A680-4726-87AD-D1F3A31B1F60" name="GUID-D975E77E-A680-4726-87AD-D1F3A31B1F60"></a><h4 id="BRMIG-GUID-D975E77E-A680-4726-87AD-D1F3A31B1F60" class="sect4">Allowing the Use of Deprecated
+                                        Cyphers</h4>
+                  <div>
+                     <p>According to security best practices, by default BRM Rest
+                                                  Services Manager restricts less-secure cyphers
+                                                  from being used.  These restricted cyphers are
+                                                  listed in
+                                                  <span class="italic">REST_home</span><span class="bold">/scripts/security.properties</span>.
+                                                  You can change this configuration if you are
+                                                  willing to take the risk of allowing less-secure
+                                                  cyphers.
+                     </p>
+                     <p>To allow individual restricted cyphers:</p>
+                     <ol id="GUID-D975E77E-A680-4726-87AD-D1F3A31B1F60__OL_WFG_C35_KMB">
+                        <li>
+                           <p>Stop BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/stop_brm_rsm.sh</span></pre></li>
+                        <li>
+                           
+                           <p>Back up the
+                                                  <span class="italic">REST_home</span><span class="bold">/scripts/security.properties</span>
+                                                  file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Open the <span class="italic">REST_home</span><span class="bold">/scripts/security.properties</span> file in a text
+                                                  editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Remove the names of any cyphers you would like to allow.</p>
+                        </li>
+                        <li>
+                           <p>Save the <span class="bold">security.properties</span> file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start BRM REST Services Manager using this command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/start_brm_rsm.sh</span></pre></li>
+                     </ol>
+                     <p>To remove all cypher restrictions:</p>
+                     <ol id="GUID-D975E77E-A680-4726-87AD-D1F3A31B1F60__OL_WVL_CRD_MCC">
+                        <li>
+                           
+                           <p>Stop BRM REST Services Manager
+                                                  using this command:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/stop_brm_rsm.sh</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Open the
+                                                  <span class="italic">REST_home</span><span class="bold">/scripts/brm_rsm.properties</span>
+                                                  file in a text editor.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the value of the
+                                                  <span class="bold">OVERRIDE_SECURITY_PROPERTIES</span> property to
+                                                  <span class="bold">false</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save the <span class="bold">brm_rsm.properties</span>
+                                                  file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Start BRM REST Services Manager
+                                                  using this command:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="italic">REST_home</span><span class="bold">/scripts/start_brm_rsm.sh</span></pre>
+                           </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-1DABC70B-8087-412A-9E3B-5BF406370CC1" name="GUID-1DABC70B-8087-412A-9E3B-5BF406370CC1"></a><h3 id="BRMIG-GUID-1DABC70B-8087-412A-9E3B-5BF406370CC1" class="sect3">Troubleshooting SSL Connection Errors</h3>
+               <div>
+                  <p>BRM REST Services Manager can use SSL connections for invoking OAuth Token
+            Introspection Endpoint and Oracle Unified Directory REST APIs. <a href="installing-brm-rest-services-manager1.html#GUID-1DABC70B-8087-412A-9E3B-5BF406370CC1__TABLE_NVK_2HN_KMB" title="This table lists the SSL connection errors and solutions.">Table 10-4</a> describes the possible SSL connection errors and solutions.
+                  </p>
+                  <div class="tblformal" id="GUID-1DABC70B-8087-412A-9E3B-5BF406370CC1__TABLE_NVK_2HN_KMB">
+                     <p class="titleintable">Table 10-4 SSL Connection Errors and Solutions</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="SSL Connection Errors and Solutions" summary="This table lists the SSL connection errors and solutions." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d43410e1915">SSL Connection Errors</th>
+                              <th align="left" valign="bottom" width="0%" id="d43410e1918">Solutions</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d43410e1922" headers="d43410e1915 ">
+                                 <p>javax.net.ssl.SSLHandshakeException: java.security.cert.CertificateException: No name matching hostname found</p>
+                              </td>
+                              <td align="left" valign="top" width="0%" headers="d43410e1922 d43410e1918 ">
+                                 <p>Ensure that the Common Name (CN) in the SSL certificate is the fully qualified domain name of the server where endpoints are hosted.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d43410e1929" headers="d43410e1915 ">
+                                 <p>javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target</p>
+                              </td>
+                              <td align="left" valign="top" width="0%" headers="d43410e1929 d43410e1918 ">
+                                 <p>Ensure that the SSL certificate of the endpoint is imported into the Java KeyStore.</p>
+                                 <p>See <span class="q">"<a href="installing-brm-rest-services-manager1.html#GUID-0CC85E9F-98E3-4D81-A93C-5D9AFA9F135D">Importing Java KeyStore Certificates</a>"</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

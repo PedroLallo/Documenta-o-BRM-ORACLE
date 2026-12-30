@@ -1,0 +1,915 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring and Autoscaling Business Operations Center Cloud Native">
+      <meta name="abstract" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor and autoscale Oracle Communications Business Operations Center in a cloud native environment.">
+      <meta name="description" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor and autoscale Oracle Communications Business Operations Center in a cloud native environment.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-A80A2252-F924-4FA8-A5F7-635CADB1B30D">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor and autoscale Oracle Communications Business Operations Center in a cloud native environment.">
+      <meta name="description" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor and autoscale Oracle Communications Business Operations Center in a cloud native environment.">
+      <title>Monitoring and Autoscaling Business Operations Center Cloud Native</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor and autoscale Oracle Communications Business Operations Center in a cloud native environment.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-your-brm-cloud-native-deployment1.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-autoscaling-billing-care-cloud-native1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring and Autoscaling Business Operations Center Cloud Native","description":"Learn how to use external applications, such as Prometheus and Grafana, to monitor and autoscale Oracle Communications Business Operations Center in a cloud native environment.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-your-brm-cloud-native-deployment1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-autoscaling-billing-care-cloud-native1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-A80A2252-F924-4FA8-A5F7-635CADB1B30D" name="GUID-A80A2252-F924-4FA8-A5F7-635CADB1B30D"></a>
+         
+         <h2 id="BRMNS-GUID-A80A2252-F924-4FA8-A5F7-635CADB1B30D" class="sect2"><span class="enumeration_chapter">12 </span>Monitoring and Autoscaling
+        Business Operations Center Cloud Native
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use external applications, such as Prometheus and Grafana, to
+        monitor and autoscale Oracle Communications Business Operations Center in a cloud native
+        environment.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-A80A2252-F924-4FA8-A5F7-635CADB1B30D__UL_E1S_2H4_1QB">
+                  <li>
+                     
+                     <p><a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-7D261A2D-3B11-4F3E-8D7A-16985A96B8DB">About Monitoring and Autoscaling in Business Operations Center Cloud Native</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B">Setting Up Monitoring and Autoscaling in Business Operations Center</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A" title="You can use custom expressions for your Prometheus alert rules when setting up autoscaling in Business Operations Center.">Sample Prometheus Alert Rules for Business Operations Center</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-7D261A2D-3B11-4F3E-8D7A-16985A96B8DB" name="GUID-7D261A2D-3B11-4F3E-8D7A-16985A96B8DB"></a><h3 id="BRMNS-GUID-7D261A2D-3B11-4F3E-8D7A-16985A96B8DB" class="sect3">About Monitoring and Autoscaling
+        in Business Operations Center Cloud Native</h3>
+               <div>
+                  <p>You set up the monitoring of Business Operations Center and the autoscaling
+            of its managed-server pods by using the following external applications:</p>
+                  <ul style="list-style-type: disc;" id="GUID-7D261A2D-3B11-4F3E-8D7A-16985A96B8DB__UL_FTP_DNW_1QB">
+                     <li>
+                        
+                        <p><span class="bold">WebLogic Monitoring Exporter</span>: Use this Oracle web application
+                    to scrape runtime information from Business Operations Center cloud native and
+                    then expose the metric data in Prometheus format. It exposes different WebLogic
+                    MBean metrics, such as memory usage and session count, required to monitor and
+                    maintain the Business Operations Center application.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Prometheus</span>: Use this open-source toolkit to scrape Business
+                    Operations Center metric data from WebLogic Monitoring Exporter and store it in
+                    a time-series database. It can also be used to scale up or down your Business
+                    Operations Center pods based on memory and CPU usage.
+                        </p>
+                        
+                        <p>You can use a standalone version of Prometheus or Prometheus
+                    Operator.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Grafana</span>: Use this open-source tool to view all Business
+                    Operations Center metric data that is stored in Prometheus on a graphical
+                    dashboard.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B" name="GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B"></a><h3 id="BRMNS-GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B" class="sect3">Setting Up Monitoring and
+        Autoscaling in Business Operations Center</h3>
+               <div>
+                  <p>To set up monitoring and autoscaling in Business Operations Center cloud native:</p>
+                  <ol id="GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B__OL_MVK_P34_1QB">
+                     <li>
+                        
+                        <p>Deploy Prometheus in one of the following ways:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B__UL_WPK_HL4_1QB">
+                           <li>
+                              
+                              <p>Deploy a standalone version of Prometheus in your cloud
+                            native environment. See <span class="q">"<a href="https://prometheus.io/docs/prometheus/latest/installation/" target="_blank">Installation</a>"</span> in the Prometheus documentation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy Prometheus Operator. See <span class="q">"<a href="https://github.com/prometheus-operator/prometheus-operator" target="_blank">prometheus-operator</a>"</span> on the GitHub website.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment Software
+                            Compatibility</a>"</span> in <span class="italic">BRM Compatibility Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install Grafana. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/installation/" target="_blank">Install Grafana</a>"</span> in
+                    the Grafana documentation.
+                        </p>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-4DFAF89E-20E8-4A82-BF32-2E2D3E14A7E1" target="_blank">BRM Cloud Native Deployment
+                            Software Compatibility</a>"</span> in <span class="italic">BRM Compatibility
+                    Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure WebLogic Monitoring Exporter to scrape metric data from
+                    Business Operations Center in your cloud native environment. See <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E">Configuring WebLogic Monitoring Exporter to Scrape Metric Data</a>"</span>. 
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure the Prometheus webhook to autoscale the Business
+                    Operations Center pods in your cloud native environment. See <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA">Configuring webhook to Enable Autoscaling</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure one of the following to collect metric data and send
+                    alerts:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-CB8A5647-92DA-4FCC-8887-D665B3AC6D2B__UL_LLV_MBW_2QB">
+                           <li>
+                              
+                              <p>Standalone version of Prometheus. See <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-B6BC3E1E-A42C-4352-AC18-DEAF365F5EA1">Configuring Standalone Prometheus for Business Operations Center</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Prometheus Operator. See <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-DEC975BB-E657-47EC-A073-5D8469A7CA19">Configuring Prometheus Operator for Business Operations Center</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure Grafana to display Business Operations Center metric data.
+                    See <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-D7845BC1-AF71-4940-9348-4F8AC21FC89B">Creating Grafana Dashboards for Business Operations Center</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E" name="GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E"></a><h4 id="BRMNS-GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E" class="sect4">Configuring WebLogic Monitoring
+        Exporter to Scrape Metric Data</h4>
+                  <div>
+                     <p>You configure WebLogic Monitoring Exporter to scrape metric data for Business Operations
+            Center by enabling monitoring of the application and by specifying whether to use it
+            with Prometheus or Prometheus Operator. </p>
+                     <p>When monitoring is enabled, WebLogic Monitoring Exporter scrapes WebLogic
+            Server MBean metrics such as server status, web application session metrics, servlet
+            metrics, JVM runtime metrics, and so on. See <span class="q">"<a href="weblogic-based-application-metrics1.html#GUID-B813C2F4-72C4-4789-B6FC-9A19B6AA41FE" title="This appendix lists the WebLogic-based application metrics supported by the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment.">WebLogic-Based Application Metrics</a>"</span> for a full list of metrics that are scraped. However, you can configure
+            WebLogic Monitoring Exporter to scrape additional WebLogic Server MBeans to meet your
+            business requirements.
+                     </p>
+                     <p>To configure WebLogic Monitoring Exporter to scrape metric data for Business
+            Operations Center cloud native:</p>
+                     <ol id="GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E__OL_N5D_FGB_DQB">
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the <span class="bold">ocboc.boc.monitoring.isEnabled</span> key to
+                    <span class="bold">true</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the <span class="bold">ocboc.boc.monitoring.operator.isEnabled</span> key to one of
+                    the following:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E__UL_MTP_HJ1_FQB">
+                              <li>
+                                 
+                                 <p><span class="bold">true</span> if you are using Prometheus Operator.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">false</span> if you are using a standalone version of Prometheus. This is
+                            the default.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Optionally, configure WebLogic Monitoring Exporter to scrape
+                    additional metrics for Business Operations Center. To do so, set the
+                        <span class="bold">ocboc.boc.monitoring.queries</span> key to the full array of WebLogic Server
+                    MBeans to monitor in YAML structure. For the list of possible MBeans, see
+                            <span class="italic"><a href="https://docs.oracle.com/en/middleware/fusion-middleware/weblogic-server/12.2.1.4/wlmbr/core/index.html" target="_blank">MBean Reference for Oracle
+                            WebLogic Server</a></span> in the Oracle WebLogic Server
+                    documentation.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E__GUID-4345BBE7-2A11-40ED-89EC-E1A03BB22EF6">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>Set the <span class="bold">queries</span> key to the full list of MBeans to scrape, including
+                        the default MBeans. That is, if you want to add one new metric, you must
+                        copy the default list from the domain's YAML file, add the new metric to
+                        that list, and then copy the full list to the <span class="bold">queries</span> key.
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           <p>Set the other optional keys under <span class="bold">ocboc.boc.monitoring</span> as needed.
+                           </p>For
+                information about the other keys under <span class="bold">ocboc.boc.monitoring</span>, read the
+                descriptions in the <span class="bold">oc-cn-helm-charts/values.yaml</span> file.
+                        </li>
+                        <li>
+                           
+                           <p>Save and close the file.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the BRM Helm
+                    release:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-7B121EC7-4A09-41D6-BC89-34FD092C836E__UL_IMP_4GB_DQB">
+                              <li>
+                                 
+                                 <p><span class="italic">BrmReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-helm-chart</span> and is used to track this installation
+                            instance.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                <span class="bold">override-values.yaml</span> file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>WebLogic Monitoring Exporter is started within the Business
+                    Operations Center WebLogic Server pod and begins scraping metric data for
+                    Business Operations Center.</p>
+                           
+                           <p>If you enabled Prometheus Operator, a ServiceMonitor is also
+                    deployed. The ServiceMonitor specifies how to monitor groups of services.
+                    Prometheus Operator automatically generates the scrape configuration based on
+                    this definition.</p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA" name="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA"></a><h4 id="BRMNS-GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA" class="sect4">Configuring webhook to Enable
+        Autoscaling</h4>
+                  <div>
+                     <p>You can configure the webhook application to autoscale your Business
+            Operations Center pods. When configured to do so, the webhook application waits for
+            alerts from Prometheus Alertmanager. When it receives a specific alert status, the
+            webhook application calls a script that performs the scaling action.</p>
+                     <p>You can optionally configure the webhook application to monitor for additional alert
+            statuses that trigger calls to your custom scripts.</p>
+                     <p>To configure webhook to autoscale your Business Operations Center pods:</p>
+                     <ol id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__OL_N5D_FGB_DQB">
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the following keys to enable autoscaling:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__UL_HVX_CYZ_2QB">
+                              <li>
+                                 
+                                 <p><span class="bold">webhook.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">webhook.logPath</span>: Set this to the path in which to write log files
+                            for the webhook application.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">webhook.scripts.mountpath</span>: Set this to the directory in which you
+                            will store any custom scripts to be run by the webhook application. The
+                            default is <span class="bold">/u01/script</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">webhook.wop.namespace</span>: Set this to the namespace for WebLogic
+                            Kubernetes Operator. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMNV-GUID-1CE66650-C36E-4773-974F-C7DA2D4E5BE1" target="_blank">Installing WebLogic Kubernetes
+                                    Operator</a>"</span> in <span class="italic">BRM Cloud Native Deployment
+                            Guide</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">webhook.wop.sa</span>: Set this to the service account for the WebLogic
+                            Kubernetes Operator. The default is <span class="bold">default</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">webhook.wop.internalOperatorCert</span>: Set this to the
+                            WebLogic Kubernetes Operator certificate. To retrieve the certificate
+                            for this key, run the following command:
+                                 </p>
+                                 <pre class="pre codeblock"><code><span class="bold">kubectl -n</span> <span class="italic">operator</span> <span class="bold">describe configmap</span></code></pre>
+                                 <p>where <span class="italic">operator</span> is the namespace for WebLogic
+                            Kubernetes Operator.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For information about the other optional keys under the <span class="bold">webhook</span> section,
+                    read the descriptions in the <span class="bold">oc-cn-helm-charts/values.yaml</span> file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>If you want the webhook application to monitor for additional alert statuses and
+                    call your custom scripts, do the following:</p>
+                           
+                           <ol type="a" id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__OL_I3S_ZC1_FQB">
+                              <li>
+                                 
+                                 <p>Copy your custom scripts to the
+                                <span class="bold">oc-cn-helm-chart/webhook_scripts</span> directory.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set
+                            the <span class="bold">webhook.jsonConfig</span> key to include the additional alerts to
+                            monitor and the scripts that are triggered when they occur. Use the
+                            following format:
+                                 </p>
+                                 <pre class="pre codeblock"><code><span class="bold">jsonConfig: {"alertName":"</span><span class="italic">value</span><span class="bold">",</span> <span class="bold">"alertStatus":["</span><span class="italic">value</span><span class="bold">"]</span><span class="bold">, "args":["</span><span class="italic">arg1</span><span class="bold">","</span><span class="italic">arg2</span><span class="bold">"],</span> <span class="bold">"script":"</span><span class="italic">path</span><span class="bold">/</span><span class="italic">customScript</span><span class="bold">", "workDirectory":"</span><span class="italic">path</span><span class="bold">"}</span></code></pre>
+                                 <p><a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__TABLE_C5R_2LJ_DQB" title="The table lists the alert parameters to use for the webhook application.">Table 12-1</a> lists the possible values for each parameter.
+                                 </p>
+                                 
+                                 <div class="tblformal" id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__TABLE_C5R_2LJ_DQB">
+                                    <p class="titleintable">Table 12-1 Webhook
+                                Alerts</p>
+                                    <table cellpadding="4" cellspacing="0" class="Formal" title="Webhook&#xA;                                Alerts" summary="The table lists the alert parameters to use for the webhook&#xA;                                application." frame="hsides" border="1" rules="rows">
+                                       <thead>
+                                          <tr align="left" valign="top">
+                                             <th align="left" valign="bottom" width="30%" id="d21356e605">Alert Parameter</th>
+                                             <th align="left" valign="bottom" width="70%" id="d21356e607">Description</th>
+                                          </tr>
+                                       </thead>
+                                       <tbody>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="30%" id="d21356e611" headers="d21356e605 ">
+                                                
+                                                <p><span class="bold">alertName</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="70%" headers="d21356e611 d21356e607 ">
+                                                
+                                                <p>Set this to the name of the alert to
+                                                monitor, such as <span class="bold">clusterScaleUp</span>.
+                                                </p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="30%" id="d21356e626" headers="d21356e605 ">
+                                                
+                                                <p><span class="bold">alertStatus</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="70%" headers="d21356e626 d21356e607 ">
+                                                
+                                                <p>Set this to the alert's status that
+                                                triggers a call to your custom script. For example:
+                                                  <span class="bold">firing</span>.
+                                                </p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="30%" id="d21356e641" headers="d21356e605 ">
+                                                
+                                                <p><span class="bold">args</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="70%" headers="d21356e641 d21356e607 ">
+                                                
+                                                <p>Set this to the list of arguments to
+                                                pass to your custom script. The arguments must be
+                                                listed in the order in which they will appear in the
+                                                script's command line. </p>
+                                                
+                                                <p>There are three types of arguments:</p>
+                                                
+                                                <ul style="list-style-type: disc;" id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__UL_APW_2YN_2QB">
+                                                   <li><span class="bold">static</span>: These arguments can
+                                                  be directly mapped while calling your script. For
+                                                  example: <span class="bold">"operator"</span> or
+                                                  <span class="bold">"operator-sa"</span>.
+                                                   </li>
+                                                   <li><span class="bold">custom labels</span>:<span class="bold"> </span>Use
+                                                  the format
+                                                  <span class="bold">@@LABEL:</span><span class="italic">key-name</span><span class="bold">@@</span>, where
+                                                  <span class="italic">key-name</span> is an alert label passed in the
+                                                  alert notification. For example, to include the
+                                                  "domain_uid=boc-domain" argument, you would enter
+                                                  <span class="bold">"--domain_uid=@@LABEL:domain_uid@@"</span>.
+                                                   </li>
+                                                   <li><span class="bold">environment variables</span>: Use
+                                                  the format <span class="bold">@@ENV:</span><span class="italic">env-name</span><span class="bold">@@</span>,
+                                                  where <span class="italic">env-name</span> is the environment variable
+                                                  that is looked up. For example, to include the
+                                                  "--wls_domain_namespace=oc-cn-brm" argument, you
+                                                  would enter
+                                                  <span class="bold">"--wls_domain_namespace=@@ENV:NAMESPACE@@"</span>.
+                                                   </li>
+                                                </ul>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="30%" id="d21356e705" headers="d21356e605 ">
+                                                
+                                                <p><span class="bold">script</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="70%" headers="d21356e705 d21356e607 ">
+                                                
+                                                <p>The name of the script to run along with
+                                                its fully qualified path. For example:
+                                                  <span class="bold">/u01/script/scalingAction.sh</span>.
+                                                </p>
+                                                
+                                             </td>
+                                          </tr>
+                                          <tr align="left" valign="top">
+                                             <td align="left" valign="top" width="30%" id="d21356e720" headers="d21356e605 ">
+                                                
+                                                <p><span class="bold">workDirectory</span></p>
+                                                
+                                             </td>
+                                             <td align="left" valign="top" width="70%" headers="d21356e720 d21356e607 ">
+                                                
+                                                <p>The script's current working directory.
+                                                For example: <span class="bold">/u01/oracle/app</span>.
+                                                </p>
+                                                
+                                             </td>
+                                          </tr>
+                                       </tbody>
+                                    </table>
+                                 </div>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save and close your <span class="bold">override-values.yaml</span> file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update your BRM Helm
+                    release:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                           </li>
+                     </ol>
+                     <p> The webhook application starts waiting for alerts from Prometheus
+            Alertmanager.</p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-525F1840-96A6-4EFE-A465-88DF2F4EB2FA__GUID-C54FA5D1-BAF3-4C13-878E-A7E3AAB05E45">Example: Configuring webhook to
+                Autoscale Business Operations Center Pods</p>
+                        
+                        
+                        <p>The following shows sample <span class="bold">override-values.yaml</span> entries for
+                setting up the webhook application to perform autoscaling on your Business
+                Operations Center pods:
+                        </p>
+                        <pre class="pre codeblock"><code>webhook:
+    isEnabled: true
+    logPath: /u01/logs
+    logLevel: INFO
+    deployment:
+        imageName: webhook
+        imageTag: $BRM_VERSION
+        imagePullPolicy: IfNotPresent
+    scripts:
+        mountPath: /u01/script
+    wop:
+        namespace: WME_Namespace
+        sa: default
+        internalOperatorCert: <span class="italic">certificate</span>
+    jsonConfig: {"alertName":"clusterAlert", "alertStatus":["firing"], "args":["arg1","arg2"], "script":"/u01/script/customAction.sh", "workDirectory":"/u01/oracle/app"}</code></pre>
+                        </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-B6BC3E1E-A42C-4352-AC18-DEAF365F5EA1" name="GUID-B6BC3E1E-A42C-4352-AC18-DEAF365F5EA1"></a><h4 id="BRMNS-GUID-B6BC3E1E-A42C-4352-AC18-DEAF365F5EA1" class="sect4">Configuring Standalone Prometheus
+        for Business Operations Center</h4>
+                  <div>
+                     <p>To configure a standalone version of Prometheus for Business Operations Center cloud
+            native:</p>
+                     <ol id="GUID-B6BC3E1E-A42C-4352-AC18-DEAF365F5EA1__OL_YPD_Y41_FQB">
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for Prometheus.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure Prometheus to collect your Business Operations Center metrics exposed
+                    by WebLogic Monitoring Exporter.</p>
+                           
+                           <p>To do so, copy and paste the following into your file, replacing the variables
+                    with the appropriate values for your system:</p>
+                           <pre class="pre codeblock"><code>extraScrapeConfigs: |
+    - job_name: 'wls-domain1'
+      kubernetes_sd_configs:
+      - role: pod
+      relabel_configs:
+      - source_labels: [__meta_kubernetes_namespace]
+        action: replace
+        target_label: namespace
+      - source_labels: [__meta_kubernetes_pod_label_weblogic_domainUID, __meta_kubernetes_pod_label_weblogic_clusterName]
+        action: keep
+        regex: boc-domain
+      - source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_path]
+        action: replace
+        target_label: __metrics_path__
+        regex: (.+)
+      - source_labels: [__address__, __meta_kubernetes_pod_annotation_prometheus_io_port]
+        action: replace
+        regex: ([^:]+)(?::\d+)?;(\d+)
+        replacement: $1:$2
+        target_label: __address__
+      - action: labelmap
+        regex: __meta_kubernetes_pod_label_(.+)
+      - source_labels: [__meta_kubernetes_pod_name]
+        action: replace
+        target_label: pod_name
+      basic_auth:
+        username: <span class="italic">WebLogic_UserName</span>
+        password: <span class="italic">WebLogic_Password</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Configure the alert rules in Prometheus. </p>
+                           
+                           <p>To do so, copy and paste the following into your file, replacing the variables
+                    with the appropriate values for your system. However, do not change the alert
+                    names <span class="bold">clusterScaleUp</span> and <span class="bold">clusterScaleDown</span>. 
+                           </p>
+                           
+                           <p>The <span class="bold">clusterScaleUp</span> rule specifies to scale up the number of
+          Business Operations Center-managed server pods when the number of servers goes below two
+          for two minutes. The <span class="bold">clusterScaledown</span> rule specifies to scale down the number of
+          Business Operations Center-managed server pods when the number of servers goes below two
+          for two minutes. For examples of other expressions you can use, see <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A" title="You can use custom expressions for your Prometheus alert rules when setting up autoscaling in Business Operations Center.">Sample Prometheus Alert Rules for Business Operations Center</a>"</span>.
+                           </p>
+                           <pre class="pre codeblock"><code>serverFiles:  
+  alerts:     
+    groups:      
+      - name: node_rules        
+        rules:          
+          - alert: clusterScaleUp            
+            for: 2m            
+            expr: sum by(weblogic_domainUID, weblogic_clusterName) (up{weblogic_domainUID="boc-domain"}) &lt; 2            
+            labels:              
+              domain_uid: boc-domain              
+              severity: critical                          
+            annotations:              
+              description: 'Server count is less than 2'              
+              summary: 'Some wls cluster is in warning state.'          
+          - alert: clusterScaleDown            
+            for: 2m            
+            expr: sum by(weblogic_domainUID, weblogic_clusterName) (up{weblogic_domainUID="boc-domain"}) &gt; 3            
+            labels:              
+              domain_uid: boc-domain              
+              severity: critical                        
+            annotations:              
+              description: 'Server count is greater 3'              
+              summary: 'Some wls cluster is in warning state.'</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Configure Alertmanager to send alerts to the webhook application.</p>
+                           
+                           <p>To do so, copy and paste the following into your file, replacing the variables
+                    with the appropriate values for your system. However, do not change the alert
+                    names <span class="bold">clusterScaleUp</span> and <span class="bold">clusterScaleDown</span>. 
+                           </p>
+                           
+                           <p>For the <span class="bold">url</span> key, use the following syntax:
+                        <span class="bold">http://webhook.</span><span class="italic">WLS_NameSpace</span><span class="bold">.svc.cluster.local:8080/action</span>,
+                    where <span class="italic">WLS_NameSpace</span> is the namespace for your WebLogic Server domain.
+                           </p>
+                           <pre class="pre codeblock"><code>alertmanagerFiles:
+  alertmanager.yml:
+    global:
+      resolve_timeout: 5m
+    route:
+      group_by: ['alertname']
+      receiver: 'null'
+      group_wait: 10s
+      group_interval: 10s
+      repeat_interval: 5m
+      routes:
+      - match:
+          alertname: clusterScaleUp
+        receiver: 'web.hook'
+      - match:
+          alertname: clusterScaleDown
+        receiver: 'web.hook'
+    receivers:
+    - name: 'web.hook'
+      webhook_configs:
+      - send_resolved: false
+        url: 'http://webhook.oc-cn-brm.svc.cluster.local:8080/action'
+    - name: 'null'</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Save and close your <span class="bold">override-values.yaml</span> file for
+          Prometheus.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update your Prometheus Helm chart.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-DEC975BB-E657-47EC-A073-5D8469A7CA19" name="GUID-DEC975BB-E657-47EC-A073-5D8469A7CA19"></a><h4 id="BRMNS-GUID-DEC975BB-E657-47EC-A073-5D8469A7CA19" class="sect4">Configuring Prometheus Operator
+    for Business Operations Center</h4>
+                  <div>
+                     <p>To configure Prometheus Operator for Business Operations Center cloud native:</p>
+                     <ol id="GUID-DEC975BB-E657-47EC-A073-5D8469A7CA19__OL_YPD_Y41_FQB">
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for Prometheus Operator.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure the alert rules for Prometheus Operator. </p>
+                           
+                           <p>To do so, copy and paste the following <span class="bold">additionalPrometheusRulesMap</span>
+          section into your file, replacing the variables with the appropriate values for your
+          system. However, do not change the alert names <span class="bold">clusterScaleUp</span> and
+            <span class="bold">clusterScaleDown</span>.
+                           </p>
+                           
+                           <p>The <span class="bold">clusterScaleUp</span> rule specifies to scale up the number of Business
+          Operations Center-managed server pods when the number of servers goes below two for two
+          minutes. The <span class="bold">clusterScaledown</span> rule specifies to scale down the number of Business
+          Operations Center-managed server pods when the number of servers goes below two for two
+          minutes. For examples of other expressions you can use, see <span class="q">"<a href="monitoring-business-operations-center-cloud-native-environment1.html#GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A" title="You can use custom expressions for your Prometheus alert rules when setting up autoscaling in Business Operations Center.">Sample Prometheus Alert Rules for Business Operations Center</a>"</span>.
+                           </p>
+                           <pre class="pre codeblock"><code>## Provide custom recording or alerting rules to be deployed into the cluster.
+##
+additionalPrometheusRulesMap:  
+  - rule-name: Custom-rule    
+    groups:    
+  - name: custom-alert.rules      
+    rules:      
+  - alert: clusterScaleUp        
+    annotations:          
+      message: WLS cluster has less than 2 running servers for more than 2 minutes.        
+    expr: sum by(weblogic_domainUID) (up{serviceType="SERVER",weblogic_clusterName="cluster-1",weblogic_domainUID="boc-domain"}) &lt; 2        
+    for: 2m        
+    labels:          
+      domain_uid: boc-domain          
+      severity: critical      
+  - alert: clusterScaleDown        
+    annotations:          
+      message: WLS cluster has more than 3 running servers for more than 2 minutes.        
+    expr: sum by(weblogic_domainUID) (up{serviceType="SERVER",weblogic_clusterName="cluster-1",weblogic_domainUID="boc-domain"}) &gt; 3        
+    for: 2m        
+    labels:          
+      domain_uid: boc-domain          
+      severity: critical</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Configure Prometheus Operator to send alerts to the webhook
+          application in WebLogic Monitoring Exporter.</p>
+                           
+                           <p>To do so, copy and paste the following <span class="bold">alertmanager</span> section into your
+          file, replacing the variables with the appropriate values for your system. However, do not
+          change the alert names <span class="bold">clusterScaleUp</span> and <span class="bold">clusterScaleDown</span>. 
+                           </p>
+                           
+                           <p>For the <span class="bold">url</span> key, use the following syntax:
+            <span class="bold">http://webhook.</span><span class="italic">BrmNameSpace</span><span class="bold">.svc.cluster.local:8080/action</span>, where
+            <span class="italic">BrmNameSpace</span> is the namespace for your BRM Kubernetes objects.
+                           </p>
+                           <pre class="pre codeblock"><code>alertmanager:
+  config:
+    global:
+      resolve_timeout: 5m
+    route:
+      group_by: ['alertname']
+      group_wait: 10s
+      group_interval: 10s
+      repeat_interval: 5m
+      receiver: 'null'
+      routes:
+      - match:
+          alertname: clusterScaleUp
+        receiver: 'web.hook'
+      - match:
+          alertname: clusterScaleDown
+        receiver: 'web.hook'
+    receivers:
+    - name: 'null'
+    - name: 'web.hook'
+      webhook_configs:
+      - send_resolved: false
+        url: 'http://webhook.oc-cn-brm.svc.cluster.local:8080/action'</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Save and close your <span class="bold">override-values.yaml</span> file for Prometheus
+          Operator.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update your Prometheus
+          Operator Helm chart.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D7845BC1-AF71-4940-9348-4F8AC21FC89B" name="GUID-D7845BC1-AF71-4940-9348-4F8AC21FC89B"></a><h4 id="BRMNS-GUID-D7845BC1-AF71-4940-9348-4F8AC21FC89B" class="sect4">Creating Grafana Dashboards for
+        Business Operations Center</h4>
+                  <div>
+                     <p>Create a dashboard in Grafana to display your Business Operations Center metric data.
+            Alternatively, you can use the sample dashboard JSON model included in the
+                <span class="bold">oc-cn-docker-files-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span> package. 
+                     </p>
+                     <div class="infoboxnote" id="GUID-D7845BC1-AF71-4940-9348-4F8AC21FC89B__GUID-7A010E47-2F96-4240-881A-533089E90FD2">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>For the sample dashboard to work properly, the data source name for the
+                WebLogic Domain must be <span class="bold">Prometheus</span>.
+                        </p>
+                        
+                     </div>
+                     <p>To use the sample dashboard, import the
+                <span class="bold">oc-cn-docker-files/samples/monitoring/ocboc-boc-dashboard.json</span> dashboard file
+            into Grafana. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/dashboards/export-import/" target="_blank">Export and Import</a>"</span> in the
+                <span class="italic">Grafana Dashboards</span> documentation for more information.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A" name="GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A"></a><h3 id="BRMNS-GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A" class="sect3">Sample Prometheus Alert Rules for
+        Business Operations Center</h3>
+               <div>
+                  <p>You can use custom expressions for your Prometheus alert rules when setting
+        up autoscaling in Business Operations Center.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A__GUID-8D725813-9334-44DE-9C03-2F5F0ED1D255">Sample Cluster Scale Up Expressions</p>
+                     
+                     
+                     <p>To raise an alert when the average CPU usage across managed servers is greater than
+                70% for more than two minutes:</p>
+                     <pre class="pre codeblock"><code>avg(avg_over_time(wls_jvm_process_cpu_load{weblogic_clusterName=~".+",weblogic_domainUID="boc-domain",weblogic_serverName=~".+"}[2m]))*100 &gt; 70</code></pre>
+                     <p>To raise an alert when the average memory usage across managed servers is greater
+                than 70% for more than two minutes:</p>
+                     <pre class="pre codeblock"><code>100 - avg(avg_over_time(wls_jvm_heap_free_percent{weblogic_domainUID="boc-domain",weblogic_clusterName=~".+",weblogic_serverName=~".+"}[2m])) &gt; 70</code></pre>
+                     <p>To raise an alert when the CPU usage is greater than 70% and memory usage is greater
+                than 70%:</p>
+                     <pre class="pre codeblock"><code>avg(avg_over_time(wls_jvm_process_cpu_load{weblogic_clusterName=~".+",weblogic_domainUID="boc-domain",weblogic_serverName=~".+"}[2m])) * 100 &gt; 70 and on() 100 - avg(avg_over_time(wls_jvm_heap_free_percent{weblogic_clusterName=~".+",weblogic_domainUID="boc-domain",weblogic_serverName=~".+"}[2m])) &gt; 70</code></pre>
+                     </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-B0992E4B-B05D-4925-9CA3-AB0F6C02FF2A__GUID-4E6A5492-E261-4AAA-AEFC-22087DDA00CE">Sample Cluster Scale Down Expressions</p>
+                     
+                     
+                     <p>To raise an alert when the CPU usage is less than 40%, memory usage is less than 40%,
+                and the number of managed servers is equal to 5: </p>
+                     <pre class="pre codeblock"><code>avg(avg_over_time(wls_jvm_process_cpu_load{weblogic_clusterName=~".+",weblogic_domainUID="boc-domain",weblogic_serverName=~".+"}[2m])) * 100 &lt; 40 and on() 100 - avg(avg_over_time(wls_jvm_heap_free_percent{weblogic_clusterName=~".+",weblogic_domainUID="boc-domain",weblogic_serverName=~".+"}[2m])) &lt; 40 and on() sum by(weblogic_domainUID)(up{weblogic_clusterName="cluster-1",weblogic_domainUID="boc-domain"}) == 5</code></pre>
+                     </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

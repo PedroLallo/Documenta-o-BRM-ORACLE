@@ -1,0 +1,235 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="About Settling Roaming Charges">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-18C54C8F-1A50-4206-9372-388AEBF910D7">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>About Settling Roaming Charges</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Implementing Roaming ">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Implementing Roaming">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="implementing-roaming.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T08:09:42-08:00">
+      <meta name="dcterms.title" content=" Implementing Roaming ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86225-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="rating-roaming-events1.html" title="Previous" type="text/html">
+      <link rel="next" href="processing-home-subscribers-roaming-usage1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="IMPLEMENTING-ROAMING">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"About Settling Roaming Charges","datePublished":"2023-12-18 16:14:42 GMT","dateModified":"2023-12-18 16:14:42 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="rating-roaming-events1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="processing-home-subscribers-roaming-usage1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Implementing Roaming </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">About Settling Roaming Charges</li>
+            </ol>
+            <a id="GUID-18C54C8F-1A50-4206-9372-388AEBF910D7" name="GUID-18C54C8F-1A50-4206-9372-388AEBF910D7"></a><a id="BRMRO112"></a><a id="BRMRO112"></a>
+            
+            <h2 id="BRMRO-GUID-18C54C8F-1A50-4206-9372-388AEBF910D7" class="sect2"><span class="enumeration_chapter">2 </span>About Settling Roaming Charges
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>This chapter describes how settlement events for roaming charges are created and managed in Oracle Communications Billing and Revenue Management (BRM).</p>
+               <p>Before reading this document, you should be familiar with:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p>How home subscribers' roaming usage is processed. See <span class="q">"<a href="processing-home-subscribers-roaming-usage1.html#GUID-3F16DC69-3956-4CF1-9883-E2BDF8275732">About Processing Home Subscribers' Roaming Usage</a>"</span>.
+                     </p>
+                  </li>
+                  <li>
+                     <p>How visiting subscribers' roaming usage is processed. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-337C7FFA-4FF0-4F9C-B686-52D7B3ACAACF">About Processing Visiting Subscribers' Roaming Usage</a>"</span>.
+                     </p>
+                  </li>
+               </ul>
+            </div><a id="BRMRO114"></a><a id="BRMRO114"></a><div class="sect2"><a id="GUID-BA74C3AA-71E7-4570-961D-982D6A140929" name="GUID-BA74C3AA-71E7-4570-961D-982D6A140929"></a><h3 id="BRMRO-GUID-BA74C3AA-71E7-4570-961D-982D6A140929" class="sect3">About Settlement Events</h3>
+               <div>
+                  <p>The settlement process creates settlement events with incollect roaming charges and outcollect roaming charges. </p>
+                  <p>The settlement process stores incollect and outcollect settlement event records as individual events in the BRM database. This provides the following advantages:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>It gives you the ability to include the event details along with the aggregated total roaming charges when you bill or invoice your roaming partner network operators.</p>
+                     </li>
+                     <li>
+                        <p>It gives you the ability to generate reports based on the information stored in the settlement events.</p>
+                     </li>
+                     <li>
+                        <p>It gives you the ability to audit and analyze the event data and generate financial reports.</p>
+                     </li>
+                  </ul>
+                  <p>When you run billing, BRM billing opcodes read the settlement event data and generate a bill for the total incollect charge amount (what you owe) and another bill for the total outcollect charge amount (what they owe). The amount that you owe your roaming partner network operator is the difference between the two.</p>
+               </div>
+            </div><a id="BRMRO115"></a><a id="BRMRO115"></a><div class="sect2"><a id="GUID-A5117BE6-65BC-41C6-87A8-3415CCC8BB89" name="GUID-A5117BE6-65BC-41C6-87A8-3415CCC8BB89"></a><h3 id="BRMRO-GUID-A5117BE6-65BC-41C6-87A8-3415CCC8BB89" class="sect3">How Settlement Events Are Created</h3>
+               <div>
+                  <p>Settlement events are created and used to bill and settle charges with your roaming partners. </p>
+               </div><a id="BRMRO116"></a><a id="BRMRO116"></a><div class="sect3"><a id="GUID-986D99A4-9299-4EE0-88F9-2077A07CB405" name="GUID-986D99A4-9299-4EE0-88F9-2077A07CB405"></a><h4 id="BRMRO-GUID-986D99A4-9299-4EE0-88F9-2077A07CB405" class="sect4">How Settlement Events for Incollect Roaming Charges Are Created</h4>
+                  <div>
+                     <p>Using the information in the validation pipeline output file, the incollect settlement pipeline creates settlement events that are loaded into the BRM database and used to settle charges with your roaming partners. </p>
+                     <p>The incollect settlement pipeline processes the input file as follows:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The input module maps the contents of the file into an EDR container. For each EDR, it creates a DETAIL.ASS_ROAMING_EXT block and populates the SENDER and RECIPIENT fields. The sender is the network carrier (roaming partner) sending the TAP file and the recipient is the network carrier receiving the TAP file. Information stored in this block is used later by the pipeline to identify the roaming partner account information in the BRM database.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_ConsolidatedCP module removes all non '00' impact_category charge packets.</p>
+                           <p>The TAP input grammar creates individual charge packets as well as consolidated charge packets. However, the FCT_BillingRecord module considers all charge packets for creating balance packets. For this reason, the individual charge packets (non ‘00' impact category charge packets) are removed and only consolidated charge packets are considered so that the balance amounts in the balance packets are correct. </p>
+                           <p>This module also assigns the G/L Id to each consolidated charge packet based on the GL_CODE registry entry. </p>
+                        </li>
+                        <li>
+                           <p>The FCT_ServiceCode module maps external service codes to internal service codes.</p>
+                           <p>The FCT_ServiceCode module maps all external service codes to <span class="bold">/service/roaming/settlement/incollect</span> in the BRM database.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The FCT_Account module uses the network operator account information in the pipeline in-memory cache to lookup the BRM account and associates the EDR with the BRM account and enriches the EDR with information related to the account service, charge offer, and bill. For information about setting up network operator accounts, see <span class="q">"<a href="setting-roaming-tap1.html#GUID-1D58D349-390B-48A7-BFEB-2918636C82D7">Defining Roaming Partner Accounts in the BRM Database</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The FCT_ItemAssign module assigns the bill item associated with the roaming partner account's incollect service to the EDR.</p>
+                        </li>
+                        <li>
+                           <p>The FCT_ExchangeRate module converts the charge amount in the charge packets, which is usually in SDR currency, to the subscriber's billing currency.</p>
+                        </li>
+                        <li>
+                           <p>The FCT_BillingRecord module creates the balance impact information from the charge amount provided in the EDR and associates this impact to the bill item. Balance impact information will contain the resource name, charge amount, bill item, and service information.</p>
+                        </li>
+                     </ul>
+                     <p>After the EDRs are enriched, the FCT_EnhancedSplitting module routes the EDRs to GPRS and GSM output streams. You use RE Loader to load the events into the BRM database. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-9A8E3C2C-C176-45D9-9D85-1336884B48F5">How Settlement Events Impact Roaming Partner Account Balance</a>"</span>. 
+                     </p>
+                     <p>If there is any error in the settlement pipeline, the entire input file is suspended. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-EF6D26D3-0CE2-42BE-999C-BB219F1FCAA0">About Handling Suspended Settlement Events</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMRO117"></a><a id="BRMRO117"></a><div class="sect3"><a id="GUID-E5F7BECE-DAA2-4160-93B8-3DC1E9504775" name="GUID-E5F7BECE-DAA2-4160-93B8-3DC1E9504775"></a><h4 id="BRMRO-GUID-E5F7BECE-DAA2-4160-93B8-3DC1E9504775" class="sect4">How Settlement Events for Outcollect Roaming Charges Are Created</h4>
+                  <div>
+                     <p>Using the information in the outcollect TAP files, the outcollect settlement pipeline creates settlement events that are loaded into the BRM database and used for billing your roaming partners. </p>
+                     <p>The outcollect settlement pipeline processes the outcollect TAP file as follows:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The input module converts the outcollect TAP file back to EDR format and maps the TAP data to staging fields in the EDR container by using TAP input grammar.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_TAP_0312_InMap module maps the data in the staging fields to business fields in the EDR container. For each EDR, it creates a DETAIL.ASS_ROAMING_EXT block and populates the SENDER and RECIPIENT fields - The sender is the network carrier sending the TAP file and the recipient is the network carrier (roaming partner) receiving the TAP file. Information stored in this block is used later by the pipeline to identify the roaming partner account information in the BRM database.</p>
+                        </li>
+                        <li>
+                           <p>The ISC_ConsolidatedCP module removes all non '00' impact_category charge packets. </p>
+                           <p>The TAP input grammar creates individual charge packets as well as consolidated charge packets. However, the FCT_BillingRecord module considers all charge packets for creating balance packets. For this reason, the individual charge packets (non ‘00' impact category charge packets) are removed and only consolidated charge packets are considered so that the balance amounts in the balance packets are correct. </p>
+                           <p>This module also assigns the G/L Id to each consolidated charge packet based on the GL_CODE registry entry.</p>
+                        </li>
+                        <li>
+                           <p>The FCT_ServiceCode module maps external service codes to internal service codes.</p>
+                           <p>The FCT_ServiceCode module maps all external service codes to the <span class="bold">/service/roaming/settlement/outcollect</span> in the BRM database.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The FCT_Account module uses the network operator account information in the pipeline in-memory cache to lookup the BRM account and associates the EDR with the BRM account and enriches the EDR with information related to the account service, charge offer, and bill. For information about setting up network operator accounts, see <span class="q">"<a href="setting-roaming-tap1.html#GUID-1D58D349-390B-48A7-BFEB-2918636C82D7">Defining Roaming Partner Accounts in the BRM Database</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The FCT_ItemAssign module assigns the bill item associated with the roaming partner account's outcollect service to the EDR.</p>
+                        </li>
+                        <li>
+                           <p>The FCT_ExchangeRate module converts the charge amount in the charge packets to SDR currency.</p>
+                        </li>
+                        <li>
+                           <p>The FCT_BillingRecord module creates the balance impact information from the charge amount provided in the EDR and associates this impact to the bill item. Balance impact information will contain the resource name, charge amount, bill item, and service information.</p>
+                        </li>
+                     </ul>
+                     <p>After the EDRs are enriched, the FCT_EnhancedSplitting module routes the EDRs to GPRS and GSM output streams. You use RE Loader to load the events into the BRM database. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-1FC12156-7ECE-452C-81B8-BD44804062F0">About Loading Settlement Events into the BRM Database</a>"</span>. 
+                     </p>
+                     <p>If there is any error in the settlement pipeline, the entire outcollect TAP file is suspended. See <span class="q">"<a href="settling-roaming-charges2.html#GUID-EF6D26D3-0CE2-42BE-999C-BB219F1FCAA0">About Handling Suspended Settlement Events</a>"</span>.
+                     </p>
+                     <p>After the settlement pipeline has successfully processed the outcollect TAP file, it generates a corresponding TAP Header Information file that stores lookup information. TAP files maintain a Lookup Directory for some items in the callEventDetails block, that specifies the item value.</p>
+                     <p>For example, a callEventDetail specifies callEventStartTimeStamp by using two fields: LocalTimeStamp and UtcTimeOffsetCode. UtcTimeOffsetCode is a numeric code that points to the NetworkInfo-&gt;UtcTimeOffsetInfo entry in the Lookup Directory that specifies UtcTimeOffset value.</p>
+                     <p>Any required lookup information such as UTC Time Offsets is written to the TAP Header Information file. This lookup information is later used by the RAP processing pipeline to reconstruct and reprocess the rejected TAP records. Based on the constructed rejected TAP records, the RAP processing pipeline generates the corresponding settlement backout record. See <span class="q">"<a href="processing-visiting-subscribers-roaming-usage1.html#GUID-B61B86C0-B655-463E-9BE8-C4B40765DCAF">About Processing Rejected Outcollect TAP Files and Records</a>"</span>.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMRO118"></a><a id="BRMRO118"></a><div class="sect2"><a id="GUID-9A8E3C2C-C176-45D9-9D85-1336884B48F5" name="GUID-9A8E3C2C-C176-45D9-9D85-1336884B48F5"></a><h3 id="BRMRO-GUID-9A8E3C2C-C176-45D9-9D85-1336884B48F5" class="sect3">How Settlement Events Impact Roaming Partner Account Balance</h3>
+               <div>
+                  <p>Each roaming partner account in the BRM database is configured with two charge offers, one for incollect settlement and another for outcollect settlement: for example, RoamingIncollect and RoamingOutcollect. The <span class="bold">/service/settlement/roaming/incollect</span> service is selected for the RoamingIncollect charge offer and <span class="bold">/service/settlement/roaming/outcollect </span>service is selected for the RoamingOutcollect charge offer. Each charge offer is assigned a separate balance group and the balance groups are assigned separate bill units.
+                  </p>
+                  <p>When incollect settlement events are loaded into the database, they are associated with the <span class="bold">/service/settlement/roaming/incollect</span> service and impact the bill unit for this service. The outcollect settlement events are associated with the <span class="bold">/service/settlement/roaming/outcollect</span> service and impact the bill unit for this service.
+                  </p>
+               </div>
+            </div><a id="BRMRO119"></a><a id="BRMRO119"></a><div class="sect2"><a id="GUID-1FC12156-7ECE-452C-81B8-BD44804062F0" name="GUID-1FC12156-7ECE-452C-81B8-BD44804062F0"></a><h3 id="BRMRO-GUID-1FC12156-7ECE-452C-81B8-BD44804062F0" class="sect3">About Loading Settlement Events into the BRM Database</h3>
+               <div>
+                  <p>The incollect and outcollect settlement pipelines send settlement events to separate output streams based on the event type. The output files are generated using the RE Loader output grammar. RE Loader reads the output file and loads each event as an object into the BRM database. </p>
+                  <p>For example, the GSM events are loaded into the <span class="bold">/event/delayed/session/telco/gsm/roaming</span> object and the GPRS events are loaded into the <span class="bold">/event/delayed/session/telco/gprs/roaming</span> object. 
+                  </p>
+                  <p>The event object contains the roaming partner account and billing information.</p>
+                  <p>Incollect settlement events are stored against the <span class="bold">/service/settlement/roaming/incollect</span> service object of the roaming partner account. As a result, all charges for incollect roaming events impact the roaming partner's bill unit associated with the <span class="bold">/service/settlement/roaming/incollect</span> service.
+                  </p>
+                  <p>Outcollect settlement events are stored against the <span class="bold">/service/settlement/roaming/outcollect</span> service object of the roaming partner account. As a result, all charges for outcollect roaming events impact the roaming partner's bill unit associated with the <span class="bold">/service/settlement/roaming/outcollect</span> service.
+                  </p>
+                  <p>For outcollect settlement events, RE Loader also creates a statistical record using the outcollect TAP file and stores the record in the <span class="bold">/batch/rel </span>object. This record contains the file name, sequence number in the header of the file, number of events in the file, and other information. Each <span class="bold">/event/delayed/session/telco/gsm/roaming</span> and <span class="bold">/event/delayed/session/telco/gprs/roaming</span> object created from the output file includes a link to the <span class="bold">/batch/rel</span> object. The information stored in the <span class="bold">/batch/rel</span> object is used to back out balance impacts of TAP records during RAP file processing.
+                  </p>
+                  <p>After the events are loaded into the BRM database, you can run BRM billing to generate invoices and to settle the roaming charges with your roaming partners.</p>
+                  <p>To configure RE Loader, see <span class="q">"<a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-A3E108F8-3195-43CF-A3F0-4EB5489CDF27">Configuring Rated Event Loader to Load Settlement Events into the BRM Database</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMRO120"></a><a id="BRMRO120"></a><div class="sect2"><a id="GUID-EF6D26D3-0CE2-42BE-999C-BB219F1FCAA0" name="GUID-EF6D26D3-0CE2-42BE-999C-BB219F1FCAA0"></a><h3 id="BRMRO-GUID-EF6D26D3-0CE2-42BE-999C-BB219F1FCAA0" class="sect3">About Handling Suspended Settlement Events</h3>
+               <div>
+                  <p>It is possible for processing errors to occur in the settlement pipeline; for example, when the pipeline fails to associate the EDR with a roaming partner account. </p>
+                  <p>The ISC_RollbackSettlement module checks for errors in the EDR. When there is an error, it notifies the Transaction Manager (TAM) to roll back the transactions in the settlement pipeline. The TAM then notifies the FCT_BatchSuspense module to suspend the entire input file. FCT_BatchSuspense creates a batch file that contains the input file name, location of the file, reason code specifying the reason the file was suspended, pipeline name specifying the pipeline that suspended the file, and the EDRs in the input file. This file is loaded into the BRM database by using SB Loader.</p>
+                  <p>Using Suspense Management Center, you can query the suspended file and resubmit the file for processing. When the Pipeline Manager receives the resubmit request, the DAT_ResubmitBatch module routes the file back to the settlement pipeline that originally suspended the file for processing again.</p>
+                  <p>To configure Suspense Manager for settlement, see:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><a href="setting-pipeline-manager-roaming-incollect-processing1.html#GUID-1C9F9522-D421-4449-B02C-7E4B63317879">Configuring Suspense Manager for the Incollect Settlement Pipeline</a></p>
+                     </li>
+                     <li>
+                        <p><a href="setting-pipeline-manager-roaming-outcollect-processing1.html#GUID-5498AA34-9224-40E2-82AF-DEFB5418D863">Configuring Suspense Manager for the Outcollect Settlement Pipeline</a></p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMRO121"></a><a id="BRMRO121"></a><div class="sect2"><a id="GUID-FC036C00-DA52-4EE1-ACF0-8DEC7A7C9A77" name="GUID-FC036C00-DA52-4EE1-ACF0-8DEC7A7C9A77"></a><h3 id="BRMRO-GUID-FC036C00-DA52-4EE1-ACF0-8DEC7A7C9A77" class="sect3">About Validating the Bill Amount</h3>
+               <div>
+                  <p>You can perform a charge check on the TAP files received from your roaming partner network operators to validate them against the charges in the appropriate roaming agreement. </p>
+                  <p>After incollect settlement events have been loaded into the BRM database, you can run billing, which will generate a bill for the incollect roaming charges. Use the information on this bill to validate the invoices issued by your roaming partner network operators.</p>
+                  <p></p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

@@ -1,0 +1,1327 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Creating Pricing Setup Components">
+      <meta name="abstract" content="Learn how to create the Oracle Communications Billing and Revenue Management (BRM) pricing setup components in Pricing Design Center (PDC).">
+      <meta name="description" content="Learn how to create the Oracle Communications Billing and Revenue Management (BRM) pricing setup components in Pricing Design Center (PDC).">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-25D12368-6A99-4339-9F62-CE89F09DEB5C">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to create the Oracle Communications Billing and Revenue Management (BRM) pricing setup components in Pricing Design Center (PDC).">
+      <meta name="description" content="Learn how to create the Oracle Communications Billing and Revenue Management (BRM) pricing setup components in Pricing Design Center (PDC).">
+      <title>Creating Pricing Setup Components</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="PDC Creating Product Offerings">
+      <meta property="og:description" content="Learn how to create the Oracle Communications Billing and Revenue Management (BRM) pricing setup components in Pricing Design Center (PDC).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="PDC Creating Product Offerings">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="pdc-creating-product-offerings.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:55:37-07:00">
+      <meta name="dcterms.title" content="PDC Creating Product Offerings">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86230-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="part-setup-components.html" title="Previous" type="text/html">
+      <link rel="next" href="synchronizing-pricing-setup-components1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PDC-PRODUCT-OFFERINGS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Creating Pricing Setup Components","description":"Learn how to create the Oracle Communications Billing and Revenue Management (BRM) pricing setup components in Pricing Design Center (PDC).","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="part-setup-components.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="synchronizing-pricing-setup-components1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-25D12368-6A99-4339-9F62-CE89F09DEB5C" name="GUID-25D12368-6A99-4339-9F62-CE89F09DEB5C"></a><a id="BRMPR269"></a><a id="BRMPR269"></a>
+         
+         <h2 id="BRMPR-GUID-25D12368-6A99-4339-9F62-CE89F09DEB5C" class="sect2"><span class="enumeration_chapter">2 </span>Creating Pricing Setup Components
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to create the Oracle Communications Billing and Revenue Management (BRM)
+        pricing setup components in Pricing Design Center (PDC).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-AA805551-11B2-4618-B4F2-2ED302566C2D">About Setup Components</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE">Configuring Setup Components</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-EECEACD5-2958-4CC8-8CEA-FE664A47A3E1">Configuring Ratable Usage Metrics (RUMs)</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-BC0E7DEF-032F-48C9-B282-1420DA2821B0">Setting Up Service and Event Definitions</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5">Setting Up the Service-Event Map</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-AF6C41E3-234A-4844-A6C1-51907FFD1123">Configuring Balance Elements</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD" title="Price tags are components that let you apply special prices to charge offers or discounts according to your specified rules.">Configuring Price Tags</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-pricing-setup-components1.html#GUID-982D4374-1473-4066-BCCB-E6BAF18861BA">About Offer Profiles</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMPR1241"></a><a id="BRMPR1241"></a><div class="props_rev_3"><a id="GUID-AA805551-11B2-4618-B4F2-2ED302566C2D" name="GUID-AA805551-11B2-4618-B4F2-2ED302566C2D"></a><h3 id="BRMPR-GUID-AA805551-11B2-4618-B4F2-2ED302566C2D" class="sect3">About Setup Components</h3>
+               <div>
+                  <p><span class="italic">Setup components</span> are the prerequisite data that you configure before creating product offerings. For example, before creating product offerings, you must configure the ratable usage metrics (RUMs) that define how to measure events. 
+                  </p>
+                  <p>Some setup components are defined in PDC, and some components are managed in BRM and
+                                    need to be loaded into PDC. </p>
+                  <p>The following setup components are defined in PDC. Any modifications to these
+                                    components are also handled by PDC and are transformed into the
+                                    BRM database and Oracle Communications Elastic Charging Engine
+                                    (ECE).</p>
+                  <ul style="list-style-type: disc;">
+                     <li>Balance elements</li>
+                     <li>Custom rules</li>
+                     <li>Deliverables</li>
+                     <li>Impact categories</li>
+                     <li>Item type selector</li>
+                     <li>Policy specifications</li>
+                     <li>Profile attribute specifications</li>
+                     <li>Ratable Usage Metrics (RUMs)</li>
+                     <li>Service-event maps</li>
+                     <li>Special day calendars</li>
+                     <li>Tax codes</li>
+                     <li>Tax exemption codes</li>
+                     <li>Value maps</li>
+                     <li>Zone models</li>
+                     <li>Extended attribute templates</li>
+                     <li>Price tags</li>
+                  </ul>
+                  <p>The following setup components are managed in the BRM server and ECE. Any
+            modifications to these components are also handled by the BRM server and ECE and must be
+            synchronized with PDC.</p>
+                  <ul style="list-style-type: disc;">
+                     <li>Account definition</li>
+                     <li>Business profiles</li>
+                     <li>Event definitions</li>
+                     <li>General ledger (G/L) IDs</li>
+                     <li>Provisioning tag names</li>
+                     <li>Service definitions</li>
+                     <li>Tax suppliers</li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-AA805551-11B2-4618-B4F2-2ED302566C2D__GUID-17A0A671-97AD-4F1B-8968-44DF6E6C6B2D">
+                     <p class="notep1">Note:</p>
+                     <p>Some of the pricing setup data is optional. You must configure the optional pricing setup data only if you plan to use the related feature or perform certain business functions. For example, you configure a zone model only if you use zoning to determine a price in your charge offer. </p>
+                  </div>
+               </div>
+            </div><a id="BRMPR1243"></a><a id="BRMPR1242"></a><a id="BRMPR1243"></a><a id="BRMPR1242"></a><div class="props_rev_3"><a id="GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE" name="GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE"></a><h3 id="BRMPR-GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE" class="sect3">Configuring Setup Components</h3>
+               <div>
+                  <p>You configure the setup components in PDC by using the following applications:</p>
+                  <ul style="list-style-type: disc;">
+                     <li><span class="bold">PDC UI.</span> Use to create and modify setup components using a graphical user
+                interface. See <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-E95950AD-20E8-4907-A11A-4135441788D2" target="_blank">PDC Online Help</a></span> for more
+                information.
+                     </li>
+                     <li><span class="bold">ImportExportPricing utility.</span> Use to import setup components defined in an XML
+                file into PDC. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-3514A304-3DE4-4397-8218-456A114602D7" title="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">Importing and Exporting Pricing and Setup Components</a>"</span> for more information.
+                     </li>
+                     <li><span class="bold">SyncPDC utility.</span> Use to synchronize setup components defined in BRM with
+                PDC. See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-01B07B03-9785-4D29-82DB-2901144D6953" title="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">Synchronizing Pricing Setup Components</a>"</span> for more information.
+                     </li>
+                  </ul>
+                  <p><a href="creating-pricing-setup-components1.html#GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE__BABJHEDI" title="This table lists the pricing setup components and the Oracle application in which they are configured.">Table 2-1</a> lists the setup components, the order in
+            which you should configure the data, whether the setup component is required or
+            optional, and the application you use to configure them. 
+                  </p>
+                  <div class="tblformalwide" id="GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE__BABJHEDI">
+                     <p class="titleintable">Table 2-1 Setup Components and the Application You Use to Configure Them</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Setup Components and the Application You Use to Configure Them" summary="This table lists the pricing setup components and the Oracle application in which they are configured." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="26%" id="d4070e227">Pricing Setup Data</th>
+                              <th align="left" valign="bottom" width="34%" id="d4070e230">Required/Optional</th>
+                              <th align="left" valign="bottom" width="40%" id="d4070e233">Application</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e238" headers="d4070e227 ">
+                                 <p>RUMs</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e238 d4070e230 ">
+                                 <p>Required</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e238 d4070e233 ">
+                                 <p>PDC UI or<span class="bold"> ImportExportPricing</span> utility 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e251" headers="d4070e227 ">
+                                 <p>Service-event maps</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e251 d4070e230 ">
+                                 <p>Required</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e251 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e264" headers="d4070e227 ">
+                                 <p>Impact categories</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e264 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e264 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e277" headers="d4070e227 ">
+                                 <p>Zone models</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e277 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e277 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e290" headers="d4070e227 ">
+                                 <p>Special day calendars</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e290 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e290 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e303" headers="d4070e227 ">
+                                 <p>Services</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e303 d4070e230 ">
+                                 <p>Required</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e303 d4070e233 ">
+                                 
+                                 <p>Defined in BRM and pushed to PDC by the <span class="bold">SyncPDC</span> utility
+                                 </p>
+                                 
+                                 <p>Modified in PDC by the <span class="bold">ImportExportPricing</span> utility 
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e324" headers="d4070e227 ">
+                                 <p>Events</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e324 d4070e230 ">
+                                 <p>Required</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e324 d4070e233 ">
+                                 
+                                 <p>Defined in BRM and pushed to PDC by the <span class="bold">SyncPDC</span> utility
+                                 </p>
+                                 
+                                 <p>Modified in PDC by the <span class="bold">ImportExportPricing</span> utility 
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e345" headers="d4070e227 ">
+                                 
+                                 <p>Profile attributes</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e345 d4070e230 ">
+                                 
+                                 <p>Required</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e345 d4070e233 ">
+                                 
+                                 <p>Defined in BRM and pushed to PDC by the <span class="bold">SyncPDC</span>
+                                utility
+                                 </p>
+                                 
+                                 <p>Modified in PDC by the <span class="bold">ImportExportPricing</span>
+                                utility 
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e370" headers="d4070e227 ">
+                                 <p>Account attributes</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e370 d4070e230 ">
+                                 <p>Required</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e370 d4070e233 ">
+                                 
+                                 <p>Defined in BRM and pushed to PDC by the <span class="bold">SyncPDC</span> utility
+                                 </p>
+                                 
+                                 <p>Modified in PDC by the <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e391" headers="d4070e227 ">
+                                 <p>Tax codes</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e391 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e391 d4070e233 ">
+                                 
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e406" headers="d4070e227 ">
+                                 <p>Tax suppliers</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e406 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e406 d4070e233 ">
+                                 
+                                 <p>Defined in BRM and pushed to PDC by the <span class="bold">SyncPDC</span> utility
+                                 </p>
+                                 
+                                 <p>Modified in PDC by the <span class="bold">ImportExportPricing</span> utility 
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e428" headers="d4070e227 ">Tax exemption codes </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e428 d4070e230 ">
+                                 
+                                 <p>Optional</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e428 d4070e233 ">
+                                 
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e444" headers="d4070e227 ">
+                                 <p>G/L IDs</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e444 d4070e230 ">
+                                 <p>Required for some target engines</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e444 d4070e233 ">
+                                 
+                                 <p>Defined in BRM and pushed to PDC by the <span class="bold">SyncPDC</span> utility
+                                 </p>
+                                 
+                                 <p>Modified in PDC by the <span class="bold">ImportExportPricing</span> utility 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e464" headers="d4070e227 ">
+                                 
+                                 <p>Deliverables</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e464 d4070e230 ">
+                                 
+                                 <p>Required for deliverable-based revenue recognition</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e464 d4070e233 ">
+                                 
+                                 <p><span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e482" headers="d4070e227 ">
+                                 <p>Provisioning tag names</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e482 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e482 d4070e233 ">
+                                 <p><span class="bold">SyncPDC</span> utility or <span class="bold">ImportExportPricing</span> utility 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e497" headers="d4070e227 ">
+                                 <p>Balance elements</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e497 d4070e230 ">
+                                 <p>Required</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e497 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e510" headers="d4070e227 ">
+                                 <p>Value maps</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e510 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e510 d4070e233 ">
+                                 <p><span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e522" headers="d4070e227 ">
+                                 <p>Custom analyzer rules</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e522 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e522 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e535" headers="d4070e227 ">
+                                 <p>Profile attribute specifications</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e535 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e535 d4070e233 ">
+                                 <p><span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e547" headers="d4070e227 ">
+                                 <p>Item type selector</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e547 d4070e230 ">
+                                 <p>Required for ECE</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e547 d4070e233 ">
+                                 <p>PDC UI or <span class="bold">ImportExportPricing</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e560" headers="d4070e227 ">
+                                 <p>Business Profile</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e560 d4070e230 ">
+                                 <p>Required for BRM and ECE</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e560 d4070e233 ">
+                                 <p><span class="bold">SyncPDC</span> utility
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e572" headers="d4070e227 ">
+                                 <p>Policy Specifications</p>
+                              </td>
+                              <td align="left" valign="top" width="34%" headers="d4070e572 d4070e230 ">
+                                 <p>Optional</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d4070e572 d4070e233 ">
+                                 <p>PDC UI or<span class="bold"> ImportExportPricing</span> utility 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e586" headers="d4070e227 ">Extended attribute templates</td>
+                              <td align="left" valign="top" width="34%" headers="d4070e586 d4070e230 ">Optional</td>
+                              <td align="left" valign="top" width="40%" headers="d4070e586 d4070e233 "><span class="bold">ImportExportPricing</span> utility
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="26%" id="d4070e595" headers="d4070e227 ">Price tags</td>
+                              <td align="left" valign="top" width="34%" headers="d4070e595 d4070e230 ">Optional</td>
+                              <td align="left" valign="top" width="40%" headers="d4070e595 d4070e233 "><span class="bold">ImportExportPricing</span> utility
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>Sample XML files for each setup component are in the <span class="italic">PDC_home</span><span class="bold">/apps/Samples/Examples</span> directory, where <span class="italic">PDC_home</span> is the directory in which the PDC software is installed.
+                  </p>
+                  <p>The <span class="bold">Examples</span> directory contains the following sample and ready-to-use files:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li><span class="bold">PDCSampleBE.xml</span>: Contains all currency balance elements and some frequently
+                used noncurrency balance elements. You can load this file to create balance elements
+                to use when configuring pricing quickly.
+                     </li>
+                     <li><span class="bold">PDCSampleRum.xml</span>: Contains commonly used ratable usage metrics (RUMs). You
+                can load this file to quickly create RUMs for creating a service-event map and
+                configuring pricing.
+                     </li>
+                     <li><span class="bold">OOB_ProfileSpecifications.xml</span>: Contains profile attribute specifications
+                referenced in the following custom rules: <span class="bold">Friends&amp;Family</span>,
+                    <span class="bold">SpecialDay</span>, and <span class="bold">ClosedUserGroup</span>. This XML file references the
+                names used in the provisioning tags provided by default with the BRM
+                    installation.
+                        <div class="infoboxnote" id="GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE__GUID-15C254F1-1133-4B07-B71E-98E40A7B2AB6">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>You must load the <span class="bold">OOB_ProfileSpecifications.xml</span> file
+                        before loading the <span class="bold">OOB_CRs.xml</span> file. 
+                           </p>
+                           
+                        </div>
+                     </li>
+                     <li><span class="bold">OOB_CRs.xml</span>: Contains the custom rules: <span class="bold">Friends&amp;Family</span>,
+                    <span class="bold">SpecialDay</span>, and <span class="bold">ClosedUserGroup</span>. You can use these custom rules in
+                a generic selector when configuring a charge based on a subscriber's Friends &amp;
+                Family, Special Day, or Closed User Group profile.
+                     </li>
+                     <li><span class="bold">Sample_ServiceCUG_ProfileSpecification.xml</span>: Contains the profile attribute
+                specification for configuring a service-level closed user group. See <span class="q">"<a href="configuring-closed-user-groups1.html#GUID-8A3B965F-3BC3-4E04-8334-44F589B07E8F" title="Learn how to configure closed user groups for Oracle Communications Billing and Revenue Management (BRM) in Pricing Design Center (PDC).">Configuring Closed User Groups</a>"</span> for more information.
+                     </li>
+                     <li><span class="bold">Sample_ServiceCUG_CR.xml</span>: Contains the custom rule for configuring a
+                service-level closed user group. See <span class="q">"<a href="configuring-closed-user-groups1.html#GUID-8A3B965F-3BC3-4E04-8334-44F589B07E8F" title="Learn how to configure closed user groups for Oracle Communications Billing and Revenue Management (BRM) in Pricing Design Center (PDC).">Configuring Closed User Groups</a>"</span> for more information.
+                     </li>
+                     <li><span class="bold">OOB_ItemTypeSelector.xml</span>: Contains the default billing item assignments BRM
+                supports without any additional configuration. You must load this file if you are
+                using ECE. See <span class="q">"<a href="configuring-item-type-selectors3.html#GUID-3C16BD44-EEFE-4106-A64F-486642A7D6C4">Loading the OOB_ItemTypeSelector.XML File</a>"</span> for more information.
+                     </li>
+                     <li><span class="bold">Sample_ItemTypeSelector.xml</span>: Contains the item type selector rules for
+                defining separate bill items for international and national calls. You can use this
+                as a template to quickly create the item type selector for tracking international
+                calls and national calls separately. See <span class="q">"<a href="configuring-item-type-selectors3.html#GUID-F096F989-D0F2-4E87-AC6C-D504D00FEAA5" title="Learn how to configure item type selectors in Pricing Design Center (PDC) to track balances in Oracle Communications Billing and Revenue Management (BRM) product offerings.">Configuring Item Type Selectors</a>"</span> for more information.
+                     </li>
+                     <li><span class="bold">SampleDeliverable.xml</span>: Contains sample deliverables. You can use
+                this as a template to add and modify the elements as required. See <span class="q">"<a href="configuring-deliverables2.html#GUID-F34AD4FC-26E1-4461-8A04-2FA1DABDFC77" title="Learn how to use Oracle Communications Pricing Design Center (PDC) deliverables to specify how and when revenue is recognized by your company.">Configuring Deliverables</a>"</span> for more information.
+                     </li>
+                     <li><span class="bold">SamplePolicyLabel.xml</span>: Contains policy labels referenced in the policy
+                specifications. You can use this as a template to add and modify the elements as
+                required. See <span class="q">"<a href="configuring-policy-specifications3.html#GUID-E63004E4-C28E-43A2-8C8D-998A0243A3F2" title="Learn how to configure policy specifications for Oracle Communications Billing and Revenue Management (BRM) in Pricing Design Center (PDC).">Configuring Policy Specifications</a>"</span>.
+                     </li>
+                     <li><span class="bold">SamplePolicySpecification.xml</span>: Contains policy specifications referenced in
+                the charge offers and discount offers used for policy-driven charging. You can use
+                this as a template to add and modify the elements as required. See <span class="q">"<a href="configuring-policy-specifications3.html#GUID-E63004E4-C28E-43A2-8C8D-998A0243A3F2" title="Learn how to configure policy specifications for Oracle Communications Billing and Revenue Management (BRM) in Pricing Design Center (PDC).">Configuring Policy Specifications</a>"</span>.
+                     </li>
+                     <li><span class="bold">Sample_ProductSpecCharacteristicTemplate.xml</span>: Contains sample
+                extended attribute configurations that can be used in charge offers, discount
+                offers, chargeshare offers, bundles, and packages. You can use this as a template to
+                add or modify extended attributes as required. See <span class="q">"<a href="configuring-product-specification-attributes-pricing-components2.html#GUID-ABEADCCE-6C0B-4DE4-B4BF-F6D93921218D" title="Learn how to configure product specification attributes for pricing components created in XML, or in Pricing Design Center for Oracle Communications Billing and Revenue Management (BRM).">Configuring Product Specification Attributes for Pricing Components</a>"</span>.
+                     </li>
+                     <li><span class="bold">Sample_Tax_Code.xml</span>: Contains sample tax codes for both custom
+                and Vertex tax calculation. You can use this as a template to add or modify tax
+                codes. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMTX-GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3" target="_blank">Creating Tax Codes Using ImportExportPricing</a>"</span> in
+                    <span class="italic">BRM Calculating Taxes</span>.
+                     </li>
+                     <li><span class="bold">Sample_Tax_Exemption_Code.xml</span>: Contains sample tax exemptions. You
+                can use this as a template to add or modify tax exemptions to be applied at the
+                product level. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMTX-GUID-F7B47BD1-0AF4-48B8-9C25-045639E6FB3A" target="_blank">Creating Product-Level Tax Exemption Codes Using
+                        ImportExportPricing</a>"</span> in <span class="italic">BRM Calculating Taxes</span>.
+                     </li>
+                     <li>
+                        <span class="bold">Sample_Price_Tag_Config.xml</span>: Contains sample price tag configurations. You
+                can use this as a template to add or modify price tags to be used with charge offers
+                and discount offers. See <span class="q">"<a href="creating-pricing-setup-components1.html#GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD" title="Price tags are components that let you apply special prices to charge offers or discounts according to your specified rules.">Configuring Price Tags</a>"</span>.
+                     </li>
+                  </ul>
+                  <p>You can load the updated sample XML files into PDC using the
+                <span class="bold">ImportExportPricing</span> utility. See <span class="q">"<a href="pricing-utilities2.html#GUID-9075C43F-F702-4720-BA1A-66021E0CB97F">ImportExportPricing</a>"</span> for the utility's syntax and parameter descriptions.
+                  </p>
+                  <div class="infoboxnote" id="GUID-FFAB6F02-E935-4702-A9D7-896B83E03FBE__GUID-30B7CA0C-A8FC-4E97-B205-4CD25B9E02AE">
+                     <p class="notep1">Note:</p>
+                     <p>The <span class="bold">Examples</span> directory also contains sample pricing profile files that are provided only for reference and for use as templates for creating custom pricing profiles. You should not load the sample pricing profile files after installing PDC.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPR1244"></a><a id="BRMPR1244"></a><div class="sect2"><a id="GUID-EECEACD5-2958-4CC8-8CEA-FE664A47A3E1" name="GUID-EECEACD5-2958-4CC8-8CEA-FE664A47A3E1"></a><h3 id="BRMPR-GUID-EECEACD5-2958-4CC8-8CEA-FE664A47A3E1" class="sect3">Configuring Ratable Usage Metrics (RUMs)</h3>
+               <div>
+                  <p>RUMs are ways in which you can measure events. The most common RUMs are Duration and Volume. </p>
+                  <p>Before you create product offerings, you must define the RUMs available for rating. You define RUMs when you create the service-event map. For each event, you specify the RUMs that can be used for rating it.</p>
+                  <p>When you define RUMs, you define the following RUM attributes:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The unit of measurement. For example, to rate duration, you might specify seconds or minutes. To measure bytes, you might specify megabytes or kilobytes.</p>
+                     </li>
+                     <li>
+                        <p>How to calculate the quantity. In PDC, use the RUM expression. For example, if you specify Minute as the unit of measurement, and you specify 1 as the expression, the duration is calculated in 1-minute increments.</p>
+                        <p>You can also perform calculations on fields in the event by using the following operators:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Add: + </p>
+                           </li>
+                           <li>
+                              <p>Subtract: -</p>
+                           </li>
+                           <li>
+                              <p>Multiply: *</p>
+                           </li>
+                           <li>
+                              <p>Divide: /</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>How to round quantities:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Half Up: A fraction of .5 or greater is rounded up. For example, 1.5 is rounded to
+                            2.</p>
+                           </li>
+                           <li>
+                              <p>Half Down: A fraction of .5 or less is rounded down. For example, 1.5 is rounded to 1.</p>
+                           </li>
+                           <li>
+                              <p>None</p>
+                           </li>
+                           <li>
+                              <p>Round Up: Any fraction is always rounded up.</p>
+                           </li>
+                           <li>
+                              <p>Round Down: Any fraction is always rounded down.</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Type:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Whole: Select this type if the RUM cannot be split; for example, Occurrence.</p>
+                           </li>
+                           <li>
+                              <p>Partial: Select this type if the RUM can be split; for example, Duration.</p>
+                           </li>
+                           <li>
+                              <p>Conditional: Select this type to configure charges with conditional balance impacts.</p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-EECEACD5-2958-4CC8-8CEA-FE664A47A3E1__GUID-BA586654-5D58-431C-9DD1-2E49A79F3BDA">
+                     <p class="notep1">Note:</p>If you are defining a RUM based on a
+            custom BRM event attribute or a custom BRM event field, you must modify the XSD
+            validation rules in the <span class="bold">PinTypes.xsd</span> file (<span class="italic">BRM</span><span class="bold">/xsd/PinTypes.xsd</span>) to
+            support this. For example, for defining the below BRM fields:
+                     <p>PDC FIELD :
+                CCBS_FLD_CCBS_GPRS</p>
+                     <p>BRM FIELD : CCBS_FLD_CCBS_GPRS</p>
+                     <p>The following validation in the XSD file should be commented or
+                removed:</p><pre class="pre codeblock"><code>&lt;!--&lt;xs:pattern value="[0-9]+\.*[0-9]*" /&gt;--&gt;
+&lt;!--&lt;xs:pattern value="\(*PIN_FLD.+\.*PIN_FLD.*\)*.*" /&gt;--&gt;
+&lt;!-- &lt;xs:pattern value="PIN_FLD_.+" /&gt; --&gt;</code></pre><p>Or modified, as shown
+            below:</p><pre class="pre codeblock"><code>&lt;xs:pattern value="[0-9]+\.*[0-9]*" /&gt;
+&lt;xs:pattern value="\(*(CCBS|PIN)_FLD.+\.*(CCBS|PIN)_FLD.*\)*.*" /&gt;
+&lt;xs:pattern value="\(*(CCBS|PIN)_FLD.*\)*.*" /&gt;</code></pre></div>
+                  <p>You create RUMs by using one of the following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-EECEACD5-2958-4CC8-8CEA-FE664A47A3E1__UL_ORX_KMN_ZWB">
+                     <li>
+                        
+                        <p>The PDC UI. For more information, see "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-AD766F91-E9E4-4447-B4B4-F727934F0EBD" target="_blank">Creating a RUM Configuration</a>" in <span class="italic">PDC Online
+                        Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The <span class="bold">ImportExportPricing</span> utility. For information about
+                    creating RUMs using the utility and an XML file, see the sample RUM XML file
+                        (<span class="italic">PDC_home</span><span class="bold">/apps/Samples/Examples/PDCSampleRum.xml</span>) and "<a href="pricing-utilities2.html#GUID-9075C43F-F702-4720-BA1A-66021E0CB97F">ImportExportPricing</a>".
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMPR1245"></a><a id="BRMPR1245"></a><div class="props_rev_3"><a id="GUID-BC0E7DEF-032F-48C9-B282-1420DA2821B0" name="GUID-BC0E7DEF-032F-48C9-B282-1420DA2821B0"></a><h3 id="BRMPR-GUID-BC0E7DEF-032F-48C9-B282-1420DA2821B0" class="sect3">Setting Up Service and Event
+        Definitions</h3>
+               <div>
+                  <p>BRM provides a preconfigured set of service and event definitions. When you run the
+                <span class="bold">SyncPDC</span> utility, the preconfigured service and event definitions are stored
+            in PDC. For the list of preconfigured events, see the
+                <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_event_map</span> file, where
+                <span class="italic">BRM_home</span> is the directory in which you installed BRM. 
+                  </p>
+                  <div class="infoboxnote" id="GUID-BC0E7DEF-032F-48C9-B282-1420DA2821B0__GUID-114B788B-3EBE-42C8-9AB4-CFFF6DE3F751">
+                     <p class="notep1">Note:</p>
+                     <p>Before you run the <span class="bold">SyncPDC</span> utility for the first time, ensure that only those services and events that are relevant to your business are available in the <span class="bold">pin_event_map</span> file.
+                     </p>
+                  </div>
+                  <p>If you use ECE for usage rating, the preconfigured event definitions are
+            automatically enriched with the required information for ECE when you run the
+                <span class="bold">SyncPDC</span> utility. You can use these definitions for pricing and charging
+            without any further enrichment. Enriching includes: 
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-BC0E7DEF-032F-48C9-B282-1420DA2821B0__UL_TPT_ZPM_BXB">
+                     <li>
+                        
+                        <p>Adding user-defined charging attributes</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Defining charge operation types</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Mapping event attributes to the external network format</p>
+                        
+                     </li>
+                  </ul>
+                  <p>For example, you add specific attributes that ECE uses to apply a
+            session-based charge for a transaction.</p>
+                  <p>You can also create your own service and event definitions:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>To offer new services and events</p>
+                     </li>
+                     <li>
+                        <p>To add additional attributes for provisioning, networking, charging, or billing</p>
+                     </li>
+                  </ul>
+                  <p>You can define the custom services and events in Developer Center and use the
+                                                  <span class="bold">SyncPDC</span> utility to synchronize the
+                                                  definitions with PDC. If you are defining a new
+                                                  service or event, ensure that you do the
+                                                  following:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>Create a subclass for the new service or event in Developer Center. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMDR-GUID-DC21C114-C8B2-4F1E-A706-41D930C77F71" target="_blank">Creating Service
+                                                  and Event Storable Classes</a>"</span> in <span class="italic">BRM
+                                                  Developer's Guide</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Create a substructure in the event subclass; for example, USAGE_INFO, and add
+                                                  USER_IDENTITY and CALLED_ID fields in Developer
+                                                  Center. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMDR-GUID-9E143B18-86B3-499B-B21C-B6ABCB90825F" target="_blank">Substructure</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMDR-GUID-7ABCDC1B-A88D-43D9-BFA7-0D24940E1275" target="_blank">Creating Custom
+                                                  Fields</a>"</span> in <span class="italic">BRM Developer's Guide</span>
+                                                  for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Map the event to the corresponding service by editing the <span class="bold">pin_event_map</span> file
+                    and then running the <span class="bold">load_event_map</span> utility.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Synchronize the service and event definitions with PDC by running the <span class="bold">SyncPDC</span> utility. See <span class="q">"<a href="synchronizing-pricing-setup-components1.html#GUID-01B07B03-9785-4D29-82DB-2901144D6953" title="Learn how to synchronize Oracle Communications Billing and Revenue Management (BRM) setup components, such as services and events, with Pricing Design Center (PDC) by using the SyncPDC utility.">Synchronizing Pricing Setup Components</a>"</span> for more information.
+                        </p>
+                        <p>The service and event definitions are loaded into PDC.</p>
+                     </li>
+                     <li>
+                        <p>If you are using ECE for usage rating, enrich the event definitions with the
+                    information ECE requires for processing usage requests. See <span class="q">"<a href="enabling-charging-custom-events1.html#GUID-02098140-7949-42F5-A4DA-204441692286" title="Learn how to enrich custom events in Pricing Design Center (PDC) with information required by Oracle Communications Elastic Charging Engine (ECE) to process usage charging requests from the network.">Enabling Charging for Custom Events</a>"</span> for more information.
+                        </p>
+                        <p>The enriched event definition is published to ECE.</p>
+                     </li>
+                     <li>
+                        <p>If you are using ECE for usage rating and you want to use any service or account attributes for usage rating, ensure that only those service or account attributes are loaded into the ECE cache. See <span class="q">"<a href="creating-pricing-setup-components1.html#GUID-1ABF140D-D77D-49D9-9A2B-0BD9C8F74E7B">Using Service and Account Attributes with ECE for Usage Rating</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ol>
+               </div><a id="BRMPR1642"></a><a id="BRMPR1642"></a><div class="props_rev_3"><a id="GUID-1ABF140D-D77D-49D9-9A2B-0BD9C8F74E7B" name="GUID-1ABF140D-D77D-49D9-9A2B-0BD9C8F74E7B"></a><h4 id="BRMPR-GUID-1ABF140D-D77D-49D9-9A2B-0BD9C8F74E7B" class="sect4">Using Service and Account Attributes with ECE for Usage Rating</h4>
+                  <div>
+                     <p>If you want to use any service or account attributes for ECE usage rating, ensure
+            only those service or account attributes are loaded into the ECE cache by doing the
+            following:</p>
+                     <ol>
+                        <li>
+                           
+                           <p>Export the service or account definition into an XML file by running
+                    the following command:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -export</span><span class="bold"> -metadata</span> <span class="italic">MetaDataObjectType</span> <span class="bold">-n</span> <span class="bold">"</span><span class="italic">ObjectName</span><span class="bold">"</span></pre>
+                           <p>where: </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-1ABF140D-D77D-49D9-9A2B-0BD9C8F74E7B__UL_EKT_FLL_3XB">
+                              <li>
+                                 
+                                 <p><span class="italic">MetaDataObjectType</span> is the metadata object type, which can be
+                            EVENT_ATTRIBUTE_SPEC, PRODUCT_ATTRIBUTE_SPEC, PROFILE_ATTRIBUTE_SPEC, or
+                            CUSTOMER_ATTRIBUTE_SPEC. If you do not specify
+                            <span class="italic">MetaDataObjectType</span>, the utility exports all metadata components
+                            from the PDC database into the XML file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">ObjectName</span> is the name of the service or account to
+                            export to the XML file.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For example, this command would export the definition for TelcoGSM to
+                    the <span class="bold">productattr_export_config.xml</span> file:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr">ImportExportPricing -export -metadata PRODUCT_ATTRIBUTE_SPEC -n "TelcoGSM"</pre>
+                           </li>
+                        <li>
+                           <p>Open the XML file in a text editor.</p>
+                        </li>
+                        <li>
+                           <p>Search for the attributes you want to use for usage rating and add the following
+                    entries for each attribute:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;attributeItemSupportedBy&gt;</span>
+&nbsp;&nbsp;&nbsp;<span class="bold">&lt;targetApplicationSpecName&gt;Pricing&lt;/targetApplicationSpecName&gt;</span>
+&nbsp;&nbsp;&nbsp;<span class="bold">&lt;targetApplicationSpecName&gt;Convergent Charging&lt;/targetApplicationSpecName&gt;</span>
+<span class="bold">&lt;/attributeItemSupportedBy&gt;</span></pre></li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Import the XML file into PDC by running this command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -import</span> <span class="bold">-metadata </span><span class="italic">FileOrDirectoryName</span><span class="bold"> </span><span class="bold">-ow</span></pre><p>For example:</p><pre class="oac_no_warn" dir="ltr">ImportExportPricing -import -metadata productattr_export_config.xml -ow</pre>
+                           <p>The utility loads the service or account definition into PDC.</p>
+                        </li>
+                     </ol>
+                     <p>ECE Pricing Updater publishes only the service or account attributes you want
+            to use for usage rating to ECE. Only those attributes are loaded into the ECE cache.</p>
+                  </div>
+               </div>
+            </div><a id="BRMPR1247"></a><a id="BRMPR1246"></a><a id="BRMPR1247"></a><a id="BRMPR1246"></a><div class="sect2"><a id="GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5" name="GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5"></a><h3 id="BRMPR-GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5" class="sect3">Setting Up the Service-Event Map</h3>
+               <div>
+                  <p>Before you can create charge offers, you must set up a service-event map. The service-event map lists all the services to which charge offers can apply. For each service, the map specifies which events can have charges configured for that service. The map also specifies the RUMs to use for rating each event combination. </p>
+                  <p>For events that do not apply to a specific service, you map those events to <span class="bold">Account</span> in the service-event map.
+                  </p>
+                  <p>For example, in <a href="creating-pricing-setup-components1.html#GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5__CEGJCCJG">Figure 2-1</a>, the events Cancel Fee, Cycle Fold, GSM Session, Monthly Recurring, and Monthly Recurring Arrear are mapped to the GSM service. The RUMs, Duration and Volume, are mapped to the GSM Session event.
+                  </p>
+                  <div class="figure" id="GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5__CEGJCCJG">
+                     <p class="titleinfigure">Figure 2-1 Service-Event Map in PDC</p><img height="517" width="528" src="img/usr_service_event_map.gif" alt="Description of Figure 2-1 follows" title="Description of Figure 2-1 follows" longdesc="img_text/usr_service_event_map.html"><br><a href="img_text/usr_service_event_map.html">Description of "Figure 2-1 Service-Event Map in PDC"</a></div>
+                  <p>You can create service-event maps using the PDC UI or the <span class="bold">ImportExportPricing</span>
+            utility.
+                  </p>
+                  <div class="infoboxnote" id="GUID-D9E68894-B5E3-40FE-8A11-273DE10777C5__GUID-8017EE9D-2EB5-4AC0-A5E5-85D03E6E546F">
+                     <p class="notep1">Note:</p>If you encounter a server exception
+            when importing a Service-Event Map XML file in the PDC UI, use the<span class="bold">
+                ImportExportPricing</span> utility to create the service-event map.
+                  </div>
+               </div>
+            </div><a id="BRMPR1248"></a><a id="BRMPR1248"></a><div class="sect2"><a id="GUID-AF6C41E3-234A-4844-A6C1-51907FFD1123" name="GUID-AF6C41E3-234A-4844-A6C1-51907FFD1123"></a><h3 id="BRMPR-GUID-AF6C41E3-234A-4844-A6C1-51907FFD1123" class="sect3">Configuring Balance Elements</h3>
+               <div>
+                  <p>Before you can create pricing components, you must use PDC to create balance
+            elements. A balance element represents a:</p>
+                  <ul style="list-style-type: disc;" id="GUID-AF6C41E3-234A-4844-A6C1-51907FFD1123__UL_WFB_B2R_3RB">
+                     <li>
+                        
+                        <p>Currency, such as US dollars or euros.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Noncurrency asset, such as minutes or gigabytes.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Counter, such as loyalty points or tokens. Counters are noncurrency assets that
+                    allow you to track balances, such as the amount spent or megabytes downloaded by
+                    a customer.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Temporary balance, such as minutes or gigabytes. Temporary balances are
+                    noncurrency assets that retain their balances while processing the discounts for
+                    one event. After all discounts for an event are completed, temporary balance
+                    elements are reset to 0.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>When you configure pricing in a charge or a discount, you specify the balance elements
+            that are debited or credited. For example, a charge of 1 dollar per minute for a phone
+            call debits the USD balance element.</p>
+                  <p>When you create balance elements, you define the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p>The balance element name, such as Canadian Dollar or Free
+                    Minutes.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The reference code for the balance element. </p>
+                        
+                        <p>For currency balance elements, the default reference code is used. For
+                    noncurrency balance elements, you must enter a unique reference code.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The balance element ID, such as 124. Currency balance element IDs
+                    are defined in an ISO standard.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The abbreviation or symbol used for display, such as $, Can$, or Minute.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>For noncurrency balance elements, whether used as a counter or for
+                    temporarily tracking balances.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Whether the balance element can be used in a fold charge.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Whether to notify customers when their balance is about to
+                    expire.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>(Release 15.0.1 or later) Whether to notify customers after their balance has
+                    expired.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The order in which to consume sub-balances. For example, if a
+                    customer's balance contains minutes with different validity periods, you specify
+                    which minutes to use first according to the starting or ending validity date.
+                    See <span class="q">"<a href="managing-sub-balances1.html#GUID-69D12C55-C615-4619-8E65-11E55E784CAB">Specifying the Order in Which Sub-Balances Are Consumed</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The rounding rules. See <span class="q">"<a href="creating-pricing-setup-components1.html#GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC">Adding Rounding Rules to Balance Elements</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>You create balance elements by using one of the following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-AF6C41E3-234A-4844-A6C1-51907FFD1123__UL_MJW_BGN_4RB">
+                     <li>
+                        
+                        <p>The PDC UI. For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-CEF1F4C4-630C-44A8-9B0D-3BFE6B397F59" target="_blank">Creating Balance
+                            Elements</a>"</span> in <span class="italic">PDC Online Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The <span class="bold">ImportExportPricing</span> utility. For information about
+                    creating balance elements using the utility and an XML file, see the sample
+                    balance element XML file
+                        (<span class="italic">PDC_home</span><span class="bold">/apps/Samples/Examples/PDCSampleBE.xml</span>) and <span class="q">"<a href="pricing-utilities2.html#GUID-9075C43F-F702-4720-BA1A-66021E0CB97F">ImportExportPricing</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>For information about how to add multiple currency balance elements for
+            subscriber currencies under a single pricing tier, see <span class="q">"<a href="creating-pricing-setup-components1.html#GUID-DA25B25B-0655-4676-A497-D43FF25E9C29">Enabling Single Currency Graph</a>"</span> for more information.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC" name="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC"></a><h4 id="BRMPR-GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC" class="sect4">Adding Rounding Rules to Balance
+        Elements</h4>
+                  <div>
+                     <p>Rounding rules allow you to control the precision of charge calculations. PDC provides a
+            set of default rounding rules, but you can add new rounding rules for specific
+            events.</p>
+                     <p>When adding a rounding rule, you define the following:</p>
+                     <ul style="list-style-type: disc;" id="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC__UL_XKH_MHR_3RB">
+                        <li>
+                           
+                           <p>The processing stage in which to apply the rounding rule:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC__UL_YKH_MHR_3RB">
+                              <li>
+                                 
+                                 <p>Accounts receivable (A/R)</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Charging</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Discounting</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Taxation</p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The event category that the rounding rule applies to:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC__UL_ZKH_MHR_3RB">
+                              <li>
+                                 
+                                 <p>Billing-time discount</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>One-time</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Recurring</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Fold</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Rollover</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Usage</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Remittance</p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The event that the rounding rule applies to. The applicable events
+                    are based on the event category. For example, Basic Usage is an option for the
+                    Usage event category.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>If the selected event has child events, whether to use the rounding rule for both
+                    parent and child events.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>How to round additional numbers beyond the precision value:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC__UL_BLH_MHR_3RB">
+                              <li>
+                                 
+                                 <p>Up: For example, 10.151 rounds to 10.16.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Down: For example, 10.159 rounds to 10.15.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Down Alt: Performs the same rounding as Down, except that it
+                            compensates for possible loss of precision by first rounding with a mode
+                            of Nearest using a scale two digits greater than the scale you
+                            configure. See <span class="q">"<a href="configuring-balance-impact-rounding2.html#GUID-A2F227ED-FDF1-4426-918D-DBF872D35AD5">About Rounding Modes That Correct for Loss of Precision</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Nearest: The last significant digit remains the same if the
+                            additional digit is 0 through 4. The last significant digit is rounded
+                            up if the additional digit is 5 through 9. For example, 10.144 rounds to
+                            10.14, and 10.145 rounds to 10.15.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Even: If the additional digit is 0 through 4, the last significant digit
+                            remains the same. If the additional digit is 6 through 9, the last
+                            significant digit is rounded up. If the additional digit is 5, the last
+                            significant digit is rounded to the nearest even digit. For example,
+                            10.155 rounds to 10.16, and 10.165 rounds to 10.16.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Floor: Rounds numbers toward a negative value (that is, the rounded
+                            number is always less than the unrounded number). This enables you to
+                            round balance impacts so that customers always benefit. For example, if
+                            the scale is 2, a credit to a customer of -7.999 is rounded to -8.00,
+                            and a debit of 7.999 is rounded to 7.99.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Floor Alt: Performs the same rounding as Floor, except that
+                            it compensates for possible loss of precision by first rounding with a
+                            mode of Nearest using a scale that is two digits greater than the scale
+                            you configure. See <span class="q">"<a href="configuring-balance-impact-rounding2.html#GUID-A2F227ED-FDF1-4426-918D-DBF872D35AD5">About Rounding Modes That Correct for Loss of Precision</a>"</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                     </ul>
+                     <ul style="list-style-type: disc;" id="GUID-CA296A1A-761B-430A-A1DF-DF7E826036FC__UL_ALH_MHR_3RB">
+                        <li>
+                           
+                           <p>The rounding precision. For example, to round US dollars to cents, specify a
+                    precision value of two places after the decimal point.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The minimum and maximum tolerance values and the tolerance percentage that
+                    determines how the rounding rule is applied to the balance element. For example,
+                    you can specify a tolerance of 4 digits after the decimal point.</p>
+                           
+                        </li>
+                     </ul>
+                     <p>For more information about rounding balance elements, see <span class="q">"<a href="configuring-balance-impact-rounding2.html#GUID-C38AB6F4-9CB1-4DCC-B57D-25F681718272" title="Learn how to configure balance impact rounding rules in Oracle Communications Billing and Revenue Management (BRM) product offerings.">Configuring Balance Impact Rounding</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMPR1737"></a><a id="BRMPR1737"></a><div class="props_rev_3"><a id="GUID-DA25B25B-0655-4676-A497-D43FF25E9C29" name="GUID-DA25B25B-0655-4676-A497-D43FF25E9C29"></a><h4 id="BRMPR-GUID-DA25B25B-0655-4676-A497-D43FF25E9C29" class="sect4">Enabling Single Currency Graph</h4>
+                  <div>
+                     <p>To enable a single currency graph:</p>
+                     <div class="infoboxnote" id="GUID-DA25B25B-0655-4676-A497-D43FF25E9C29__GUID-5F6E5BA1-6312-4410-B822-E5DF051FE960">
+                        <p class="notep1">Note:</p>
+                        <p>A single currency graph can be used only with ECE.</p>
+                     </div>
+                     <ol>
+                        <li>
+                           <p>Go to the <span class="italic">PDC_home</span><span class="bold">/apps/bin</span> directory. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Export the pricing data by running the <span class="bold">ImportExportPricing</span> utility.
+                           </p>
+                           <p>For example, to export the data to a file named
+                        <span class="bold">chargeoffer_export_pricing.xml</span>, run the following command:
+                           </p><pre class="oac_no_warn" dir="ltr">./ImportExportPricing -export chargeoffer -pricing</pre></li>
+                        <li>
+                           <p>In the <span class="bold">chargeoffer_export_pricing.xml</span> file, search for the
+                        <span class="bold">balanceElementNumCode</span> attribute. By default, only one currency code
+                    is available. You can add more currency codes.
+                           </p>
+                           <p>For example: </p><pre class="oac_no_warn" dir="ltr">-&lt;subscriberCurrency&gt;
+  &lt;currencyCode&gt;USD&lt;/currencyCode&gt;
+  &lt;currencyCode&gt;EUR&lt;/currencyCode&gt;
+  -&lt;applicableRum&gt;
+      &lt;applicableRumName&gt;Duration&lt;/applicableRumName&gt;
+      &lt;minQuantity&gt;1.0&lt;/minQuantity&gt;
+      &lt;minQuantityUnit&gt;NONE&lt;/minQuantityUnit&gt;
+      &lt;incrementQuantity&gt;1.0&lt;/incrementQuantity&gt;
+      &lt;incrementQuantityUnit&gt;NONE&lt;/incrementQuantityUnit&gt;
+      &lt;roundingMode&gt;NEAREST&lt;/roundingMode&gt;
+      -&lt;crpRelDateRange&gt;
+         -&lt;absoluteDateRange&gt;
+             &lt;startDate&gt;0&lt;/startDate&gt;
+             &lt;endDate&gt;inf&lt;/endDate&gt;
+         &lt;/absoluteDateRange&gt;
+        -&lt;crpCompositePopModel&gt;
+             &lt;name&gt;Pricing&lt;/name&gt;
+             -&lt;usageChargePopModel&gt;
+               -&lt;priceTier&gt;
+                   &lt;distributionMethod&gt;FROM_BAL_IMPACT&lt;/distributionMethod&gt;
+                   -&lt;tierBasis&gt;
+                      &lt;rumTierExpression/&gt;
+                    &lt;/tierBasis&gt;
+                    &lt;enforceCreditLimit&gt;false&lt;/enforceCreditLimit&gt;
+                    &lt;rumName&gt;Duration&lt;/rumName&gt;
+                    &lt;currencyCode&gt;USD&lt;/currencyCode&gt;
+                   -&lt;priceTierValidityPeriod&gt;
+                       &lt;lowerBound&gt;0&lt;/lowerBound&gt;
+                       &lt;validFrom&gt;0&lt;/validFrom&gt;
+               -&lt;priceTierRange&gt;
+                  &lt;upperBound&gt;NO_MAX&lt;/upperBound&gt;
+                 -&lt;scaledCharge&gt;
+                   &lt;price&gt;0.0&lt;/price&gt;
+                   &lt;unitOfMeasure&gt;NONE&lt;/unitOfMeasure&gt;
+                   &lt;balanceElementNumCode&gt;840&lt;/balanceElementNumCode&gt;
+                   &lt;discountable&gt;true&lt;/discountable&gt;
+                   &lt;priceType&gt;CONSUMPTION&lt;/priceType&gt;
+                   &lt;incrementStep&gt;1.0&lt;/incrementStep&gt;
+                   &lt;incrementRounding&gt;NONE&lt;/incrementRounding&gt;
+                  &lt;/scaledCharge&gt;
+               &lt;/priceTierRange&gt;
+    &lt;/priceTierValidityPeriod&gt;
+&lt;applicableQuantity&gt;ORIGINAL&lt;/applicableQuantity&gt;
+&lt;/priceTier&gt;
+&lt;/usageChargePopModel&gt;
+&lt;/crpCompositePopModel&gt;
+&lt;/crpRelDateRange&gt;
+&lt;/applicableRum&gt;
+&lt;/subscriberCurrency&gt;</pre></li>
+                        <li>
+                           <p>Save the XML file as <span class="bold">import_pricing.xml</span> file. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Import the <span class="bold">import_pricing.xml</span> file using the <span class="bold">ImportExportPricing</span>
+                    utility.
+                           </p>
+                           <p>For example: </p><pre class="oac_no_warn" dir="ltr"><span class="bold">./ImportExportPricing -import -pricing import_pricing.xml -ow</span></pre></li>
+                        <li>
+                           <p>Add, edit, or remove balance impacts for all the supported subscriber currencies.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD" name="GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD"></a><h3 id="BRMPR-GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD" class="sect3">Configuring Price Tags</h3>
+               <div>
+                  <p>Price tags are components that let you apply special prices to charge offers
+        or discounts according to your specified rules.</p>
+                  <p>You configure price tags as setup components, add them to balance impacts or
+            quantity ranges when creating charge offers and discount offers, and set their values at
+            purchase time.</p>
+                  <p>The rules configured in the setup components determine which price tags are
+            valid for a given balance impact and which values can be used at purchase time. You
+            cannot use price tags with charge shares or temporary balance elements in discount
+            offers.</p>
+                  <p>When you configure price tag setup components, you define the following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD__UL_J3F_G1L_5YB">
+                     <li>The price tag name.</li>
+                     <li>The price tag description.</li>
+                     <li>What type of values are allowed. Can be any value, a list of values, or
+                a range of values.</li>
+                     <li>The values that are allowed, according to the specified type.</li>
+                     <li>The balance elements you add the price tag to. For example, Free
+                Minutes, US Dollars, or any balance element.</li>
+                     <li>The unit of measure you can use the price tag with. For example,
+                gigabytes, hours, amount used, or any unit.</li>
+                     <li>The services you can use the price tag with. For example, TelcoGSM,
+                Email, or any service.</li>
+                  </ul>
+                  <p>You configure price tag setup components by using one of the following: </p>
+                  <ul style="list-style-type: disc;" id="GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD__UL_D3Z_Y2L_5YB">
+                     <li>The PDC UI. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-07F9010D-7899-4AFC-A352-647A78E63541" target="_blank">Configuring Price Tags</a>"</span> in <span class="italic">PDC Online
+                Help</span>.
+                     </li>
+                     <li>The <span class="bold">ImportExportPricing</span> utility. For information about creating
+                price tags using the utility and an XML file, see the sample price tag XML file
+                    (<span class="italic">PDC_home</span><span class="bold">/apps/Samples/Examples/Sample_Price_Tag_Config.xml</span>), and
+                    <a href="pricing-utilities2.html#GUID-9075C43F-F702-4720-BA1A-66021E0CB97F">ImportExportPricing</a>".
+                     </li>
+                  </ul>
+                  <p>Price tag configuration information is stored in BRM in the
+                <span class="bold">/config/price_tags</span> storable class.
+                  </p>
+                  <div class="p">After configuring price tag setup components, you can update or delete them
+            under the following conditions:
+                     <ul style="list-style-type: disc;" id="GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD__UL_Z5X_KXX_TYB">
+                        <li>If the price tag is not yet associated with any charge offers or
+                    discount offers, you can update any of the price tag's values or obsolete
+                    it.</li>
+                        <li>If the price tag is associated with charge offers or discount
+                    offers, you can update the description, rule, and value fields. You cannot
+                    update any other fields; you must create a new price tag for the new scenario.
+                    You cannot obsolete a price tag associated with a charge offer or discount
+                    offer.</li>
+                     </ul>
+                  </div>
+                  <p>You add price tags to balance impacts or quantity ranges using one of the
+            following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-0B420C48-6A3B-419B-9CBF-9116531C21FD__UL_T24_SFL_5YB">
+                     <li>The PDC UI. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-F906474D-994D-40F5-9B93-5FAC5DA926FB" target="_blank">Adding Price Tags for One-Time and Recurring
+                    Charges</a>"</span>, <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-49EAC0D8-8E32-48EE-BC01-793705589013" target="_blank">Adding Price Tags for Usage Charges</a>"</span>, and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=PDCOH-GUID-6B8B955B-13AD-489E-BE4F-ECDC6C69C7D5" target="_blank">Adding Price Tags for Discounts</a>"</span> in
+                    <span class="italic">PDC Online Help</span>.
+                     </li>
+                     <li>The <span class="bold">ImportExportPricing</span> utility. See <span class="q">"<a href="xml-examples-creating-pricing-components1.html#GUID-BFDF3EC3-7922-4669-A8BE-23F7938DC9A4">Applying Price Tags to Charges</a>"</span> and <span class="q">"<a href="xml-examples-creating-pricing-components1.html#GUID-3744B7F1-E26A-427A-A93E-D361367433C3">Applying Price Tags to Discounts</a>"</span>. 
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMPR1014"></a><a id="BRMPR1014"></a><div class="props_rev_3"><a id="GUID-982D4374-1473-4066-BCCB-E6BAF18861BA" name="GUID-982D4374-1473-4066-BCCB-E6BAF18861BA"></a><h3 id="BRMPR-GUID-982D4374-1473-4066-BCCB-E6BAF18861BA" class="sect3">About Offer Profiles</h3>
+               <div>
+                  <p>Offer profiles are made up of one or more policy labels, each of which defines a
+            gradation in the quality of service (QoS) based on usage amounts. </p>
+                  <p>For example, you can have an offer profile called <span class="bold">Platinum</span> for a data service
+            and define its balance element as <span class="bold">Megabytes Used</span>. You can define a policy labeled
+                <span class="bold">Fair Usage</span>, which has three levels, <span class="bold">Low QoS</span>, <span class="bold">Medium QoS</span>, and
+                <span class="bold">High QoS</span>, with each level containing a usage range valid for that quality of
+            service. 
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

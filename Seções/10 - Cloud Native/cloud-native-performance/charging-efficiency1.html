@@ -1,0 +1,243 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Charging Efficiency">
+      <meta name="abstract" content="This chapter focuses on the charging efficiency of an Oracle Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically its ability to handle transaction processing while maintaining optimal resource utilization.">
+      <meta name="description" content="This chapter focuses on the charging efficiency of an Oracle Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically its ability to handle transaction processing while maintaining optimal resource utilization.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-9410CA60-0287-4C62-9233-E69B0DADD046">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="This chapter focuses on the charging efficiency of an Oracle Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically its ability to handle transaction processing while maintaining optimal resource utilization.">
+      <meta name="description" content="This chapter focuses on the charging efficiency of an Oracle Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically its ability to handle transaction processing while maintaining optimal resource utilization.">
+      <title>Charging Efficiency</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Performance Test Summary ">
+      <meta property="og:description" content="This chapter focuses on the charging efficiency of an Oracle Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically its ability to handle transaction processing while maintaining optimal resource utilization.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Performance Test Summary">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-performance-test-summary.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:00:30-07:00">
+      <meta name="dcterms.title" content="Cloud Native Performance Test Summary ">
+      <meta name="dcterms.dateCopyrighted" content="2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="G30726-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="billing-and-invoicing-performance1.html" title="Previous" type="text/html">
+      <link rel="next" href="billing-care-rest-api-performance1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CLOUD-NATIVE-PERFORMANCE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Charging Efficiency","description":"This chapter focuses on the charging efficiency of an Oracle Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically its ability to handle transaction processing while maintaining optimal resource utilization.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="billing-and-invoicing-performance1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="billing-care-rest-api-performance1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-9410CA60-0287-4C62-9233-E69B0DADD046" name="GUID-9410CA60-0287-4C62-9233-E69B0DADD046"></a>
+         
+         <h2 id="BRMBG-GUID-9410CA60-0287-4C62-9233-E69B0DADD046" class="sect2"><span class="enumeration_chapter">5 </span>Charging Efficiency
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter focuses on the charging efficiency of an Oracle
+        Communications Billing and Revenue Management (BRM) 15.0.1 cloud native system, specifically
+        its ability to handle transaction processing while maintaining optimal resource
+        utilization.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-9410CA60-0287-4C62-9233-E69B0DADD046__UL_DV1_DRH_Y1C">
+                  <li><a href="charging-efficiency1.html#GUID-29632F87-DD6F-4D3E-8AC6-F76D87FEC427">Scenario: Voice/Data/SMS Charging Efficiency (19,700 Transactions)</a></li>
+                  <li><a href="charging-efficiency1.html#GUID-80A9F235-AE89-4A48-8BC2-8F748040071B">Charging Efficiency Results</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-29632F87-DD6F-4D3E-8AC6-F76D87FEC427" name="GUID-29632F87-DD6F-4D3E-8AC6-F76D87FEC427"></a><h3 id="BRMBG-GUID-29632F87-DD6F-4D3E-8AC6-F76D87FEC427" class="sect3">Scenario: Voice/Data/SMS Charging Efficiency
+        (19,700 Transactions)</h3>
+               <div>
+                  <p>This scenario evaluates the charging efficiency of a BRM 15.0.1 cloud native
+            system by simulating a high volume of transactions. The system’s performance is analyzed
+            using Throughput Efficiency Indexes, which consider the transaction processing speed and
+            CPU usage. </p>
+                  <div class="p"><a href="charging-efficiency1.html#GUID-29632F87-DD6F-4D3E-8AC6-F76D87FEC427__TABLE_NRV_NSH_Y1C" title="This table represents the test setup and conditions.">Table 5-1</a> shows the various parameters used for the test.
+                     <div class="tblformalwide" id="GUID-29632F87-DD6F-4D3E-8AC6-F76D87FEC427__TABLE_NRV_NSH_Y1C">
+                        <p class="titleintable">Table 5-1 Test Setup and
+                    Conditions</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Test Setup and&#xA;                    Conditions" summary="This table represents the test setup and conditions." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="50%" id="d3973e57">Parameter</th>
+                                 <th align="left" valign="bottom" width="50%" id="d3973e59">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e63" headers="d3973e57 ">Account Volume</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e63 d3973e59 ">20,000,000 (all active)</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e68" headers="d3973e57 ">Load Type</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e68 d3973e59 ">High volume</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e73" headers="d3973e57 ">Schemas</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e73 d3973e59 ">2</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e78" headers="d3973e57 ">Data Traffic per Diameter Gateway</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e78 d3973e59 ">15 GB</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e83" headers="d3973e57 ">Database Optimization</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e83 d3973e59 ">Truncated partition for inserts</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e88" headers="d3973e57 ">REM Logging Level</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e88 d3973e59 ">INFO</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="50%" id="d3973e93" headers="d3973e57 ">OKE Node Shape</td>
+                                 <td align="left" valign="top" width="50%" headers="d3973e93 d3973e59 ">VM.Standard.E5.Flex</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-80A9F235-AE89-4A48-8BC2-8F748040071B" name="GUID-80A9F235-AE89-4A48-8BC2-8F748040071B"></a><h3 id="BRMBG-GUID-80A9F235-AE89-4A48-8BC2-8F748040071B" class="sect3">Charging Efficiency Results</h3>
+               <div>
+                  <div class="p"><a href="charging-efficiency1.html#GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_INF_TKQ_W1C" title="Provides the throughput, CPU usage and memory usage results while charging of the BRM 15.0.1 cloud native system.">Table 5-2</a> shows the resource utilization, CPU usage, and memory usage of a BRM
+            15.0.1 cloud native system. 
+                     <div class="tblformalwide" id="GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_INF_TKQ_W1C">
+                        <p class="titleintable">Table 5-2 Resource Utilization</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Resource Utilization" summary="Provides the throughput, CPU usage and memory usage results while&#xA;                    charging of the BRM 15.0.1 cloud native system." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="20%" id="d3973e132">TPS</th>
+                                 <th align="left" valign="bottom" width="20%" id="d3973e134">App CPU Usage (Cores Consumed)</th>
+                                 <th align="left" valign="bottom" width="20%" id="d3973e136">Database CPU Usage (Cores Consumed)</th>
+                                 <th align="left" valign="bottom" width="20%" id="d3973e138">App Memory Usage</th>
+                                 <th align="left" valign="bottom" width="20%" id="d3973e140">Database Memory Usage</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="20%" id="d3973e144" headers="d3973e132 ">19,700</td>
+                                 <td align="left" valign="top" width="20%" headers="d3973e144 d3973e134 ">31</td>
+                                 <td align="left" valign="top" width="20%" headers="d3973e144 d3973e136 ">5</td>
+                                 <td align="left" valign="top" width="20%" headers="d3973e144 d3973e138 ">1715 GB</td>
+                                 <td align="left" valign="top" width="20%" headers="d3973e144 d3973e140 ">434 GB</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+                  <div class="p"><a href="charging-efficiency1.html#GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_KQF_BVZ_W2C" title="Shows the Throughput Efficient Index">Table 5-3</a> shows the Throughput Efficiency Index while performing charging on a BRM 15.0.1 cloud
+            native system.
+                     <div class="tblformalwide" id="GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_KQF_BVZ_W2C">
+                        <p class="titleintable">Table 5-3 Throughput Efficiency Index</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="Throughput Efficiency Index" summary="Shows the Throughput Efficient Index" width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="0%" id="d3973e171">Overall</th>
+                                 <th align="left" valign="bottom" width="0%" id="d3973e173">App</th>
+                                 <th align="left" valign="bottom" width="0%" id="d3973e175">Database</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d3973e179" headers="d3973e171 ">1098</td>
+                                 <td align="left" valign="top" width="0%" headers="d3973e179 d3973e173 ">1281</td>
+                                 <td align="left" valign="top" width="0%" headers="d3973e179 d3973e175 ">7707</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+                  <div class="p"><a href="charging-efficiency1.html#GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_KMN_KVZ_W2C" title="Provides results for the input/output operations per second (IOPS) efficiency.">Table 5-4</a> shows the input/output operations per second (IOPS) efficiency.
+                     <div class="tblformalwide" id="GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_KMN_KVZ_W2C">
+                        <p class="titleintable">Table 5-4 IOPS Efficiency</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="IOPS Efficiency" summary="Provides results for the input/output operations per second&#xA;                    (IOPS) efficiency." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="0%" id="d3973e202">Overall</th>
+                                 <th align="left" valign="bottom" width="0%" id="d3973e204">Read</th>
+                                 <th align="left" valign="bottom" width="0%" id="d3973e206">Write</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="0%" id="d3973e210" headers="d3973e202 ">3.83</td>
+                                 <td align="left" valign="top" width="0%" headers="d3973e210 d3973e204 ">5.46</td>
+                                 <td align="left" valign="top" width="0%" headers="d3973e210 d3973e206 ">12.87</td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+                  <p><a href="charging-efficiency1.html#GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_EBJ_BGR_W2C" title="Provides results for latency.">Table 5-5</a> provides latency results in milliseconds. Latency 95th percentile is
+            taken from peak time of the process.
+                  </p>
+                  <div class="tblformalwide" id="GUID-80A9F235-AE89-4A48-8BC2-8F748040071B__TABLE_EBJ_BGR_W2C">
+                     <p class="titleintable">Table 5-5 Latency</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="Latency" summary="Provides results for latency." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d3973e232">Action</th>
+                              <th align="left" valign="bottom" width="0%" id="d3973e234">Latency (milliseconds)</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d3973e238" headers="d3973e232 ">Balance Query</td>
+                              <td align="left" valign="top" width="0%" headers="d3973e238 d3973e234 ">1.57</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d3973e243" headers="d3973e232 ">Initiate</td>
+                              <td align="left" valign="top" width="0%" headers="d3973e243 d3973e234 ">2.85</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d3973e248" headers="d3973e232 ">Terminate</td>
+                              <td align="left" valign="top" width="0%" headers="d3973e248 d3973e234 ">3.52</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d3973e253" headers="d3973e232 ">Update</td>
+                              <td align="left" valign="top" width="0%" headers="d3973e253 d3973e234 ">3.62</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>See <span class="q">"<a href="system-performance-benchmarking-metrics1.html#GUID-9382CF84-EC2D-4752-8771-66524F6CC5A6">System Performance Benchmarking Metrics</a>"</span> for more information on how these metrics are calculated.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

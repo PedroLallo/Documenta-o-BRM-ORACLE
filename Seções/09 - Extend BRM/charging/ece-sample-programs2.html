@@ -1,0 +1,1585 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="ECE Sample Programs">
+      <meta name="abstract" content="You use the sample programs included in the Oracle Communications Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.">
+      <meta name="description" content="You use the sample programs included in the Oracle Communications Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-D4AEE3BF-862E-447B-B185-E73823D646FA">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="You use the sample programs included in the Oracle Communications Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.">
+      <meta name="description" content="You use the sample programs included in the Oracle Communications Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.">
+      <title>ECE Sample Programs</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="ECE Implementing Charging">
+      <meta property="og:description" content="You use the sample programs included in the Oracle Communications Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="ECE Implementing Charging">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="ece-implementing-charging.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:50:20-07:00">
+      <meta name="dcterms.title" content="ECE Implementing Charging">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86247-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="customizing-rating1.html" title="Previous" type="text/html">
+      <link rel="next" href="testing-ece1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CHARGING">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"ECE Sample Programs","description":"You use the sample programs included in the Oracle Communications Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="customizing-rating1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="testing-ece1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-D4AEE3BF-862E-447B-B185-E73823D646FA" name="GUID-D4AEE3BF-862E-447B-B185-E73823D646FA"></a><a id="BRMCH267"></a><a id="BRMCH267"></a>
+         
+         <h2 id="BRMCH-GUID-D4AEE3BF-862E-447B-B185-E73823D646FA" class="sect2"><span class="enumeration_chapter">24 </span>ECE Sample Programs
+         </h2>
+         <div class="ind">
+            <div>
+               <p>You use the sample programs included in the Oracle Communications
+        Elastic Charging Engine (ECE) SDK to learn how to call the ECE APIs.</p>
+               <p>See <span class="italic"><a href="https://docs.oracle.com/en/industries/communications/billing-revenue/12.0/ece-java-api/index.html" target="_blank">Elastic Charging Engine Java API
+                Reference</a></span> for more information about the ECE SDK.
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-727C77CE-6527-4A68-9626-F976D065ADA8">About the ECE Sample Programs</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-5EC44610-25AD-4FFD-A539-58BA73809455">Finding the Sample Programs</a></p>
+                     
+                  </li>
+                  <li>
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0">Descriptions of the Sample Programs</a></p>
+                  </li>
+                  <li>
+                     <p><a href="ece-sample-programs2.html#GUID-28E69648-67FB-45DB-BC8C-F7F3CB2CD7D1">Compiling and Running the Sample Programs</a></p>
+                  </li>
+                  <li>
+                     <p><a href="ece-sample-programs2.html#GUID-B376AA25-3567-4096-857A-97F2B1ABF6BD">Example of SampleDebitRefundSession</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-79669E12-88BB-4CB8-BDC5-B61223245CA7">Compiling and Deploying SampleRatedEventFormatterCustomPlugin</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="props_rev_3"><a id="GUID-727C77CE-6527-4A68-9626-F976D065ADA8" name="GUID-727C77CE-6527-4A68-9626-F976D065ADA8"></a><h3 id="BRMCH-GUID-727C77CE-6527-4A68-9626-F976D065ADA8" class="sect3">About the ECE Sample Programs</h3>
+               <div>
+                  <p>The ECE SDK includes sample programs that demonstrate how to use the ECE API for sending
+            requests to ECE.</p>
+                  <p>You can use these sample programs in the following ways:</p>
+                  <ul style="list-style-type: disc;" id="GUID-727C77CE-6527-4A68-9626-F976D065ADA8__UL_MRJ_5CB_KNB">
+                     <li>
+                        
+                        <p>Use the sample programs as code samples for calling the ECE APIs.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Use the sample programs as code samples for writing custom applications.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run sample programs to send requests to ECE and receive responses.</p>
+                        
+                        <p>The sample programs print information about the messages exchanged.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Use the sample program scripts to get an idea of the configuration and
+                    dependencies that are required for integrating the ECE client into your build
+                    system (Maven, Ant, and so on).</p>
+                        
+                     </li>
+                  </ul>
+                  <p>You can also look at the sample program source code to see how it works. For
+            example, if you want to write a program that sends a unit-based debit request to ECE,
+            examine SampleDebitRefund to:</p>
+                  <ul style="list-style-type: disc;" id="GUID-727C77CE-6527-4A68-9626-F976D065ADA8__UL_NRJ_5CB_KNB">
+                     <li>
+                        
+                        <p>View the methods to use in your code.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>How to use the libraries and calls.</p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="props_rev_3"><a id="GUID-5EC44610-25AD-4FFD-A539-58BA73809455" name="GUID-5EC44610-25AD-4FFD-A539-58BA73809455"></a><h3 id="BRMCH-GUID-5EC44610-25AD-4FFD-A539-58BA73809455" class="sect3">Finding the Sample Programs</h3>
+               <div>
+                  <p><a href="ece-sample-programs2.html#GUID-5EC44610-25AD-4FFD-A539-58BA73809455__TABLE_SHT_T1B_KNB" title="This table shows the location of the ECE sample programs.">Table 24-1</a> shows the ECE SDK software directory structure, where <span class="italic">ECE_home</span> is the
+            directory in which the ECE Server software is installed.
+                  </p>
+                  <div class="tblformal" id="GUID-5EC44610-25AD-4FFD-A539-58BA73809455__TABLE_SHT_T1B_KNB">
+                     <p class="titleintable">Table 24-1 Elastic Charging Engine Sample Program Directories</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Elastic Charging Engine Sample Program Directories" summary="This table shows the location of the ECE sample programs." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th id="d51036e148" align="left" valign="bottom">Directory</th>
+                              <th id="d51036e150" align="left" valign="bottom">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td id="d51036e154" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e154 d51036e150 ">
+                                 
+                                 <p>Directories that contain shell scripts for compiling and running
+                                various types of sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e168" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">extensions</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e168 d51036e150 ">
+                                 
+                                 <p>Shell scripts for extension-implementation sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e184" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">notification</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e184 d51036e150 ">
+                                 
+                                 <p>Shell scripts for notification sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e200" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">plugin</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e200 d51036e150 ">
+                                 
+                                 <p>Shell scripts for the custom plug-in sample
+                                programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e216" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">policy</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e216 d51036e150 ">
+                                 
+                                 <p>Shell scripts for policy sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e232" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">query</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e232 d51036e150 ">
+                                 
+                                 <p>Shell scripts for query sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e248" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">update</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e248 d51036e150 ">
+                                 
+                                 <p>Shell scripts for update sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e264" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="bold">usage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e264 d51036e150 ">
+                                 
+                                 <p>Shell scripts for usage sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e280" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/config</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e280 d51036e150 ">
+                                 
+                                 <p>Configuration files common to all sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e294" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/config/</span><span class="bold">extensions</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e294 d51036e150 ">
+                                 
+                                 <p>Configuration files for extension-implementation sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e310" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e310 d51036e150 ">
+                                 
+                                 <p>All Java sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e325" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/</span><span class="bold">extensions</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e325 d51036e150 ">
+                                 
+                                 <p>Source files for extension-implementation sample programs (for
+                                pre-request-processing and post-request-processing).</p>
+                                 
+                                 <p>Includes the data loader used for extensions.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e349" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/</span><span class="bold">notification</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e349 d51036e150 ">
+                                 
+                                 <p>Source files for notification sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e370" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/plugin</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e370 d51036e150 ">
+                                 
+                                 <p>Source files for custom plug-in sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e389" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/</span><span class="bold">policy</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e389 d51036e150 ">
+                                 
+                                 <p>Source files for policy sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e410" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/</span><span class="bold">query</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e410 d51036e150 ">
+                                 
+                                 <p>Source files for query sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e431" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/</span><span class="bold">update</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e431 d51036e150 ">
+                                 
+                                 <p>Source files for update sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td id="d51036e452" align="left" valign="top" headers="d51036e148 ">
+                                 
+                                 <p><span class="italic">ECE_home</span><span class="bold">/ocecesdk/source/<span class="bold">oracle/communication/</span><span class="bold">brm/charging</span>/sdk/</span><span class="bold">usage</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e452 d51036e150 ">
+                                 
+                                 <p>Source files for usage sample programs.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div><a id="BRMCH272"></a><a id="BRMCH273"></a><a id="BRMCH274"></a><a id="BRMCH275"></a><a id="BRMCH276"></a><a id="BRMCH277"></a><a id="BRMCH271"></a><a id="BRMCH272"></a><a id="BRMCH273"></a><a id="BRMCH274"></a><a id="BRMCH275"></a><a id="BRMCH276"></a><a id="BRMCH277"></a><a id="BRMCH271"></a><div class="props_rev_3"><a id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0" name="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0"></a><h3 id="BRMCH-GUID-0A095294-BE30-46E5-A06D-63A994F32CC0" class="sect3">Descriptions of the Sample Programs</h3>
+               <div>
+                  <p>All of the sample programs can work with the ready-to-use sample data
+            included with the ECE Server software installation. The sample programs are supported on
+            the Linux platform. </p>
+                  <p>Each sample program includes these supporting files:</p>
+                  <ul style="list-style-type: disc;" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__UL_V4C_P3B_KNB">
+                     <li>
+                        
+                        <p>Source files to view or modify for your own applications</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Shell scripts to compile and run the sample programs</p>
+                        
+                     </li>
+                  </ul>
+                  <p>The sample programs use the generic <span class="bold">.ecc</span> script
+                <span class="bold">sdk_production_loader.ecc</span>.
+                  </p>
+                  <div class="infoboxnote" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-98A2A8A1-782E-4F75-BA4E-F9A05BC2F1F0">
+                     <p class="notep1">Note:</p>
+                     <p>The ECE sample programs do not work well with data you load using the simulator <span class="bold">loader</span> utility.
+                     </p>
+                  </div>
+                  <p>For a list of each sample program, their descriptions, the shell scripts used to
+            compile and run them, and the applicable <span class="bold">.ecc</span> script, see:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__UL_ZXY_3FB_KNB">
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_AQW_PFB_KNB">Usage Request Sample Programs</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_KV2_QFB_KNB">Update Request Sample Programs</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_IFM_QFB_KNB">Policy Request Sample Programs</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_RZD_RFB_KNB">Query Request Sample Programs</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_VJV_RFB_KNB">Extension Implementation Sample Programs</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_YKC_SFB_KNB">Notification Sample Programs</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_ZWY_VJB_KNB">Custom Plug-In Sample Programs</a></p>
+                        
+                     </li>
+                  </ul>
+                  <p>To determine which parameter values you must use for running a sample
+            program, you can use the sample script's help option. For descriptions of the methods
+            the sample programs use, see <span class="bold">oracle.communication.brm.charging.sdk</span> in <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=ece-java-api" target="_blank">Elastic
+                    Charging Engine Java API Reference</a></span>.
+                  </p>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_AQW_PFB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-21CED11D-9343-4998-A4CD-DAD46828C5AE">Usage Request Sample
+                Programs</p>
+                     
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACCJGJI" title="This table lists all of the sample programs, their descriptions, and the shell scripts used to compile and run them.">Table 24-2</a> lists the usage sample programs, their
+                descriptions, the shell scripts used to compile and run them, and the applicable
+                    <span class="bold">.ecc</span> script.
+                     </p>
+                     
+                     <div class="tblformalwide" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACCJGJI">
+                        <p class="titleintable">Table 24-2 ECE Sample Programs for Usage
+                    Requests</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="ECE Sample Programs for Usage&#xA;                    Requests" summary="This table lists all of the sample programs, their descriptions,&#xA;                    and the shell scripts used to compile and run them." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d51036e616">
+                                Sample Program
+                            </th>
+                                 <th align="left" valign="bottom" width="19%" id="d51036e621">
+                                ECC Script
+                            </th>
+                                 <th align="left" valign="bottom" width="25%" id="d51036e626">
+                                Shell Script
+                            </th>
+                                 <th align="left" valign="bottom" width="29%" id="d51036e631">
+                                Description
+                            </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e638" headers="d51036e616 ">
+                                    
+                                    <p>SampleAccountingOnOff</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e638 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e638 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_accounting_on_off.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e638 d51036e631 ">
+                                    
+                                    <p>Simulates an accounting on/off request being sent
+                                    from the mediation client.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e661" headers="d51036e616 ">
+                                    
+                                    <p>SampleDataSession</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e661 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e661 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_data_session.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e661 d51036e631 ">
+                                    
+                                    <p>Simulates a simple data session, including an
+                                    INITIATE, an UPDATE and a TERMINATE request.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e684" headers="d51036e616 ">
+                                    
+                                    <p>SampleDebitRefundSession</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e684 d51036e621 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e684 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_debit_refund_session.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e684 d51036e631 ">
+                                    
+                                    <p>Shows how to send debit and refund requests with
+                                    multiple values in unit-based and amount-based mode.</p>
+                                    
+                                    <p>See <span class="q">"<a href="ece-sample-programs2.html#GUID-B376AA25-3567-4096-857A-97F2B1ABF6BD">Example of SampleDebitRefundSession</a>"</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e713" headers="d51036e616 ">
+                                    
+                                    <p>SampleGenericSession</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e713 d51036e621 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e713 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_generic_session.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e713 d51036e631 ">
+                                    
+                                    <p>Simulates any kind of voice or data session.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e735" headers="d51036e616 ">
+                                    
+                                    <p>SampleGprsSession</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e735 d51036e621 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e735 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_gprs_session.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e735 d51036e631 ">
+                                    
+                                    <p>Simulates a GPRS session.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e757" headers="d51036e616 ">
+                                    
+                                    <p>SampleIncrementalUsageRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e757 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e757 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_incremental_usage_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e757 d51036e631 ">
+                                    
+                                    <p>Simulates a voice session with incremental mode.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e780" headers="d51036e616 ">
+                                    
+                                    <p>SampleMultipleServicestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e780 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e780 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_multiple_service.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e780 d51036e631 ">
+                                    
+                                    <p>Shows how to send usage requests for the Multiple
+                                    Services Credit Control (MSCC) case (multiple subrequests are
+                                    sent in a single usage request).</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e803" headers="d51036e616 ">
+                                    
+                                    <p>SamplePriceEnquiry</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e803 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e803 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_price_enquiry.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e803 d51036e631 ">
+                                    
+                                    <p>Sends a price enquiry request.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e826" headers="d51036e616 ">
+                                    
+                                    <p>SampleReAuthRequest</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e826 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e826 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_RAR.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e826 d51036e631 ">
+                                    
+                                    <p>Sample program that shows the generation of a
+                                    reauthorization request (RAR) message.</p>
+                                    
+                                    <p>Also shows how to consume notification messages. This
+                                    portion of the code is for illustration only and is
+                                    disabled.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e852" headers="d51036e616 ">
+                                    
+                                    <p>SampleStartUpdateAccountingRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e852 d51036e621 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e852 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_start_update_accounting_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e852 d51036e631 ">
+                                    
+                                    <p>Simulates a sample usage session including a
+                                    START_ACCOUNTING, UPDATE_ACCOUNTING, and TERMINATE request. For
+                                    example, a usage session for a DSL data download in a postpaid
+                                    scenario.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e874" headers="d51036e616 ">
+                                    
+                                    <p>SampleUsageRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e874 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e874 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_usage_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e874 d51036e631 ">
+                                    
+                                    <p>Enables you to send custom voice usage requests.</p>
+                                    
+                                    <p>Customer ID, number of requests to send, request type
+                                    (INITIATE/UPDATE...) and duration must be given as arguments
+                                    (e.g. sample_usage_request.sh run 6500000000 2 TERMINATE
+                                    120).</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e901" headers="d51036e616 ">
+                                    
+                                    <p>SampleVoiceSession</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="19%" headers="d51036e901 d51036e621 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e901 d51036e626 ">
+                                    
+                                    <p><span class="bold">sample_voice_session.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e901 d51036e631 ">
+                                    
+                                    <p>Simulates a simple voice session, including an
+                                    INITIATE, an UPDATE and a TERMINATE request.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     
+                  </div>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_KV2_QFB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-8D36496A-5CEE-4ECB-B7F4-C3FF9CE2B6B2">Update Request Sample
+                Programs</p>
+                     
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACJFCJE" title="This table lists the update sample program, its description, and the shell script used to compile and run it">Table 24-3</a> lists the update sample program.
+                     </p>
+                     
+                     <div class="tblformalwide" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACJFCJE">
+                        <p class="titleintable">Table 24-3 ECE Sample Programs for Update
+                    Requests</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="ECE Sample Programs for Update&#xA;                    Requests" summary="This table lists the update sample program, its description, and&#xA;                    the shell script used to compile and run it" width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="26%" id="d51036e948">
+                                Sample Program
+                            </th>
+                                 <th align="left" valign="bottom" width="20%" id="d51036e953">
+                                ECC Script
+                            </th>
+                                 <th align="left" valign="bottom" width="25%" id="d51036e958">
+                                Shell Script
+                            </th>
+                                 <th align="left" valign="bottom" width="29%" id="d51036e963">
+                                Description
+                            </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="26%" id="d51036e970" headers="d51036e948 ">
+                                    
+                                    <p>SampleExternalTopUpRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e970 d51036e953 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e970 d51036e958 ">
+                                    
+                                    <p><span class="bold">sample_external_topup_notification_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e970 d51036e963 ">
+                                    
+                                    <p>Shows how third party systems can perform direct top
+                                    ups in ECE.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     
+                  </div>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_IFM_QFB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-C87E5998-FD1F-456D-BC29-F89E7C9AA645">Policy Request Sample
+                Programs</p>
+                     
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACEEJII" title="This table lists all of the policy sample programs, their descriptions, and the shell scripts used to compile and run them.">Table 24-4</a> lists the policy sample programs.
+                     </p>
+                     
+                     <div class="tblformalwide" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACEEJII">
+                        <p class="titleintable">Table 24-4 ECE Sample Programs for Policy
+                    Requests</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="ECE Sample Programs for Policy&#xA;                    Requests" summary="This table lists all of the policy sample programs, their&#xA;                    descriptions, and the shell scripts used to compile and run them." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="25%" id="d51036e1016">
+                                Sample Program
+                            </th>
+                                 <th align="left" valign="bottom" width="20%" id="d51036e1021">
+                                ECC Script
+                            </th>
+                                 <th align="left" valign="bottom" width="25%" id="d51036e1026">
+                                Shell Script
+                            </th>
+                                 <th align="left" valign="bottom" width="30%" id="d51036e1031">
+                                Description
+                            </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1038" headers="d51036e1016 ">
+                                    
+                                    <p>SamplePolicySessionRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1038 d51036e1021 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1038 d51036e1026 ">
+                                    
+                                    <p><span class="bold">sample_policy_session_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d51036e1038 d51036e1031 ">
+                                    
+                                    <p>Simulates a policy session.</p>
+                                    
+                                    <p>Shows how to send a policy request to ECE that
+                                    requests both Sp and Sy information.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1063" headers="d51036e1016 ">
+                                    
+                                    <p>SampleSpendingLimitReportRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1063 d51036e1021 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1063 d51036e1026 ">
+                                    
+                                    <p><span class="bold">sample_spending_limit_report_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d51036e1063 d51036e1031 ">
+                                    
+                                    <p>Simulates a policy Sy query request.</p>
+                                    
+                                    <p>Shows how to send a request to retrieve policy
+                                    counter status information.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1088" headers="d51036e1016 ">
+                                    
+                                    <p>SampleSubscribeNotificationRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1088 d51036e1021 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1088 d51036e1026 ">
+                                    
+                                    <p><span class="bold">sample_subscribe_notification_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d51036e1088 d51036e1031 ">
+                                    
+                                    <p>Simulates a policy Sp query request.</p>
+                                    
+                                    <p>Shows how to send a request to retrieve the value
+                                    for a specified set of subscriber preferences and subscribe for
+                                    receiving notifications when the values of the preferences
+                                    change. For example, shows how to retrieve the channel a
+                                    subscriber prefers for receiving policy-related notifications
+                                    (SMS or email) or the language in which the subscriber prefers
+                                    the notification to be written (French, English).</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1113" headers="d51036e1016 ">
+                                    
+                                    <p>SampleSubscriberPreferenceUpdateRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1113 d51036e1021 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1113 d51036e1026 ">
+                                    
+                                    <p><span class="bold">sample_subscriber_preference_update_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d51036e1113 d51036e1031 ">
+                                    
+                                    <p>Simulates a policy-related update request.</p>
+                                    
+                                    <p>Shows how to update the subscriber preferences in
+                                    ECE.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1138" headers="d51036e1016 ">
+                                    
+                                    <p>SampleUserDataRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1138 d51036e1021 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1138 d51036e1026 ">
+                                    
+                                    <p><span class="bold">sample_user_data_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="30%" headers="d51036e1138 d51036e1031 ">
+                                    
+                                    <p>Simulates a policy Sp query request without
+                                    subscription.</p>
+                                    
+                                    <p>Shows how to send a request to retrieve the values
+                                    for subscriber preferences configured for a customer's
+                                    service.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     
+                  </div>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_RZD_RFB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-5F3D5EA2-4FCE-4C69-A3B0-2C8FFCFCEC26">Query Request Sample
+                Programs</p>
+                     
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACICICA" title="This table lists all of the query sample programs, their descriptions, and the shell scripts used to compile and run them.">Table 24-5</a> lists the query sample programs.
+                     </p>
+                     
+                     <div class="tblformalwide" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACICICA">
+                        <p class="titleintable">Table 24-5 ECE Sample Programs for Query
+                    Requests</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="ECE Sample Programs for Query&#xA;                    Requests" summary="This table lists all of the query sample programs, their&#xA;                    descriptions, and the shell scripts used to compile and run them." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="25%" id="d51036e1188">
+                                Sample Program
+                            </th>
+                                 <th align="left" valign="bottom" width="20%" id="d51036e1193">
+                                ECC Script
+                            </th>
+                                 <th align="left" valign="bottom" width="25%" id="d51036e1198">
+                                Shell Script
+                            </th>
+                                 <th align="left" valign="bottom" width="29%" id="d51036e1203">
+                                Description
+                            </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1210" headers="d51036e1188 ">
+                                    
+                                    <p>SampleAuthenticationQuery</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1210 d51036e1193 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1210 d51036e1198 ">
+                                    
+                                    <p><span class="bold">sample_auth_query_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1210 d51036e1203 ">
+                                    
+                                    <p>Sends an authentication query request.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1233" headers="d51036e1188 ">
+                                    
+                                    <p>SampleBalanceQueryRequestLauncher</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1233 d51036e1193 ">
+                                    
+                                    <p><span class="bold">sdk_production_loader.ecc</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1233 d51036e1198 ">
+                                    
+                                    <p><span class="bold">sample_balance_query_request.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1233 d51036e1203 ">
+                                    
+                                    <p>Sends a balance query request.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     
+                  </div>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_VJV_RFB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-D6948966-A147-4AA8-93AF-8A03FA4213D5">Extension Implementation Sample
+                Programs</p>
+                     
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACEDEHE" title="This table lists all of the extension sample programs, their descriptions, and the shell scripts used to compile and run them.">Table 24-6</a> lists the extension sample
+                programs.
+                     </p>
+                     
+                     <div class="tblformalwide" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACEDEHE">
+                        <p class="titleintable">Table 24-6 ECE Sample Programs for
+                    Extension Implementations</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="ECE Sample Programs for&#xA;                    Extension Implementations" summary="This table lists all of the extension sample programs, their&#xA;                    descriptions, and the shell scripts used to compile and run them." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="25%" id="d51036e1280">
+                                Sample Program
+                            </th>
+                                 <th align="left" valign="bottom" width="20%" id="d51036e1285">
+                                ECC Script
+                            </th>
+                                 <th align="left" valign="bottom" width="26%" id="d51036e1290">
+                                Shell Script
+                            </th>
+                                 <th align="left" valign="bottom" width="29%" id="d51036e1295">
+                                Description
+                            </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1302" headers="d51036e1280 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1302 d51036e1285 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="26%" headers="d51036e1302 d51036e1290 ">
+                                    
+                                    <p><span class="bold">sample_extensions_loader</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1302 d51036e1295 ">
+                                    
+                                    <p>Data loader for extension implementations.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1324" headers="d51036e1280 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1324 d51036e1285 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="26%" headers="d51036e1324 d51036e1290 ">
+                                    
+                                    <p><span class="bold">build_deploy_extension</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1324 d51036e1295 ">
+                                    
+                                    <p>Sample extension implementation.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1346" headers="d51036e1280 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1346 d51036e1285 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="26%" headers="d51036e1346 d51036e1290 ">
+                                    
+                                    <p><span class="bold">tax_configuration.spec</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1346 d51036e1295 ">
+                                    
+                                    <p>Sample extension implementation.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="25%" id="d51036e1368" headers="d51036e1280 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="20%" headers="d51036e1368 d51036e1285 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="26%" headers="d51036e1368 d51036e1290 ">
+                                    
+                                    <p><span class="bold">tax_configuration_data.csv</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1368 d51036e1295 ">
+                                    
+                                    <p>Sample extension implementation.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     
+                  </div>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_YKC_SFB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-423EEEF9-5A64-41BE-8A19-9D346F974621">Notification Sample
+                Programs</p>
+                     
+                     
+                     <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACDJEIF" title="This table lists all of the notification sample programs, their descriptions, and the shell scripts used to compile and run them.">Table 24-7</a> lists the notifications sample
+                programs. 
+                     </p>
+                     
+                     <div class="tblformalwide" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__CACDJEIF">
+                        <p class="titleintable">Table 24-7 ECE Sample Programs for
+                    Notifications</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="ECE Sample Programs for&#xA;                    Notifications" summary="This table lists all of the notification sample programs, their&#xA;                    descriptions, and the shell scripts used to compile and run them." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="24%" id="d51036e1414">
+                                Sample Program
+                            </th>
+                                 <th align="left" valign="bottom" width="21%" id="d51036e1419">
+                                ECC Script
+                            </th>
+                                 <th align="left" valign="bottom" width="25%" id="d51036e1424">
+                                Shell Script
+                            </th>
+                                 <th align="left" valign="bottom" width="29%" id="d51036e1429">
+                                Description
+                            </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="24%" id="d51036e1436" headers="d51036e1414 ">
+                                    
+                                    <p>SampleDurableJmsClient</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="21%" headers="d51036e1436 d51036e1419 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1436 d51036e1424 ">
+                                    
+                                    <p><span class="bold">sample_durable_jms_client.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1436 d51036e1429 ">
+                                    
+                                    <p>Simulates a durable JMS client.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="24%" id="d51036e1458" headers="d51036e1414 ">
+                                    
+                                    <p>SampleJmsClient</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="21%" headers="d51036e1458 d51036e1419 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1458 d51036e1424 ">
+                                    
+                                    <p><span class="bold">sample_jms_client.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1458 d51036e1429 ">
+                                    
+                                    <p>Simulates a JMS client.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="24%" id="d51036e1480" headers="d51036e1414 ">
+                                    
+                                    <p>SampleJmsServer</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="21%" headers="d51036e1480 d51036e1419 ">
+                                    
+                                    <p>-</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d51036e1480 d51036e1424 ">
+                                    
+                                    <p><span class="bold">sample_jms_server.sh</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="29%" headers="d51036e1480 d51036e1429 ">
+                                    
+                                    <p>Simulates a JMS server.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     
+                  </div>
+                  <div class="section" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__SECTION_ZWY_VJB_KNB">
+                     <p class="subhead2" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__GUID-399D3372-D3AC-446F-8F31-CB9B6B95E1A9">Custom Plug-In Sample Programs</p>
+                     
+                     
+                  </div>
+                  <p><a href="ece-sample-programs2.html#GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__TABLE_LFZ_GJB_KNB" title="This table lists all of the custom plug-in sample programs, their descriptions, and the shell scripts used to compile and run them.">Table 24-8</a> lists the custom plug-in sample programs.
+                  </p>
+                  <div class="tblformal" id="GUID-0A095294-BE30-46E5-A06D-63A994F32CC0__TABLE_LFZ_GJB_KNB">
+                     <p class="titleintable">Table 24-8 ECE Sample Programs for Custom Plug-In</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="ECE Sample Programs for Custom Plug-In" summary="This table lists all of the custom plug-in sample programs, their descriptions,&#xA;                and the shell scripts used to compile and run them." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th id="d51036e1525" align="left" valign="bottom">Sample Program</th>
+                              <th id="d51036e1527" align="left" valign="bottom">ECC Script</th>
+                              <th id="d51036e1529" align="left" valign="bottom">Shell Script</th>
+                              <th id="d51036e1531" align="left" valign="bottom">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td id="d51036e1535" align="left" valign="top" headers="d51036e1525 ">
+                                 
+                                 <p>SampleRatedEventFormatterCustomPlugin</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e1535 d51036e1527 ">
+                                 
+                                 <p>-</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e1535 d51036e1529 ">
+                                 
+                                 <p><span class="bold">build_deploy_plugin.sh</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e1535 d51036e1531 ">
+                                 
+                                 <p>Writes rated events into CDR records.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" id="d51036e1557" headers="d51036e1525 ">
+                                 
+                                 <p>SampleRatedEventFormatterKafkaCustomPlugin</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e1557 d51036e1527 ">
+                                 
+                                 <p>-</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e1557 d51036e1529 ">
+                                 
+                                 <p><span class="bold">build_deploy_plugin.sh</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" headers="d51036e1557 d51036e1531 ">
+                                 
+                                 <p>Writes fully rated events into a JSON file that is published to Kafka
+                                topics.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div><a id="BRMCH278"></a><a id="BRMCH278"></a><div class="props_rev_3"><a id="GUID-28E69648-67FB-45DB-BC8C-F7F3CB2CD7D1" name="GUID-28E69648-67FB-45DB-BC8C-F7F3CB2CD7D1"></a><h3 id="BRMCH-GUID-28E69648-67FB-45DB-BC8C-F7F3CB2CD7D1" class="sect3">Compiling and Running the Sample Programs</h3>
+               <div>
+                  <p>You compile and run a sample program with the shell script provided for that sample
+            program.</p>
+                  <p>To compile and run a sample program:</p>
+                  <ol>
+                     <li>
+                        <p>Open the <span class="italic">ECE_home</span><span class="bold">/config/eceTopology.conf</span> file.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Uncomment the line where the <span class="bold">sdkCustomerLoader</span> node is defined.
+                        </p>
+                        <p>You are required to uncomment this line to be able to run the SDK sample programs.</p>
+                        <div class="infobox-caution" id="GUID-28E69648-67FB-45DB-BC8C-F7F3CB2CD7D1__GUID-3A4ACC67-7C6C-419F-AE1C-72B98D43F4A7">
+                           <p class="notep1">Caution:</p>
+                           <p>Do <span class="italic">not</span> run the <span class="bold">customerLoader</span> utility without the <span class="bold">-incremental</span> parameter in a production environment.
+                           </p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Go to the ECE server <span class="bold">bin</span> directory:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">cd </span><span class="italic">ECE_home</span><span class="bold">/bin</span></pre></li>
+                     <li>
+                        <p>Load the ECE runtime environment:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">./ecc 'load </span><span class="bold">sdk_production_loader.ecc'</span></pre></li>
+                     <li>
+                        <p>Go to the ECE SDK <span class="bold">bin</span> subdirectory that contains the shell script for
+                    compiling and running the sample program you want to run:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">cd </span><span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/</span><span class="italic">sample_program_directory</span></pre><p>where <span class="italic">sample_program_directory</span> is <span class="bold">extensions</span>, <span class="bold">notification</span>,
+                        <span class="bold">plugin</span>, <span class="bold">policy</span>, <span class="bold">query</span>, <span class="bold">update</span>, or <span class="bold">usage</span>.
+                    See <a href="ece-sample-programs2.html#GUID-5EC44610-25AD-4FFD-A539-58BA73809455__TABLE_SHT_T1B_KNB" title="This table shows the location of the ECE sample programs.">Table 24-1</a> for more information.
+                        </p>
+                        <p>For example, to compile and run the <span class="bold">sample_voice_session.sh</span> sample program (the sample program for sending a voice session usage request to ECE), you must be in the <span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/usage</span> directory.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Compile the sample program:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">sh ./</span><span class="italic">scriptname</span><span class="bold">.sh build</span></pre><p>You must compile the sample program once.</p>
+                        <p>For example, to compile the <span class="bold">sample_voice_session.sh</span> sample program, enter:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">sh ./sample_voice_session.sh build</span></pre></li>
+                     <li>
+                        
+                        <p>Run the sample program.</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">sh. /</span><span class="italic">scriptname</span><span class="bold">.sh run</span></pre>
+                        <p>Some programs require that you enter parameters. The <span class="bold">run</span>
+                    command output gives you information about what parameters are required. You can
+                    also run the command with no parameters to use default parameter values from the
+                    SDK scripts.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>When you are done with the sample program, shut down the ECE runtime environment:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ecc stop server</span></pre></li>
+                  </ol>
+               </div>
+            </div><a id="BRMCH281"></a><a id="BRMCH281"></a><div class="props_rev_3"><a id="GUID-B376AA25-3567-4096-857A-97F2B1ABF6BD" name="GUID-B376AA25-3567-4096-857A-97F2B1ABF6BD"></a><h3 id="BRMCH-GUID-B376AA25-3567-4096-857A-97F2B1ABF6BD" class="sect3">Example of SampleDebitRefundSession</h3>
+               <div>
+                  <p>The following shows an example of how to run the SampleDebitRefundSession sample
+            program.</p><pre class="pre codeblock"><code><span class="bold">sample_debit_refund_session.sh  build | run | defaultrun</span>  <span class="italic">userId</span>  <span class="italic">requestType</span>  <span class="italic">correlationId</span>  [<span class="italic">BALANCE_ELEMENT_ID</span><span class="bold">,</span><span class="italic">AMOUNT</span> <span class="italic">BALANCE_ELEMENT_ID</span><span class="bold">,</span><span class="italic">AMOUNT</span> ...]  [<span class="italic">TOTAL,IN,OUT</span> <span class="italic">TOTAL,IN,OUT</span> ...]</code></pre><p>where:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">build</span> compiles the related SDK source files.
+                        </p>
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">run</span> runs the SDK program (debit refund) according to the
+                    parameters you provide. You can supply the parameters in the command line or
+                    provide no parameters to run the program with default parameter values.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">defaultrun</span> builds and runs the SDK program. No parameters are
+                    required. The program uses the default parameter specified inside the shell
+                    script.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>The order of parameters are fixed and if one optional parameter is provided then
+                        <span class="italic">all values of other optional parameters</span> must be supplied.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="italic">requestType</span> is either DEBIT_AMOUNT, REFUND_AMOUNT, DEBIT_UNIT, or
+                    REFUND_UNIT.
+                        </p>
+                     </li>
+                     <li>
+                        <p>DEBIT_AMOUNT or REFUND_AMOUNT, BALANCE_ELEMENT_ID is the well-known ISO code for
+                    balance elements, such as 840 for US Dollars or 95 for Included Minutes.</p>
+                     </li>
+                     <li>
+                        <p>DEBIT_UNIT or REFUND_UNIT, TOTAL, IN, and OUT must be specified with numbers in MB
+                    (megabytes).</p>
+                     </li>
+                  </ul>
+                  <p>For example, the following command debits 10 USD and 25 Included Minutes:</p><pre class="oac_no_warn" dir="ltr">sample_debit_refund_session.sh run 650999777 DEBIT_AMOUNT CORR_ID 840,10 95,25</pre><p>This example command refunds 50 USD and 5 Included Minutes:</p><pre class="oac_no_warn" dir="ltr">sample_debit_refund_session.sh run 650999777 REFUND_AMOUNT CORR_ID 840,50 95,5</pre></div>
+            </div>
+            <div class="props_rev_3"><a id="GUID-79669E12-88BB-4CB8-BDC5-B61223245CA7" name="GUID-79669E12-88BB-4CB8-BDC5-B61223245CA7"></a><h3 id="BRMCH-GUID-79669E12-88BB-4CB8-BDC5-B61223245CA7" class="sect3">Compiling and Deploying
+        SampleRatedEventFormatterCustomPlugin</h3>
+               <div>
+                  <p>To compile and deploy the <span class="bold">SampleRatedEventFormatterCustomPlugin</span> sample
+            program:
+                  </p>
+                  <ol>
+                     <li>
+                        
+                        <p>Configure Rated Event Formatter by doing the following: </p>
+                        
+                        <ol type="a" id="GUID-79669E12-88BB-4CB8-BDC5-B61223245CA7__OL_AKJ_R5S_BTB">
+                           <li>
+                              
+                              <p>Access the ECE configuration MBeans in a JMX editor, such as
+                            JConsole. See <span class="q">"<a href="generating-cdrs-external-systems.html#GUID-D83C505E-DF57-49B1-9272-D9B06D1054F8">Accessing ECE Configuration MBeans</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand the <span class="bold">ECE Configuration</span> node.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">charging.ratedEventFormatters.</span><span class="italic">Instance_Name</span>, where
+                                <span class="italic">Instance_Name</span> is the name of the instance you want to
+                            configure such as ratedEventFormatter1.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Attributes</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set the <span class="bold">pluginType</span> attribute to
+                                <span class="bold">oracle.communication.brm.charging.sdk.plugin.SampleRatedEventFormatterKafkaCustomPlugin</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        <p>Go to the <span class="italic">ECE_home</span><span class="bold">/ocecesdk/bin/plugin</span> directory and then build the
+                    sample program:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">sh ./build_deploy_plugin.sh build </span><span class="bold">SampleRatedEventFormatterKafkaCustomPlugin</span></pre></li>
+                     <li>
+                        
+                        <p>Deploy the sample program:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">sh ./build_deploy_plugin.sh deploy </span><span class="bold">SampleRatedEventFormatterKafkaCustomPlugin</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Ensure that your Kafka Server is up and running.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create a topic in your Kafka Server for the rated events.</p>
+                        
+                        <p>For example, this command creates a Kafka topic named <span class="bold">RatedEvent</span>:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">bin/kafka-topics.sh --create --bootstrap-server</span> <span class="italic">kafkaHost</span><span class="bold">:</span><span class="italic">port</span> <span class="bold">--replication-factor 1 --partitions 1 --topic RatedEvents</span></pre>
+                        <p>where <span class="italic">kafkaHost</span> and <span class="italic">port</span> are the host and port that
+                    the Kafka client will connect to in a bootstrap Kafka cluster the first time it
+                    starts.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Wait until the entire configuration is ready and all components are up and
+                    running.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Perform usage, such as initiate, update, or terminate, for one of
+                    your customers.</p>
+                        
+                        <p>Rated events will be published to the Kafka topic in JSON format.
+                    Also, JSON information will be added to the <span class="bold">ratedEventFormatter1.log</span> file
+                    under the <span class="italic">ECE_home</span><span class="bold">/log</span> directory.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Confirm that the event was published to the Kafka topic by running
+                    the Kafka console consumer:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">bin/kafka-console-consumer.sh --bootstrap-server</span> <span class="italic">kafkaHost</span><span class="bold">:</span><span class="italic">port</span> <span class="bold">--topic RatedEvents</span></pre>
+                        </li>
+                     <li>
+                        <p>When you are done with the sample program, shut down the ECE runtime environment:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ecc stop server</span></pre></li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

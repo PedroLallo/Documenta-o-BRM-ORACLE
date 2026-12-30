@@ -1,0 +1,931 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Connecting ECE to a RADIUS Client">
+      <meta name="abstract" content="You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS Gateway for authenticating access requests, processing accounting requests from RADIUS clients, such as terminal servers or network access servers (NAS), and processing disconnect requests from the RADIUS server to RADIUS clients.">
+      <meta name="description" content="You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS Gateway for authenticating access requests, processing accounting requests from RADIUS clients, such as terminal servers or network access servers (NAS), and processing disconnect requests from the RADIUS server to RADIUS clients.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-DE2527A8-7F84-49EA-87C5-2C06B4F06C53">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS Gateway for authenticating access requests, processing accounting requests from RADIUS clients, such as terminal servers or network access servers (NAS), and processing disconnect requests from the RADIUS server to RADIUS clients.">
+      <meta name="description" content="You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS Gateway for authenticating access requests, processing accounting requests from RADIUS clients, such as terminal servers or network access servers (NAS), and processing disconnect requests from the RADIUS server to RADIUS clients.">
+      <title>Connecting ECE to a RADIUS Client</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="ECE Implementing Charging">
+      <meta property="og:description" content="You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS Gateway for authenticating access requests, processing accounting requests from RADIUS clients, such as terminal servers or network access servers (NAS), and processing disconnect requests from the RADIUS server to RADIUS clients.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="ECE Implementing Charging">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="ece-implementing-charging.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:50:20-07:00">
+      <meta name="dcterms.title" content="ECE Implementing Charging">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86247-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="connecting-ece-diameter-client1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-policy-driven-charging2.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CHARGING">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Connecting ECE to a RADIUS Client","description":"You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS Gateway for authenticating access requests, processing accounting requests from RADIUS clients, such as terminal servers or network access servers (NAS), and processing disconnect requests from the RADIUS server to RADIUS clients.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="connecting-ece-diameter-client1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-policy-driven-charging2.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-DE2527A8-7F84-49EA-87C5-2C06B4F06C53" name="GUID-DE2527A8-7F84-49EA-87C5-2C06B4F06C53"></a><a id="BRMCH578"></a><a id="BRMCH578"></a>
+         
+         <h2 id="BRMCH-GUID-DE2527A8-7F84-49EA-87C5-2C06B4F06C53" class="sect2"><span class="enumeration_chapter">21 </span>Connecting ECE to a RADIUS Client
+         </h2>
+         <div class="ind">
+            <div>
+               <p>You can use Oracle Communications Elastic Charging Engine (ECE) RADIUS
+        Gateway for authenticating access requests, processing accounting requests from RADIUS
+        clients, such as terminal servers or network access servers (NAS), and processing disconnect
+        requests from the RADIUS server to RADIUS clients.</p>
+               <p>For information about conformance with industry standards, see <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=BRMRP-GUID-B616AF71-E145-4506-A618-AC3352BB3F11" target="_blank">ECE RADIUS Gateway Protocol Implementation Conformance
+                    Statement</a></span>.
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="connecting-ece-radius-client1.html#GUID-B144AB79-EEFA-4095-AF6D-EA20886BAEB2">Overview of Authentication and Accounting Using RADIUS Gateway</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-EB99EACD-9345-47C8-A2DA-6DD6A83B36D1">About RADIUS Gateway Authentication</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-31325D93-87D5-4820-B68B-29B884F44A35">Loading Data Keys Extracted from BRM into ECE</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-5DD96473-7A25-42D8-ABB8-2CEF1E17F46F">Customizing the RADIUS Data Dictionary</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-3699B7B3-886A-48BF-A1F0-372B3B740550">Loading the RADIUS Mediation Specification Data</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-BE533AD7-3B31-4DCD-B4E6-5533F68A5F03">About Mapping RADIUS Network Attributes to Event Attributes</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-F132645D-8E98-4158-8F9A-30E5D1E9B3A7">About RADIUS Gateway Accounting</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE">About Accounting-Start and Accounting-Stop Requests</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8">About Accounting-On and Accounting-Off Requests</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7">About Accounting-Interim-Update Requests</a></li>
+                  <li><a href="connecting-ece-radius-client1.html#GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE">About RADIUS Gateway Disconnection</a></li>
+               </ul>
+            </div><a id="BRMCH579"></a><a id="BRMCH579"></a><div class="props_rev_3"><a id="GUID-B144AB79-EEFA-4095-AF6D-EA20886BAEB2" name="GUID-B144AB79-EEFA-4095-AF6D-EA20886BAEB2"></a><h3 id="BRMCH-GUID-B144AB79-EEFA-4095-AF6D-EA20886BAEB2" class="sect3">Overview of Authentication and Accounting Using RADIUS Gateway</h3>
+               <div>
+                  <p>You use RADIUS Gateway for authenticating access requests and processing accounting requests for online charging when your customers use your terminal server or NAS to connect to ECE. RADIUS Gateway does the following when it receives a request from the RADIUS client:</p>
+                  <ol>
+                     <li>
+                        <p>Translates the request into an ECE request.</p>
+                     </li>
+                     <li>
+                        <p>Submits the ECE request to the ECE server.</p>
+                     </li>
+                     <li>
+                        <p>Receives the ECE response from the ECE server and translates it into a RADIUS message response.</p>
+                     </li>
+                     <li>
+                        <p>Sends the RADIUS message response to the RADIUS client.</p>
+                     </li>
+                  </ol>
+                  <p>The following steps summarize how to set up ECE for authentication and accounting using RADIUS Gateway:</p>
+                  <ol>
+                     <li>
+                        <p>Add additional RADIUS Gateway nodes required for your topology and configure each instance.</p>
+                     </li>
+                     <li>
+                        <p>(Optional) Customize the RADIUS data dictionary to include custom vendor-specific attributes.</p>
+                     </li>
+                     <li>
+                        <p>Load your event definitions from PDC into ECE. </p>
+                     </li>
+                     <li>
+                        <p>Load customer data and data keys from BRM into ECE. </p>
+                     </li>
+                     <li>
+                        <p>Load the RADIUS mediation specification data.</p>
+                     </li>
+                     <li>
+                        <p>Map RADIUS network attributes to event attributes.</p>
+                     </li>
+                     <li>
+                        <p>Start the RADIUS Gateway nodes.</p>
+                        <p>When the RADIUS Gateway nodes start, they automatically join the Coherence cluster gaining access to ECE caches and invocation services that it uses to send requests to ECE.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMCH580"></a><a id="BRMCH580"></a><div class="props_rev_3"><a id="GUID-EB99EACD-9345-47C8-A2DA-6DD6A83B36D1" name="GUID-EB99EACD-9345-47C8-A2DA-6DD6A83B36D1"></a><h3 id="BRMCH-GUID-EB99EACD-9345-47C8-A2DA-6DD6A83B36D1" class="sect3">About RADIUS Gateway Authentication</h3>
+               <div>
+                  <p>RADIUS Gateway supports the following authentication mechanisms for querying the ECE server and authenticating access requests:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Password Authentication Protocol (PAP).</span> An authentication protocol that uses the user name and password to validate users. See <span class="q">"<a href="connecting-ece-radius-client1.html#GUID-A8BD850A-0CDF-447C-9A7A-43FB9634FF67">Authenticating Access Requests by Using PAP</a>"</span> for more information on how RADIUS Gateway performs the PAP authentication.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Challenge Handshake Authentication Protocol (CHAP).</span> An authentication protocol that authenticates a user to a network entity; for example, the Web. This protocol ensures that the server sends a challenge to the RADIUS client after the RADIUS client establishes a network connection to access the Web server. See <span class="q">"<a href="connecting-ece-radius-client1.html#GUID-6F3EEDCA-B17A-4D34-B79E-C951C3322413">Authenticating Access Requests by Using CHAP</a>"</span> for more information on how RADIUS Gateway performs the CHAP authentication.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Extensible Authentication Protocol (EAP).</span> An authentication protocol that supports multiple authentication mechanisms for authenticating network access; for example, EAP-Message Digest 5 (MD5). See <span class="q">"<a href="connecting-ece-radius-client1.html#GUID-71D79F81-D3CC-486E-B986-2808FB17306E">Authenticating Access Requests by Using EAP</a>"</span> for more information on how RADIUS Gateway performs the EAP authentication.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMCH561"></a><a id="BRMCH581"></a><a id="BRMCH561"></a><a id="BRMCH581"></a><div class="props_rev_3"><a id="GUID-A8BD850A-0CDF-447C-9A7A-43FB9634FF67" name="GUID-A8BD850A-0CDF-447C-9A7A-43FB9634FF67"></a><h4 id="BRMCH-GUID-A8BD850A-0CDF-447C-9A7A-43FB9634FF67" class="sect4">Authenticating Access Requests by Using PAP</h4>
+                  <div>
+                     <p>You use PAP to authenticate access requests based on the clear-text user name and user password. Only Access-Request requests are considered for PAP authentication: other messages are ignored. The PAP authentication is performed based on the User-Name and User-Password AVP values in the Access-Request request.</p>
+                     <p>The PAP authentication process is as follows:</p>
+                     <ol>
+                        <li>
+                           <p>RADIUS Gateway receives the Access-Request request from the RADIUS client.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway authenticates the RADIUS client using the <span class="bold">sharedsecret</span> password that you provided during installation.
+                           </p>
+                           <div class="infoboxnote" id="GUID-A8BD850A-0CDF-447C-9A7A-43FB9634FF67__GUID-EE538083-106F-4F41-980D-DF0E86D4FBCE">
+                              <p class="notep1">Note:</p>
+                              <p>If RADIUS clients are represented by using an IP address range, ensure that all the RADIUS clients within the IP address range use the same <span class="bold">sharedsecret</span> password.
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway translates the Access-Request request into an ECE query.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway sends the query with the User-Name AVP value to the ECE server to validate the user name.</p>
+                        </li>
+                        <li>
+                           <p>If the user name is not found in the ECE server, the ECE server returns a failed response. RADIUS Gateway translates the failed response into the <span class="bold">Access-Reject</span> message and returns it to the RADIUS client.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If a match for the user name is found, RADIUS Gateway sends a query with the User-Password AVP value in the request to the ECE server to validate the user password.</p>
+                        </li>
+                        <li>
+                           <p>The ECE server returns a password. If the password is encrypted, RADIUS Gateway decrypts the password using a data key loaded from BRM before validating the user password. The data key to be used is identified using the key ID in the password returned by the ECE server.</p>
+                        </li>
+                        <li>
+                           <p>If the user password in the ECE server matches the User-Password AVP value in the query, the ECE server returns a success response. RADIUS Gateway translates the success response into the <span class="bold">Access-Accept</span> message and returns it to the RADIUS client.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If the user password does not match, the ECE server returns a failed response. RADIUS Gateway translates the failed response into the <span class="bold">Access-Reject</span> message and returns it to the RADIUS client.
+                           </p>
+                        </li>
+                     </ol>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-A8BD850A-0CDF-447C-9A7A-43FB9634FF67__GUID-8250EACD-755B-4D3A-A735-CFE2FA4598C2">Sample Access-Request Request for PAP Authentication</p>
+                     </div><pre class="oac_no_warn" dir="ltr"> Code: Access-Request(1)
+  Identifier: 0
+  Length: 120
+  Authenticator: 0x7D564C041FD183A4DBA037E03E3244F3
+  User-Name: alias#1006
+  User-Password: 0x41FD183A4335037E03E3244F3123123
+  NAS-IP-Address: 128.1.2.3
+  NAS-Port-Type: 1034
+  Service-Type: 2</pre></div>
+               </div><a id="BRMCH563"></a><a id="BRMCH582"></a><a id="BRMCH563"></a><a id="BRMCH582"></a><div class="props_rev_3"><a id="GUID-6F3EEDCA-B17A-4D34-B79E-C951C3322413" name="GUID-6F3EEDCA-B17A-4D34-B79E-C951C3322413"></a><h4 id="BRMCH-GUID-6F3EEDCA-B17A-4D34-B79E-C951C3322413" class="sect4">Authenticating Access Requests by Using CHAP</h4>
+                  <div>
+                     <p>You use CHAP to authenticate access requests by validating the identity of the RADIUS client using Access-Challenge messages. The CHAP authentication is performed based on the CHAP-Password and CHAP-Challenge AVP values in the Access-Request request. RADIUS Gateway uses the State AVP value in the Access-Request request or the <span class="bold">noOfChallenges</span> value that you configured in ECE to carry out the number of Access-Challenge messages for a given authentication session.
+                     </p>
+                     <p>At any time in a given authentication session, RADIUS Gateway can also request the RADIUS client to send an Access-Challenge message. The CHAP authentication uses encrypted passwords for authentication and the Access-Challenge message can be requested for authentication by RADIUS Gateway at any time. Therefore, the CHAP authentication process is considered more secure than the PAP authentication process.</p>
+                     <p>The CHAP authentication process is as follows:</p>
+                     <ol>
+                        <li>
+                           <p>The RADIUS client encrypts a clear-text user password by using the CHAP identifier and CHAP-Challenge AVP value and sends it in the CHAP-Password AVP in an Access-Request request.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway authenticates the RADIUS client using the <span class="bold">sharedsecret</span> password that you provided during installation.
+                           </p>
+                           <div class="infoboxnote" id="GUID-6F3EEDCA-B17A-4D34-B79E-C951C3322413__GUID-B425A3E3-D1BD-43E5-8F5C-3D9D147A7ED3">
+                              <p class="notep1">Note:</p>
+                              <p>If RADIUS clients are represented by using an IP address range, ensure that all the RADIUS clients within the IP address range use the same <span class="bold">sharedsecret</span> password.
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway translates the Access-Request request into an ECE query.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway sends the query with the User-Name AVP value to the ECE server to validate the user name.</p>
+                        </li>
+                        <li>
+                           <p>If the user name is not found in the ECE server, the ECE server returns a failed response. RADIUS Gateway translates the failed response into the <span class="bold">Access-Reject</span> message and returns it to the RADIUS client.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If a match for the user name is found, the ECE server returns the password associated with the user name. If the password is encrypted, RADIUS Gateway decrypts the password into a clear-text password using the data key loaded from BRM before validating the password. The data key to be used is identified using the key ID in the password returned by the ECE server.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway generates an MD5 hash value using the password, CHAP-Challenge AVP, and CHAP identifier (which is the first byte of the CHAP-Password AVP), and compares it with the CHAP-Password AVP value in the Access-Request request.</p>
+                        </li>
+                        <li>
+                           <p>If the values do not match, RADIUS Gateway returns a failed response. RADIUS Gateway returns an Access-Reject message to the RADIUS client.</p>
+                        </li>
+                        <li>
+                           <p>If the MD5 hash value and the CHAP-Password AVP value match, RADIUS Gateway returns a success response.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway sends an Access-Challenge message to the RADIUS client.</p>
+                           <p>RADIUS Gateway uses the State AVP value in the Access-Request request to determine the number of Access-Challenge messages to be sent to the RADIUS client. For example, if the State AVP value is 0, RADIUS Gateway directly returns the Access-Accept message. If the State AVP value is 1, RADIUS Gateway sends only one Access-Challenge message to the RADIUS client.</p>
+                        </li>
+                        <li>
+                           <p>If the State AVP value is null or if the value is not set, RADIUS Gateway calculates a random number between one and the maximum number of challenges configured in ECE and sends the Access-Challenge messages to the RADIUS client.</p>
+                        </li>
+                        <li>
+                           <p>The RADIUS client responds with a value calculated through the MD5 hash function.</p>
+                        </li>
+                        <li>
+                           <p>RADIUS Gateway checks the response against its calculation of the expected hash value.</p>
+                        </li>
+                        <li>
+                           <p>If the values match, RADIUS Gateway repeats the Access-Challenge messages based on the State AVP value or the number calculated by RADIUS Gateway.</p>
+                        </li>
+                        <li>
+                           <p>If the values do not match, RADIUS Gateway returns an Access-Reject message to the RADIUS client.</p>
+                        </li>
+                     </ol>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-6F3EEDCA-B17A-4D34-B79E-C951C3322413__GUID-6F84F51B-D11E-4BBC-83AF-C40821B5D5FF">Sample Access-Request Request for CHAP Authentication</p>
+                     </div><pre class="oac_no_warn" dir="ltr"> Code: Access-Request(1)
+  Identifier: 0
+  Length: 144
+  Authenticator: 0x7D564C041FD183A4DBA037E03E3244F3
+  CHAP-Password: 0x423423432412ADA123CC1123124123
+  Chap-Challenge="0xFBFCE5676F94433682718EF97F8AB24900"
+  NAS-IP-Address: 127.0.0.8
+  State: 0
+  NAS-Port-Type: 1816
+  Service-Type: 2</pre></div>
+               </div><a id="BRMCH565"></a><a id="BRMCH583"></a><a id="BRMCH565"></a><a id="BRMCH583"></a><div class="props_rev_3"><a id="GUID-71D79F81-D3CC-486E-B986-2808FB17306E" name="GUID-71D79F81-D3CC-486E-B986-2808FB17306E"></a><h4 id="BRMCH-GUID-71D79F81-D3CC-486E-B986-2808FB17306E" class="sect4">Authenticating Access Requests by Using EAP</h4>
+                  <div>
+                     <p>You use EAP to authenticate users using different authentication mechanisms. EAP includes password-based authentication methods and secure certificate-based authentication methods. The EAP authentication is performed based on the EAP-Message AVP value in the Access-Request request. RADIUS Gateway supports the following EAP authentication methods:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">EAP-Tunneled Transport Layer Security (TTLS).</span> Authentication between RADIUS Gateway and the RADIUS client uses a secured connection in two phases. In the first phase, RADIUS Gateway and the RADIUS client exchange authentication certificates for establishing the secured connection. In the second phase, RADIUS Gateway authenticates the RADIUS client by using different authentication mechanisms, such as EAP-PAP, EAP-CHAP, and EAP-MD5. These authentication mechanisms use the attributes in the Access-Request request to perform the authentication. You can also configure a custom EAP authentication mechanism by using the RADIUS Gateway extension points. 
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="bold">EAP-Non-TTLS.</span> Authentication between RADIUS Gateway and the RADIUS client uses a configured list of EAP authentication mechanisms. The EAP-Non-TTLS authentication process is as follows:
+                           </p>
+                           <ol>
+                              <li>
+                                 <p>RADIUS Gateway performs a standard check on the Access-Request request received from the RADIUS client.</p>
+                              </li>
+                              <li>
+                                 <p>RADIUS Gateway sends the EAP-Type AVP in the Access-Challenge message that contains the value corresponding to the first EAP type configured.</p>
+                              </li>
+                              <li>
+                                 <p>If the RADIUS client returns NAK, RADIUS Gateway sends the next EAP type in the configured list in the Access-Challenge message. RADIUS Gateway continues this process until the RADIUS client responds with an Access-Accept message or until the end of the configured list is reached. In that case, RADIUS Gateway sends an Access-Reject message. </p>
+                              </li>
+                           </ol>
+                           <p>RADIUS Gateway, by default, supports only the EAP-MD5 authentication mechanism in the EAP-Non-TTLS method. To use a different authentication method, use the CustomAuth and CustomEAPChallenge extension points. The CustomEAPChallenge extension point sends the initial EAP challenge to the RADIUS client. The CustomAuth extension point performs the authentication and returns the authentication result. Based on the result received, RADIUS Gateway sends the appropriate RADIUS response to the RADIUS client. </p>
+                        </li>
+                     </ul>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-71D79F81-D3CC-486E-B986-2808FB17306E__GUID-2B58974A-83B6-49DF-93B7-5E6BBDA66E12">Sample Access-Request Request for EAP-MD5 Authentication</p>
+                     </div><pre class="oac_no_warn" dir="ltr"> Code: Access-Request(1)
+  Identifier: 0
+  Length: 120
+  Authenticator: 0x7D564C041FD183A4DBA037E03E3244F3
+  User-Name: BOB
+  NAS-IP-Address: 127.0.0.1
+  Calling-Station-Id: 02-00-00-00-00-01
+  Framed-MTU: 1400
+  NAS-Port-Type: 19
+  Connect-Info: CONNECT 11Mbps 802.11b
+  Service-Type: 2
+  EAP-Message: 0x0200000801424F42
+  Message-Authenticator: 0x4FB1186DDA9643CED0CD13D59ECD9D4E</pre></div>
+               </div>
+            </div><a id="BRMCH701"></a><a id="BRMCH701"></a><div class="props_rev_3"><a id="GUID-31325D93-87D5-4820-B68B-29B884F44A35" name="GUID-31325D93-87D5-4820-B68B-29B884F44A35"></a><h3 id="BRMCH-GUID-31325D93-87D5-4820-B68B-29B884F44A35" class="sect3">Loading Data Keys Extracted from BRM into ECE</h3>
+               <div>
+                  <p>As part of the initial load of customer data into ECE, Customer Updater loads data keys into ECE. When RADIUS Gateway is started, the data keys are decrypted using the BRM root key in the Oracle wallet file and stored in the memory with a data key ID for each data key. These data keys are used for decrypting the passwords in authentication responses from ECE.</p>
+                  <p>When you add or modify a data key in BRM, you must load the newly added or modified data key extracted from BRM into ECE.</p>
+                  <p>To load data keys extracted from BRM into ECE:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-BB8AD0F4-79AF-4E9D-9B05-BD27C40A5E1B">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">UpdateEventhandler</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">Update</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">Operations</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Select <span class="bold">updateDataKeys</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Click the <span class="bold">updateDataKeys</span> button.
+                        </p>
+                        <p>The newly added or modified data keys extracted from BRM are loaded into ECE.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMCH845"></a><a id="BRMCH845"></a><div class="props_rev_3"><a id="GUID-5DD96473-7A25-42D8-ABB8-2CEF1E17F46F" name="GUID-5DD96473-7A25-42D8-ABB8-2CEF1E17F46F"></a><h3 id="BRMCH-GUID-5DD96473-7A25-42D8-ABB8-2CEF1E17F46F" class="sect3">Customizing the RADIUS Data Dictionary</h3>
+               <div>
+                  <p>This section covers customizing the RADIUS data dictionary.</p>
+               </div><a id="BRMCH846"></a><a id="BRMCH846"></a><div class="props_rev_3"><a id="GUID-34B0932A-E0CF-4AA9-AE84-30BC8FAEA6D7" name="GUID-34B0932A-E0CF-4AA9-AE84-30BC8FAEA6D7"></a><h4 id="BRMCH-GUID-34B0932A-E0CF-4AA9-AE84-30BC8FAEA6D7" class="sect4">About the RADIUS Data Dictionary</h4>
+                  <div>
+                     <p>The data dictionary includes a list of AVPs that are used by RADIUS Gateway to perform authentication and accounting operations. The RADIUS data dictionary contains the standard AVPs that are prescribed in RADIUS Request for Comments (RFC) 2865, 2866, and 2869, and also some sample vendor-specific attributes. You can use the sample vendor-specific attributes as a template for adding custom vendor-specific attributes. The default location of the RADIUS data dictionary file is <span class="italic">ECE_home</span><span class="bold">/config/radius/radiusDictionary.xml</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-34B0932A-E0CF-4AA9-AE84-30BC8FAEA6D7__GUID-CFFDC0BB-08BA-4054-9CEF-EB2BE6668BF9">
+                        <p class="notep1">Note:</p>
+                        <p>Do not remove, rename, or move the RADIUS data dictionary file to a different location.</p>
+                     </div>
+                  </div>
+               </div><a id="BRMCH847"></a><a id="BRMCH847"></a><div class="sect3"><a id="GUID-E069BE87-88AB-4342-89D8-CCC3D43AF6BF" name="GUID-E069BE87-88AB-4342-89D8-CCC3D43AF6BF"></a><h4 id="BRMCH-GUID-E069BE87-88AB-4342-89D8-CCC3D43AF6BF" class="sect4">Creating a Custom Data Dictionary</h4>
+                  <div>
+                     <p>You can create a custom data dictionary file by using the <span class="italic">ECE_home</span><span class="bold">/config/radius/radiusDictionary.xml</span> file as a template. The default location for your custom data dictionary file is <span class="italic">ECE_home</span><span class="bold">/config/radius/custom/</span><span class="italic">dictionary_file</span>, where <span class="italic">dictionary_file</span> is the name of your custom data dictionary file. You can add new vendor-specific attributes to your custom data dictionary file. See <span class="q">"<a href="connecting-ece-radius-client1.html#GUID-FB742FE1-06BD-4B91-AF09-3E524104949F">Adding Custom Vendor-Specific Attributes</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMCH848"></a><a id="BRMCH848"></a><div class="props_rev_3"><a id="GUID-9CA821BB-1F2A-4588-BC24-FECFC5E08906" name="GUID-9CA821BB-1F2A-4588-BC24-FECFC5E08906"></a><h4 id="BRMCH-GUID-9CA821BB-1F2A-4588-BC24-FECFC5E08906" class="sect4">Selecting a RADIUS Data Dictionary When Using Different NAS Vendors</h4>
+                  <div>
+                     <p>If you must use NAS servers from multiple vendors, you have the following options:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If your NAS is RFC 2865 compliant, you can use the RFC2865 data dictionary. This is the preferred solution. Update the dictionary file with any vendor-specific attributes associated with the NAS. </p>
+                        </li>
+                        <li>
+                           <p>If your NAS is not RFC 2865 compliant, you can use the RADIUS data dictionary files for adding vendor-specific attributes. See <span class="q">"<a href="connecting-ece-radius-client1.html#GUID-FB742FE1-06BD-4B91-AF09-3E524104949F">Adding Custom Vendor-Specific Attributes</a>"</span> for more information.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMCH850"></a><a id="BRMCH849"></a><a id="BRMCH850"></a><a id="BRMCH849"></a><div class="sect3"><a id="GUID-FB742FE1-06BD-4B91-AF09-3E524104949F" name="GUID-FB742FE1-06BD-4B91-AF09-3E524104949F"></a><h4 id="BRMCH-GUID-FB742FE1-06BD-4B91-AF09-3E524104949F" class="sect4">Adding Custom Vendor-Specific Attributes</h4>
+                  <div>
+                     <p>In special cases, where you are using NAS servers from multiple vendors, you must add the vendor attribute and code in your custom data dictionary file. </p>
+                     <p>The syntax for adding a vendor-specific attribute is:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;<span class="bold">dictionary schemaLocation= "radiusDictionary.xsd"</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;<span class="bold">vendor value="</span><span class="italic">vendor_ID</span><span class="bold">"name="</span><span class="italic">vendor_name</span><span class="bold">"/</span>&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/<span class="bold">attribute name</span><span class="bold">="</span><span class="italic">attribute_name</span><span class="bold">"</span> <span class="bold">vendor</span><span class="bold">="</span><span class="italic">vendor_name</span><span class="bold">"</span> <span class="bold">syntax</span><span class="bold">="</span><span class="italic">data_type</span><span class="bold">"</span> <span class="bold">code</span><span class="bold">="</span><span class="italic">attribute_ID</span><span class="bold">"/</span>&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;<span class="bold">/dictionary</span>&gt;</pre><p><a href="connecting-ece-radius-client1.html#GUID-FB742FE1-06BD-4B91-AF09-3E524104949F__CEGJFGGH" title="This table summarizes the similarities and differences between regular billing and trial billing.">Table 21-1</a> lists the vendor-specific attribute values and descriptions.
+                     </p>
+                     <div class="tblformal" id="GUID-FB742FE1-06BD-4B91-AF09-3E524104949F__CEGJFGGH">
+                        <p class="titleintable">Table 21-1 Vendor-Specific Attribute Values</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Vendor-Specific Attribute Values" summary="This table summarizes the similarities and differences between regular billing and trial billing." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="28%" id="d42438e664">Parameters</th>
+                                 <th align="left" valign="bottom" width="72%" id="d42438e667">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="28%" id="d42438e672" headers="d42438e664 ">
+                                    <p><span class="italic">vendor_ID</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="72%" headers="d42438e672 d42438e667 ">
+                                    <p>Number used to identify the NAS or gateway vendor. These numbers are assigned by the Internet Advisory Board (IAB). See your vendor's documentation for details.</p>
+                                    <p>Some common vendor identification numbers are:</p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>9 (Cisco)</p>
+                                       </li>
+                                       <li>
+                                          <p>10415 (3GPP)</p>
+                                       </li>
+                                       <li>
+                                          <p>2636 (Juniper)</p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="28%" id="d42438e692" headers="d42438e664 ">
+                                    <p><span class="italic">vendor_name</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="72%" headers="d42438e692 d42438e667 ">
+                                    <p>Name of the vendor.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="28%" id="d42438e700" headers="d42438e664 ">
+                                    <p><span class="italic">attribute_name</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="72%" headers="d42438e700 d42438e667 ">
+                                    <p>Name of the attribute. This must be unique.</p>
+                                    <p><span class="bold">Important: </span>Do not use the same attribute name as used in the default RADIUS data dictionary file. Using the same attribute name in the custom data dictionary file overrides the attribute values in the default RADIUS data dictionary file.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="28%" id="d42438e712" headers="d42438e664 ">
+                                    <p><span class="italic">attribute_ID</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="72%" headers="d42438e712 d42438e667 ">
+                                    <p>Identification number assigned to the attribute in the dictionary.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="28%" id="d42438e720" headers="d42438e664 ">
+                                    <p><span class="italic">data_type</span></p>
+                                 </td>
+                                 <td align="left" valign="top" width="72%" headers="d42438e720 d42438e667 ">
+                                    <p>Any one of the following data types:</p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">UnsignedInt</span></p>
+                                          <p>32-bit unsigned value in big endian order (high byte first).</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Integer</span></p>
+                                          <p>32-bit value in big endian order (high octet first).</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">String</span></p>
+                                          <p>0-253 octets</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Ipaddr</span></p>
+                                          <p>4 octets in network octet order</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Binary</span></p>
+                                          <p>0-254 octets</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Password</span></p>
+                                          <p>(n * 16) (&gt;= 16) octets. This field is encrypted according to the User-Password AVP in RFC 2865.</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Short</span></p>
+                                          <p>16-bit value</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">Octet</span></p>
+                                          <p>8-bit value</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">ifid</span></p>
+                                          <p>IPv6 interface ID</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">ipv6addr</span></p>
+                                          <p>IPv6 address</p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">date</span></p>
+                                          <p>Linux timestamp in seconds (since January 1, 1970 GMT)</p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMCH852"></a><a id="BRMCH851"></a><a id="BRMCH852"></a><a id="BRMCH851"></a><div class="props_rev_3"><a id="GUID-3699B7B3-886A-48BF-A1F0-372B3B740550" name="GUID-3699B7B3-886A-48BF-A1F0-372B3B740550"></a><h3 id="BRMCH-GUID-3699B7B3-886A-48BF-A1F0-372B3B740550" class="sect3">Loading the RADIUS Mediation Specification Data</h3>
+               <div>
+                  <p>RADIUS Gateway uses the RADIUS mediation specification data to determine which product and event type combination and network mapping applies to an incoming request from the RADIUS client.</p>
+                  <p>To load the RADIUS mediation specification data:</p>
+                  <ol>
+                     <li>
+                        <p>Create a mediation specification file or open the sample RADIUS mediation specification file.</p>
+                        <p>A sample mediation specification file
+                  (<span class="italic">ECE_home</span><span class="bold">/sample_data/config_data/specifications/ece_simple</span>) is
+               available.
+                        </p>
+                        <div class="infoboxnote" id="GUID-3699B7B3-886A-48BF-A1F0-372B3B740550__GUID-98BEE829-6A48-482E-9CDC-CEDAE982A5B9">
+                           <p class="notep1">Note:</p>
+                           <p>Create only one RADIUS mediation specification file to represent the mediation specification for RADIUS Gateway.</p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Load the pricing data from PDC into ECE.</p>
+                        <p>For every event definition, which contains charging operation types (for example, <span class="bold">Initiate</span>) loaded into ECE from PDC, ECE generates network mapping files.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Add a row (in the table) for each new product to be rated that specifies the following information:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">Service-Identifier AVP</span></p>
+                              <p>A unique identifier of the service. The Service-Identifier AVP value is sent by the RADIUS request. “null" is valid if the field is not expected to be present in the request.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">ProductType</span></p>
+                              <p>The product type that you have defined for the event in its associated request specification.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">EventType</span></p>
+                              <p>The event type that you have defined for the event in its associated request specification.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">Version</span></p>
+                              <p>The version number of the request specification that you want to apply to the event.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">ValidFrom</span></p>
+                              <p>A future date and time when you want RADIUS Gateway to recognize a newly deployed request specification.</p>
+                              <p>To have requests processed according to a new specification, you would enter:</p>
+                              <p><span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">T</span><span class="italic">hh</span><span class="bold">:</span><span class="italic">mm</span><span class="bold">:</span><span class="italic">ss</span> [<span class="italic">timezone</span>]
+                              </p>
+                              <p>If <span class="italic">timezone</span> is not specified, it defaults to <span class="bold">UTC</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">Network-Mapping-FileName</span></p>
+                              <p>The name of the network mapping file generated for the product and event combination.</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Open the <span class="italic">ECE_home</span><span class="bold">/config/management/migration-configuration.xml</span>
+               file.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Search the <span class="bold">configObjectsDataDirectory</span> parameter and copy the value. For example:
+                        </p><pre class="oac_no_warn" dir="ltr">configObjectsDataDirectory = <span class="italic">ECE_home</span>/sample_data/config_data</pre></li>
+                     <li>
+                        <p>Save the mediation specification file to that same directory.</p>
+                     </li>
+                     <li>
+                        <p>Load the file into the ECE server by running the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">start configLoader</span></pre><p>The utility loads the RADIUS mediation specification data to the ECE cluster. The <span class="bold">configLoader</span> utility uses the location in the <span class="bold">configdata</span> parameter for loading the data. As mediation specification files have same names, so any existing RADIUS mediation specification data in the ECE cluster is overwritten.
+                        </p>
+                     </li>
+                  </ol>
+                  <div class="example" id="GUID-3699B7B3-886A-48BF-A1F0-372B3B740550__CEGBDHEG">
+                     <p class="titleinexample">Example 21-1 Sample RADIUS Mediation Specification Entry</p>
+                     <pre class="oac_no_warn" dir="ltr">RadiusMediationTable {
+Service-Identifier| ProductType | EventType | Version |  ValidFrom |  Network-Mapping-FileName|
+ "1" | "TelcoGprs" | "EventDelayedSessionTelcoGprs" | 2.0 | "2010-12-31T12:01:01 PST" | "EventDelayedSessionTelcoGprs_TelcoGprs.xml" |
+}</pre></div>
+                  <p>When you load the RADIUS mediation specification data into the ECE cluster, RADIUS Gateway re-creates its in-memory usage-request builder map and uses the mapping definitions to send requests to ECE.</p>
+               </div>
+            </div><a id="BRMCH853"></a><a id="BRMCH853"></a><div class="props_rev_3"><a id="GUID-BE533AD7-3B31-4DCD-B4E6-5533F68A5F03" name="GUID-BE533AD7-3B31-4DCD-B4E6-5533F68A5F03"></a><h3 id="BRMCH-GUID-BE533AD7-3B31-4DCD-B4E6-5533F68A5F03" class="sect3">About Mapping RADIUS Network Attributes to Event Attributes</h3>
+               <div>
+                  <p>To process requests from RADIUS clients, you map network attributes from RADIUS clients to the corresponding event attributes in ECE. You do this by editing the network mapping file. When you load the pricing data from PDC into ECE, ECE generates the network mapping file for each product and event combination. Some default network mappings are already pre-configured in the files generated by ECE. You can update the default values in these files.</p>
+                  <p>RADIUS Gateway uses this mapping in ECE to process requests by dynamically mapping the values of the network attributes in the RADIUS request to the corresponding event attributes in ECE.</p>
+               </div><a id="BRMCH854"></a><a id="BRMCH854"></a><div class="props_rev_3"><a id="GUID-E0AE6EC6-2DE3-4E89-962C-6E4C074F6561" name="GUID-E0AE6EC6-2DE3-4E89-962C-6E4C074F6561"></a><h4 id="BRMCH-GUID-E0AE6EC6-2DE3-4E89-962C-6E4C074F6561" class="sect4">Mapping RADIUS Network Attributes to Event Attributes</h4>
+                  <div>
+                     <p>If you add or remove an event attribute from the event definition in PDC, you have to add or remove the corresponding network attributes in ECE. You do this by editing the network mapping file in ECE.</p>
+                     <p>Before you map the attributes, load the RADIUS mediation specification file. See <span class="q">"<a href="connecting-ece-radius-client1.html#GUID-3699B7B3-886A-48BF-A1F0-372B3B740550">Loading the RADIUS Mediation Specification Data</a>"</span> for more information.
+                     </p>
+                     <p>To map network attributes to event attributes:</p>
+                     <ol>
+                        <li>
+                           <p>Load the pricing data from PDC into ECE. </p>
+                           <p>Mapping files will be automatically generated when the pricing data is published from PDC to ECE.</p>
+                           <p>For every event definition, which contains charging operation types (for example,
+            <span class="bold">Initiate</span>) loaded into ECE from PDC, ECE generates the network mapping files. The
+          network mapping files are stored in the directory specified by the<span class="bold">
+            configObjectsDataDirectory</span> parameter in the
+            <span class="italic">ECE_home</span><span class="bold">/config/management/migration-configuration.xml</span> file
+                           </p>
+                           <p>A sample network mapping file is available in the
+            (<span class="italic">ECE_home</span><span class="bold">/sample_data/config_data/specifications/ece_end2end/network_mapping</span>)
+          directory. You can use this as a reference for mapping the attributes.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Open a network mapping file in a text editor.</p>
+                        </li>
+                        <li>
+                           <p>Ensure that the ORIGIN_NETWORK event attribute is added as a top-level attribute in the network mapping file.</p>
+                        </li>
+                        <li>
+                           <p>Map the network attributes to the event attributes by doing the following:</p>
+                           <ol type="a">
+                              <li>
+                                 <p>Search for the event attribute that you want to map to	 the network attribute.</p>
+                              </li>
+                              <li>
+                                 <p>Add the following entry:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">&lt;networkField&gt;</span><span class="italic">NetworkAttribute</span><span class="bold">&lt;/networkField&gt;</span></pre><p>where <span class="italic">NetworkAttribute</span> is the attribute of the requests received from RADIUS clients.
+                                 </p>
+                                 <p>For example:</p><pre class="oac_no_warn" dir="ltr">&lt;attributeMapping type="RadiusMediationEntries"&gt;
+     &lt;attribute&gt;
+       &lt;name&gt;TERMINATE_CAUSE&lt;/name&gt;
+      <span class="bold"> &lt;networkField&gt;Acct-Terminate-Cause&lt;/networkField&gt;</span>
+     &lt;/attribute&gt;
+   &lt;/attributeMapping&gt;</pre></li>
+                           </ol>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                           <div class="infoboxnote" id="GUID-E0AE6EC6-2DE3-4E89-962C-6E4C074F6561__GUID-8082F89C-8C03-4C4A-883F-51225A487E51">
+                              <p class="notep1">Note:</p>
+                              <p>Verify that the name of this network mapping file is specified in the RADIUS mediation specification file.</p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Load the network mapping data by doing one of the following: </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If RADIUS Gateway is running, run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">start configLoader loadNetworkMapping</span></pre></li>
+                              <li>
+                                 <p>If RADIUS Gateway is <span class="italic">not</span> running, run the following commands:
+                                 </p><pre class="oac_no_warn" dir="ltr"><span class="bold">start customerUpdater</span>
+<span class="bold">start radiusGateway</span></pre><p>The network mapping data is loaded into the ECE cluster. Any existing network mapping data available for the product and event specification in the ECE cluster is overwritten. ECE is now in a usage-processing state, where it can accept requests from RADIUS Gateway.</p>
+                              </li>
+                           </ul>
+                        </li>
+                     </ol>
+                     <p>When you load the network mapping into the ECE cluster, RADIUS Gateway re-creates its in-memory usage-request builder map and begins using the latest mapping definitions to send requests to ECE.</p>
+                  </div>
+               </div>
+            </div><a id="BRMCH584"></a><a id="BRMCH584"></a><div class="props_rev_3"><a id="GUID-F132645D-8E98-4158-8F9A-30E5D1E9B3A7" name="GUID-F132645D-8E98-4158-8F9A-30E5D1E9B3A7"></a><h3 id="BRMCH-GUID-F132645D-8E98-4158-8F9A-30E5D1E9B3A7" class="sect3">About RADIUS Gateway Accounting</h3>
+               <div>
+                  <p>RADIUS Gateway processes the accounting requests to track information about customer usage. For example, RADIUS Gateway tracks when customers log in to a network for using the services and when customers log out of the network. The information tracked by RADIUS Gateway is used for statistical purposes, network monitoring, and billing the customers based on the duration of the sessions or the type of services used.</p>
+                  <p>To track customer usage information, RADIUS Gateway uses the network mapping definitions in ECE and maps the accounting requests received from the RADIUS clients to the usage requests with the corresponding operation types configured in ECE.</p>
+                  <p>See the following topics for information on the different types of accounting requests received from the RADIUS clients:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><a href="connecting-ece-radius-client1.html#GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE">About Accounting-Start and Accounting-Stop Requests</a></p>
+                     </li>
+                     <li>
+                        <p><a href="connecting-ece-radius-client1.html#GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8">About Accounting-On and Accounting-Off Requests</a></p>
+                     </li>
+                     <li>
+                        <p><a href="connecting-ece-radius-client1.html#GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7">About Accounting-Interim-Update Requests</a></p>
+                     </li>
+                  </ul>
+                  <p>The RADIUS Gateway accounting process is as follows:</p>
+                  <ol>
+                     <li>
+                        <p>At the start of accounting or the start of a user session, the RADIUS client sends an accounting request to RADIUS Gateway. The Acct-Status-Type AVP value in the request indicates the start of accounting or start of a session for the user.</p>
+                     </li>
+                     <li>
+                        <p>RADIUS Gateway processes the request and records the information as either an accounting-on record or an accounting-start record in ECE, based on the accounting request received.</p>
+                     </li>
+                     <li>
+                        <p>RADIUS Gateway returns an Accounting-Response message to the RADIUS client to acknowledge the accounting-start or accounting-on request.</p>
+                     </li>
+                     <li>
+                        <p>While the session is active, the RADIUS client sends periodic updates on the data usage to RADIUS Gateway through accounting requests with the Acct-Status-Type AVP set to Interim-Update.</p>
+                     </li>
+                     <li>
+                        <p>RADIUS Gateway processes the requests and records the information as accounting-interim-update records in ECE.</p>
+                     </li>
+                     <li>
+                        <p>RADIUS Gateway returns Accounting-Response messages to the RADIUS client to acknowledge the interim-update requests.</p>
+                     </li>
+                     <li>
+                        <p>At the end of accounting or the end of the user session, the RADIUS client sends an accounting request that contains the Acct-Status-Type AVP value indicating the end of accounting or the end of the user session.</p>
+                     </li>
+                     <li>
+                        <p>RADIUS Gateway processes the request and records the information as either an accounting-off record or an accounting-stop record in ECE, based on the accounting request received.</p>
+                     </li>
+                     <li>
+                        <p>RADIUS Gateway returns an Accounting-Response message to the RADIUS client to acknowledge the accounting-off or accounting-stop request. At any time, if the RADIUS client does not receive an Accounting-Response message, it continues to send accounting requests until it receives a response.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMCH568"></a><a id="BRMCH569"></a><a id="BRMCH585"></a><a id="BRMCH568"></a><a id="BRMCH569"></a><a id="BRMCH585"></a><div class="props_rev_3"><a id="GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE" name="GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE"></a><h3 id="BRMCH-GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE" class="sect3">About Accounting-Start and Accounting-Stop Requests</h3>
+               <div>
+                  <p>When a client is configured to use RADIUS accounting, the RADIUS client sends an Accounting-Start request, which specifies the start of a session for delivering a service, and an Accounting-Stop request, which specifies the end of the session that was started for delivering a service, to RADIUS Gateway. The Accounting-Start request describes the type of service being delivered and the user who is using that service. The Accounting-Stop request describes the type of service that was delivered. The Accounting-Stop request might also contain statistics, such as elapsed time, input and output octets, or input and output messages. The RADIUS client uses the Acct-Status-Type AVP to specify the start of a session and to specify the end of a session.</p>
+                  <p>The following AVPs must be present in an Accounting-Start or Accounting-Stop request:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Acct-Session-Id</p>
+                        <div class="infoboxnote" id="GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE__GUID-7B93B313-805C-4BD4-B4A9-B44300DF4566">
+                           <p class="notep1">Note:</p>
+                           <p>The Accounting-Start and Accounting-Stop requests for a given session must have the same Acct-Session-Id AVP.</p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Acct-Status-Type</p>
+                     </li>
+                     <li>
+                        <p>NAS-IP-Address or NAS-Identifier</p>
+                     </li>
+                     <li>
+                        <p>User-Name</p>
+                     </li>
+                     <li>
+                        <p>The AVP that you configured to derive the service in ECE by using the <span class="bold">avpName</span> and <span class="bold">vendorId</span> parameters.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For an Accounting-Start request, the Acct-Status-Type AVP must be set to 1. When a RADIUS client sends the Accounting-Start request, the RADIUS client indicates that the user service session has started. When RADIUS Gateway receives the Accounting-Start request, RADIUS Gateway records the information contained in the request for billing purpose and returns the Accounting-Response message to the RADIUS client. </p>
+                  <p>For an Accounting-Stop request, the Acct-Status-Type AVP must be set to 2. When a RADIUS client sends the Accounting-Stop request, the RADIUS client indicates that the user service session has ended. When RADIUS Gateway receives the Accounting-Stop request, RADIUS Gateway records the information contained in the request for billing purposes and returns the Accounting-Response message to the RADIUS client.</p>
+                  <p>The RADIUS client continues to send the Accounting-Start or Accounting-Stop requests until it receives the Accounting-Response message.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE__GUID-CFD3C961-1E80-4DC9-8301-E8079F0B37AA">Sample Accounting-Start Request for Accounting</p>
+                  </div><pre class="oac_no_warn" dir="ltr">[Code: Accounting-Request(4)
+ Identifier: 0
+ Length: 94
+ Authenticator: 0x30303030303030303030303030303030
+ Acct-Session-Id: 123456
+ Acct-Status-Type: 1
+ NAS-Identifier: telco.org
+ User-Name: alias#5000
+ Service-Type: 1]
+Radius Response Packet 
+[Code: Accounting-Response(5)
+ Identifier: 0
+ Length: 20
+ Authenticator: 0x00000000000000000000000000000000]</pre><div class="section">
+                     <p class="subhead2" id="GUID-CA4705CB-AD89-4151-8DAD-30100FC5B5CE__GUID-2704C928-AC06-480E-A84C-BF06CDB31A27">Sample Accounting-Stop Request for Accounting</p>
+                  </div><pre class="oac_no_warn" dir="ltr">[Code: Accounting-Request(4)
+ Identifier: 1
+ Length: 87
+&nbsp;Authenticator: 0x30303030303030303030303030303030
+&nbsp;Acct-Session-Id: 123456
+&nbsp;Acct-Status-Type: 2
+&nbsp;Acct-Input-Octets: 10	
+&nbsp;Acct-Output-Octets: 18
+&nbsp;Acct-Session-Time: 200
+&nbsp;NAS-Identifier: telco.org
+&nbsp;User-Name: alias#5000
+&nbsp;Service-Type: 1]
+Radius Response Packet
+[Code: Accounting-Response(5)
+&nbsp;Identifier: 1
+&nbsp;Length: 20
+&nbsp;Authenticator: 0x00000000000000000000000000000000]</pre></div>
+            </div><a id="BRMCH571"></a><a id="BRMCH572"></a><a id="BRMCH586"></a><a id="BRMCH571"></a><a id="BRMCH572"></a><a id="BRMCH586"></a><div class="props_rev_3"><a id="GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8" name="GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8"></a><h3 id="BRMCH-GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8" class="sect3">About Accounting-On and Accounting-Off Requests</h3>
+               <div>
+                  <p>When a client is configured to use RADIUS accounting, the RADIUS client sends an Accounting-On request, which specifies the start of accounting, and an Accounting-Off request, which specifies the end of accounting, to RADIUS Gateway. The RADIUS client uses the Acct-Status-Type AVP to specify the start of accounting and to specify the end of accounting.</p>
+                  <p>The following AVPs must be present in an Accounting-On or Accounting-Off request:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Acct-Status-Type</p>
+                     </li>
+                     <li>
+                        <p>NAS-IP-Address or NAS-Identifier</p>
+                     </li>
+                     <li>
+                        <p>The AVP that you configured to derive the service in ECE by using the <span class="bold">avpName</span> and <span class="bold">vendorId</span> parameters.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For an Accounting-On request, the Acct-Status-Type AVP must be set to 7. When a
+            RADIUS client sends the Accounting-On request, the RADIUS client indicates that it is
+            ready for service. When RADIUS Gateway receives the Accounting-On request, RADIUS
+            Gateway closes or terminates any open accounting session associated with that RADIUS
+            client before the RADIUS client indicates that it is ready for service.</p>
+                  <p>For an Accounting-Off request, the Acct-Status-Type AVP must be set to 8. When a RADIUS client sends the Accounting-Off request, the RADIUS client indicates that it is going out of service. When RADIUS Gateway receives the Accounting-Off request, RADIUS Gateway closes or terminates all the open accounting sessions associated with that RADIUS client.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8__GUID-AE108855-9435-4891-9B6C-74652A0EC17D">Sample Accounting-On Request for Accounting</p>
+                  </div><pre class="oac_no_warn" dir="ltr">[Code: Accounting-Request(4)
+&nbsp;Identifier: 4
+&nbsp;Length: 68
+&nbsp;Authenticator: 0x30303030303030303030303030303030
+&nbsp;Acct-Session-Id: 131
+&nbsp;Acct-Status-Type: 7
+&nbsp;NAS-Identifier: telco.org
+&nbsp;User-Name: alias#5000
+&nbsp;Service-Type: 1
+[Code: Accounting-Response(5)
+&nbsp;Identifier: 4
+&nbsp;Length: 20
+&nbsp;Authenticator: 0x00000000000000000000000000000000]</pre><div class="section">
+                     <p class="subhead2" id="GUID-BDFC6275-337E-460B-B150-0EE5A1AFA7C8__GUID-2EF29AEF-815C-4756-96DC-540BA4BC2DF8">Sample Accounting-Off Request for Accounting</p>
+                  </div><pre class="oac_no_warn" dir="ltr">[Code: Accounting-Request(4)
+&nbsp;Identifier: 5
+&nbsp;Length: 68
+&nbsp;Authenticator: 0x30303030303030303030303030303030
+&nbsp;Acct-Session-Id: 131
+&nbsp;Acct-Status-Type: 8
+&nbsp;NAS-Identifier: telco.org
+&nbsp;User-Name: alias#5000
+&nbsp;Service-Type: 1
+Radius Response Packet
+[Code: Accounting-Response(5)
+&nbsp;Identifier: 5
+&nbsp;Length: 20
+&nbsp;Authenticator: 0x00000000000000000000000000000000]</pre></div>
+            </div><a id="BRMCH574"></a><a id="BRMCH587"></a><a id="BRMCH574"></a><a id="BRMCH587"></a><div class="props_rev_3"><a id="GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7" name="GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7"></a><h3 id="BRMCH-GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7" class="sect3">About Accounting-Interim-Update Requests</h3>
+               <div>
+                  <p>During a session, the RADIUS client periodically sends Accounting-Interim-Update requests, which specify the current session duration and current data usage, to RADIUS Gateway. The RADIUS client uses the Acct-Status-Type AVP to specify the interim update.</p>
+                  <p>The following AVPs must be present in an Accounting-Interim-Update request:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Acct-Session-Id</p>
+                        <div class="infoboxnote" id="GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7__GUID-9CD166F4-9F4B-4DC8-85CF-94AE1AA7806F">
+                           <p class="notep1">Note:</p>
+                           <p>The Accounting-Interim-Update requests for a given session must have the same Acct-Session-Id AVP.</p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Acct-Status-Type</p>
+                     </li>
+                     <li>
+                        <p>NAS-IP-Address or NAS-Identifier</p>
+                     </li>
+                     <li>
+                        <p>User-Name</p>
+                     </li>
+                     <li>
+                        <p>The AVP that you configured to derive the service in ECE by using the <span class="bold">avpName</span> and <span class="bold">vendorId</span> parameters.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>When periodic Accounting-Interim-Update requests are sent for the same active session, the identifier in each Accounting-Interim-Update request must be unique. If the identifier is the same, RADIUS Gateway considers only the first request received with that identifier and ignores other requests.</p>
+                  <p>For an Accounting-Interim-Update request, the Acct-Status-Type AVP must be set to 3. When a RADIUS client sends the Accounting-Interim-Update request, the RADIUS client indicates that the session is active. When RADIUS Gateway receives the Accounting-Interim-Update request, RADIUS Gateway records the information contained in the request for billing purposes and returns the Accounting-Response message to the RADIUS client.</p>
+                  <p>The RADIUS client continues to send Accounting-Interim-Update requests until it receives the Accounting-Response message.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-C2D4CD2F-2015-41CD-8EA4-04AB12A7EBC7__GUID-C1728412-EB10-4E14-9AEB-2E6694BD2414">Sample Accounting-Interim-Update Request for Accounting</p>
+                  </div><pre class="oac_no_warn" dir="ltr">[Code: Accounting-Request(4)
+&nbsp;Identifier: 0
+&nbsp;Length: 95
+&nbsp;Authenticator: 0x30303030303030303030303030303030
+&nbsp;Acct-Session-Id: 123456
+&nbsp;Acct-Status-Type: 3
+&nbsp;Acct-Input-Octets: 6
+&nbsp;Acct-Output-Octets: 10
+&nbsp;NAS-Identifier: telco.org
+&nbsp;User-Name: alias#5000
+&nbsp;Service-Type: 1]
+Radius Response Packet
+[Code: Accounting-Response(5)
+&nbsp;Identifier: 0
+&nbsp;Length: 20
+&nbsp;Authenticator:0x00000000000000000000000000000000]</pre></div>
+            </div>
+            <div class="props_rev_3"><a id="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE" name="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE"></a><h3 id="BRMCH-GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE" class="sect3">About RADIUS Gateway Disconnection</h3>
+               <div>
+                  <p>RADIUS Gateway processes disconnect requests to immediately end a customer's
+            usage session as follows:</p>
+                  <ol id="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE__OL_Q53_BDZ_QPB">
+                     <li>An administrator submits a disconnect request from the billing server. The request
+                includes attributes to identify the network access server (NAS), such as an Ethernet
+                router, to disconnect.</li>
+                     <li>RADIUS Gateway translates the request to a Disconnect-Request message, and sends it
+                to the NAS.</li>
+                     <li>The NAS processes the Disconnect-Request and does one of the following:
+                        <ol type="a" id="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE__OL_EZZ_ZDZ_QPB">
+                           <li>If the processing is successful, the NAS returns a Disconnect-ACK message to
+                        RADIUS Gateway and ends the session.</li>
+                           <li>If the processing is not successful, the NAS returns a Disconnect-NAK
+                        message to RADIUS Gateway and does not end the session.</li>
+                        </ol>
+                     </li>
+                     <li>If RADIUS Gateway does not receive a response, it will retransmit the
+                Disconnect-Request message until it does.</li>
+                  </ol>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE__GUID-B1562CF0-9AFD-4AD0-B881-9FBDBDD7F7D8">Sample Disconnect-Request Message</p>
+                     
+                     <pre class="oac_no_warn" dir="ltr"> Code: Disconnect-Request(40)
+  Identifier: 12345678
+  Length: 153
+  Authenticator: 1234567891234567
+  NAS-IP-Address: 192.0.2.1
+  User-Name: MaryRobbins
+  Acct-Terminate-Cause: 6</pre>
+                     </div>
+                  <p>This Disconnect-Request message contains termination cause 6, which indicates that an
+            administrator reset was the cause for the session's end.</p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE__GUID-BBF84508-45BA-4B8C-A51B-832B747CC78F">Sample Disconnect-ACK Message</p>
+                     
+                     <pre class="oac_no_warn" dir="ltr"> Code: Disconnect-ACK(41)
+  Identifier: 12345678
+  Length: 104
+  Authenticator: 9876543219876543
+  Acct-Terminate-Cause: 6</pre>
+                     </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-17E35A76-49AC-4641-9339-F07E4BE7A5EE__GUID-8C0E8418-18F6-4AFA-B441-41163AD46F76">Sample Disconnect-NAK Message</p>
+                     
+                     <pre class="oac_no_warn" dir="ltr"> Code: Disconnect-ACK(42)
+  Identifier: 12345678
+  Length: 97
+  Authenticator: 9876543219876543
+  Error-Cause: 402</pre>
+                     <p>This Disconnect-NAK message contains error code 402, which indicates that a required
+                attribute was missing from the Disconnect-Request message.</p>
+                     
+                     
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

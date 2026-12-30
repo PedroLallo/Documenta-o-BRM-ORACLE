@@ -1,0 +1,1421 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Using Web Services">
+      <meta name="abstract" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services. Web Services Manager supports SOAP Web services and is packaged as an integration pack.">
+      <meta name="description" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services. Web Services Manager supports SOAP Web services and is packaged as an integration pack.">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-F2431E0A-545D-4383-A984-08175BE8F9D1">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services. Web Services Manager supports SOAP Web services and is packaged as an integration pack.">
+      <meta name="description" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services. Web Services Manager supports SOAP Web services and is packaged as an integration pack.">
+      <title>Using Web Services</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Web Services Manager">
+      <meta property="og:description" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services. Web Services Manager supports SOAP Web services and is packaged as an integration pack.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Web Services Manager">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="web-services-manager.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T15:13:07-07:00">
+      <meta name="dcterms.title" content="Web Services Manager">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86215-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-web-services-manager1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="WEB-SERVICES">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Using Web Services","description":"Learn how to use Oracle Communications Billing and Revenue Management (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services. Web Services Manager supports SOAP Web services and is packaged as an integration pack.","datePublished":"2023-12-20 07:34:12 GMT","dateModified":"2024-09-11 22:15:53 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-web-services-manager1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Web Services Manager</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Using Web Services </li>
+            </ol>
+            <a id="GUID-F2431E0A-545D-4383-A984-08175BE8F9D1" name="GUID-F2431E0A-545D-4383-A984-08175BE8F9D1"></a><a id="BRMWS147"></a><a id="BRMWS147"></a>
+            
+            <h2 id="BRMWS-GUID-F2431E0A-545D-4383-A984-08175BE8F9D1" class="sect2"><span class="enumeration_chapter">1 </span>Using Web Services 
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to use Oracle Communications Billing and Revenue Management
+        (BRM) Web Services Manager, which enables BRM opcodes to be exposed through Web services.
+        Web Services Manager supports SOAP Web services and is packaged as an integration
+        pack.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="using-web-services1.html#GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3">About WSDL Files and BRM Opcodes</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-web-services1.html#GUID-8DED9CDB-9700-4868-92CA-568DD411FE2D">About Validating Input and Output XML Data</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-web-services1.html#GUID-0AA7AB48-ED41-4EA9-A956-F06A2E2712B8">About Developing and Testing Client Applications with Web Services Manager</a></p>
+                  </li>
+                  <li>
+                     <p><a href="using-web-services1.html#GUID-8D744D91-9578-485C-9639-0D76E5168685">Testing the Web Service</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-web-services1.html#GUID-C5A4F21E-8605-4512-A1BE-BD9932A8E0BF">Using Sample Web Services Programs</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-web-services1.html#GUID-57B7D933-8362-4FDF-942D-BBF53480E2C3">Example of Reading an Account Object in BRM Using Web Services</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-web-services1.html#GUID-7789F1E5-20A8-428E-9198-922696679DDC">About Data Masking in Web Services Responses</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMWS240"></a><a id="BRMWS241"></a><a id="BRMWS239"></a><a id="BRMWS240"></a><a id="BRMWS241"></a><a id="BRMWS239"></a><div class="sect2"><a id="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3" name="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3"></a><h3 id="BRMWS-GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3" class="sect3">About WSDL Files and BRM Opcodes</h3>
+               <div>
+                  <p>Web Services Manager exposes BRM opcodes as operations through different Web
+                        services. The Web services define the opcodes that can be called and the
+                        attributes to include. </p>
+                  <p>The Web service APIs are grouped by functional area. For example, the
+                                <span class="bold">BRMBillServices</span> Web service defines the billing Web service
+                        APIs, and the <span class="bold">BRMPymtServices</span> Web service defines the payment Web
+                        service APIs. Web Services Manager includes one WSDL file for each Web
+                        service.
+                  </p>
+                  <p>Web Services Manager contains two different types of WSDL files. One type is for Web
+                        services that support the payload as an XML string data type. The second
+                        type is for Web services that support the payload as an XML element data
+                        type. For example:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The <span class="bold">BRMBalService</span> Web service defines balances Web service APIs that take the payload as an XML string data type.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The <span class="bold">BRMBalService_v2</span> Web service defines balances Web service APIs that take the payload as an XML element data type.
+                        </p>
+                        <p>File names with a <span class="bold">_v2</span> suffix support the payload as an XML element data
+                                        type.
+                        </p>
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__GUID-0F6F8144-69C6-40E4-BB87-29E57B329704">
+                     <p class="notep1">Note:</p>
+                     <p>The WSDL and schema (XSD) files for Web services that support the payload as an XML
+                                string data type are included in the <span class="bold">infranetwebsvc.war</span> file.
+                                If you customize any Web services, copy the customized schema files
+                                and WSDL files to the <span class="bold">infranetwebsvc.war</span> file.
+                     </p>
+                  </div>
+                  <p>Web services that support the payload as an XML element data type describe the input
+                        in a well-defined structure. Any standards-compliant SOAP development
+                        application can generate a client stub.</p>
+                  <p><a href="using-web-services1.html#GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__BABFGAJC" title="This table describes the WSDL files">Table 1-1</a> describes the Web services
+                        included that take the payload as an XML string.
+                  </p>
+                  <div class="tblformal" id="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__BABFGAJC">
+                     <p class="titleintable">Table 1-1 Web Services Included in Web Services Manager that Take the Payload as an XML String</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Web Services Included in Web Services Manager that Take the Payload as an XML String" summary="This table describes the WSDL files" width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="31%" id="d679e132">Web Service Name</th>
+                              <th align="left" valign="bottom" width="69%" id="d679e135">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e140" headers="d679e132 ">
+                                 <p><span class="bold">BRMARServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e140 d679e135 ">
+                                 <p>Defines the accounts receivable Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_AR_ACCOUNT_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_BILL_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACCT_ACTION_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACCT_BAL_SUMMARY</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACCT_BILLS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_BAL_SUMMARY</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_BILL_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_ITEM_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_EVENT_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACTION_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_BILLS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_RESOURCE_AGGREGATION</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-CD82307C-B976-48D8-A422-01FFE6284C3A" target="_blank">Accounts Receivable FM
+                                        Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                more information. 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e196" headers="d679e132 ">
+                                 <p><span class="bold">BRMBalServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e196 d679e135 ">
+                                 <p>Defines the balances Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_BALANCES</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_BAL_GRP_AND_SVC</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_ACCT_BAL_GRP_AND_SVC</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_ACCT_BILLINFO</p>
+                                    </li>
+                                    <li>
+                                       
+                                       <p>PCM_OP_BAL_GET_ECE_BALANCES</p>
+                                       
+                                       <div class="infoboxnote" id="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__GUID-8E751E65-74EE-4EE7-B313-BDCB4FE02B04">
+                                          <p class="notep1">Note:</p>You must perform configuration steps before
+                                                  calling this opcode. See <span class="q">"<a href="using-web-services1.html#GUID-74E4D89C-D7BB-498D-9AAD-5C915C1DDA76">Configuring BRM to Use PCM_OP_BAL_GET_ECE_BALANCES</a>"</span>.
+                                       </div>
+                                       
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-41833E55-B3B0-4A84-8BBC-461E4A1F03CE" target="_blank">Balance FM Standard Opcodes</a>"</span> in <span class="italic">BRM
+                                                  Opcode Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e239" headers="d679e132 ">
+                                 <p><span class="bold">BRMBillServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e239 d679e135 ">
+                                 <p>Defines the billing Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_BILL_GET_ITEM_EVENT_CHARGE_DISCOUNT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_GROUP_MOVE_MEMBER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_MAKE_BILL_NOW</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_DEBIT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_GROUP_GET_PARENT</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-A9C0DF89-7028-4472-994A-7A2E78861DE6" target="_blank">Billing FM Standard Opcodes</a>"</span> in <span class="italic">BRM
+                                                  Opcode Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e273" headers="d679e132 ">
+                                 <p><span class="bold">BRMCollectionsServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e273 d679e135 ">
+                                 <p>Defines the collections Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_COLLECTIONS_SET_ACTION_STATUS</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-F404436D-5ACD-4F94-9D54-1C3E1C9E8DEE" target="_blank">Collections Manager
+                                                  FM Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e295" headers="d679e132 ">
+                                 <p><span class="bold">BRMCustcareServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e295 d679e135 ">
+                                 <p>Defines the customer care Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_CUSTCARE_MOVE_ACCT</p>
+                                    </li>
+                                 </ul>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e307" headers="d679e132 ">
+                                 <p><span class="bold">BRMCustServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e307 d679e135 ">
+                                 <p>Defines the customer Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_CUST_COMMIT_CUSTOMER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_MODIFY_CUSTOMER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_UPDATE_CUSTOMER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_UPDATE_SERVICES</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_DELETE_ACCT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_DELETE_PAYINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_CREATE_PROFILE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_MODIFY_PROFILE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_DELETE_PROFILE</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-10DC6B77-680D-4C8C-91FC-F95A02B8E574" target="_blank">Customer FM
+                                                  Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e353" headers="d679e132 ">
+                                 <p><span class="bold">BRMInvServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e353 d679e135 ">
+                                 <p>Defines the invoicing Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_INV_VIEW_INVOICE</p>
+                                    </li>
+                                 </ul>
+                                 <p><span class="bold">Important:</span> You must configure your client application to convert the invoice
+                                                  data received from the PCM_OP_INV_VIEW_INVOICE
+                                                  opcode into the appropriate format. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMJC-GUID-FF248CB0-19D4-4DAA-8D2E-BF7BEA5429BE" target="_blank">About Invoicing
+                                                  Output XML Data</a>"</span> in <span class="italic">BRM JCA Resource
+                                                  Adapter</span>.
+                                 </p>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-395AD631-0EAC-497E-9B15-C558EA679D71" target="_blank">Invoicing FM
+                                                  Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e387" headers="d679e132 ">
+                                 <p><span class="bold">BRMPymtServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e387 d679e135 ">
+                                 <p>Defines the payment Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_PYMT_COLLECT</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-FA3DC14F-A808-42CF-ABB8-E9015288DE5E" target="_blank">Payment FM Standard
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e409" headers="d679e132 ">
+                                 <p><span class="bold">BRMReadServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e409 d679e135 ">
+                                 <p>Defines the read Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_READ_FLDS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_READ_OBJ</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SEARCH</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-6C1A3F8C-9A88-43E5-9A9B-1DEA2F0346E7" target="_blank">LDAP Base
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="31%" id="d679e437" headers="d679e132 ">
+                                 <p><span class="bold">BRMSubscriptionServices</span></p>
+                              </td>
+                              <td align="left" valign="top" width="69%" headers="d679e437 d679e135 ">
+                                 <p>Defines the subscription Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_PRODUCT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_DISCOUNT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_SUBSCRIPTION</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CHANGE_DEAL</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_PURCHASE_DEAL</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_BUNDLE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_DISCOUNT_STATUS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_DISCOUNTINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_PRODINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_PRODUCT_STATUS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_TRANSFER_SUBSCRIPTION</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_GET_PURCHASED_OFFERINGS</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-74E12A77-6CC0-4FF6-8363-EBA23AB8ED4B" target="_blank">Subscription
+                                                  Management FM Standard Opcodes</a>"</span> in
+                                                  <span class="italic">BRM Opcode Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <p><a href="using-web-services1.html#GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__BABCJHGG" title="This table describes the WSDL files">Table 1-2</a> describes the Web services
+                        that take the payload as an XML element. 
+                  </p>
+                  <div class="tblformal" id="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__BABCJHGG">
+                     <p class="titleintable">Table 1-2 Web Services Included in Web Services Manager that Take the Payload as an XML Element</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Web Services Included in Web Services Manager that Take the Payload as an XML Element" summary="This table describes the WSDL files" width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="32%" id="d679e508">Web Service Name</th>
+                              <th align="left" valign="bottom" width="68%" id="d679e511">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e516" headers="d679e508 ">
+                                 <p><span class="bold">BRMACTServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e516 d679e511 ">
+                                 <p>Defines the activity Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_ACT_FIND</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_ACT_LOAD_SESSION</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-06AC4756-FF1B-4FDF-8E98-850F4F3F261F" target="_blank">Activity FM
+                                                  Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information. 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e541" headers="d679e508 ">
+                                 <p><span class="bold">BRMARServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e541 d679e511 ">
+                                 <p>Defines the accounts receivable Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_AR_ACCOUNT_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_ACCOUNT_WRITEOFF</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_BILL_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_BILL_DISPUTE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_BILL_SETTLEMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_BILL_WRITEOFF</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_BILLINFO_WRITEOFF</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_EVENT_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_EVENT_DISPUTE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_EVENT_SETTLEMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACCT_ACTION_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACCT_BAL_SUMMARY</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACCT_BILLS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ACTION_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_BAL_SUMMARY</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_BILLS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_BILL_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_DISPUTES</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_DISPUTE_DETAILS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ITEMS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_GET_ITEM_DETAILS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_ITEM_ADJUSTMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_ITEM_DISPUTE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_ITEM_SETTLEMENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_ITEM_WRITEOFF</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_AR_RESOURCE_AGGREGATION</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-CD82307C-B976-48D8-A422-01FFE6284C3A" target="_blank">Accounts Receivable
+                                                  FM Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information. 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e640" headers="d679e508 ">
+                                 <p><span class="bold">BRMBALServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e640 d679e511 ">
+                                 <p>Defines the balances Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_BAL_CHANGE_VALIDITY</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_BALANCES</p>
+                                    </li>
+                                    <li>
+                                       
+                                       <p>PCM_OP_BAL_GET_ECE_BALANCES</p>
+                                       
+                                       <div class="infoboxnote" id="GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3__GUID-58C12FB7-83B1-461E-B227-E4A6DC549373">
+                                          <p class="notep1">Note:</p>You must perform configuration steps before
+                                                  calling this opcode. See <span class="q">"<a href="using-web-services1.html#GUID-74E4D89C-D7BB-498D-9AAD-5C915C1DDA76">Configuring BRM to Use PCM_OP_BAL_GET_ECE_BALANCES</a>"</span>.
+                                       </div>
+                                       
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_BAL_GRP_AND_SVC</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_ACCT_BAL_GRP_AND_SVC</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BAL_GET_ACCT_BILLINFO</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-41833E55-B3B0-4A84-8BBC-461E4A1F03CE" target="_blank">Balance FM Standard
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e686" headers="d679e508 ">
+                                 <p><span class="bold">BRMBILLServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e686 d679e511 ">
+                                 <p>Defines the billing Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_BILL_DEBIT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_FIND</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_GET_ITEM_EVENT_CHARGE_DISCOUNT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_GROUP_GET_PARENT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_GROUP_MOVE_MEMBER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_ITEM_EVENT_SEARCH</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_ITEM_REFUND</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_MAKE_BILL_NOW</p>
+                                    </li>
+                                    <li>
+                                       <p>	PCM_OP_BILL_REVERSE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_SET_LIMIT_AND_CR</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_BILL_VIEW_INVOICE</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-A9C0DF89-7028-4472-994A-7A2E78861DE6" target="_blank">Billing FM Standard
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e738" headers="d679e508 ">
+                                 <p><span class="bold">BRMCOLLECTIONSServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e738 d679e511 ">
+                                 <p>Defines the collections Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_COLLECTIONS_SET_ACTION_STATUS</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-F404436D-5ACD-4F94-9D54-1C3E1C9E8DEE" target="_blank">Collections Manager
+                                                  FM Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e760" headers="d679e508 ">
+                                 <p><span class="bold">BRMCUSTCAREServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e760 d679e511 ">
+                                 <p>Defines the customer care Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_CUSTCARE_MOVE_ACCT</p>
+                                    </li>
+                                 </ul>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e772" headers="d679e508 ">
+                                 <p><span class="bold">BRMCUSTServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e772 d679e511 ">
+                                 <p>Defines the customer Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_CUST_COMMIT_CUSTOMER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_CREATE_PROFILE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_DELETE_ACCT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_DELETE_PAYINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_DELETE_PROFILE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_FIND</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_FIND_PAYINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_FIND_PROFILE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_GET_NOTE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_MODIFY_CUSTOMER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_MODIFY_PROFILE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_SET_NOTE</p>
+                                    </li>
+                                    <li>
+                                       <p>	PCM_OP_CUST_SET_STATUS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_SET_TAXINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_UPDATE_CUSTOMER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_UPDATE_SERVICES</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-10DC6B77-680D-4C8C-91FC-F95A02B8E574" target="_blank">Customer FM
+                                                  Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information.
+                                 </p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_CUST_POL_GET_PLANS</p>
+                                    </li>
+                                    <li>
+                                       <p>	PCM_OP_CUST_POL_GET_DEALS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_POL_GET_PRODUCTS </p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_CUST_POL_READ_PLAN</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-D52FBCE0-05A1-4501-8F21-5D78F9F92104" target="_blank">Customer FM Policy
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e863" headers="d679e508 ">
+                                 <p><span class="bold">BRMINVServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e863 d679e511 ">
+                                 <p>Defines the invoicing Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_INV_VIEW_INVOICE</p>
+                                    </li>
+                                 </ul>
+                                 <p><span class="bold">Important:</span> You must configure your client application to convert the invoice
+                                                  data received from the PCM_OP_INV_VIEW_INVOICE
+                                                  opcode into the appropriate format. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMJC-GUID-FF248CB0-19D4-4DAA-8D2E-BF7BEA5429BE" target="_blank">About Invoicing
+                                                  Output XML Data</a>"</span> in <span class="italic">BRM JCA Resource
+                                                  Adapter</span>.
+                                 </p>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-395AD631-0EAC-497E-9B15-C558EA679D71" target="_blank">Invoicing FM
+                                                  Standard Opcodes</a>"</span> in <span class="italic">BRM Opcode
+                                                  Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e897" headers="d679e508 ">
+                                 <p><span class="bold">BRMPYMTServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e897 d679e511 ">
+                                 <p>Defines the payment Web service, which includes the following opcode:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_PYMT_COLLECT</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-FA3DC14F-A808-42CF-ABB8-E9015288DE5E" target="_blank">Payment FM Standard
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e919" headers="d679e508 ">
+                                 <p><span class="bold">BRMREADServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e919 d679e511 ">
+                                 <p>Defines the read Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_READ_FLDS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_READ_OBJ</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SEARCH</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_TEST_LOOPBACK</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-6C1A3F8C-9A88-43E5-9A9B-1DEA2F0346E7" target="_blank">LDAP Base
+                                                  Opcodes</a>"</span> in <span class="italic">BRM Opcode Guide</span> for
+                                                  more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="32%" id="d679e950" headers="d679e508 ">
+                                 <p><span class="bold">BRMSUBSCRIPTIONServices_v2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d679e950 d679e511 ">
+                                 <p>Defines the subscription Web service, which includes the following opcodes:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_DEAL</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_PRODUCT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_DISCOUNT</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CANCEL_SUBSCRIPTION</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_CHANGE_DEAL</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_GET_HISTORY</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_PURCHASE_DEAL</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_PURCHASE_FEES</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_READ_ACCT_PRODUCTS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SERVICE_BALGRP_TRANSFER</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_BUNDLE</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_DISCOUNT_STATUS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_DISCOUNTINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_PRODINFO</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_SET_PRODUCT_STATUS</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_TRANSFER_SUBSCRIPTION</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_TRANSITION_DEAL</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_TRANSITION_PLAN</p>
+                                    </li>
+                                    <li>
+                                       <p>PCM_OP_SUBSCRIPTION_GET_PURCHASED_OFFERINGS</p>
+                                    </li>
+                                 </ul>
+                                 <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMOP-GUID-74E12A77-6CC0-4FF6-8363-EBA23AB8ED4B" target="_blank">Subscription
+                                                  Management FM Standard Opcodes</a>"</span> in
+                                                  <span class="italic">BRM Opcode Guide</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+               <div class="sect3"><a id="GUID-74E4D89C-D7BB-498D-9AAD-5C915C1DDA76" name="GUID-74E4D89C-D7BB-498D-9AAD-5C915C1DDA76"></a><h4 id="BRMWS-GUID-74E4D89C-D7BB-498D-9AAD-5C915C1DDA76" class="sect4">Configuring BRM to Use
+        PCM_OP_BAL_GET_ECE_BALANCES</h4>
+                  <div>
+                     <p>Before you can call the PCM_OP_BAL_GET_ECE_BALANCES opcode, you must configure BRM to
+            support the opcode. To do so, add the following entry to your Connection Manager (CM)
+            configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>):
+                     </p><pre class="pre codeblock"><code><span class="bold">- cm em_group ece PCM_OP_BAL_GET_ECE_BALANCES</span></code></pre><p>Stop and restart the CM for the changes to take effect.</p>
+                  </div>
+               </div>
+            </div><a id="BRMWS242"></a><a id="BRMWS242"></a><div class="props_rev_3"><a id="GUID-8DED9CDB-9700-4868-92CA-568DD411FE2D" name="GUID-8DED9CDB-9700-4868-92CA-568DD411FE2D"></a><h3 id="BRMWS-GUID-8DED9CDB-9700-4868-92CA-568DD411FE2D" class="sect3">About Validating Input and Output XML Data</h3>
+               <div>
+                  <p>Web Services Manager validates the input and output XML by comparing the XML fields and values against the opcode XML schema.</p>
+                  <p>The opcode specifications, schemas, and WSDL files are packaged along with Web Services Manager. The package includes the <span class="bold">opspec.xsd</span> file and the <span class="bold">pin_opspec_to_schema</span> utility. Use the <span class="bold">opspec.xsd</span> file to write opcode specifications for custom opcodes that need to be exposed as a Web service. Use the <span class="bold">pin_opspec_to_schema</span> utility to generate the schema files from the opcode specification files.
+                  </p>
+                  <p>To configure Web Services Manager to validate the input and output XML against the target opcode XML schema:</p>
+                  <ol>
+                     <li>
+                        <p>Open the <span class="italic">local_dir</span><span class="bold">/WEB-INF/classes/Infranet.properties</span> file.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Add the following entries to the file:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">webservices.input.validation.enabled=true</span></p>
+                           </li>
+                           <li>
+                              <p><span class="bold">webservices.output.validation.enabled=true</span></p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Do one of the following:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>If you are using WebLogic Server, copy the schema files packaged as a part of Web Services Manager installation from the <span class="italic">BRM_home</span><span class="bold">/deploy/web_services/schemas</span> directory to the <span class="italic">local_dir</span><span class="bold">/common/lib</span> directory. 
+                              </p>
+                           </li>
+                           <li>
+                              <p>If you are using any supported server, copy the schema files from the <span class="italic">BRM_home</span><span class="bold">/deploy/web_services/schemas</span> directory to the <span class="italic">local_dir</span><span class="bold">/WEB-INF/classes</span> directory.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMWS243"></a><a id="BRMWS243"></a><div class="props_rev_3"><a id="GUID-0AA7AB48-ED41-4EA9-A956-F06A2E2712B8" name="GUID-0AA7AB48-ED41-4EA9-A956-F06A2E2712B8"></a><h3 id="BRMWS-GUID-0AA7AB48-ED41-4EA9-A956-F06A2E2712B8" class="sect3">About Developing and Testing Client Applications with Web Services Manager</h3>
+               <div>
+                  <p>You can develop custom applications that interact with BRM through Web Services Manager. Use a SOAP development environment that supports importing WSDL files (for example, SoapUI) to develop and test your custom Web service applications. SOAP development applications may have minor differences in product configuration. Consult your SOAP development application documentation for configuration information.</p>
+                  <p>In general, do the following to develop and test your Web services applications:</p>
+                  <ol>
+                     <li>
+                        <p>Download and install a SOAP development application.</p>
+                     </li>
+                     <li>
+                        <p>Configure a new project in your SOAP development application.</p>
+                     </li>
+                     <li>
+                        <p>Write a client application that communicates with Web services using the SOAP protocol.</p>
+                     </li>
+                     <li>
+                        <p>Import the Web service definitions using the WSDL files. See <span class="q">"<a href="using-web-services1.html#GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3">About WSDL Files and BRM Opcodes</a>"</span> for more information on accessing WSDL files.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Run the required commands to set up your application server environment.</p>
+                     </li>
+                     <li>
+                        <p>Configure the properties of the Web services operations in your SOAP development environment with valid credentials.</p>
+                     </li>
+                     <li>
+                        <p>Send a Web service request to BRM from the SOAP development environment client.</p>
+                     </li>
+                     <li>
+                        <p>View the Web service response in the SOAP development environment.</p>
+                     </li>
+                  </ol>
+               </div><a id="BRMWS244"></a><a id="BRMWS244"></a><div class="props_rev_3"><a id="GUID-1FBEA3AE-5717-4358-A122-7F676D6D2780" name="GUID-1FBEA3AE-5717-4358-A122-7F676D6D2780"></a><h4 id="BRMWS-GUID-1FBEA3AE-5717-4358-A122-7F676D6D2780" class="sect4">Example of Testing a Web Services
+        Implementation Using a Client Application</h4>
+                  <div>
+                     <p>To test your Web services implementation, write a client application that
+            communicates with the Web service using the SOAP protocol. </p>
+                     <p>This sample procedure demonstrates how to use the <span class="bold">TestClient.java</span> sample code
+            with the PCM_OP_TEST_LOOPBACK opcode to verify communication between BRM and the Web
+            service. The sample uses WebLogic Server, but you can apply the concepts to any other
+            supported application server.
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Do one of the following, which sets up the WebLogic Server environment:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If WebLogic is installed on a Linux host, run
+                                <span class="italic">WebLogic_home</span><span class="bold">/wlserver/server/bin/setWLSEnv.sh</span></p>
+                              </li>
+                              <li>
+                                 <p>If WebLogic is installed on a Windows host, run
+                                <span class="italic">WebLogic_home</span><span class="bold">/server/bin/setenv.exe</span></p>
+                              </li>
+                           </ul>
+                           
+                           <p>where <span class="italic">WebLogic_home</span> is the directory in which you installed
+                    the WebLogic Server.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Create an XML file (<span class="italic">some_name_1</span><span class="bold">.xml</span>) using the following text:
+                           </p>
+                           <pre class="pre codeblock"><code>&lt;project name="buildWebservice" default="all"&gt;
+&lt;property name="buildDir" value="./myapps" /&gt;
+&lt;property name="jarFiles" value="jars" /&gt;
+&lt;target name="all" depends="jar" description="builds everything"&gt;
+&lt;/target&gt;
+&lt;target name="generate-client"&gt;
+&lt;clientgen wsdl="http://198.51.100.1:7001/infranetwebsvc/services/Infranet?wsdl"       
+packageName="test_client"  
+destDir= "./myapps"/&gt;       
+&lt;/target&gt;
+&lt;target name="compile" depends="generate-client" description="compile source files"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;echo&gt; Compiling adapter files&lt;/echo&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;javac  destdir="${buildDir}"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;src path="${buildDir}"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/javac&gt;
+&lt;/target&gt;
+&lt;target name="jar" depends="compile" description="generate jar file(s)"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;jar jarfile="clientStub.jar"  basedir="${buildDir}"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;exclude name = "**/*.java"/&gt;
+
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/jar&gt;
+&lt;/target&gt;
+&lt;target name="clean" description="remove files created by target prepare"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;delete dir="${buildDir}"/&gt;
+&lt;/target&gt;
+&lt;/project&gt;
+</code></pre><p>This XML file uses the WebLogic Server clientgen task to automatically generate a utility library that provides low-level SOAP communication (client stubs).</p>
+                        </li>
+                        <li>
+                           <p>Run the following command, which creates the client stubs:</p>
+                           <pre class="pre codeblock"><code><span class="bold">ant -file </span><span class="italic">some_name_1</span><span class="bold">.xml</span></code></pre><p>This process generates the <span class="bold">clientstubs.jar</span> file, which contains stubs used by the client. The test client code (<span class="italic">source_home</span><span class="bold">/TestClient.java</span>, where <span class="italic">source_home</span> is the directory where your source code files are stored) then creates an flist, converts it to XML, and calls the PCM_OP_TEST_LOOPBACK opcode.
+                           </p>
+                           <p>The following is a sample listing of <span class="bold">TestClient.java</span>:
+                           </p>
+                           <pre class="pre codeblock"><code>import&nbsp;java.io.IOException;
+import&nbsp;test_client.*;&nbsp;&nbsp;//&nbsp;corresponds&nbsp;to&nbsp;package&nbsp;name&nbsp;clientgen&nbsp;generated&nbsp;
+
+public&nbsp;class&nbsp;TestClient&nbsp;{
+
+&nbsp;&nbsp;&nbsp;&nbsp;public&nbsp;static&nbsp;void&nbsp;main(String[]&nbsp;args)&nbsp;{
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;try&nbsp;{
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;wsdlUrl&nbsp;=&nbsp;
+"http://198.51.100.1:7001/infranetwebsvc/services/Infranet?wsdl";&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;InfranetWebServiceService&nbsp;service&nbsp;=&nbsp;new&nbsp;InfranetServiceService_Impl(&nbsp;wsdlUrl&nbsp;);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;InfranetWebService&nbsp;port&nbsp;=&nbsp;service.getInfranet();
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;convert&nbsp;flist&nbsp;to&nbsp;XML&nbsp;representation
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;XMLInput="&lt;flist xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"&gt;&lt;POID&gt;0.0.0.1 /account 80408 8&lt;/POID&gt;&lt;/flist&gt;";
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Input: " + XMLInput);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;invoke&nbsp;web&nbsp;service&nbsp;‘opcode'&nbsp;method
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;result&nbsp;=&nbsp;port.opcode("TEST_LOOPBACK",&nbsp;XMLInput);
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("result: "+&nbsp;result);
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}&nbsp;catch&nbsp;(Exception&nbsp;ex)&nbsp;{
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ex.printStackTrace();&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;&nbsp;&nbsp;}
+}</code></pre></li>
+                        <li>
+                           <p>Create another XML file (<span class="italic">some_name_2</span><span class="bold">.xml</span>) using the following text:
+                           </p>
+                           <div class="infoboxnote" id="GUID-1FBEA3AE-5717-4358-A122-7F676D6D2780__GUID-61347945-9A52-41F4-8D17-A4599F624BA9">
+                              <p class="notep1">Note:</p>
+                              <p>Replace the paths for the JAR files as required.</p>
+                           </div>
+                           <pre class="pre codeblock"><code>&lt;project&nbsp;name="test_client"&nbsp;default="all"&gt;
+
+&lt;target&nbsp;name="all"&nbsp;depends="run"/&gt;
+
+&lt;path&nbsp;id="classpath"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="clientstubs.jar"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path=".\classes"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="D:\WebServices\webman\lib\jaxrpc.jar"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="D:\bea\wlserver_10.3\server\lib\wseeclient.jar"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="D:\bea\wlserver_10.3\server\lib\weblogic.jar"/&gt;
+&lt;/path&gt;
+
+c
+&lt;target&nbsp;name="compile"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;mkdir&nbsp;dir="classes"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;javac&nbsp;&nbsp;srcdir="src"&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;destdir="classes"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpathref="classpath"
+&nbsp;&nbsp;&nbsp;&nbsp;/&gt;
+&lt;/target&gt;
+
+&lt;target&nbsp;name="run"&nbsp;depends="compile"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;java&nbsp;classname="TestClient"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fork="yes"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpathref="classpath"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/java&gt;
+&lt;/target&gt;
+
+&lt;/project&gt;&nbsp;&nbsp;&nbsp;&nbsp;</code></pre></li>
+                        <li>
+                           <p>Build and run the test with the <span class="italic">some_name_2</span><span class="bold">.xml</span> file using regular Ant tasks:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">ant -file </span><span class="italic">some_name_2</span><span class="bold">.xml</span></code></pre></li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMWS245"></a><a id="BRMWS245"></a><div class="sect2"><a id="GUID-8D744D91-9578-485C-9639-0D76E5168685" name="GUID-8D744D91-9578-485C-9639-0D76E5168685"></a><h3 id="BRMWS-GUID-8D744D91-9578-485C-9639-0D76E5168685" class="sect3">Testing the Web Service</h3>
+               <div>
+                  <p>To test your Web services implementation, use a SOAP development application that supports importing WSDL files, for example SoapUI. SOAP development applications may have minor differences in project configuration. Consult your SOAP development environment documentation for configuration information.</p>
+                  <p>To test your Web services implementation, write a client application that communicates with the Web service using the SOAP protocol. </p>
+                  <div class="infoboxnote" id="GUID-8D744D91-9578-485C-9639-0D76E5168685__GUID-B4DA81E5-4450-450F-91FD-D6111B49F1F5">
+                     <p class="notep1">Note:</p>
+                     <p>You can test Web services using SoapUI version 4.6.3.</p>
+                  </div>
+                  <p>The sample procedures use WebLogic Server, but you can apply the concepts to any other supported server.</p>
+                  <p>For example, with WebLogic Server:</p>
+                  <ol>
+                     <li>
+                        <p>Run one of the following commands, which set up the WebLogic Server environment:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>If WebLogic is installed on a Linux host:
+                                <span class="italic">WebLogic_home</span><span class="bold">/wlserver/server/bin/setWLSEnv.sh</span></p>
+                           </li>
+                           <li>
+                              <p>If WebLogic is installed on a Windows host: <span class="italic">WebLogic_home</span><span class="bold">/server/bin/setenv.exe</span></p>
+                              <p>where <span class="italic">WebLogic_home</span> is the directory in which you installed the WebLogic Server.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Create an XML file (<span class="italic">some_name_1</span><span class="bold">.xml</span>) using the following text:
+                        </p><pre class="oac_no_warn" dir="ltr">&lt;project name="buildWebservice" default="all"&gt;
+&lt;property name="buildDir" value="./myapps" /&gt;
+&lt;property name="jarFiles" value="jars" /&gt;
+&lt;target name="all" depends="jar" description="builds everything"&gt;
+&lt;/target&gt;
+&lt;target name="generate-client"&gt;
+&lt;clientgen wsdl="http://198.51.100.1:7001/infranetwebsvc/services/Infranet?wsdl"       
+packageName="test_client"  
+destDir= "./myapps"/&gt;       
+&lt;/target&gt;
+&lt;target name="compile" depends="generate-client" description="compile source files"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;echo&gt; Compiling adapter files&lt;/echo&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;javac  destdir="${buildDir}"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;src path="${buildDir}"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/javac&gt;
+&lt;/target&gt;
+&lt;target name="jar" depends="compile" description="generate jar file(s)"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;jar jarfile="clientStub.jar"  basedir="${buildDir}"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;exclude name = "**/*.java"/&gt;
+
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/jar&gt;
+&lt;/target&gt;
+&lt;target name="clean" description="remove files created by target prepare"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;delete dir="${buildDir}"/&gt;
+&lt;/target&gt;
+&lt;/project&gt;</pre><p>This XML file uses the WebLogic Server clientgen task to automatically generate a utility library that provides low-level SOAP communication (client stubs).</p>
+                     </li>
+                     <li>
+                        <p>Run the following command, which creates the client stubs:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ant -file </span><span class="italic">some_name_1</span><span class="bold">.xml</span></pre><p>This process generates the <span class="bold">clientstubs.jar</span> file, which contains stubs used by the client. The test client code (<span class="bold">src\TestClient.java</span>) then creates an flist, converts it to XML, and calls the PCM_OP_TEST_LOOPBACK opcode.
+                        </p>
+                        <p>The following is a sample listing of <span class="bold">TestClient.java</span>:
+                        </p><pre class="oac_no_warn" dir="ltr">import&nbsp;java.io.IOException;
+import&nbsp;test_client.*;&nbsp;&nbsp;//&nbsp;corresponds&nbsp;to&nbsp;package&nbsp;name&nbsp;clientgen&nbsp;generated&nbsp;
+
+public&nbsp;class&nbsp;TestClient&nbsp;{
+
+public&nbsp;static&nbsp;void&nbsp;main(String[]&nbsp;args)&nbsp;{
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;try&nbsp;{
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;wsdlUrl&nbsp;=&nbsp;
+"http://198.51.100.1:7001/infranetwebsvc/services/Infranet?wsdl";&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;InfranetWebServiceService&nbsp;service&nbsp;=&nbsp;new&nbsp;InfranetServiceService_Impl(&nbsp;wsdlUrl&nbsp;);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;InfranetWebService&nbsp;port&nbsp;=&nbsp;service.getInfranet();
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;convert&nbsp;flist&nbsp;to&nbsp;XML&nbsp;representation
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;XMLInput="&lt;flist xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"&gt;&lt;POID&gt;0.0.0.1 /account 80408 8&lt;/POID&gt;&lt;/flist&gt;";
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Input: " + XMLInput);
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;//&nbsp;invoke&nbsp;web&nbsp;service&nbsp;‘opcode'&nbsp;method
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;result&nbsp;=&nbsp;port.opcode("TEST_LOOPBACK",&nbsp;XMLInput);
+&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("result: "+&nbsp;result);
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}&nbsp;catch&nbsp;(Exception&nbsp;ex)&nbsp;{
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ex.printStackTrace();&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}
+&nbsp;&nbsp;&nbsp;&nbsp;}
+}</pre></li>
+                     <li>
+                        <p>Create another XML file (<span class="italic">some_name_2</span><span class="bold">.xml</span>) using the following text:
+                        </p>
+                        <div class="infoboxnote" id="GUID-8D744D91-9578-485C-9639-0D76E5168685__GUID-014E2DA8-C3C2-40FF-9760-C41264F287FD">
+                           <p class="notep1">Note:</p>
+                           <p>Replace the paths for the JAR files as required.</p>
+                        </div><pre class="oac_no_warn" dir="ltr">&lt;project&nbsp;name="test_client"&nbsp;default="all"&gt;
+
+&lt;target&nbsp;name="all"&nbsp;depends="run"/&gt;
+
+&lt;path&nbsp;id="classpath"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="clientstubs.jar"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path=".\classes"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="D:\WebServices\webman\lib\jaxrpc.jar"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="D:\bea\wlserver_10.3\server\lib\wseeclient.jar"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;pathelement&nbsp;path="D:\bea\wlserver_10.3\server\lib\weblogic.jar"/&gt;
+&lt;/path&gt;
+
+c
+&lt;target&nbsp;name="compile"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;mkdir&nbsp;dir="classes"/&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;javac&nbsp;&nbsp;srcdir="src"&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;destdir="classes"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpathref="classpath"
+&nbsp;&nbsp;&nbsp;&nbsp;/&gt;
+&lt;/target&gt;
+
+&lt;target&nbsp;name="run"&nbsp;depends="compile"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;java&nbsp;classname="TestClient"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fork="yes"
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classpathref="classpath"&gt;
+&nbsp;&nbsp;&nbsp;&nbsp;&lt;/java&gt;
+&lt;/target&gt;
+
+&lt;/project&gt;&nbsp;&nbsp;&nbsp;&nbsp;</pre></li>
+                     <li>
+                        <p>Build and run the test with the <span class="italic">some_name_2</span><span class="bold">.xml</span> file using regular Ant tasks:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">ant -file </span><span class="italic">some_name_2</span><span class="bold">.xml</span></pre></li>
+                  </ol>
+               </div>
+            </div><a id="BRMWS246"></a><a id="BRMWS246"></a><div class="sect2"><a id="GUID-C5A4F21E-8605-4512-A1BE-BD9932A8E0BF" name="GUID-C5A4F21E-8605-4512-A1BE-BD9932A8E0BF"></a><h3 id="BRMWS-GUID-C5A4F21E-8605-4512-A1BE-BD9932A8E0BF" class="sect3">Using Sample Web Services Programs</h3>
+               <div>
+                  <p>Web Services Manager includes sample programs that demonstrate how to write code for various tasks when customizing Web services. For example, the sample program <span class="bold">InfranetBALTestClient.java</span> creates an flist, converts it to XML, and calls the PCM_OP_BAL_GET_BALANCES opcode. 
+                  </p>
+               </div>
+            </div><a id="BRMWS247"></a><a id="BRMWS247"></a><div class="props_rev_3"><a id="GUID-57B7D933-8362-4FDF-942D-BBF53480E2C3" name="GUID-57B7D933-8362-4FDF-942D-BBF53480E2C3"></a><h3 id="BRMWS-GUID-57B7D933-8362-4FDF-942D-BBF53480E2C3" class="sect3">Example of Reading an Account Object in BRM
+                                                Using Web Services</h3>
+               <div>
+                  <p>This section describes an example of reading an account object using Web services.
+                                                  It shows the sample SOAP request and a response
+                                                  message.</p>
+                  <p>To read an account object in BRM using Web services, you call the pcmOpReadObj Web
+                                                  service API that maps to the PCM_OP_READ_OBJ
+                                                  opcode. The pcmOpReadObj Web service API is
+                                                  included in the <span class="bold">BRMReadServices_v2</span> Web
+                                                  service, which contains Web service APIs that are
+                                                  related to read accounts. See <span class="q">"<a href="using-web-services1.html#GUID-5100C028-19B2-46FC-A402-F8DAC95F64E3">About WSDL Files and BRM Opcodes</a>"</span> for
+                                                  more information about the Web services included
+                                                  in the Web Services Manager package.
+                  </p>
+                  <p>You use URLs to create SOAP clients for Web services. The URL is generated by the
+                                                  JAX-WS in Oracle WebLogic Server.</p>
+                  <p>To generate the URL for a Web service:</p>
+                  <ol>
+                     <li>
+                        <p>Log in to the WebLogic Server Administration Console.</p>
+                     </li>
+                     <li>
+                        <p>Go to the deployments section.</p>
+                     </li>
+                     <li>
+                        <p>Click <span class="bold">BrmWebServices</span> link.
+                        </p>
+                        <p>The Settings page for the deployment appears and all the web services are listed in the <span class="bold">Modules and Components</span> section.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Click the web service in the <span class="bold">Modules and Components</span> section.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Click the <span class="bold">Testing</span> tab.
+                        </p>
+                     </li>
+                     <li>
+                        <p>The WebLogic Server Administration console displays a URL for the BRM web
+                                                  services.</p>
+                     </li>
+                  </ol>
+                  <p>A sample URL for the <span class="bold">BRMReadServices_v2</span> Web service is as follows:
+                  </p><pre class="oac_no_warn" dir="ltr">http://<span class="italic">hostIPAddress</span>:<span class="italic">port</span>/BrmWebServices/BRMReadServices_v2?wsdl</pre><p>To call a Web service, users are required to authenticate using a valid user name and
+                                                  a password. Users can call only those Web services
+                                                  that they are authorized to call.</p>
+               </div><a id="BRMWS248"></a><a id="BRMWS248"></a><div class="props_rev_3"><a id="GUID-77CB364C-2703-46CB-BE2A-38D8F675F195" name="GUID-77CB364C-2703-46CB-BE2A-38D8F675F195"></a><h4 id="BRMWS-GUID-77CB364C-2703-46CB-BE2A-38D8F675F195" class="sect4">Sample SOAP Request Input XML File</h4>
+                  <div>
+                     <p>The following sample shows a SOAP request for the <span class="bold">pcmOpReadObj</span> Web service
+         API:
+                     </p><pre class="oac_no_warn" dir="ltr">&lt;soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:bus="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;
+   &lt;soapenv:Header/&gt;
+   &lt;soapenv:Body&gt;
+      &lt;bus:pcmOpReadObjRequest&gt;
+         &lt;bus:PCM_OP_READ_OBJ_Request&gt;
+            &lt;bus:flags&gt;0&lt;/bus:flags&gt;
+            &lt;bus:PCM_OP_READ_OBJ_inputFlist&gt;
+               &lt;bus:POID&gt;0.0.0.1 /account 1 0&lt;/bus:POID&gt;
+            &lt;/bus:PCM_OP_READ_OBJ_inputFlist&gt;
+         &lt;/bus:PCM_OP_READ_OBJ_Request&gt;
+      &lt;/bus:pcmOpReadObjRequest&gt;
+   &lt;/soapenv:Body&gt;
+&lt;/soapenv:Envelope&gt;</pre></div>
+               </div><a id="BRMWS249"></a><a id="BRMWS249"></a><div class="props_rev_3"><a id="GUID-CDDAF023-B2B7-4A4A-B52B-FE8663DE168E" name="GUID-CDDAF023-B2B7-4A4A-B52B-FE8663DE168E"></a><h4 id="BRMWS-GUID-CDDAF023-B2B7-4A4A-B52B-FE8663DE168E" class="sect4">Sample SOAP Response Output XML File</h4>
+                  <div>
+                     <p>The following sample shows a SOAP response message for the <span class="bold">pcmOpReadObj</span> Web
+         service API:
+                     </p><pre class="oac_no_warn" dir="ltr">&lt;S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/"&gt;
+   &lt;S:Body&gt;
+      &lt;pcmOpReadObjResponse xmlns="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;
+         &lt;brm:AAC_ACCESS xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:AAC_PACKAGE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:AAC_PROMO_CODE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:AAC_SERIAL_NUM xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:AAC_SOURCE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:AAC_VENDOR xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:ACCESS_CODE1 xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:ACCESS_CODE2 xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:ACCOUNT_NO xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;ROOT&lt;/brm:ACCOUNT_NO&gt;
+         &lt;brm:ACCOUNT_TAG xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:ACCOUNT_TYPE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;2&lt;/brm:ACCOUNT_TYPE&gt;
+         &lt;brm:ATTRIBUTE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:ATTRIBUTE&gt;
+         &lt;brm:BAL_GRP_OBJ xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0.0.0.1 /balance_group 1 0&lt;/brm:BAL_GRP_OBJ&gt;
+         &lt;brm:BRAND_OBJ xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0.0.0.1 /account 1 0&lt;/brm:BRAND_OBJ&gt;
+         &lt;brm:BUSINESS_TYPE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:BUSINESS_TYPE&gt;
+         &lt;brm:CLOSE_WHEN_T xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;1970-01-01T00:00:00Z&lt;/brm:CLOSE_WHEN_T&gt;
+         &lt;brm:CONTEXT_INFO xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;
+            &lt;brm:CORRELATION_ID&gt;1724742721778T49&lt;/brm:CORRELATION_ID&gt;
+         &lt;/brm:CONTEXT_INFO&gt;
+         &lt;brm:CREATED_T xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;2024-05-05T15:26:19Z&lt;/brm:CREATED_T&gt;
+         &lt;brm:CURRENCY xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;840&lt;/brm:CURRENCY&gt;
+         &lt;brm:CURRENCY_SECONDARY xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:CURRENCY_SECONDARY&gt;
+         &lt;brm:CUSTOMER_SEGMENT_LIST xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:EFFECTIVE_T xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;2024-05-05T15:26:19Z&lt;/brm:EFFECTIVE_T&gt;
+         &lt;brm:GL_SEGMENT xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:GROUP_OBJ xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0.0.0.0  0 0&lt;/brm:GROUP_OBJ&gt;
+         &lt;brm:INCORPORATED_FLAG xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:INCORPORATED_FLAG&gt;
+         &lt;brm:INTERNAL_NOTES flags="0x00" offset="0" size="0" xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:ITEM_POID_LIST xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0.0.0.1|/item/misc 1 0&lt;/brm:ITEM_POID_LIST&gt;
+         &lt;brm:LASTSTAT_CMNT xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:LAST_STATUS_T xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;2024-05-05T15:26:19Z&lt;/brm:LAST_STATUS_T&gt;
+         &lt;brm:LINEAGE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;/&lt;/brm:LINEAGE&gt;
+         &lt;brm:LOCALE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:MOD_T xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;2024-05-05T15:26:19Z&lt;/brm:MOD_T&gt;
+         &lt;brm:NAME xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;Brand Host&lt;/brm:NAME&gt;
+         &lt;brm:NAMEINFO elem="1" xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;
+            &lt;brm:ADDRESS/&gt;
+            &lt;brm:CANON_COMPANY/&gt;
+            &lt;brm:CANON_COUNTRY/&gt;
+            &lt;brm:CITY/&gt;
+            &lt;brm:COMPANY/&gt;
+            &lt;brm:CONTACT_TYPE/&gt;
+            &lt;brm:COUNTRY/&gt;
+            &lt;brm:EMAIL_ADDR/&gt;
+            &lt;brm:FIRST_CANON&gt;system&lt;/brm:FIRST_CANON&gt;
+            &lt;brm:FIRST_NAME&gt;System&lt;/brm:FIRST_NAME&gt;
+            &lt;brm:GEOCODE/&gt;
+            &lt;brm:LAST_CANON&gt;administrator&lt;/brm:LAST_CANON&gt;
+            &lt;brm:LAST_NAME&gt;Administrator&lt;/brm:LAST_NAME&gt;
+            &lt;brm:MIDDLE_CANON/&gt;
+            &lt;brm:MIDDLE_NAME/&gt;
+            &lt;brm:SALUTATION/&gt;
+            &lt;brm:SERVICE_OBJ&gt;0.0.0.0  0 0&lt;/brm:SERVICE_OBJ&gt;
+            &lt;brm:STATE/&gt;
+            &lt;brm:TAXPKG_TYPE&gt;0&lt;/brm:TAXPKG_TYPE&gt;
+            &lt;brm:TITLE/&gt;
+            &lt;brm:ZIP/&gt;
+         &lt;/brm:NAMEINFO&gt;
+         &lt;brm:NEXT_ITEM_POID_LIST xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:OBJECT_CACHE_TYPE xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:OBJECT_CACHE_TYPE&gt;
+         &lt;brm:POID xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0.0.0.1 /account 1 1&lt;/brm:POID&gt;
+         &lt;brm:READ_ACCESS xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;L&lt;/brm:READ_ACCESS&gt;
+         &lt;brm:RESIDENCE_FLAG xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:RESIDENCE_FLAG&gt;
+         &lt;brm:STATUS xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;10100&lt;/brm:STATUS&gt;
+         &lt;brm:STATUS_FLAGS xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;0&lt;/brm:STATUS_FLAGS&gt;
+         &lt;brm:TIMEZONE_ID xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:VAT_CERT xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"/&gt;
+         &lt;brm:WRITE_ACCESS xmlns:brm="http://xmlns.oracle.com/BRM/schemas/BusinessOpcodes"&gt;L&lt;/brm:WRITE_ACCESS&gt;
+      &lt;/pcmOpReadObjResponse&gt;
+   &lt;/S:Body&gt;
+&lt;/S:Envelope&gt;</pre></div>
+               </div>
+            </div><a id="BRMWS250"></a><a id="BRMWS250"></a><div class="props_rev_3"><a id="GUID-7789F1E5-20A8-428E-9198-922696679DDC" name="GUID-7789F1E5-20A8-428E-9198-922696679DDC"></a><h3 id="BRMWS-GUID-7789F1E5-20A8-428E-9198-922696679DDC" class="sect3">About Data Masking in Web Services Responses	</h3>
+               <div>
+                  <p>SOAP output response XML files may contain masked fields as configured by your BRM implementation. Subscriber fields, including payment information and user credentials, may be hidden in responses for securing sensitive subscriber data.</p>
+                  <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/web-services&amp;id=BRMCU-GUID-969740A2-0AB9-4735-9FFC-3431D08977EC" target="_blank">Masking Sensitive Customer Data</a>"</span> in
+                <span class="italic">BRM Managing Customers</span> for more information on configuring data masking.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

@@ -1,0 +1,929 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Configuring Disaster Recovery in ECE Cloud Native">
+      <meta name="abstract" content="Learn how to set up your Oracle Communications Elastic Charging Engine (ECE) cloud native services for disaster recovery.">
+      <meta name="description" content="Learn how to set up your Oracle Communications Elastic Charging Engine (ECE) cloud native services for disaster recovery.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-A5A63B7C-75D5-42EB-8076-138B1AE0CED4">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to set up your Oracle Communications Elastic Charging Engine (ECE) cloud native services for disaster recovery.">
+      <meta name="description" content="Learn how to set up your Oracle Communications Elastic Charging Engine (ECE) cloud native services for disaster recovery.">
+      <title>Configuring Disaster Recovery in ECE Cloud Native</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to set up your Oracle Communications Elastic Charging Engine (ECE) cloud native services for disaster recovery.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="managing-persisted-data-oracle-database.html" title="Previous" type="text/html">
+      <link rel="next" href="managing-ece-pods.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Configuring Disaster Recovery in ECE Cloud Native","description":"Learn how to set up your Oracle Communications Elastic Charging Engine (ECE) cloud native services for disaster recovery.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="managing-persisted-data-oracle-database.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="managing-ece-pods.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-A5A63B7C-75D5-42EB-8076-138B1AE0CED4" name="GUID-A5A63B7C-75D5-42EB-8076-138B1AE0CED4"></a>
+         
+         <h2 id="BRMNS-GUID-A5A63B7C-75D5-42EB-8076-138B1AE0CED4" class="sect2"><span class="enumeration_chapter">26 </span>Configuring Disaster Recovery in
+        ECE Cloud Native
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to set up your Oracle Communications Elastic Charging Engine (ECE)
+        cloud native services for disaster recovery.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-A5A63B7C-75D5-42EB-8076-138B1AE0CED4__UL_SQQ_LF1_JTB">
+                  <li>
+                     
+                     <p><a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84">Setting Up Active-Active Disaster Recovery for ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-7990BADE-5AFC-4D54-B826-360B34D3504B">Processing Usage Requests on Site Receiving Request</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-A5DE029F-B4C2-46F6-9356-C1A449711779">Stopping ECE from Routing to a Failed Site</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-0D11D5D8-AAD8-451E-9EAD-1ECCE4C49A41">Adding Fixed Site Back to ECE System</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-B255AC35-83DE-4255-8D06-463967D9A030" title="If a primary Rated Event Formatter instance is down, you can activate a secondary instance to take over rated event processing.">Activating a Secondary Rated Event Formatter Instance</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-45A2304D-E838-43AE-A6D9-4022E90B0587" title="You can retrieve information about the last Rated Event Formatter checkpoint committed to the database.">Getting Rated Event Formatter Checkpoint Information</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84" name="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84"></a><h3 id="BRMNS-GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84" class="sect3">Setting Up Active-Active Disaster
+        Recovery for ECE</h3>
+               <div>
+                  <p>Disaster recovery provides continuity in service for your customers and guards
+            against data loss if a system fails. In ECE cloud native, disaster recovery is
+            implemented by configuring two or more active production sites at different geographical
+            locations. If one production site fails, another active production site takes over the
+            traffic from the failed site. </p>
+                  <p>During operation, ECE requests are routed across the production sites based
+            on your load-balancing configuration. All updates that occur in an ECE cluster at one
+            production site are replicated to other production sites through the Coherence cache
+            federation. </p>
+                  <p>For more information about the active-active disaster recovery
+            configuration, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMSA-GUID-4FD8A84B-E938-4457-ACBE-15FFE3CB78F3" target="_blank">About the Active-Active System</a>"</span> in <span class="italic">BRM
+                System Administrator's Guide</span>.
+                  </p>
+                  <p>To configure ECE cloud native for active-active disaster recovery:</p>
+                  <ol id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84__OL_YFQ_SQ5_J4B">
+                     <li>
+                        
+                        <p>In each Kubernetes cluster, expose ports on the external IP using
+                    the Kubernetes LoadBalancer service.</p>
+                        
+                        <p>The ECE Helm chart includes a sample YAML file for the LoadBalancer service
+                        (<span class="bold">oc-cn-ece-helm-chart/templates/ece-service-external.yaml</span>) that you
+                    can configure for your environment.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>On your primary production site, update the
+                        <span class="bold">override-values.yaml</span> file with the external IP of the LoadBalancer
+                    service, the federation-related parameters, the JMX port for the monitoring
+                    agent, the active-active disaster recovery parameters, and so on.
+                        </p>
+                        
+                        <p>The following shows example <span class="bold">override-values.yaml</span> file settings
+                    for a primary production site:
+                        </p>
+                        <pre class="pre codeblock"><code>monitoringAgent:
+   monitoringAgentList:
+      - name: "monitoringagent1"
+        replicas: 1
+        jmxport: "31020"
+        jmxEnabled: "true"
+        jvmJMXOpts: "-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.local.only=false  -Dcom.sun.management.jmxremote.password.file=../config/jmxremote.password -Dsecure.access.name=admin -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.port=31020 -Dcom.sun.management.jmxremote.rmi.port=31020"
+        jvmOpts: "-Djava.net.preferIPv4Addresses=true"
+        jvmGCOpts: ""
+        restartCount: "0"
+        nodeSelector: "node1"
+      - name: "monitoringagent2"
+        replicas: 1
+        jmxport: "31021"
+        jmxEnabled: "true"
+        jvmJMXOpts: "-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.local.only=false  -Dcom.sun.management.jmxremote.password.file=../config/jmxremote.password -Dsecure.access.name=admin -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.port=31021 -Dcom.sun.management.jmxremote.rmi.port=31021"
+        jvmOpts: "-Djava.net.preferIPv4Addresses=true"
+        jvmGCOpts: ""
+        restartCount: "0"
+        nodeSelector: "node2"
+charging:
+   jmxport: "31022"
+   coherencePort: "31015"
+...
+...
+   clusterName: "BRM"
+   isFederation: "true"
+   primaryCluster: "true"
+   secondaryCluster: "false"
+   clusterTopology: "active-active"
+   cluster:
+      primary:
+         clusterName: "BRM"
+         eceServiceName: ece-server
+         eceServicefqdnOrExternalIP: "0.1.2.3"
+      secondary:
+         - clusterName: "BRM2"
+           eceServiceName: ece-server
+           eceServicefqdnOrExternalIp: "0.1.2.3"
+   federatedCacheScheme:
+      federationPort:
+         brmfederated: 31016
+         xreffederated: 31017
+         replicatedfederated: 31018
+         offerProfileFederated: 31019</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>On your secondary production site, update the
+                        <span class="bold">override-values.yaml</span> file with the external IP of the LoadBalancer
+                    service, the federation-related parameters, the JMX port for the monitoring
+                    agent, the active-active disaster recovery parameters, and so on.
+                        </p>
+                        
+                        <p>The following shows example settings in an
+                        <span class="bold">override-values.yaml</span> for a secondary production site:
+                        </p>
+                        <pre class="pre codeblock"><code>monitoringAgent:
+   monitoringAgentList:
+      - name: "monitoringagent1"
+        replicas: 1
+        jmxport: "31020"
+        jmxEnabled: "true"
+        jvmJMXOpts: "-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.local.only=false  -Dcom.sun.management.jmxremote.password.file=../config/jmxremote.password -Dsecure.access.name=admin -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.port=31020 -Dcom.sun.management.jmxremote.rmi.port=31020"
+        jvmOpts: "-Djava.net.preferIPv4Addresses=true"
+        jvmGCOpts: ""
+        restartCount: "0"
+        nodeSelector: "node1"
+      - name: "monitoringagent2"
+        replicas: 1
+        jmxport: "31021"
+        jmxEnabled: "true"
+        jvmJMXOpts: "-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.local.only=false  -Dcom.sun.management.jmxremote.password.file=../config/jmxremote.password -Dsecure.access.name=admin -Dcom.sun.management.jmxremote.authenticate=false -Dcom.sun.management.jmxremote.port=31021 -Dcom.sun.management.jmxremote.rmi.port=31021"
+        jvmOpts: "-Djava.net.preferIPv4Addresses=true"
+        jvmGCOpts: ""
+        restartCount: "0"
+        nodeSelector: "node2"
+charging:
+   jmxport: "31022"
+   coherencePort: "31015"
+...
+... 
+  clusterName: "BRM2"
+   isFederation: "true"
+   primaryCluster: "false"
+   secondaryCluster: "true"
+   clusterTopology: "active-active"
+   cluster:
+      primary:
+         clusterName: "BRM"
+         eceServiceName: ece-server
+         eceServicefqdnOrExternalIP: "0.1.2.3"
+      secondary:
+         - clusterName: "BRM2"
+           eceServiceName: ece-server
+           eceServicefqdnOrExternalIp: "0.1.2.3"
+   federatedCacheScheme:
+      federationPort:
+         brmfederated: 31016
+         xreffederated: 31017
+         replicatedfederated: 31018
+         offerProfileFederated: 31019</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>On your primary and secondary production sites, add the
+                        <span class="bold">customerGroupConfigurations</span> and <span class="bold">siteConfigurations</span> sections to
+                    the <span class="bold">override-values.yaml</span> file.
+                        </p>
+                        
+                        <p>The following shows example settings to add to the <span class="bold">override-values.yaml</span>
+                    file in your primary and secondary production sites:
+                        </p>
+                        <pre class="pre codeblock"><code>customerGroupConfigurations:
+   - name: "customergroup1"
+     clusterPreference:
+       - priority: "1"
+         routingGatewayList: "0.1.2.3:31500"
+         name: "BRM"
+       - priority: "2"
+         routingGatewayList: "0.1.2.3:31500"
+         name: "BRM2"
+   - name: "customergroup2"
+     clusterPreference:
+       - priority: "2"
+         routingGatewayList: "0.1.2.3:31500"
+         name: "BRM"
+       - priority: "1"
+         routingGatewayList: "0.1.2.3:31500"
+         name: "BRM2"
+siteConfigurations:
+   - name: "BRM"
+     affinitySiteNames: "BRM2"
+     monitorAgentJmxConfigurations:
+       - name: "monitoringagent1"
+         host: "node1"
+         jmxPort: "31020"
+         disableMonitor: "true"
+       - name: "monitoringagent2"
+         host: "node2"
+         jmxPort: "31021"
+         disableMonitor: "true"
+   - name: "BRM2"
+     affinitySiteNames: "BRM"
+     monitorAgentJmxConfigurations:
+       - name: "monitoringagent1"
+         host: "node1"
+         jmxPort: "31020"
+         disableMonitor: "true"
+       - name: "monitoringagent2"
+         host: "node2"
+         jmxPort: "31021"
+         disableMonitor: "true"</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file, configure <span class="bold">kafkaConfigurationList</span>
+                    with both primary and secondary site Kafka details.
+                        </p>
+                        
+                        <p>The following shows example settings to add to the
+                        <span class="bold">override-values.yaml</span> file in your primary and secondary production
+                    sites:
+                        </p>
+                        <pre class="pre codeblock"><code>kafkaConfigurationList:         
+   -  name: "BRM"
+      hostname: "<span class="italic">hostname</span>:<span class="italic">port</span>"            
+      topicName: "ECENotifications"
+      suspenseTopicName: "ECESuspenseQueue"
+      partitions: "200"
+      kafkaProducerReconnectionInterval: "120000"
+      kafkaProducerReconnectionMax: "36000000" 
+      kafkaDGWReconnectionInterval: "120000" 
+      kafkaDGWReconnectionMax: "36000000" 
+      kafkaBRMReconnectionInterval: "120000"
+      kafkaBRMReconnectionMax: "36000000"
+      kafkaHTTPReconnectionInterval: "120000"
+      kafkaHTTPReconnectionMax: "36000000"
+   -  name: "BRM2"            
+      hostname: "<span class="italic">hostname</span>:<span class="italic">port</span>"
+      topicName: "ECENotifications"
+      suspenseTopicName: "ECESuspenseQueue"            
+      partitions: "200"            
+      kafkaProducerReconnectionInterval: "120000"            
+      kafkaProducerReconnectionMax: "36000000"            
+      kafkaDGWReconnectionInterval: "120000"            
+      kafkaDGWReconnectionMax: "36000000"            
+      kafkaBRMReconnectionInterval: "120000"            
+      kafkaBRMReconnectionMax: "36000000"            
+      kafkaHTTPReconnectionInterval: "120000"            
+      kafkaHTTPReconnectionMax: "36000000"</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>If data persistence is enabled, configure a primary and secondary Rated Event
+                    Formatter instance on your primary and secondary production sites for each site
+                    in the <span class="bold">ratedEventFormatter</span> section of the <span class="bold">override-values.yaml</span>
+                    file. 
+                        </p>
+                        
+                        <p>The following shows example settings to add to the
+                        <span class="bold">override-values.yaml</span> file in your primary and secondary production
+                    sites:
+                        </p>
+                        <pre class="pre codeblock"><code>ratedEventFormatter:
+   ratedEventFormatterList:
+        ratedEventFormatterConfiguration:
+           name: "ref_site1_primary"
+           partition: "1"
+           connectionName: "oracle1"
+           siteName: "site1"
+           threadPoolSize: "2"
+           retainDuration: "0"
+           ripeDuration: "30"
+           checkPointInterval: "20"
+           pluginPath: "ece-ratedeventformatter.jar"
+           pluginType: "oracle.communication.brm.charging.ratedevent.formatterplugin.internal.SampleFormatterPlugInImpl"
+           pluginName: "brmCdrPluginDC1Primary"
+           noSQLBatchSize: "25"
+        ratedEventFormatterConfiguration:
+           name: "ref_site1_secondary"
+           partition: "1"
+           connectionName: "oracle2"
+           siteName: "site1"
+           primaryInstanceName: "ref_site1_primary"
+           threadPoolSize: "2"
+           retainDuration: "0"
+           ripeDuration: "30"
+           checkPointInterval: "20"
+           pluginPath: "ece-ratedeventformatter.jar"
+           pluginType: "oracle.communication.brm.charging.ratedevent.formatterplugin.internal.SampleFormatterPlugInImpl"
+           pluginName: "brmCdrPluginDC1Primary"
+           noSQLBatchSize: "25"
+        ratedEventFormatterConfiguration:
+           name: "ref_site2_primary"
+           partition: "1"
+           connectionName: "oracle2"
+           siteName: "site2"
+           threadPoolSize: "2"
+           retainDuration: "0"
+           ripeDuration: "30"
+           checkPointInterval: "20"
+           pluginPath: "ece-ratedeventformatter.jar"
+           pluginType: "oracle.communication.brm.charging.ratedevent.formatterplugin.internal.SampleFormatterPlugInImpl"
+           pluginName: "brmCdrPluginDC1Primary"
+           noSQLBatchSize: "25"
+        ratedEventFormatterConfiguration:
+           name: "ref_site2_secondary"
+           partition: "1"
+           connectionName: "oracle1"
+           siteName: "site2"
+           primaryInstanceName: "ref_site2_primary"
+           threadPoolSize: "2"
+           retainDuration: "0"
+           ripeDuration: "30"
+           checkPointInterval: "20"
+           pluginPath: "ece-ratedeventformatter.jar"
+           pluginType: "oracle.communication.brm.charging.ratedevent.formatterplugin.internal.SampleFormatterPlugInImpl"
+           pluginName: "brmCdrPluginDC1Primary"
+           noSQLBatchSize: "25"  </code></pre>
+                        <p>The <span class="bold">siteName</span> property determines the site where the instance
+                    processes rated events. This lets you configure secondary instances as backups
+                    for remote sites. The sample specifies that the <span class="bold">ref_site1_secondary</span>
+                    instance is running at site 2, but processes rated events federated from site 1
+                    in case of an outage.
+                        </p>
+                        
+                        <p>For more information about Rated Event Formatter in active-active
+                    systems, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMSA-GUID-287733B2-EBC4-48B9-BFB0-CB5F45D0F07E" target="_blank">About Rated Event Formatter
+                            in a Persistence-Enabled Active-Active System</a>"</span> in <span class="italic">BRM
+                        System Administrator's Guide</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Depending on whether persistence is enabled in ECE, do one of the following:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84__UL_OLY_2VR_N4B">
+                           <li>
+                              
+                              <p>If persistence is enabled, add the <span class="bold">cachePersistenceConfigurations</span>
+                            and
+                                <span class="bold">connectionConfigurations.OraclePersistenceConnectionConfigurations</span>
+                            sections to your <span class="bold">override-values.yaml</span> file on both primary and
+                            secondary production sites.
+                              </p>
+                              
+                              <p>The following shows example settings to add to the
+                                <span class="bold">override-values.yaml</span> file on your primary and secondary
+                            sites:
+                              </p>
+                              <pre class="pre codeblock"><code> cachePersistenceConfigurations:
+      cachePersistenceConfigurationList:
+        -  clusterName: "BRM"
+           persistenceStoreType: "OracleDB"
+           persistenceConnectionName: "oraclePersistence1"
+...
+...
+        -  clusterName: "BRM2"
+           persistenceStoreType: "OracleDB"
+           persistenceConnectionName: "oraclePersistence2"
+...
+...
+   connectionConfigurations:
+         OraclePersistenceConnectionConfigurations:
+            - clusterName: "BRM"
+              name: "oraclePersistence1"
+...
+...
+            - clusterName: "BRM2"
+              name: "oraclePersistence2"
+...
+...</code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>If persistence is disabled, add the
+                                <span class="bold">ratedEventPublishers</span> and <span class="bold">NoSQLConnectionConfigurations</span>
+                            sections to your <span class="bold">override-values.yaml</span> file on primary and
+                            secondary production sites.
+                              </p>
+                              
+                              <p>The following shows example settings to add to the
+                                <span class="bold">override-values.yaml</span> file on your primary and secondary
+                            sites:
+                              </p>
+                              <pre class="pre codeblock"><code>   ratedEventPublishers:
+     -  clusterName: "BRM"
+        noSQLConnectionName: "noSQLConnection1"
+        threadPoolSize: "4"
+     -  clusterName: "BRM2"
+        noSQLConnectionName: "noSQLConnection2"
+        threadPoolSize: "4"
+   connectionConfigurations:
+         NoSQLConnectionConfigurations:
+            - clusterName: "BRM"
+              name: "noSQLConnection1"
+...
+...
+            - clusterName: "BRM2"
+              name: "noSQLConnection2"
+...
+...</code></pre>
+                              </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Deploy the ECE Helm chart (<span class="bold">oc-cn-ece-helm-cart</span>) on the
+                    primary cluster and bring the primary cluster to the <span class="bold">Usage Processing</span>
+                    state.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Invoke federation from the primary production site to your secondary
+                    production sites by connecting from JConsole of the ecs1 pod.</p>
+                        
+                        <ol type="a" id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84__OL_WYW_SWR_N4B">
+                           <li>
+                              
+                              <p>Update the label for the ecs1-0 pod:</p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl label -n </span><span class="italic">NameSpace</span><span class="bold"> po ecs1-0 ece-jmx=ece-jmx-external</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">/etc/hosts</span> file on the remote machine with
+                            the worker node of ecs1-0:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">IP_OF_WORKER_NODE ecs1-0.ece-server.namespace.svc.cluster.local</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Connect to JConsole:</p>
+                              <pre class="pre codeblock"><code><span class="bold">jconsole ecs1-0.ece-server.namespace.svc.cluster.local:31022</span></code></pre>
+                              <p>JConsole starts.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Invoke <span class="bold">start()</span> and <span class="bold">replicateAll()</span> with the secondary
+                            production site name from the coordinator node of each federated cache
+                            in JMX. To do so:
+                              </p>
+                              
+                              <ol type="i" id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84__OL_AXJ_DCS_N4B">
+                                 <li>
+                                    
+                                    <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>,
+                                    expand <span class="bold">BRMFederatedCache</span>, expand <span class="bold">Coordinator</span>, and
+                                    then expand <span class="bold">Coordinator</span>. Click on
+                                        <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and
+                                        <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>, where <span class="italic">BRM2</span>
+                                    is the secondary production site name.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>,
+                                    expand <span class="bold">OfferProfileFederatedCache</span>, expand
+                                        <span class="bold">Coordinator</span>, and then expand <span class="bold">Coordinator</span>.
+                                    Click on <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and
+                                        <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>,
+                                    expand <span class="bold">ReplicatedFederatedCache</span>, expand
+                                        <span class="bold">Coordinator</span>, and then expand <span class="bold">Coordinator</span>.
+                                    Click on <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and
+                                        <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Expand the <span class="bold">Coherence</span> node, expand <span class="bold">Federation</span>,
+                                    expand <span class="bold">XRefFederatedCache</span>, expand <span class="bold">Coordinator</span>, and
+                                    then expand <span class="bold">Coordinator</span>. Click on
+                                        <span class="bold">start(</span><span class="italic">BRM2</span><span class="bold">)</span> and
+                                        <span class="bold">replicateAll(</span><span class="italic">BRM2</span><span class="bold">)</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>From the secondary production site, verify that data is being
+                            federated from the primary production site to the secondary production
+                            sites, and that all pods are running.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                        <p>After federation completes, your primary and secondary production
+                    sites move to the <span class="bold">Usage Processing</span> state, and the monitoring agent pods
+                    are spawned.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>When all pods are ready on each site, scale down and then scale up
+                    the monitoring agent pods in each production site. This synchronizes the
+                    monitoring agent pods with the other pods in the cluster. </p>
+                        
+                        <div class="infoboxnote" id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84__GUID-4422CFE6-F6F4-43E4-9A0F-453F18560745">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>Repeat these steps to scale up or down any pod after the
+                        monitoring agent is initialized.</p>
+                           
+                        </div>
+                        
+                        <ol type="a" id="GUID-C3802C27-64E5-42F1-91C0-35E60DAB8A84__OL_XLQ_PY3_K4B">
+                           <li>
+                              
+                              <p>Scale down <span class="bold">monitoringagent1</span> to <span class="bold">0</span>:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl -n </span><span class="italic">NameSpace</span><span class="bold"> scale deploy monitoringagent1 --replicas=0</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Wait for <span class="bold">monitoringagent1</span> to stop and then scale it back up to
+                                <span class="bold">1</span>.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl -n </span><span class="italic">NameSpace</span><span class="bold"> scale deploy monitoringagent1 --replicas=1</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Scale down <span class="bold">monitoringagent2</span> to <span class="bold">0</span>:
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl -n </span><span class="italic">NameSpace</span><span class="bold"> scale deploy monitoringagent2 --replicas=0</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Wait for <span class="bold">monitoringagent2</span> to stop and then scale it back up to
+                                <span class="bold">1</span>.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl -n </span><span class="italic">NameSpace</span><span class="bold"> scale deploy monitoringagent2 --replicas=1</span></code></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Verify that the monitoring agent logs are collecting metrics.</p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-7990BADE-5AFC-4D54-B826-360B34D3504B" name="GUID-7990BADE-5AFC-4D54-B826-360B34D3504B"></a><h3 id="BRMNS-GUID-7990BADE-5AFC-4D54-B826-360B34D3504B" class="sect3">Processing Usage Requests on Site
+        Receiving Request</h3>
+               <div>
+                  <p>By default, the ECE active-active disaster recovery mode processes usage
+            requests according to the preferred site assignments in the customerGroup list. For
+            example, if subscriber A's preferred primary site is site 1, ECE processes subscriber
+            A's usage requests on site 1. If subscriber A's usage request is received by production
+            site 2, it is sent to production site 1 for processing.</p>
+                  <p>You can configure the ECE active-active mode to process usage requests on the
+            site that receives the request, regardless of the subscriber's preferred site. For
+            example, if a subscriber's usage request is received by production site 1, it is
+            processed on production site 1. Similarly, if the usage request is received by
+            production site 2, it is processed on production site 2.</p>
+                  <div class="infoboxnote" id="GUID-7990BADE-5AFC-4D54-B826-360B34D3504B__GUID-BC4DA63E-1D03-419B-A7B7-258EC13E3D81">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>This configuration does not apply to usage charging requests for sharing
+                group members. Usage requests for sharing group members are processed on the same
+                site as the sharing group parent.</p>
+                     
+                  </div>
+                  <p>To configure the ECE active-active mode to process usage requests on the
+            site that receives the request irrespective of the subscriber's preferred site:</p>
+                  <ol id="GUID-7990BADE-5AFC-4D54-B826-360B34D3504B__OL_ZVQ_Y5G_JXB">
+                     <li>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-ece-helm-chart</span>, set the
+                        <span class="bold">charging.brsConfigurations.brsConfigurationList.brsConfig.skipActiveActivePreferredSiteRouting</span>
+                    key to <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update your ECE Helm
+                    release:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-7990BADE-5AFC-4D54-B826-360B34D3504B__UL_Y3X_XVG_JXB">
+                           <li>
+                              
+                              <p><span class="italic">EceReleaseName</span> is the release name for <span class="bold">oc-cn-ece-helm-chart</span>
+                            and is used to track the installation instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the path to the YAML file that overrides the
+                            default configurations in the <span class="bold">oc-cn-ece-helm-chart/values.yaml</span>
+                            file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM Kubernetes
+                            objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A5DE029F-B4C2-46F6-9356-C1A449711779" name="GUID-A5DE029F-B4C2-46F6-9356-C1A449711779"></a><h3 id="BRMNS-GUID-A5DE029F-B4C2-46F6-9356-C1A449711779" class="sect3">Stopping ECE from Routing to a
+        Failed Site</h3>
+               <div>
+                  <p>When an active production site fails, you must notify the monitoring agent
+            about the failed site. This stops ECE from rerouting requests to the failed production
+            site.</p>
+                  <p>To notify the monitoring agent about a failed production site:</p>
+                  <ol id="GUID-A5DE029F-B4C2-46F6-9356-C1A449711779__OL_IJB_3VD_N4B">
+                     <li>Connect to the monitoring agent through JConsole:
+                        <ol type="a" id="GUID-A5DE029F-B4C2-46F6-9356-C1A449711779__OL_T12_ZGL_N4B">
+                           <li>Update <span class="bold">/etc/hosts</span> with the worker IP of the
+                        monitoringagent1
+                        pod.<pre class="pre codeblock"><code><span class="bold">worker_IP ece-monitoringagent-service-1</span></code></pre></li>
+                           <li>Connect through JConsole by running this
+                            command:<pre class="pre codeblock"><code><span class="bold">jconsole ece-monitoringagent-service-1:31020</span></code></pre><p>JConsole starts.</p>
+                           </li>
+                        </ol>
+                     </li>
+                     <li>Expand the <span class="bold">ECE Monitoring</span> node.
+                     </li>
+                     <li>Expand <span class="bold">Agent</span>.
+                     </li>
+                     <li>Expand <span class="bold">Operations</span>.
+                     </li>
+                     <li>Set the <span class="bold">failoverSite()</span> operation to the name of the failed
+                production site.
+                     </li>
+                  </ol>
+                  <p>You can also use the <span class="bold">activateSecondaryInstanceFor</span> operation to fail over to a
+            backup Rated Event Formatter as described in <span class="q">"<a href="configuring-disaster-recovery-ece-cloud-native.html#GUID-B255AC35-83DE-4255-8D06-463967D9A030" title="If a primary Rated Event Formatter instance is down, you can activate a secondary instance to take over rated event processing.">Activating a Secondary Rated Event Formatter Instance</a>."</span> See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMSA-GUID-485531FC-F54A-46D2-95B7-715E662F1B9E" target="_blank">Resolving Rated Event Formatter Instance
+                    Outages</a>"</span> in <span class="italic">BRM System Administrator's Guide</span> for conceptual
+            information about how to resolve Rated Event Formatter outages.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-0D11D5D8-AAD8-451E-9EAD-1ECCE4C49A41" name="GUID-0D11D5D8-AAD8-451E-9EAD-1ECCE4C49A41"></a><h3 id="BRMNS-GUID-0D11D5D8-AAD8-451E-9EAD-1ECCE4C49A41" class="sect3">Adding Fixed Site Back to ECE
+        System</h3>
+               <div>
+                  <p>Notify the monitoring agent after a failed production site starts
+            functioning again. This allows ECE to route requests to the site again. </p>
+                  <p>To add a fixed site back to the ECE disaster recovery system:</p>
+                  <ol id="GUID-0D11D5D8-AAD8-451E-9EAD-1ECCE4C49A41__OL_UKB_1FL_N4B">
+                     <li>
+                        
+                        <p>Connect to the monitoring agent through JConsole:</p>
+                        
+                        <ol type="a" id="GUID-0D11D5D8-AAD8-451E-9EAD-1ECCE4C49A41__OL_OQS_2HL_N4B">
+                           <li>
+                              
+                              <p>Update <span class="bold">/etc/hosts</span> with the worker IP of the
+                            monitoringagent1 pod.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">worker_IP ece-monitoringagent-service-1</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Connect through JConsole by running this command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">jconsole ece-monitoringagent-service-1:31020</span></code></pre>
+                              <p>JConsole starts.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">ECE Monitoring</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">Agent</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">Operations</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set the <span class="bold">recoverSite()</span> operation to the name of the original
+                    production site.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-B255AC35-83DE-4255-8D06-463967D9A030" name="GUID-B255AC35-83DE-4255-8D06-463967D9A030"></a><h3 id="BRMNS-GUID-B255AC35-83DE-4255-8D06-463967D9A030" class="sect3">Activating a Secondary Rated Event
+        Formatter Instance</h3>
+               <div>
+                  <p>If a primary Rated Event Formatter instance is down, you can activate a
+        secondary instance to take over rated event processing.</p>
+                  <p>To activate a secondary Rated Event Formatter instance:</p>
+                  <ol id="GUID-B255AC35-83DE-4255-8D06-463967D9A030__OL_BMB_RQM_YMB">
+                     <li>
+                        
+                        <p>Connect to the ratedeventformatter pod through JConsole by doing the
+                    following:</p>
+                        
+                        <ol type="a" id="GUID-B255AC35-83DE-4255-8D06-463967D9A030__OL_T12_ZGL_N4B">
+                           <li>
+                              
+                              <p>Update the label for the ratedeventformatter pod:</p>
+                              <pre class="pre codeblock"><code><span class="bold">kubectl label -n </span><span class="italic">NameSpace</span><span class="bold"> po ratedeventformatter1-0 ece-jmx=ece-jmx-external</span></code></pre>
+                              <div class="infoboxnote" id="GUID-B255AC35-83DE-4255-8D06-463967D9A030__GUID-0EDE08D0-BF98-410D-88A4-FFE7F4D1023D">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>ece-jmx-service-external has only one endpoint as the IP
+                                of the <span class="bold">ratedeventformatter</span> pod.
+                                 </p>
+                                 
+                              </div>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the <span class="bold">/etc/hosts</span> file on the remote machine with
+                            the worker node of the ratedeventformatter pod.
+                              </p>
+                              <pre class="pre codeblock"><code><span class="bold">IP_OF_WORKER_NODE ratedeventformatter1-0.ece-server.namespace.svc.cluster.local</span></code></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Connect through JConsole by running this command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">jconsole redeventformatter1-0.ece-server.namespace.svc.cluster.local:31022</span></code></pre>
+                              <p>JConsole starts.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">ECE Monitoring</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">RatedEventFormatterMatrices</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">Operations</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">activateSecondaryInstance</span> operation.
+                        </p>
+                        
+                        <p>The secondary Rated Event Formatter instance begins processing rated
+                    events.</p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-45A2304D-E838-43AE-A6D9-4022E90B0587" name="GUID-45A2304D-E838-43AE-A6D9-4022E90B0587"></a><h3 id="BRMNS-GUID-45A2304D-E838-43AE-A6D9-4022E90B0587" class="sect3">Getting Rated Event Formatter
+        Checkpoint Information</h3>
+               <div>
+                  <p>You can retrieve information about the last Rated Event Formatter
+        checkpoint committed to the database.</p>
+                  <p>To retrieve information about the last Rated Event Formatter checkpoint:</p>
+                  <ol id="GUID-45A2304D-E838-43AE-A6D9-4022E90B0587__OL_BMB_RQM_YMB">
+                     <li>
+                        
+                        <p>Connect to the <span class="bold">ecs1</span> pod through JConsole. See <span class="q">"<a href="administering-ece-cloud-native-services.html#GUID-0F352E04-FB90-4EE0-A084-E89415BE6E4E">Creating a JMX Connection to ECE Using JConsole</a>"</span> for more information.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the database connection you want checkpoint information from.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">Operations</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold"><span class="bold">queryRatedEventCheckPoint</span></span> operation.
+                        </p>
+                        
+                        <p>Checkpoint information appears for all Rated Event Formatter
+                    instances using the database connection. Information includes site, schema,
+                    plugin names, and the time of the most recent checkpoint.</p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

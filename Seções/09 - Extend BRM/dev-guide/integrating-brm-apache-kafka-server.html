@@ -1,0 +1,347 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="About Integrating BRM with an Apache Kafka Server">
+      <meta name="abstract" content="Learn how to integrate Oracle Communications Billing and Revenue Management (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).">
+      <meta name="description" content="Learn how to integrate Oracle Communications Billing and Revenue Management (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-FD1E3BE4-009F-4E45-86D9-2A15F12CA631">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to integrate Oracle Communications Billing and Revenue Management (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).">
+      <meta name="description" content="Learn how to integrate Oracle Communications Billing and Revenue Management (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).">
+      <title>About Integrating BRM with an Apache Kafka Server</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Developer's Guide">
+      <meta property="og:description" content="Learn how to integrate Oracle Communications Billing and Revenue Management (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Developer's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="developers-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T09:00:04-07:00">
+      <meta name="dcterms.title" content="Developer's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86242-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="integrating-brm-apache-kafka.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-brm-publish-notifications-kafka-servers1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="DEV-GUIDE">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"About Integrating BRM with an Apache Kafka Server","description":"Learn how to integrate Oracle Communications Billing and Revenue Management (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="integrating-brm-apache-kafka.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-brm-publish-notifications-kafka-servers1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-FD1E3BE4-009F-4E45-86D9-2A15F12CA631" name="GUID-FD1E3BE4-009F-4E45-86D9-2A15F12CA631"></a>
+         
+         <h2 id="BRMDR-GUID-FD1E3BE4-009F-4E45-86D9-2A15F12CA631" class="sect2"><span class="enumeration_chapter">35 </span>About Integrating BRM with an
+        Apache Kafka Server
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to integrate Oracle Communications Billing and Revenue Management
+        (BRM) and Apache Kafka servers by using the Kafka Data Manager (DM).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-FD1E3BE4-009F-4E45-86D9-2A15F12CA631__UL_EGD_VFT_LPB">
+                  <li>
+                     
+                     <p><a href="integrating-brm-apache-kafka-server.html#GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5">About Integrating BRM with Kafka Servers</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="integrating-brm-apache-kafka-server.html#GUID-4FC1A181-E75F-442B-85AC-B3C9CEA6A919">About the EAI Framework for the Kafka DM</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="integrating-brm-apache-kafka-server.html#GUID-90052F7E-8DAE-4323-BECF-C2A062F4C62A">About the CM and Notification Events</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="integrating-brm-apache-kafka-server.html#GUID-9BC2E8A0-8ADC-47A5-BD09-169F48436936">About the Kafka DM</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5" name="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5"></a><h3 id="BRMDR-GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5" class="sect3">About Integrating BRM with Kafka
+                                                Servers</h3>
+               <div>
+                  <p>Integrating BRM with a Kafka server allows you to keep data
+      synchronized between BRM and your external applications connected to the Kafka server. To
+      synchronize data, BRM takes data from internal notification events and constructs a business
+      event that is published to a topic in your Kafka server. Your external applications can then
+      retrieve and process the data from the Kafka topic. </p>
+                  <p>You integrate BRM with a Kafka server and configure it to publish data to a
+      Kafka server by using the following BRM components:</p>
+                  <ul style="list-style-type: disc;" id="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5__UL_V5F_SZK_QPB">
+                     <li>
+                        
+                        <p>Connection Manager (CM)</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enterprise Application Integration (EAI) framework, which consists of the
+          event notification system and the Payload Generator External Module (EM).</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Kafka Data Manager (DM)</p>
+                        
+                     </li>
+                  </ul>
+                  <p><a href="integrating-brm-apache-kafka-server.html#GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5__FIG_WZ2_DGM_QPB">Figure 35-1</a> shows the BRM to Kafka server architecture and data flow.
+                  </p>
+                  <div class="figure" id="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5__FIG_WZ2_DGM_QPB">
+                     <p class="titleinfigure">Figure 35-1 BRM and Kafka Server
+        Architecture</p><img id="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5__IMAGE_UTS_YHQ_PPB" height="333" width="723" src="img/dm_kafka_archtr.gif" alt="Description of Figure 35-1 follows" title="Description of Figure 35-1 follows" longdesc="img_text/dm_kafka_archtr.html"><br><a href="img_text/dm_kafka_archtr.html">Description of "Figure 35-1 BRM and Kafka Server
+        Architecture"</a></div>
+                  <p>The data flow from BRM to your Kafka
+                                                  topics works as follows:</p>
+                  <ol id="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5__OL_O4R_NWK_QPB">
+                     <li>
+                        
+                        <p>A notification event is generated
+          in BRM when:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-1AE8554B-4929-4EAE-9EA8-13CEEC3CE3A5__UL_YWX_YW3_3RB">
+                           <li>
+                              
+                              <p>A customer's account is created or changed in a client application. For
+              example, when a customer purchases a product.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>The <span class="bold">pin_gen_notifications</span> utility runs. This utility creates
+              notification events before or after a customer's balance expires, product expires,
+              subscription is due for renewal, or bill is due. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMCU-GUID-9F3F1D95-1F4B-4E47-9578-D746155108CB" target="_blank">About Generating Notifications In Advance</a>"</span>
+              and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMCU-GUID-70F0B36E-A9A3-4A4D-A8F4-D1A4162643D7" target="_blank">About Generating Notifications After an Event
+                  Occurs</a>"</span> in <span class="italic">BRM Managing Customers</span> for more information.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The CM sends the event to the BRM
+                                                  event notification system.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The BRM event notification system
+                                                  sends the event to the Payload Generator EM.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The Payload Generator EM collects
+          events in its cache until they compose a whole business event.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The Payload Generator EM generates
+          the business event payload in flist format and then sends it to the CM. </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Internally, the CM sends the business event to the PCM_OP_PUBLISH_EVENT opcode to enrich
+          business events with subscriber preferences.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Internally, the CM sends the business event to the
+          PCM_OP_PUBLISH_POL_PREP_EVENT policy opcode to perform any customizations on the event. By
+          default, the policy opcode does not manipulate the data and returns the original input as
+          output.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The CM sends the business event payload to the Kafka DM.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The Kafka DM transforms the
+          business event payload from flist format into XML or JSON format. It then publishes the
+          payload into one or more topics in your Kafka server.</p>
+                        
+                     </li>
+                  </ol>
+                  <p>Depending on the configuration, if the payload fails to publish successfully to the Kafka
+      server, the Kafka DM either rolls back the transaction and returns an error to BRM or records
+      the failed business event to a log file.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-4FC1A181-E75F-442B-85AC-B3C9CEA6A919" name="GUID-4FC1A181-E75F-442B-85AC-B3C9CEA6A919"></a><h3 id="BRMDR-GUID-4FC1A181-E75F-442B-85AC-B3C9CEA6A919" class="sect3">About the EAI Framework for the Kafka
+        DM</h3>
+               <div>
+                  <p>You use the EAI framework to define business events for the Kafka server, to capture
+            the BRM events that make up the business events, and to send completed business events
+            to the Kafka DM.</p>
+                  <p>The Kafka DM EAI framework consists of the following components:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">BRM event notification</span></p>
+                        <p>BRM event notification listens for events and, when they occur, calls the
+          appropriate opcode. You specify the list of events that trigger an opcode call by editing
+          an event notification file. </p>
+                        
+                        <p>The default Kafka DM event notification file specifies that when one of the
+          events in <span class="bold">pin_notify_kafka_sync.xml</span> occurs to call an internal EAI framework
+          publisher opcode (PCM_OP_PUBLISH_GEN_PAYLOAD) which, in turn, publishes the event to the
+          Payload Generator EM.
+                        </p>
+                        <p>You can add or remove events from <span class="bold">pin_notify_kafka_sync.xml</span> file. See <span class="q">"<a href="configuring-brm-publish-notifications-kafka-servers1.html#GUID-D7613B74-D589-4E8D-8861-0171BF32822A">Configuring Event Notification for Kafka Servers</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Payload Generator EM</span></p>
+                        
+                        <p>The Payload Generator EM is responsible for collecting notification events
+          until they form a complete business event, generating the business event, and then
+          publishing it to the Kafka DM.</p>
+                        
+                        <p>You define which notification events the Payload Generator EM uses to form a
+          complete business event for your Kafka server by using the Kafka DM payload file
+            (<span class="bold">payloadconfig_kafka_sync.xml</span>). For example, the payload file specifies to
+          collect the <span class="bold">/event/notification/rerating/start</span> and
+            <span class="bold">/event/notification/rerating/end</span> events to form a complete Rerating business
+          event. The default file includes definitions for business events such as
+          AccountStatusUpdate, BillInfoUpdate, BillNow, CustCreate, ModifyBalanceGroup, and
+          UpdateServices. You can modify the file by adding business events to it, removing default
+          business events from it, or modifying the format in which the business events are
+          published. For information about editing this file, see <span class="q">"<a href="configuring-brm-publish-notifications-kafka-servers1.html#GUID-71FFBC1F-015E-4A28-BD93-1A7A9E9DD3D6">Defining Business Events for Your Kafka Server</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>Although the Kafka DM relies on the EAI framework, you do not need to install EAI
+            Manager separately. All necessary EAI files are included with the Kafka DM components
+            installed with BRM. </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-90052F7E-8DAE-4323-BECF-C2A062F4C62A" name="GUID-90052F7E-8DAE-4323-BECF-C2A062F4C62A"></a><h3 id="BRMDR-GUID-90052F7E-8DAE-4323-BECF-C2A062F4C62A" class="sect3">About the CM and Notification Events</h3>
+               <div>
+                  <p>When integrated with the Kafka DM, the CM is responsible for:</p>
+                  <ul style="list-style-type: disc;" id="GUID-90052F7E-8DAE-4323-BECF-C2A062F4C62A__UL_OMS_Z3V_VRB">
+                     <li>
+                        
+                        <p>Sending notification events to the EAI Framework.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enriching outgoing notification events with
+                                        subscriber preferences or system preferences before they are
+                                        sent to the Kafka DM. If configured to do so, the CM adds
+                                        information such as the account's preferred language,
+                                        delivery method, and time. </p>
+                        
+                        <p>The CM retrieves subscriber preferences from an
+                                        account's <span class="bold">/profile/subscriber_preferences</span> object. If
+                                        the object is missing or does not contain any preferences,
+                                        it looks it up in the <span class="bold">/config/notification_spec</span>
+                                        object.
+                        </p>
+                        
+                        <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/dev-guide&amp;id=BRMCU-GUID-CB1CE5FE-462B-4400-BE8F-E64B54037B53" target="_blank">About
+                                                  Enriching Notifications with Additional
+                                                  Information</a>"</span> in <span class="italic">BRM Managing
+                                                Customers</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9BC2E8A0-8ADC-47A5-BD09-169F48436936" name="GUID-9BC2E8A0-8ADC-47A5-BD09-169F48436936"></a><h3 id="BRMDR-GUID-9BC2E8A0-8ADC-47A5-BD09-169F48436936" class="sect3">About the Kafka DM</h3>
+               <div>
+                  <p>The Kafka DM is responsible for sending BRM-generated business events
+                        to one or more topics in your Kafka server.</p>
+                  <p>You can run the Kafka DM in one of these modes:</p>
+                  <ul style="list-style-type: disc;" id="GUID-9BC2E8A0-8ADC-47A5-BD09-169F48436936__UL_MP5_J23_JXB">
+                     <li>
+                        
+                        <p><span class="bold">Asynchronous mode</span>: The Kafka DM records in a
+                                        log file all business events that fail to publish to the
+                                        Kafka server. You configure the name and location of the log
+                                        file using the <span class="bold">&lt;KafkaAsyncMode&gt;</span> element in the
+                                                <span class="italic">BRM_home</span><span class="bold">/sys/dm_kafka/log4j2.xml</span> file.
+                                        Asynchronous mode is the default.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Synchronous mode</span>: When a business event fails
+                                        to publish to the Kafka server, the Kafka DM rolls back the
+                                        transaction and returns an error to BRM.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>You define how the Kafka DM connects to your Kafka server and topics,
+                        the Kafka DM mode to use, which business events to publish to each Kafka
+                        topic, and the format and style of the payload by using the
+                                <span class="italic">BRM_home</span><span class="bold">/sys/dm_kafka/dm_kafka_config.xml</span> file. To
+                        configure the file, see <span class="q">"<a href="configuring-brm-publish-notifications-kafka-servers1.html#GUID-736F4310-AC6A-42EB-9CBA-29203938C010">Mapping Business Events to Kafka Topics</a>"</span>.
+                  </p>
+                  <p>The default file creates a default Kafka topic named <span class="bold">BrmTopic</span>
+                        that accepts payloads in the XML format and ShortName style, but you can add
+                        topics, remove topics, modify the topic names, or modify the format and
+                        style accepted by the topics.
+                  </p>
+                  <p>When the Kafka DM receives a business event payload from the Payload
+                        Generator EM, the Kafka DM converts the payload from flist format into XML
+                        or JSON format. It then determines whether the payload should be published
+                        to a Kafka topic by checking the <span class="bold">dm_kafka_config.xml</span> file. The entire
+                        contents of the business event are published to one or more Kafka
+                        topics.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Configuring Write-Off Reversals">
+      <meta name="abstract" content="Learn how to perform write-off reversals in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to perform write-off reversals in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-9C844D0A-B545-4399-8F2D-2A5BF7F7BC18">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to perform write-off reversals in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to perform write-off reversals in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Configuring Write-Off Reversals</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Managing Accounts Receivable">
+      <meta property="og:description" content="Learn how to perform write-off reversals in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Managing Accounts Receivable">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="managing-accounts-receivable.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:29-07:00">
+      <meta name="dcterms.title" content="Managing Accounts Receivable">
+      <meta name="dcterms.dateCopyrighted" content="2023, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86249-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-write-offs1.html" title="Previous" type="text/html">
+      <link rel="next" href="transferring-rollover-balances1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="ACCOUNTS-RECEIVABLE">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Configuring Write-Off Reversals","description":"Learn how to perform write-off reversals in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2023-12-20 07:16:01 GMT","dateModified":"2024-09-12 14:41:08 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-write-offs1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="transferring-rollover-balances1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Managing Accounts Receivable</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Configuring Write-Off Reversals</li>
+            </ol>
+            <a id="GUID-9C844D0A-B545-4399-8F2D-2A5BF7F7BC18" name="GUID-9C844D0A-B545-4399-8F2D-2A5BF7F7BC18"></a><a id="BRMAR665"></a><a id="BRMAR665"></a>
+            
+            <h2 id="BRMAR-GUID-9C844D0A-B545-4399-8F2D-2A5BF7F7BC18" class="sect2"><span class="enumeration_chapter">7 </span>Configuring Write-Off Reversals
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to perform write-off reversals in Oracle Communications Billing and Revenue
+        Management (BRM). </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="configuring-write-reversals1.html#GUID-AD8A989E-A1F9-4BE3-8AFC-F441DF605C9E">About Write-Off Reversals</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-write-reversals1.html#GUID-A2985068-1F6C-44D4-8609-793330D26F90">About Overpayment and Underpayment Allocation to a Written-off Account or Bill</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-write-reversals1.html#GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95">Defining Reason Codes for Write-Off Reversals</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-write-reversals1.html#GUID-64F818FD-027E-46E6-9F51-A746FEFBE774">Mapping G/L IDs to Write-Off Reversal Events</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-write-reversals1.html#GUID-BBCF7D40-83DB-4390-8039-21101F3B3E6E">Enabling Automatic Write-Off Reversals during Payment Collection</a></p>
+                  </li>
+                  <li>
+                     <p><a href="configuring-write-reversals1.html#GUID-AF04DFD7-8974-48FD-B3C2-DF7FB9398A9F">Enabling Write-Off Reversals for Bill Units</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMAR405"></a><a id="BRMAR405"></a><div class="sect2"><a id="GUID-AD8A989E-A1F9-4BE3-8AFC-F441DF605C9E" name="GUID-AD8A989E-A1F9-4BE3-8AFC-F441DF605C9E"></a><h3 id="BRMAR-GUID-AD8A989E-A1F9-4BE3-8AFC-F441DF605C9E" class="sect3">About Write-Off Reversals</h3>
+               <div>
+                  <p>Write-off reversals enable you to re-allocate payments to accounts and bill units that were written off due to unpaid balances. Unpaid bills and item charges are generally written off as unrecoverable debt, but this feature enables the amount written off to be recovered and allocated to open bills and items of an account. </p>
+                  <p>The following steps occur when a payment is made for a written-off amount. It also describes the steps that occur if the original payment must be reversed and the paid amount must be written off again:</p>
+                  <ol>
+                     <li>
+                        <p>An account or bill unit contains an unpaid balance that was written off as unrecoverable, and a payment is received for the written-off amount.</p>
+                     </li>
+                     <li>
+                        <p>If the write-off reversal feature is enabled, the write-off on the account or bill unit is reversed.</p>
+                     </li>
+                     <li>
+                        <p>The written-off balance is transferred back to the account or bill unit.</p>
+                     </li>
+                     <li>
+                        <p>The payment is applied to the account or bill unit and all paid-off bill items are closed.</p>
+                     </li>
+                     <li>
+                        <p>Any remaining balance on the account or bill unit (for an underpayment) is written off again.</p>
+                     </li>
+                     <li>
+                        <p>If the payment fails, a reversal of the payment is submitted.</p>
+                     </li>
+                     <li>
+                        <p>BRM verifies that the original payment was applied to the written-off account or bill unit.</p>
+                     </li>
+                     <li>
+                        <p>The second write-off on the account or bill unit is reversed, if one exists (when the write-off reversal payment was an underpayment).</p>
+                     </li>
+                     <li>
+                        <p>Any bill items closed by the original payment are reopened and the amount is transferred back to the account or bill unit.</p>
+                     </li>
+                     <li>
+                        <p>The original payment is reversed.</p>
+                     </li>
+                     <li>
+                        <p>After the payment reversal, if the account or bill unit has a balance due, the amount is written off again to restore the account balance to <span class="bold">0</span>, and the account or bill unit status is reset to write-off.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMAR666"></a><a id="BRMAR666"></a><div class="sect2"><a id="GUID-A2985068-1F6C-44D4-8609-793330D26F90" name="GUID-A2985068-1F6C-44D4-8609-793330D26F90"></a><h3 id="BRMAR-GUID-A2985068-1F6C-44D4-8609-793330D26F90" class="sect3">About Overpayment and Underpayment Allocation to a Written-off Account or Bill</h3>
+               <div>
+                  <p>After a payment is posted to a written-off account or bill unit, the handling of the bill or bill items is determined by the amount of the payment: exact payment, overpayment, or underpayment. Exact payments are allocated to the appropriate bill and bill items, which are closed after being paid, and the account's write-off flag is <span class="italic">not</span> reset to write-off. 
+                  </p>
+                  <p>Overpayments and underpayments are allocated according to the rules defined in your business policies:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>In general, if the payment amount is <span class="italic">more than</span> the amount written off, the paid bills and bill items are closed and the remaining amount is left unallocated in the account. The account or bill unit is left open and the account's write-off flag is <span class="italic">not</span> reset to write-off.
+                        </p>
+                     </li>
+                     <li>
+                        <p>If the payment amount is <span class="italic">less than</span> the amount written off, the payment is fully allocated, and the open bills and bill items are closed again. The remaining amount is written off and the account's write-off flag is reset to write-off.
+                        </p>
+                     </li>
+                     <li>
+                        <p>If an underpayment fails and you reverse it, both the amount that was written off (due to the underpayment) and the amount that was removed by the payment are returned to the account or bill unit. This restores the account balance to its original state so the entire amount can be written off again. This corresponds to the initial write-off amount for the account or bill unit.</p>
+                        <p>For example, if your company writes off a $50 unpaid balance on an account and 6
+                    months later receives a payment of $45 for that account, the $50 write-off is
+                    returned to the account so that the payment can be applied toward the balance.
+                    After the payment amount is subtracted, the remaining $5 balance is written off
+                    again.</p>
+                        <p>Later, if the $45 payment fails, the following steps occur when you reverse the payment:</p>
+                        <ol>
+                           <li>
+                              <p>The $5 write-off amount is returned to the account balance.</p>
+                           </li>
+                           <li>
+                              <p>The $45 balance that was removed by the initial payment is returned to the account balance.</p>
+                           </li>
+                           <li>
+                              <p>The $50 account balance is written off again.</p>
+                           </li>
+                        </ol>
+                     </li>
+                     <li>
+                        <p>If any open unallocated items are in the account at the time of the reversal, the re&#x2013;write-off on the account does not occur. You must first allocate and close the open items, or customize the PCM_OP_BILL_POL_REVERSE_PAYMENT policy opcode to allocate and close the open items, before performing the reversal. </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMAR410"></a><a id="BRMAR410"></a><div class="sect2"><a id="GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95" name="GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95"></a><h3 id="BRMAR-GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95" class="sect3">Defining Reason Codes for Write-Off Reversals</h3>
+               <div>
+                  <p>You define additional reason codes in the <span class="bold">reasons</span>.<span class="italic">locale</span> file for the write-off reversal event and the re&#x2013;write-off of an account. You use the Credit Reasons domain (version&nbsp;8) for write-off reversal reasons, and you should map the reason code to the <span class="bold">/event/billing/writeoff</span> G/L ID, as shown in the following sample: 
+                  </p><pre class="oac_no_warn" dir="ltr">DOMAIN = "Reason Codes-Credit Reasons" ;
+STR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ID = 4 ;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;VERSION = 8 ;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;STRING = "Write-off for Auto-writeoff reversal feature" ;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EVENT-GLID
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"/event/billing/writeoff" &nbsp;&nbsp;&nbsp;&nbsp;110;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;EVENT-GLID-END
+END</pre><div class="infoboxnote" id="GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95__GUID-13FFF71E-C53A-4B4B-9F99-527EBF2365E2">
+                     <p class="notep1">Note:</p>
+                     <p>If you add your own reason codes to the <span class="bold">reasons.</span><span class="italic">locale</span> file, you should use IDs above 100,000.
+                     </p>
+                  </div>
+                  <p>To define reason codes for write-off reversals, you edit the <span class="bold">reasons.en_US</span> sample file in the <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/msgs/reasoncodes</span> directory. You then use the <span class="bold">load_localized_strings</span> utility (see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMDR1261" target="_blank">"load_localized_strings"</a> in <span class="italic">BRM Developer's Guide</span>) to load the contents of the file into the <span class="bold">/strings</span> objects.
+                  </p>
+                  <p>When you run the <span class="bold">load_localized_strings</span> utility, use the following command:
+                  </p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_localized_strings reasons.</span><span class="italic">locale</span></pre><div class="infoboxnote" id="GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95__GUID-588A0F27-9064-4050-A33A-1BF9330C44EC">
+                     <p class="notep1">Note:</p>
+                     <p>If you are loading a localized version of this file, use the correct file extension for your locale.</p>
+                  </div>
+               </div>
+            </div><a id="BRMAR667"></a><a id="BRMAR667"></a><div class="sect2"><a id="GUID-64F818FD-027E-46E6-9F51-A746FEFBE774" name="GUID-64F818FD-027E-46E6-9F51-A746FEFBE774"></a><h3 id="BRMAR-GUID-64F818FD-027E-46E6-9F51-A746FEFBE774" class="sect3">Mapping G/L IDs to Write-Off Reversal Events</h3>
+               <div>
+                  <p>You can track funds you recover from write-off reversals in your general ledger (G/L) system. In addition, you can track the following events that occur if the payment fails and must be reversed:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If the payment was an underpayment, the write-off reversal event that occurred for the second write-off, which was required to write off the unpaid balance on the account.</p>
+                     </li>
+                     <li>
+                        <p>The reversal of the original payment that failed.</p>
+                     </li>
+                     <li>
+                        <p>The re&#x2013;write-off of the debt on the account.</p>
+                     </li>
+                  </ul>
+                  <p>Depending on your G/L configuration, you can create single or separate G/L entries to track the reversed written-off amount and associated tax amount in respective G/L accounts.</p>
+                  <p>You map custom G/L IDs for write-off reversal events by editing and loading the <span class="bold">reasons.</span><span class="variable" translate="no">locale</span> file. This file contains the reason code definition that is assigned to the G/L ID of the <span class="bold">/event/billing/writeoff </span>event. 
+                  </p>
+                  <p>To load a customized <span class="bold">reasons.</span><span class="italic">locale</span> file into the BRM database, use the <span class="bold">load_localized_strings</span> utility. This utility loads the event-to-G/L ID mapping into a <span class="bold">/config/map_glid </span>object in BRM. The G/L ID -to-event mapping is defined in the <span class="bold">pin_glid</span> file.
+                  </p>
+                  <p>You map custom G/L IDs when you define your reason codes for the write-off reversal event. See <span class="q">"<a href="configuring-write-reversals1.html#GUID-B76A2BA6-4912-4476-AD6C-0806EDB0EE95">Defining Reason Codes for Write-Off Reversals</a>"</span>.
+                  </p>
+                  <p>For more information about general ledger data, see <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMGL109" target="_blank">"About Collecting General Ledger Data"</a> in <span class="italic">BRM Collecting General Ledger Data</span>.
+                  </p>
+               </div>
+            </div><a id="BRMAR668"></a><a id="BRMAR668"></a><div class="sect2"><a id="GUID-BBCF7D40-83DB-4390-8039-21101F3B3E6E" name="GUID-BBCF7D40-83DB-4390-8039-21101F3B3E6E"></a><h3 id="BRMAR-GUID-BBCF7D40-83DB-4390-8039-21101F3B3E6E" class="sect3">Enabling Automatic Write-Off Reversals during Payment Collection</h3>
+               <div>
+                  <p>You can configure BRM to reverse write-offs on accounts and bill units automatically when payments are received for written-off amounts. This enables the payment to be posted to the accounts and bill units and the written-off amount to be recovered immediately during payment processing.</p>
+                  <p>To enable this feature, run the <span class="bold">pin_bus_params</span> utility to change the
+                <span class="bold">AutoWriteOffReversal</span> business parameter. For information about this utility,
+            see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMDR-GUID-A9660134-E0CE-4EA6-B421-DDE666BD87A5" target="_blank">pin_bus_params</a>"</span> in <span class="italic"><span>BRM Developer's Guide</span></span>.
+                  </p>
+                  <p>To enable automatic write-off reversals during payment collection:</p>
+                  <ol>
+                     <li>
+                        <p>Go to <span class="italic">BRM_home</span><span class="bold">/sys/data/config</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Create an XML file from the <span class="bold">/config/business_params</span> object:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_bus_params -r BusParamsAR bus_params_AR.xml</span> </pre></li>
+                     <li>
+                        <p>In the XML file, change <span class="bold">disabled</span> to <span class="bold">enabled</span>:
+                        </p><pre class="oac_no_warn" dir="ltr">&lt;AutoWriteOffReversal&gt;<span class="bold">enabled</span>&lt;/AutoWriteOffReversal&gt;</pre></li>
+                     <li>
+                        <p>Save the file as <span class="bold">bus_params_AR.xml</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Load the XML file into the BRM database:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_bus_params bus_params_AR.xml</span> </pre></li>
+                     <li>
+                        <p>Stop and restart the CM.</p>
+                     </li>
+                  </ol>
+                  <p>For information on how to customize the write-off level to search for and to be
+            available for reversal during payment processing, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMOP-GUID-DD526761-9BE2-4600-B156-5F00540D87D4" target="_blank">Customizing Write-Off Reversals</a>"</span> in <span class="italic">BRM Opcode
+                Guide</span>.
+                  </p>
+               </div>
+            </div><a id="BRMAR669"></a><a id="BRMAR669"></a><div class="sect2"><a id="GUID-AF04DFD7-8974-48FD-B3C2-DF7FB9398A9F" name="GUID-AF04DFD7-8974-48FD-B3C2-DF7FB9398A9F"></a><h3 id="BRMAR-GUID-AF04DFD7-8974-48FD-B3C2-DF7FB9398A9F" class="sect3">Enabling Write-Off Reversals for Bill Units</h3>
+               <div>
+                  <p>By default, BRM is configured to reverse write-offs for accounts when payments are received.</p>
+                  <p>You can configure BRM to reverse write-offs for bill units when payments are received for a written-off bill unit. When you configure BRM to perform write-off reversals for bill units, BRM reverses write-offs for both bill units and accounts.</p>
+                  <p>To enable this feature, run the <span class="bold">pin_bus_params</span> utility to change the
+                <span class="bold">WriteOffLevel</span> business parameter. For information on this utility, see
+                    <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMDR-GUID-A9660134-E0CE-4EA6-B421-DDE666BD87A5" target="_blank">pin_bus_params</a>"</span> in <span class="italic"><span>BRM Developer's Guide</span></span>.
+                  </p>
+                  <p>To enable write-off reversals for bill units:</p>
+                  <ol>
+                     <li>
+                        <p>Go to <span class="italic">BRM_home</span><span class="bold">/sys/data/config</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Create an XML file from the <span class="bold">/config/business_params</span> object:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold"><code class="codeph">pin_bus_params -r</code></span> <span class="bold"><code class="codeph">BusParamsAR bus_params_AR.xml</code></span></pre></li>
+                     <li>
+                        <p>In the XML file, change <span class="bold">account</span> to <span class="bold">billinfo</span>:
+                        </p><pre class="oac_no_warn" dir="ltr">&lt;WriteOffLevel&gt;<span class="bold">billinfo</span>&lt;/WriteOffLevel&gt;</pre></li>
+                     <li>
+                        <p>Save the file as <span class="bold">bus_params_AR.xml</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Load the XML file into the BRM database:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_bus_params bus_params_AR.xml</span></pre></li>
+                     <li>
+                        <p>Stop and restart the CM.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

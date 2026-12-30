@@ -1,0 +1,773 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Creating Tax Codes">
+      <meta name="abstract" content="In Oracle Communications Billing and Revenue Management (BRM), you use tax codes to assign taxes to the products and services that you sell to your customers. For example, you use tax codes to apply taxes differently for usage and physical goods charges.">
+      <meta name="description" content="In Oracle Communications Billing and Revenue Management (BRM), you use tax codes to assign taxes to the products and services that you sell to your customers. For example, you use tax codes to apply taxes differently for usage and physical goods charges.">
+      <meta name="DC.Publisher" content="June2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-E891079A-AF89-436F-A6DA-281D4ADD687C">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="In Oracle Communications Billing and Revenue Management (BRM), you use tax codes to assign taxes to the products and services that you sell to your customers. For example, you use tax codes to apply taxes differently for usage and physical goods charges.">
+      <meta name="description" content="In Oracle Communications Billing and Revenue Management (BRM), you use tax codes to assign taxes to the products and services that you sell to your customers. For example, you use tax codes to apply taxes differently for usage and physical goods charges.">
+      <title>Creating Tax Codes</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Calculating Taxes">
+      <meta property="og:description" content="In Oracle Communications Billing and Revenue Management (BRM), you use tax codes to assign taxes to the products and services that you sell to your customers. For example, you use tax codes to apply taxes differently for usage and physical goods charges.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Calculating Taxes">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="calculating-taxes.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-06-10T02:35:27-07:00">
+      <meta name="dcterms.title" content=" Calculating Taxes">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86217-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="calculating-taxes-accounts-receivable-actions1.html" title="Previous" type="text/html">
+      <link rel="next" href="creating-tax-suppliers1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="TAXES">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Creating Tax Codes","description":"In Oracle Communications Billing and Revenue Management (BRM), you use tax codes to assign taxes to the products and services that you sell to your customers. For example, you use tax codes to apply taxes differently for usage and physical goods charges.","datePublished":"2024-02-09 05:45:16 GMT","dateModified":"2024-06-10 09:39:16 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="calculating-taxes-accounts-receivable-actions1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="creating-tax-suppliers1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Calculating Taxes</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Creating Tax Codes</li>
+            </ol>
+            <a id="GUID-E891079A-AF89-436F-A6DA-281D4ADD687C" name="GUID-E891079A-AF89-436F-A6DA-281D4ADD687C"></a><a id="BRMTX292"></a><a id="BRMTX292"></a>
+            
+            <h2 id="BRMTX-GUID-E891079A-AF89-436F-A6DA-281D4ADD687C" class="sect2"><span class="enumeration_chapter">3 </span>Creating Tax Codes
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>In Oracle Communications Billing and Revenue Management (BRM), you use
+        tax codes to assign taxes to the products and services that you sell to your customers. For
+        example, you use tax codes to apply taxes differently for usage and physical goods
+        charges.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="creating-tax-codes2.html#GUID-B1094A9D-B5C0-468E-B283-FCFA6EBE4679">About Creating Tax Codes</a></li>
+                  <li><a href="creating-tax-codes2.html#GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3">Creating Tax Codes Using ImportExportPricing</a></li>
+                  <li><a href="creating-tax-codes2.html#GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21">Creating Tax Selectors Using ImportExportPricing</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-B1094A9D-B5C0-468E-B283-FCFA6EBE4679" name="GUID-B1094A9D-B5C0-468E-B283-FCFA6EBE4679"></a><h3 id="BRMTX-GUID-B1094A9D-B5C0-468E-B283-FCFA6EBE4679" class="sect3">About Creating Tax Codes</h3>
+               <div>
+                  <p>Tax codes define which tax to apply to a charge. For example, a telephone
+            handset uses a different tax code than an online service subscription. The tax code
+            identifies the tax amount or percentage to apply for each jurisdiction.</p>
+                  <p>You can configure tax codes in the following ways:</p>
+                  <ul style="list-style-type: disc;" id="GUID-B1094A9D-B5C0-468E-B283-FCFA6EBE4679__UL_C5Q_32K_1YB">
+                     <li>
+                        
+                        <p>Using the PDC UI. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=PDCOH-GUID-373388D0-00C8-4832-B624-762D6B980132" target="_blank">Creating Tax
+                        Codes</a>"</span> in <span class="italic">PDC Online Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Using the <span class="bold">ImportExportPricing</span> utility. See <span class="q">"<a href="creating-tax-codes2.html#GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3">Creating Tax Codes Using ImportExportPricing</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>After you finish creating tax codes, you can associate them with your charges, discounts,
+            and chargeshares. </p>
+                  <p>You can also assign tax codes to charges, discounts, and chargeshares using
+            tax selectors. Tax selectors decide the tax code to apply based on account, service,
+            event, and profile attributes. You can create tax selectors in the following ways:</p>
+                  <ul style="list-style-type: disc;" id="GUID-B1094A9D-B5C0-468E-B283-FCFA6EBE4679__UL_Y42_KMW_CYB">
+                     <li>
+                        
+                        <p>Using the PDC UI. For information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=PDCOH-GUID-148912A6-6157-4B4F-A7E6-55F76750E5E6" target="_blank">Creating a Tax
+                            Selector</a>"</span> in <span class="italic">PDC Online Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Using the <span class="bold">ImportExportPricing</span> utility. For information, see
+                        <span class="q">"<a href="creating-tax-codes2.html#GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21">Creating Tax Selectors Using ImportExportPricing</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3" name="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3"></a><h3 id="BRMTX-GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3" class="sect3">Creating Tax Codes Using
+        ImportExportPricing</h3>
+               <div>
+                  <p>You create tax codes in PDC and publish them to BRM and Elastic Charging
+            Engine (ECE) using the <span class="bold">ImportExportPricing</span> utility.
+                  </p>
+                  <p>To implement tax codes:</p>
+                  <ol id="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3__OL_DBX_J1B_MSB">
+                     <li>Define your tax codes in an XML file. You can base your tax codes on
+                those provided in the <span class="bold">Sample_Tax_Code.xml</span> file available in the
+                    <span class="italic">PDC_home</span><span class="bold">/apps/Samples/Examples</span> directory, where <span class="italic">PDC_home</span> is
+                the directory in which the PDC software is installed. 
+                        <p>The sample
+                    file contains examples of tax codes for calculating taxes based on a custom
+                    implementation or Vertex. For more information about XML elements specific to
+                    Vertex or custom tax codes, see: </p>
+                        <ul style="list-style-type: disc;" id="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3__UL_ZDZ_NRG_15B">
+                           <li><a href="creating-tax-codes2.html#GUID-680B2DD8-DA6B-41D6-8BED-F7B73B7A0393">Creating Tax Codes for Vertex</a></li>
+                           <li><a href="creating-tax-codes2.html#GUID-1B145D64-559F-4728-8324-40A1F8551792">Creating Tax Codes for a Flat Tax or Custom Implementation</a></li>
+                        </ul>
+                     </li>
+                     <li>Import the XML file into PDC using the <span class="bold">ImportExportPricing</span>
+                    utility:<pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -import -config</span> <span class="italic">MyTaxCodes</span>.xml</pre><p>where <span class="italic">MyTaxCodes</span> is the name of the XML file where you
+                    defined the tax codes.
+                        </p>
+                        <p>You can also modify existing tax codes
+                    using the <span class="bold">-ow</span> parameter.
+                        </p>
+                        <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=BRMPR-GUID-8C5367A9-1149-4051-BD77-5F338AE38143" target="_blank">Importing Pricing and Setup
+                            Components</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=BRMPR-GUID-9075C43F-F702-4720-BA1A-66021E0CB97F" target="_blank">ImportExportPricing</a>"</span> in <span class="italic">PDC Creating Product Offerings</span> for
+                    more information about the utility's syntax and parameters.
+                        </p>
+                        <p>The
+                        <span class="bold">ImportExportPricing</span> utility also publishes the tax codes to the
+                    real-time rating engine (RRE) and ECE.
+                        </p>
+                        <div class="infoboxnote" id="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3__GUID-A65DD2E5-9A5D-459E-BAF5-EBDFF601EDE7">
+                           <p class="notep1">Note:</p>You cannot publish tax codes to
+                    the batch rating engine (BRE).
+                        </div>
+                     </li>
+                     <li>
+                        
+                        <p>Map your tax codes to G/L IDs in ECE. Do the following for each tax
+                    code you configured in <span class="italic">MyTaxCodes.xml</span>:
+                        </p>
+                        
+                        <ol type="a" id="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3__OL_P4W_344_CYB">
+                           <li>
+                              
+                              <p>Access the ECE configuration MBeans in a JMX editor, such as
+                            JConsole. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=BRMCH-GUID-D83C505E-DF57-49B1-9272-D9B06D1054F8" target="_blank">Accessing ECE Configuration
+                                    MBeans</a>"</span> in <span class="italic">ECE Implementing Charging</span> for more
+                            information.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand the <span class="bold">ECE Configuration</span> node.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">charging.taxation</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Operations</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Click <span class="bold">addTaxDetails</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Specify values for the following attributes:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-06830982-B0F5-4DFC-BA78-C65D6CA426F3__UL_TCD_G44_CYB">
+                                 <li>
+                                    
+                                    <p><span class="bold">taxCode</span>: Enter a tax code. The tax code must
+                                    match a value in the <span class="bold">&lt;code&gt;</span> element of your
+                                        <span class="italic">MyTaxCodes.xml</span> file.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">taxGlId</span>: Enter the General Ledger ID to use
+                                    for the tax impact.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-1B145D64-559F-4728-8324-40A1F8551792" name="GUID-1B145D64-559F-4728-8324-40A1F8551792"></a><h4 id="BRMTX-GUID-1B145D64-559F-4728-8324-40A1F8551792" class="sect4">Creating Tax Codes for a Flat Tax or Custom
+    Implementation</h4>
+                  <div>
+                     <p>You implement simple flat taxes by defining them in an XML file that you import into
+      PDC. In the file, you enter a tax code and assign it to one or more tax rates, which are
+      differentiated by criteria such as validity date and jurisdiction.</p>
+                     <p>The following XML example shows custom tax codes:</p><pre class="oac_no_warn" dir="ltr">&lt;taxCodes&gt;
+      &lt;name&gt;CustomTaxCode&lt;/name&gt;
+      &lt;priceListName&gt;Default&lt;/priceListName&gt;
+      &lt;obsolete&gt;false&lt;/obsolete&gt;
+      &lt;code&gt;CustomTaxCode&lt;/code&gt;
+      &lt;taxPackageType&gt;CUSTOM&lt;/taxPackageType&gt;
+      &lt;taxCodeValidityPeriods&gt;
+         &lt;validFrom&gt;20220101&lt;/validFrom&gt;
+         &lt;validTo&gt;20230120&lt;/validTo&gt;
+         &lt;taxCodeMaps&gt;
+            &lt;description&gt;TRS1&lt;/description&gt;
+            &lt;percent&gt;4.0&lt;/percent&gt;
+            &lt;taxJurisdictionLevel&gt;FEDERAL&lt;/taxJurisdictionLevel&gt;
+            &lt;taxJurisdictions&gt;US&lt;/taxJurisdictions&gt;
+            &lt;taxRuleType&gt;TAX&lt;/taxRuleType&gt;
+         &lt;/taxCodeMaps&gt;
+      &lt;/taxCodeValidityPeriods&gt;
+      &lt;taxCodeValidityPeriods&gt;
+         &lt;validFrom&gt;20240101&lt;/validFrom&gt;
+         &lt;validTo&gt;20300120&lt;/validTo&gt;
+         &lt;taxCodeMaps&gt;
+            &lt;description&gt;TRS2&lt;/description&gt;
+            &lt;percent&gt;8.0&lt;/percent&gt;
+            &lt;taxJurisdictionLevel&gt;LOCATION&lt;/taxJurisdictionLevel&gt;
+            &lt;taxJurisdictions&gt;EU&lt;/taxJurisdictions&gt;
+            &lt;taxRuleType&gt;INCLUSIVE&lt;/taxRuleType&gt;
+         &lt;/taxCodeMaps&gt;
+         &lt;taxCodeMaps&gt;
+            &lt;description&gt;TRS3&lt;/description&gt;
+            &lt;percent&gt;8.0&lt;/percent&gt;
+            &lt;taxJurisdictionLevel&gt;LOCATION&lt;/taxJurisdictionLevel&gt;
+            &lt;taxJurisdictions&gt;ASIA&lt;/taxJurisdictions&gt;
+            &lt;taxRuleType&gt;NCS&lt;/taxRuleType&gt;
+         &lt;/taxCodeMaps&gt;
+      &lt;/taxCodeValidityPeriods&gt;
+   &lt;/taxCodes&gt;</pre><div class="p">When the value of the <span class="bold">&lt;taxPackageType&gt;</span> element is <span class="bold">CUSTOM</span>, one
+      of the following is required under the <span class="bold">&lt;taxCodeMaps&gt;</span> element:
+                        <ul style="list-style-type: disc;" id="GUID-1B145D64-559F-4728-8324-40A1F8551792__UL_WXD_KSG_15B">
+                           <li><span class="bold">&lt;percent&gt;</span>: If you include this element, the elements described
+          in <a href="creating-tax-codes2.html#GUID-1B145D64-559F-4728-8324-40A1F8551792__BABDHCCE" title="This table lists the XML elements for custom tax codes.">Table 3-1</a> are also required.
+                           </li>
+                           <li><span class="bold">&lt;transType_CategoryCode_Rate&gt;</span>: If you include this element, no
+          other elements are supported in the tax code map.
+                           </li>
+                        </ul>
+                     </div>
+                     <p><a href="creating-tax-codes2.html#GUID-1B145D64-559F-4728-8324-40A1F8551792__BABDHCCE" title="This table lists the XML elements for custom tax codes.">Table 3-1</a> describes the critical XML elements specific to custom tax codes.
+                     </p>
+                     <div class="tblformal" id="GUID-1B145D64-559F-4728-8324-40A1F8551792__BABDHCCE">
+                        <p class="titleintable">Table 3-1 XML Elements in the Tax Code File for Custom
+        Tax Codes</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="XML Elements in the Tax Code File for Custom&#xA;        Tax Codes" summary="This table lists the XML elements for custom tax codes." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="16%" id="d2094e338">Element</th>
+                                 <th align="left" valign="bottom" width="84%" id="d2094e340">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e344" headers="d2094e338 "><span class="bold">code</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e344 d2094e340 ">The tax code. A unique alphanumeric value that defines categories
+              with different tax treatments.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e350" headers="d2094e338 "><span class="bold">taxPackageType</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e350 d2094e340 ">The package type. For flat taxes and custom implementations, this is
+              always <span class="bold">CUSTOM</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e359" headers="d2094e338 "><span class="bold">validFrom</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e359 d2094e340 ">The start date of the validity period for the tax rate in
+                <span class="italic">yyyymmdd</span> format.
+                                    <p><span class="bold">Note:</span> You can use multiple validity
+                periods to create different rates for a single tax code, as shown in the example,
+                but the validity periods must not overlap.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e372" headers="d2094e338 "><span class="bold">validTo</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e372 d2094e340 ">The end date of the validity period for the tax rate in
+                <span class="italic">yyyymmdd</span> format.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e381" headers="d2094e338 "><span class="bold">description</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e381 d2094e340 ">A brief description of the tax code.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e387" headers="d2094e338 "><span class="bold">percent</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e387 d2094e340 ">The tax rate in percent. For example, <span class="bold">4.25</span> means
+                4.25%.
+                                    <p>For prepaid purchase events that grant negative currency
+                balances, the corresponding tax associated with it should also be negative. For
+                example, <span class="bold">-4.25</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e401" headers="d2094e338 "><span class="bold">taxJurisdictionLevel</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e401 d2094e340 ">The jurisdiction level for which this rate is applicable. Values are
+                <span class="bold">FEDERAL</span>, <span class="bold">STATE</span>, <span class="bold">COUNTY</span>, <span class="bold">CITY</span>, and
+              <span class="bold">LOCATION</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e422" headers="d2094e338 "><span class="bold">taxJurisdictions</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e422 d2094e340 ">
+                                    <p>The jurisdiction where the rate applies. Similar to a nexus for the corresponding
+                jurisdiction level.</p>
+                                    <p>For example, if the <span class="bold">taxJurisdictionLevel</span> value is <span class="bold">STATE</span>, the
+                  <span class="bold">taxJurisdictions</span> values must be state-level jurisdictions.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e440" headers="d2094e338 "><span class="bold">taxRuleType</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e440 d2094e340 ">
+                                    <p>Determines how taxes will be computed. Values are:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-1B145D64-559F-4728-8324-40A1F8551792__UL_X5V_HN1_15B">
+                                       <li><span class="bold">STANDARD</span>: Standard tax computation. Taxes are computed based
+                  on the taxable amount and are then added to the total.
+                                       </li>
+                                       <li><span class="bold">TAX</span>: "Tax on tax" computation. Taxes are computed based on
+                  previous taxable amounts and taxes, and are then added to the total.
+                                          <p>For example, if tax1 = 10%, tax2 = 20%, and charge = 100.00, taxes
+                    are computed as follows:</p>
+                                          <ul style="list-style-type: disc;" id="GUID-1B145D64-559F-4728-8324-40A1F8551792__UL_GVB_JN1_15B">
+                                             <li>tax1 = 10% @ 100.00 = 10.00</li>
+                                             <li>tax2 = 20% @ (100.00 + 10.00) = 22.00</li>
+                                          </ul>
+                                       </li>
+                                       <li><span class="bold">INCLUSIVE</span>: Inclusive tax computation. Taxes are already
+                  included in the total. For example, if the total is $110 and the tax is 10%, the
+                  tax amount is $10 and the charge is $100. This option can only be configured for
+                  event-time taxation, not billing-time taxation or dynamic taxation.
+                                          <div class="infoboxnote" id="GUID-1B145D64-559F-4728-8324-40A1F8551792__GUID-CD83A39E-EFB6-4891-94BB-FCA2D5207198">
+                                             <p class="notep1">Note:</p>
+                                             
+                                             <p>Inclusive taxes are not supported by Oracle Communications Elastic Charging
+                      Engine (ECE).</p>
+                                             
+                                          </div>
+                                       </li>
+                                       <li><span class="bold">NCS</span>: Noncumulative standard tax computation. Taxes are computed based on
+                  the taxable amount but are not added to the total.
+                                       </li>
+                                       <li><span class="bold">NCT</span>: Noncumulative "tax on tax" computation. Taxes are computed based on
+                  the taxable amount but are not added to the total.
+                                          <p>For example, if
+                    tax1 = 10%, tax2 = 20%, and charge = 100.00, taxes are computed as
+                    follows:</p>
+                                          <ul style="list-style-type: disc;" id="GUID-1B145D64-559F-4728-8324-40A1F8551792__UL_XLS_LN1_15B">
+                                             <li>tax1 = 10% @ 100.00 = 10.00</li>
+                                             <li>tax2 = 20% @ 100.00 = 20.00</li>
+                                          </ul>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-680B2DD8-DA6B-41D6-8BED-F7B73B7A0393" name="GUID-680B2DD8-DA6B-41D6-8BED-F7B73B7A0393"></a><h4 id="BRMTX-GUID-680B2DD8-DA6B-41D6-8BED-F7B73B7A0393" class="sect4">Creating Tax Codes for Vertex</h4>
+                  <div>
+                     <p>You specify to calculate taxes using Vertex by mapping tax codes to Vertex product
+            codes in an XML file that you import into PDC. The Vertex product codes are used to
+            apply the tax rate.</p>
+                     <p>The following XML example shows the two types of Vertex tax codes. The three
+            elements under the <span class="bold">taxCodeMaps</span> element are the only ones supported for Vertex tax
+            codes.
+                     </p><pre class="oac_no_warn" dir="ltr">&lt;taxCodes&gt;
+      &lt;name&gt;VQTaxCode&lt;/name&gt;
+      &lt;priceListName&gt;Default&lt;/priceListName&gt;
+      &lt;obsolete&gt;false&lt;/obsolete&gt;
+      &lt;code&gt;VQTaxCode&lt;/code&gt;
+      &lt;taxPackageType&gt;VERTEX_QUANTUM&lt;/taxPackageType&gt;
+      &lt;taxCodeValidityPeriods&gt;
+         &lt;taxCodeMaps&gt;
+            &lt;transType_CategoryCode_Rate&gt;01&lt;/transType_CategoryCode_Rate&gt;
+            &lt;transSubType_ServiceCode&gt;01&lt;/transSubType_ServiceCode&gt;
+            &lt;salesIndicator&gt;SALE&lt;/salesIndicator&gt;
+         &lt;/taxCodeMaps&gt;
+      &lt;/taxCodeValidityPeriods&gt;
+   &lt;/taxCodes&gt;
+   &lt;taxCodes&gt;
+      &lt;name&gt;VCTaxCode&lt;/name&gt;
+      &lt;priceListName&gt;Default&lt;/priceListName&gt;
+      &lt;obsolete&gt;false&lt;/obsolete&gt;
+      &lt;code&gt;VCTaxCode&lt;/code&gt;
+      &lt;taxPackageType&gt;VERTEX_COMMTAX_21&lt;/taxPackageType&gt;
+      &lt;taxCodeValidityPeriods&gt;
+         &lt;taxCodeMaps&gt;
+            &lt;transType_CategoryCode_Rate&gt;4&lt;/transType_CategoryCode_Rate&gt;
+            &lt;transSubType_ServiceCode&gt;2&lt;/transSubType_ServiceCode&gt;
+            &lt;salesIndicator&gt;SALE&lt;/salesIndicator&gt;
+         &lt;/taxCodeMaps&gt;
+      &lt;/taxCodeValidityPeriods&gt;
+   &lt;/taxCodes&gt;</pre><p><a href="creating-tax-codes2.html#GUID-680B2DD8-DA6B-41D6-8BED-F7B73B7A0393__GUID-451C26E6-705D-4E10-A986-444CF9076BD3" title="This table lists the XML elements for Vertex tax codes.">Table 3-2</a> describes the important XML elements specific to Vertex tax codes.
+                     </p>
+                     <div class="tblformal" id="GUID-680B2DD8-DA6B-41D6-8BED-F7B73B7A0393__GUID-451C26E6-705D-4E10-A986-444CF9076BD3">
+                        <p class="titleintable">Table 3-2 XML Elements in the Tax Code File for
+                Vertex</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="XML Elements in the Tax Code File for&#xA;                Vertex" summary="This table lists the XML elements for Vertex tax codes." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="16%" id="d2094e527">Element</th>
+                                 <th align="left" valign="bottom" width="84%" id="d2094e529">Explanation</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e533" headers="d2094e527 "><span class="bold">code</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e533 d2094e529 ">The tax code. A unique alphanumeric value that defines categories
+                            with different tax treatments.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e539" headers="d2094e527 "><span class="bold">taxPackageType</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e539 d2094e529 ">The tax package you use: 
+                                    <ul style="list-style-type: disc;">
+                                       <li><span class="bold">VERTEX_QUANTUM</span>: Vertex Communications Tax Q
+                                    Series (telecommunications).
+                                       </li>
+                                       <li><span class="bold">VERTEX_COMMTAX_21</span>: Vertex Sales Tax Q Series
+                                    (sales and use).
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e554" headers="d2094e527 "><span class="bold">transType_CategoryCode_Rate</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e554 d2094e529 ">The field value is determined by the tax package you use.
+                                    <ul style="list-style-type: disc;">
+                                       <li>For Vertex Communications Tax Q Series, this field
+                                    is the category code. See the Communications Tax Q Series
+                                    documentation for more information about its category
+                                    codes.</li>
+                                       <li>For Vertex Sales Tax Q Series, this field is the
+                                    transaction type. See the Sales Tax Q Series documentation for
+                                    more information on transaction types.</li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e565" headers="d2094e527 "><span class="bold">transSubType_ServiceCode</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e565 d2094e529 ">The field value is determined by the tax package you use.
+                                    <ul style="list-style-type: disc;">
+                                       <li>For Vertex Communications Tax Q Series, this field
+                                    is the service code. Refer to the Communications Tax Q Series
+                                    documentation for more information on service codes.</li>
+                                       <li>For Vertex Sales Tax Q Series, this field is the
+                                    transaction subtype. Refer to the Sales Tax Q Series
+                                    documentation for more information on transaction subtypes.</li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="16%" id="d2094e576" headers="d2094e527 "><span class="bold">salesIndicator</span></td>
+                                 <td align="left" valign="top" width="84%" headers="d2094e576 d2094e529 ">For Vertex Communications Tax Q Series and Vertex Sales Tax Q Series,
+                            this is the resale flag field, which indicates if the charge offer is
+                            for sale (<span class="bold">SALE</span>) or resale (<span class="bold">RESALE</span>). The default is SALE. 
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p>See your tax package documentation for information about product codes, service codes, and service indicators.</p>
+                     <p>When configuring Vertex tax calculation, you also need to configure tax suppliers. See <span class="q">"<a href="creating-tax-suppliers1.html#GUID-C0C5FD13-EC13-4AB1-888A-640415485AE3" title="In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.">Creating Tax Suppliers</a>"</span>.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21" name="GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21"></a><h3 id="BRMTX-GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21" class="sect3">Creating Tax Selectors Using
+        ImportExportPricing</h3>
+               <div>
+                  <p>You can create tax selectors in an XML file and publish them to PDC, BRM,
+            and ECE using the <span class="bold">ImportExportPricing</span> utility.
+                  </p>
+                  <p>To implement tax selectors using <span class="bold">ImportExportPricing</span>:
+                  </p>
+                  <ol id="GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21__OL_DBX_J1B_MSB">
+                     <li>
+                        
+                        <p>Define your tax selectors in an XML file. You can base them on the
+                    sample tax selectors provided in the
+                        <span class="italic">PDC_home</span><span class="bold">/apps/Samples/Examples</span>/<span class="bold">SampleTaxSelector.xml</span>
+                    file. 
+                        </p>
+                        
+                        <p>See <span class="q">"<a href="creating-tax-codes2.html#GUID-FB2AC727-6469-4B13-916C-32FF9E377826">Creating an XML File for Tax Selectors</a>"</span> for more information about the XML elements in the file.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Import the XML file into PDC using the <span class="bold">ImportExportPricing</span> utility:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing -import -pricing</span> <span class="italic">MyTaxSelectors</span><span class="bold">.xml</span></pre>
+                        <p>where <span class="italic">MyTaxSelectors</span> is the name of the XML file where you
+                    defined the tax selectors.
+                        </p>
+                        
+                     </li>
+                  </ol>
+                  <p>The <span class="bold">ImportExportPricing</span> utility publishes the tax selectors to the PDC
+            database, real-time rating engine (RRE), and ECE.
+                  </p>
+                  <div class="infoboxnote" id="GUID-C506123E-18C4-4066-9AF1-9C782B1BEA21__GUID-A65DD2E5-9A5D-459E-BAF5-EBDFF601EDE7">
+                     <p class="notep1">Note:</p>You cannot publish tax selectors to the
+            batch rating engine (BRE).
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-FB2AC727-6469-4B13-916C-32FF9E377826" name="GUID-FB2AC727-6469-4B13-916C-32FF9E377826"></a><h4 id="BRMTX-GUID-FB2AC727-6469-4B13-916C-32FF9E377826" class="sect4">Creating an XML File for Tax Selectors</h4>
+                  <div>
+                     <p>You can implement tax selectors by defining them in an XML file that you import into
+            PDC. In the file, you enter a tax selector and then define the rules for assigning tax
+            codes to charges, discounts, and chargeshares.</p>
+                     <p>The following sample XML shows how to create tax selectors:</p><pre class="oac_no_warn" dir="ltr">&lt;?xml version="1.0" encoding="UTF-8" standalone="yes"?&gt;&lt;pdc:PricingObjectsJXB xmlns:pdc="http://xmlns.oracle.com/communications/platform/model/pricing"&gt;
+&lt;taxSelector xmlns:pdc="http://xmlns.oracle.com/communications/platform/model/pricing"&gt;
+   &lt;name&gt;Sample_TAX_SELECTOR&lt;/name&gt;
+   &lt;description&gt;Sample TAX_SELECTOR&lt;/description&gt;
+   &lt;pricingProfileName&gt;Convergent Usage&lt;/pricingProfileName&gt;
+   &lt;priceListName&gt;Default&lt;/priceListName&gt;
+   &lt;obsolete&gt;false&lt;/obsolete&gt;
+   &lt;stereoType&gt;TAX_SELECTOR&lt;/stereoType&gt;
+   &lt;productSpecName&gt;TelcoGsmSms&lt;/productSpecName&gt;
+   &lt;eventSpecName&gt;EventDelayedSessionTelcoGsm&lt;/eventSpecName&gt;
+   &lt;validityPeriod&gt;
+      &lt;validFrom&gt;0&lt;/validFrom&gt;
+      &lt;rule&gt;
+         &lt;name&gt;Rule1&lt;/name&gt;
+         &lt;result&gt;
+            &lt;resultName&gt;VAT&lt;/resultName&gt;
+         &lt;/result&gt;
+         &lt;fieldToValueExpression&gt;
+            &lt;operation&gt;REGEX&lt;/operation&gt;
+            &lt;seperator&gt;;&lt;/seperator&gt;
+            &lt;fieldName&gt;EventDelayedSessionTelcoGsm.CALLED_ID&lt;/fieldName&gt;
+            &lt;fieldValue&gt;1800.*&lt;/fieldValue&gt;
+            &lt;fieldKind&gt;EVENT_SPEC_FIELD&lt;/fieldKind&gt;
+         &lt;/fieldToValueExpression&gt;
+      &lt;/rule&gt;
+      &lt;rule&gt;
+         &lt;name&gt;Rule2&lt;/name&gt;
+         &lt;result&gt;
+            &lt;resultName&gt;toll&lt;/resultName&gt;
+         &lt;/result&gt;
+         &lt;fieldToValueExpression&gt;
+            &lt;operation&gt;REGEX&lt;/operation&gt;
+            &lt;seperator&gt;;&lt;/seperator&gt;
+            &lt;fieldName&gt;EventDelayedSessionTelcoGsm.CALLED_ID&lt;/fieldName&gt;
+            &lt;fieldValue&gt;.*&lt;/fieldValue&gt;
+            &lt;fieldKind&gt;EVENT_SPEC_FIELD&lt;/fieldKind&gt;
+         &lt;/fieldToValueExpression&gt;
+      &lt;/rule&gt;
+   &lt;/validityPeriod&gt;
+   &lt;/taxSelector&gt;&lt;/pdc:PricingObjectsJXB&gt;</pre><p><a href="creating-tax-codes2.html#GUID-FB2AC727-6469-4B13-916C-32FF9E377826__TABLE_CJX_YCX_CYB" title="This table lists the XML elements for tax selectors.">Table 3-3</a> describes the important XML elements specific to tax selectors.
+                     </p>
+                     <div class="tblformal" id="GUID-FB2AC727-6469-4B13-916C-32FF9E377826__TABLE_CJX_YCX_CYB">
+                        <p class="titleintable">Table 3-3 XML Elements in the Tax Selector
+                File</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="XML Elements in the Tax Selector&#xA;                File" summary="This table lists the XML elements for tax selectors." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="30%" id="d2094e711">Element</th>
+                                 <th align="left" valign="bottom" width="70%" id="d2094e713">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e717" headers="d2094e711 "><span class="bold">name</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e717 d2094e713 ">The name of the tax selector.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e723" headers="d2094e711 "><span class="bold">description</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e723 d2094e713 ">A description of the tax selector.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e729" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">pricingProfileName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e729 d2094e713 ">
+                                    
+                                    <p>The pricing profile to associate with the tax
+                                selector.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e741" headers="d2094e711 "><span class="bold">priceListName</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e741 d2094e713 ">The name of the price list to which the selector
+                            applies.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e747" headers="d2094e711 "><span class="bold">stereoType</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e747 d2094e713 ">The type of pricing object: <span class="bold">TAX_SELECTOR</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e756" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">productSpecName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e756 d2094e713 ">
+                                    
+                                    <p>The service type to which the tax selector applies.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e768" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">eventSpecName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e768 d2094e713 ">
+                                    
+                                    <p>The event type to which the tax selector applies.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e780" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">validityPeriod</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e780 d2094e713 ">
+                                    
+                                    <p>Indicates when the rules in the tax selector are valid.
+                                The default effective period starts immediately and never ends.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e792" headers="d2094e711 "><span class="bold">name</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e792 d2094e713 ">
+                                    
+                                    <p>The name of a rule.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e801" headers="d2094e711 "><span class="bold">resultName</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e801 d2094e713 ">The name of the tax code to apply when all
+                            criteria in the rule are met.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e807" headers="d2094e711 "><span class="bold">operation</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e807 d2094e713 ">The operator to apply, which is dependent on
+                            the field. The valid values are: <span class="bold">REGEX</span>, <span class="bold">EQUAL_TO</span>,
+                                <span class="bold">NOT_EQUAL_TO</span>, <span class="bold">GREATER_THAN</span>, <span class="bold">GREATER_THAN_EQUAL</span>,
+                                <span class="bold">LESS_THAN</span>, <span class="bold">LESS_THAN_EQUAL</span>, <span class="bold">IN_LIST</span>, and
+                                <span class="bold">MAPS_TO</span>.
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e842" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">seperator</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e842 d2094e713 ">
+                                    
+                                    <p>The character that is used to separate the field values,
+                                such as a semicolon (<span class="bold">;</span>).
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e857" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">fieldName</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e857 d2094e713 ">
+                                    
+                                    <p>The name of the field to evaluate.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e869" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">fieldValue</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e869 d2094e713 ">The required value of the field.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d2094e878" headers="d2094e711 ">
+                                    
+                                    <p><span class="bold">fieldKind</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d2094e878 d2094e713 ">
+                                    
+                                    <p>The type of attributes to be selected for assigning the
+                                tax code. The valid values are: <span class="bold">EVENT_SPEC_FIELD</span>,
+                                    <span class="bold">PRODUCT_SPEC_FIELD</span>, <span class="bold">CUSTOMER_SPEC_FIELD</span>, and
+                                    <span class="bold">PROFILE_SPEC_FIELD</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

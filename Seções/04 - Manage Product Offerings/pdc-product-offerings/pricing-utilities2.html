@@ -1,0 +1,2350 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Pricing Utilities">
+      <meta name="abstract" content="Learn about the syntax and parameters for the Oracle Communications Pricing Design Center (PDC) utilities.">
+      <meta name="description" content="Learn about the syntax and parameters for the Oracle Communications Pricing Design Center (PDC) utilities.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-6E44A092-F2C0-4516-80C1-39C36AE42E1F">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about the syntax and parameters for the Oracle Communications Pricing Design Center (PDC) utilities.">
+      <meta name="description" content="Learn about the syntax and parameters for the Oracle Communications Pricing Design Center (PDC) utilities.">
+      <title>Pricing Utilities</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="PDC Creating Product Offerings">
+      <meta property="og:description" content="Learn about the syntax and parameters for the Oracle Communications Pricing Design Center (PDC) utilities.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="PDC Creating Product Offerings">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="pdc-creating-product-offerings.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:55:37-07:00">
+      <meta name="dcterms.title" content="PDC Creating Product Offerings">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86230-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="pricing-utilities1.html" title="Previous" type="text/html">
+      <link rel="next" href="new-pricing-terminology1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PDC-PRODUCT-OFFERINGS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Pricing Utilities","description":"Learn about the syntax and parameters for the Oracle Communications Pricing Design Center (PDC) utilities.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="pricing-utilities1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="new-pricing-terminology1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-6E44A092-F2C0-4516-80C1-39C36AE42E1F" name="GUID-6E44A092-F2C0-4516-80C1-39C36AE42E1F"></a><a id="BRMPR961"></a><a id="BRMPR961"></a>
+         
+         <h2 id="BRMPR-GUID-6E44A092-F2C0-4516-80C1-39C36AE42E1F" class="sect2"><span class="enumeration_chapter">38 </span>Pricing Utilities
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn about the syntax and parameters for the Oracle Communications Pricing Design
+        Center (PDC) utilities.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-9075C43F-F702-4720-BA1A-66021E0CB97F">ImportExportPricing</a></p>
+                  </li>
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810">PDCWalletUtil.sh</a></p>
+                  </li>
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-EEFD3428-D4EB-4DDE-9166-347718900343">PDCBRMWalletUtil.sh</a></p>
+                  </li>
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3">load_pin_snowball_distribution</a></p>
+                  </li>
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA">load_pin_spec_rates</a></p>
+                  </li>
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-89C25350-76FE-48ED-A679-573405B570F3">load_pin_sub_bal_contributors</a></p>
+                  </li>
+                  <li>
+                     <p><a href="pricing-utilities2.html#GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4">pin_discount_cleanup</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMPR1638"></a><a id="BRMPR1639"></a><a id="BRMPR1561"></a><a id="BRMPR1638"></a><a id="BRMPR1639"></a><a id="BRMPR1561"></a><div class="props_rev_3"><a id="GUID-9075C43F-F702-4720-BA1A-66021E0CB97F" name="GUID-9075C43F-F702-4720-BA1A-66021E0CB97F"></a><h3 id="BRMPR-GUID-9075C43F-F702-4720-BA1A-66021E0CB97F" class="sect3">ImportExportPricing</h3>
+               <div>
+                  <p>Use the <span class="bold">ImportExportPricing</span> utility to import and export pricing and setup
+                                                  components from the PDC database by using XML
+                                                  files. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-3514A304-3DE4-4397-8218-456A114602D7" title="Learn how to import and export pricing and setup components in Oracle Communications Billing and Revenue Management (BRM) by using the ImportExportPricing utility.">Importing and Exporting Pricing and Setup Components</a>"</span> for information on using this utility.
+                  </p>
+                  <p>The XML files that are used for importing or exporting data must conform to the format detailed in the XML schema definition (XSD) files. </p>
+                  <p>The utility uses separate XSD files for importing or exporting pricing components,
+                                                  setup components, and profile data. The XSD files
+                                                  are available in their respective directories in
+                                                  the <span class="italic">PDC_home</span><span class="bold">/apps/xsd</span> directory,
+                                                  where <span class="italic">PDC_home</span> is the directory in which
+                                                  the PDC software is installed. See "<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8A5ECE61-873A-448D-A256-DFAEF410BE9C">About the XSD Files</a>" for more information.
+                  </p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9075C43F-F702-4720-BA1A-66021E0CB97F__GUID-63B3B122-B64C-4E33-B88A-0D7C31AFD514">Location</p>
+                     <p><span class="italic">PDC_home</span><span class="bold">/apps/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9075C43F-F702-4720-BA1A-66021E0CB97F__GUID-5BD19B49-1B64-4AFE-9CB8-AD8D505D1A90">Syntax Overview</p>
+                     
+                     
+                     <p>You can run the
+                                                  <span class="bold">ImportExportPricing</span> utility in the
+                                        following modes: 
+                     </p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-9075C43F-F702-4720-BA1A-66021E0CB97F__UL_R5C_RPR_XLB">
+                        <li><span class="bold">export</span>: Export pricing and
+                                                  setup components from the PDC database into XML
+                                                  files. See <span class="q">"<a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356">Export Mode</a>"</span>.
+                        </li>
+                        <li><span class="bold">import</span>: Import pricing and
+                                                  setup components data from an XML file into the
+                                                  PDC database. See <span class="q">"<a href="pricing-utilities2.html#GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B">Import Mode</a>"</span>.
+                        </li>
+                        <li><span class="bold">publish</span>: Publish setup
+                                                  components from PDC to the specified target
+                                                  engines, such as batch rating engine, real-time
+                                                  rating engine, and Oracle Communications Elastic
+                                                  Charging Engine (ECE). See <span class="q">"<a href="pricing-utilities2.html#GUID-380DBB68-4010-45B5-A3DD-3129659318B1">Publish Mode</a>"</span>.
+                        </li>
+                        <li><span class="bold">keep</span>: Retain the latest
+                                                  versions of successfully promoted PDC components,
+                                                  but delete old versions. See <span class="q">"<a href="pricing-utilities2.html#GUID-E48B5355-092E-4319-9300-3F66946E4E50">Keep Mode</a>"</span>.
+                        </li>
+                        <li><span class="bold">delete</span>: Delete pricing
+                                                  profiles or pricing components that are managed in
+                                                  Oracle Communications Billing and Revenue
+                                                  Management (BRM). See <span class="q">"<a href="pricing-utilities2.html#GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6">Delete Mode</a>"</span>.
+                        </li>
+                        <li><span class="bold">type</span>: Display the list of
+                                                  setup or pricing component types supported in PDC.
+                                                  See <span class="q">"<a href="pricing-utilities2.html#GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18">Type Mode</a>"</span>.
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9075C43F-F702-4720-BA1A-66021E0CB97F__GUID-F21A0A04-B3E9-4DEE-834A-EE7236EC5CC0">Results</p>
+                     <p>The <span class="bold">ImportExportPricing</span> utility notifies you when it runs successfully. Otherwise, look in the <span class="bold">ImportExportPricing_</span><span class="italic">username</span><span class="bold">_</span><span class="italic">timestamp</span><span class="bold">.log</span> file, where <span class="italic">username</span> is the name of user who used the utility and <span class="italic">timestamp</span> is the timestamp of the log file in the format <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>. This file is in the directory from which the utility was started. 
+                     </p>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356" name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356"></a><h4 id="BRMPR-GUID-5C8C8D33-6DD0-4537-B529-41E42A716356" class="sect4">Export Mode</h4>
+                  <div>
+                     <p>The <span class="bold">export</span> mode exports pricing and setup components from
+                              the PDC database into XML files.
+                     </p>
+                     <div class="section" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__SECTION_KFW_FPR_XLB">
+                        <p class="subhead3" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-154732BB-8A96-4186-95FF-6D9AE343941D">export Mode
+                                        Syntax</p>
+                        
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span> <span class="bold">-export</span> [<span class="italic">Prefix</span>] <span class="bold">-config</span> [<span class="italic">SetupObjectType1</span>,<span class="italic">SetupObjectType2</span>]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;               &nbsp;<span class="bold">-metadata</span> [<span class="italic">MetaDataObjectType1</span>,<span class="italic">MetaDataObjectType2</span>] 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;                 <span class="bold">-pricing</span> [<span class="italic">PricingObjectType1</span>,<span class="italic">PricingObjectType2</span>]
+                                     <span class="bold">-brmobject</span> [<span class="italic">brmObjectType1</span>,<span class="italic">brmObjectType2</span>] 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;                  <span class="bold">-profile</span>
+                                     <span class="bold">-customfields</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;               &nbsp;[<span class="bold">-n</span> "<span class="italic">ObjectName1</span>,<span class="italic">ObjectName2</span>"]
+                                     [<span class="bold">-pricingprofilename</span> "<span class="italic">Name1</span>,<span class="italic">Name2</span>"]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                  &nbsp;[<span class="bold">-productSpecName</span> <span class="italic">ProductSpecName1,</span><span class="italic">ProductSpecName2</span>]
+                                     [<span class="bold">-expRefs|-expAllRefs</span>] [<span class="bold">-inclFailedObjs</span>]  
+                                     [<span class="bold">-expObsolete</span>]
+                                     [<span class="bold">-ma</span><span class="bold">|-modifiedAfter</span> <span class="italic">time</span>] 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;               &nbsp;&nbsp;[<span class="bold">-mby</span><span class="bold">|modifiedBy</span> <span class="italic">user1</span>,<span class="italic">user2</span>] 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                   &nbsp;[<span class="bold">-l|-LogLevel</span> <span class="italic">level</span>] [<span class="bold">-v|-verbose</span>] [<span class="bold">-ow|-overwrite</span>]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                    <span class="bold">&nbsp;-appsvruser</span> <span class="italic">ApplicationServerUserName</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;               &nbsp;&nbsp;<span class="bold">-pdcuser</span> <span class="italic">PdcUserName</span> <span class="bold">-url</span> <span class="italic">appSvrUrl</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;                     [<span class="bold">-h</span><span class="bold">|-help</span>]</pre>
+                        </div>
+                     <div class="section" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__SECTION_E12_GPR_XLB">
+                        <p class="subhead3" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-2F2862A0-AF9F-4B15-A134-D05D47478FE7">export Mode Parameters</p>
+                        
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-601A91F5-CF5C-4C27-AA22-FB4D37EE5C01">
+                                 <!-- --></a>-export [<span class="italic">Prefix</span>]
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports the data from a PDC
+                                                  database and generates a separate XML file for
+                                                  pricing components, setup components, and pricing
+                                                  profile data in the directory from which you run
+                                                  the utility. The utility generates the file names
+                                                  as: </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__UL_MF2_GPR_XLB">
+                                 <li><span class="italic">Prefix</span><span class="bold">_export_pricing</span><span class="bold">.xml</span>
+                                                  for the file containing pricing components.
+                                 </li>
+                                 <li><span class="italic">Prefix</span><span class="bold">_export_config</span><span class="bold">.xml</span> for
+                                                  the file containing setup components.
+                                 </li>
+                                 <li><span class="italic">Prefix</span><span class="bold">_export_profile</span><span class="bold">.xml</span>
+                                                  for the file containing pricing profiles
+                                                  data.
+                                 </li>
+                              </ul>
+                              
+                              <p>If you do not specify
+                                                  <span class="italic">Prefix</span>, the utility generates the file name
+                                                  as follows:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__UL_NF2_GPR_XLB">
+                                 <li><span class="bold">export_pricing.xml</span> for the
+                                                  file containing pricing components. If this file
+                                                  already exists in PDC, the utility generates the
+                                                  file name as
+                                                  <span class="bold">export_pricing_</span><span class="italic">timestamp</span><span class="bold">.xml</span>,
+                                                  where <span class="italic">timestamp</span> is the server's local time
+                                                  in the format
+                                                  <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>.
+                                 </li>
+                                 <li><span class="bold">export_config.xml</span> for the
+                                                  file containing setup components. If this file
+                                                  already exists in PDC, the utility generates the
+                                                  file name as
+                                                  <span class="bold">export_config_</span><span class="italic">timestamp</span><span class="bold">.xml</span>,
+                                                  where <span class="italic">timestamp</span> is the server's local time
+                                                  in the format
+                                                  <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>.
+                                 </li>
+                                 <li><span class="bold">export_profile.xml</span> for the
+                                                  file containing pricing profile data. If this file
+                                                  already exists in PDC, the utility generates the
+                                                  file name as
+                                                  <span class="bold">export_profile_</span><span class="italic">timestamp</span><span class="bold">.xml</span>,
+                                                  where <span class="italic">timestamp</span> is the server's local time
+                                                  in the format
+                                                  <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>.
+                                 </li>
+                              </ul>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-8F065C3D-30EC-41B1-B11A-D9BE7DA033C2">
+                                 <!-- --></a>-config
+                                                  [<span class="italic">SetupObjectType1</span>,<span class="italic">
+                                                  SetupObjectType2</span>,…] 
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports all setup components that
+                                                  are defined in PDC from the PDC database to the
+                                                  XML file. Exports <span class="italic">SetupObjectType</span> from the
+                                                  PDC database to the XML file, where
+                                                  <span class="italic">SetupObjectType</span> is the setup component type
+                                                  listed in <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_ZML_MR2_FXB" title="This table lists the setup component types and the setup components they represent.">Table 38-1</a>.
+                              </p>
+                              
+                              <p>If you do not specify
+                                                  <span class="italic">SetupObjectType</span>, the utility exports all
+                                                  setup components from the PDC database into the
+                                                  XML file.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <div class="tblformal" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_ZML_MR2_FXB">
+                           <p class="titleintable">Table 38-1 Setup
+                                                  Component Types and the Setup Components They
+                                                  Represent</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="Setup&#xA;                                                  Component Types and the Setup Components They&#xA;                                                  Represent" summary="This table lists the setup component types&#xA;                                                  and the setup components they represent." width="100%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="50%" id="d100471e601">Setup Component
+                                                  Type</th>
+                                    <th align="left" valign="bottom" width="50%" id="d100471e603">Setup Component
+                                                  </th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e607" headers="d100471e601 ">VALUE_MAP</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e607 d100471e603 ">Value Map</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e612" headers="d100471e601 ">EVENT_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e612 d100471e603 ">Event</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e617" headers="d100471e601 ">PRODUCT_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e617 d100471e603 ">Service</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e622" headers="d100471e601 ">CUSTOMER_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e622 d100471e603 ">Account
+                                                  Attribute</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e627" headers="d100471e601 ">RUM_CONFIGURATION</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e627 d100471e603 ">RUM</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e632" headers="d100471e601 ">ZONE_RESULT_CONFIGURATION</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e632 d100471e603 ">Impact Category for
+                                                  Zones</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e637" headers="d100471e601 ">ATTRIBUTE_SPEC_MAP</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e637 d100471e603 ">Service-Event
+                                                  Map</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e642" headers="d100471e601 ">BALANCE_ELEMENT</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e642 d100471e603 ">Balance
+                                                  Element</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e647" headers="d100471e601 ">GLID</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e647 d100471e603 ">G/L ID</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e652" headers="d100471e601 ">TAX_CODE</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e652 d100471e603 ">Tax Code</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e657" headers="d100471e601 ">TAX_EXEMPTION_CODE</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e657 d100471e603 ">Tax Exemption
+                                                  Code</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e663" headers="d100471e601 ">TAX_SUPPLIER</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e663 d100471e603 ">Tax
+                                                  Supplier</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e668" headers="d100471e601 ">GEO_ZONE_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e668 d100471e603 ">Geographical Zone
+                                                  Model</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e673" headers="d100471e601 ">STANDARD_ZONE_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e673 d100471e603 ">Standard Zone
+                                                  Model</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e678" headers="d100471e601 ">PROVISIONING_TAG</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e678 d100471e603 ">Provisioning
+                                                  Tag</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e683" headers="d100471e601 ">HOLIDAY_CALENDAR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e683 d100471e603 ">Special Day
+                                                  Calendar</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e688" headers="d100471e601 ">CUSTOM_ANALYZER_RULE</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e688 d100471e603 ">Custom Rule</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e693" headers="d100471e601 ">PROFILE_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e693 d100471e603 ">Profile</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e698" headers="d100471e601 ">DELIVERABLE</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e698 d100471e603 ">Deliverable</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e703" headers="d100471e601 ">PSCTEMPLATE</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e703 d100471e603 ">Extended Attribute
+                                                  Template</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e708" headers="d100471e601 ">PRICETAGCONFIG </td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e708 d100471e603 ">Price Tag
+                                                  Configuration</td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-BCEF11B2-884C-44B5-9D2F-1C51619CB056">
+                                 <!-- --></a>-metadata
+                                                  [<span class="italic">MetaDataObjectType1</span>,<span class="italic">
+                                                  MetaDataType2</span>,…] 
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports the metadata object types
+                                                  specified in <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_XBM_5R2_FXB" title="This table lists the metadata component types and the metadata components they represent.">Table 38-2</a> from the PDC database into the XML file.
+                              </p>
+                              
+                              <p>If you do not specify
+                                                  <span class="italic">MetaData</span><span class="italic">ObjectType</span>, the utility
+                                                  exports all metadata components from the PDC
+                                                  database into the XML file.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <div class="tblformal" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_XBM_5R2_FXB">
+                           <p class="titleintable">Table 38-2 Metadata Component Types and the Metadata
+                                                  Components They Represent</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="Metadata Component Types and the Metadata&#xA;                                                  Components They Represent" summary="This table lists the metadata component&#xA;                                                  types and the metadata components they&#xA;                                                  represent." frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="50%" id="d100471e753">Metadata Component Type</th>
+                                    <th align="left" valign="bottom" width="50%" id="d100471e755">Metadata Component</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e759" headers="d100471e753 ">EVENT_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e759 d100471e755 ">Event</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e764" headers="d100471e753 ">PRODUCT_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e764 d100471e755 ">Service</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e769" headers="d100471e753 ">PROFILE_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e769 d100471e755 ">Profile attribute</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e774" headers="d100471e753 ">CUSTOMER_ATTRIBUTE_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e774 d100471e755 ">Account attribute</td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-3894BE04-43A2-4514-9531-2E85DAB8275D">
+                                 <!-- --></a>-pricing
+                                                  [<span class="italic">PricingObjectType1</span>,
+                                                  <span class="italic">PricingObjectType2</span>,…] 
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports <span class="italic">PricingObjectType</span>
+                                                  from the PDC database to the XML file, where
+                                                  <span class="italic">PricingObjectType</span> is the pricing component
+                                                  type listed in <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_CWP_WR2_FXB" title="This table lists the pricing component types and the pricing components they represent.">Table 38-3</a>.
+                              </p>
+                              
+                              <p>If you do not specify
+                                                  <span class="italic">PricingObjectType</span>, the utility exports all
+                                                  pricing components from the PDC database into the
+                                                  XML file.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <div class="tblformal" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_CWP_WR2_FXB">
+                           <p class="titleintable">Table 38-3 Pricing Component Types and the Pricing
+                                                  Components They Represent</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="Pricing Component Types and the Pricing&#xA;                                                  Components They Represent" summary="This table lists the pricing component&#xA;                                                  types and the pricing components they&#xA;                                                  represent." width="100%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="50%" id="d100471e822">Pricing Component
+                                                  Type</th>
+                                    <th align="left" valign="bottom" width="50%" id="d100471e824">Pricing Component
+                                                  Represented</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e828" headers="d100471e822 ">CHARGE_RATE_PLAN</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e828 d100471e824 ">Charge</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e833" headers="d100471e822 ">ALTERATION_RATE_PLAN</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e833 d100471e824 ">Discount</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e838" headers="d100471e822 ">DISTRIBUTION_RATE_PLAN</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e838 d100471e824 ">Chargeshare</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e843" headers="d100471e822 ">ROLLOVER_RATE_PLAN</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e843 d100471e824 ">Rollover</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e848" headers="d100471e822 ">ALTERATION_RATE_PLAN_SELECTOR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e848 d100471e824 ">Discount
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e853" headers="d100471e822 ">GENERIC
+                                                  SELECTOR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e853 d100471e824 ">Generic
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e858" headers="d100471e822 ">CHARGE_RATE_PLAN_SELECTOR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e858 d100471e824 ">Charge
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e863" headers="d100471e822 ">PRICE_MODEL_SELECTOR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e863 d100471e824 ">Price
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e868" headers="d100471e822 ">APN_MAP</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e868 d100471e824 ">APN
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e873" headers="d100471e822 ">USC_MAP</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e873 d100471e824 ">USC
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e878" headers="d100471e822 ">TAX_SELECTOR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e878 d100471e824 ">Tax
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e884" headers="d100471e822 ">TAX_EXEMPTION_SELECTOR</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e884 d100471e824 ">Tax Exemption
+                                                  Selector</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e889" headers="d100471e822 ">TIME_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e889 d100471e824 ">Time Model</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e894" headers="d100471e822 ">TRIGGER_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e894 d100471e824 ">Trigger</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e899" headers="d100471e822 ">CHARGE_SELECTOR_SPEC</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e899 d100471e824 ">Filter</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e904" headers="d100471e822 ">ALTERATION_POP_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e904 d100471e824 ">Discount
+                                                  Pricing</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e909" headers="d100471e822 ">ROLLOVER_POP_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e909 d100471e824 ">Rollover
+                                                  Rules</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e914" headers="d100471e822 ">RECURRING_POP_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e914 d100471e824 ">Recurring
+                                                  Pricing</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e919" headers="d100471e822 ">ONE_TIME_POP_MODEL</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e919 d100471e824 ">One-Time
+                                                  Pricing</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e924" headers="d100471e822 ">CHARGE_OFFERING</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e924 d100471e824 ">Charge
+                                                  Offer</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e929" headers="d100471e822 ">ALTERATION_OFFERING</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e929 d100471e824 ">Discount
+                                                  Offer</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e934" headers="d100471e822 ">DISTRIBUTION_OFFERING</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e934 d100471e824 ">Chargeshare
+                                                  Offer</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e940" headers="d100471e822 ">ALTERATION_EXCLUSION</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e940 d100471e824 ">Discount
+                                                  Exclusion</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e945" headers="d100471e822 ">SUBSCRIPTION_TERMS</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e945 d100471e824 ">Subscription
+                                                  Terms</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e950" headers="d100471e822 ">SUBSCRIPTION_TERMS_AUTO_RENEW</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e950 d100471e824 ">Subscription Terms
+                                                  with Automatic Renewal</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e955" headers="d100471e822 ">BUNDLED_PRODUCT_OFFERING</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e955 d100471e824 ">Bundle</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e960" headers="d100471e822 ">BUNDLE_TRANSITION</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e960 d100471e824 ">Bundle
+                                                  Transition</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e965" headers="d100471e822 ">PACKAGE_OBJ</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e965 d100471e824 ">Package</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e970" headers="d100471e822 ">PACKAGE_EXCLUSION</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e970 d100471e824 ">Discount
+                                                  Restriction </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e975" headers="d100471e822 ">PACKAGE_TRANSITION</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e975 d100471e824 ">Package
+                                                  Transition</td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="50%" id="d100471e980" headers="d100471e822 ">PACKAGE_LIST</td>
+                                    <td align="left" valign="top" width="50%" headers="d100471e980 d100471e824 ">Package
+                                                  List</td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-3824A212-E39B-4DA2-967F-FD7073088041">
+                                 <!-- --></a>-brmObject [<span class="italic">brmObjectType1</span>,<span class="italic">
+                                                  brmObjectType2</span>,…] 
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports BRM-mastered configuration
+                                                  objects from the PDC database into the XML file.
+                                                  This includes services, events, account
+                                                  attributes, tax suppliers, and G/L IDs.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-21D8831E-3964-4587-8CA9-EF63DB3560B7">
+                                 <!-- --></a>-profile
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports pricing profile data from
+                                                  the PDC database into the XML file.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-A912F958-229C-45A6-82CB-F4618610E5D3">
+                                 <!-- --></a>-customfields
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports custom field data from the
+                                                  PDC database into the XML file.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-C51FE3FB-DD99-417E-8929-814AA7E86668">
+                                 <!-- --></a>-n "<span class="italic">ObjectName1</span>,
+                                                  <span class="italic">ObjectName2</span>,<span class="italic">…</span>"
+                           </dt>
+                           <dd>
+                              
+                              <p>Filters the pricing or setup
+                                                  components based on the specified component names.
+                                                  You can use an asterisk (*) at the end of the name
+                                                  to search for variations of that name. For
+                                                  example, searching for <span class="bold">chargeoffergsm*</span>
+                                                  yields variations of that name, such as
+                                                  <span class="bold">chargeoffergsm1</span> and
+                                                  <span class="bold">chargeoffergsm2</span>.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-6501F28D-81D7-4613-8AEF-8A2DD6556143">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>When you use the <span class="bold">-n
+                                                  </span>parameter, you must specify either<span class="bold">
+                                                  -config</span> or <span class="bold">-pricing</span>.
+                                 </p>
+                                 
+                                 <p>The parameters <span class="bold">-n </span>and<span class="bold">
+                                                  -productSpecName</span> are mutually exclusive. 
+                                 </p>
+                                 
+                              </div>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-2751E543-019C-4B26-8074-AB86C3112D15">
+                                 <!-- --></a>-pricingprofilename "<span class="italic">Name1</span>,
+                                                  <span class="italic">Name2</span>,<span class="italic">…</span>"
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports pricing components scoped
+                                                  to the pricing profile names specified in the
+                                                  list. </p>
+                              
+                              <p>If this parameter is used with the
+                                                  <span class="bold">-pricing </span>parameter when a list of pricing
+                                                  component types is specified, the utility exports
+                                                  all the pricing components of the specified type
+                                                  scoped to the pricing profiles names specified in
+                                                  the list.
+                              </p>
+                              
+                              <p> If this parameter is specified
+                                                  with the <span class="bold">-pricing </span>parameter when no pricing
+                                                  component types are specified, the utility exports
+                                                  all the pricing components that are scoped to a
+                                                  pricing profile.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-1A4FFB49-F54E-40B5-A41E-08854BE5031A">
+                                 <!-- --></a>-productSpecName
+                                                  <span class="italic">ProductSpecName1, ProductSpecName2,…</span></dt>
+                           <dd>
+                              
+                              <p>Filters the exported pricing
+                                                  components that are scoped to the specified
+                                                  services.</p>
+                              
+                              
+                              <p>If you specify this parameter along
+                                                  with <span class="bold">-pricing</span>
+                                 <span class="italic">PricingObjectType</span>, the utility exports all
+                                                  pricing component types that are scoped to
+                                                  <span class="italic">ProductSpecName</span>. You can use this parameter
+                                                  only for the following pricing component
+                                                  types:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__UL_OF2_GPR_XLB">
+                                 <li>
+                                    
+                                    <p>ALTERATION_OFFERING</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>CHARGE_OFFERING</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>DISTRIBUTION_OFFERING</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>CHARGE_RATE_PLAN</p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>If you specify this parameter
+                                                  without specifying <span class="italic">PricingObjectType</span>, the
+                                                  utility exports all pricing components scoped to
+                                                  the specified service.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-2FA737F6-5AB9-4071-98B4-6A6CB7AD606D">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>The parameters <span class="bold">-n </span>and<span class="bold">
+                                                  -productSpecName</span> are mutually exclusive. 
+                                 </p>
+                                 
+                              </div>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-D78F8081-E633-4F5C-9482-1D52263DD3FD">
+                                 <!-- --></a>-expRefs
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports all pricing components
+                                                  referenced by <span class="italic">PricingObjectType</span>. For
+                                                  example, if multiple charge offers are referenced
+                                                  by bundles, this parameter exports all charge
+                                                  offers when exporting bundles. The utility ignores
+                                                  this parameter if it is used with the
+                                                  <span class="bold">-config</span> or <span class="bold">-metadata</span> parameter. 
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-D80D14BC-4157-4A66-B241-5317E7FAD0EF">
+                                 <!-- --></a>-expAllRefs
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports all PDC components
+                                                  (including metadata, setup components, and pricing
+                                                  components) referenced by
+                                                  <span class="italic">PricingObjectType</span>. For example, if setup
+                                                  components, such as ratable usage metrics (RUMs)
+                                                  and tax codes are referenced by charge offers,
+                                                  then this parameter exports RUMs and tax codes
+                                                  when exporting charge offers. This parameter
+                                                  applies only to the <span class="bold">-pricing</span> parameter. 
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-F049C96F-BD7A-46F0-852C-FD13A0CDDBB4">
+                                 <!-- --></a>-inclFailedObjs
+                           </dt>
+                           <dd>
+                              
+                              <p>Exports the setup or pricing objects that were
+                                                  last promoted objects (including those with a
+                                                  failed changeset status). By default, the utility
+                                                  exports only successfully transformed objects. The
+                                                  utility ignores this parameter if it is used with
+                                                  the <span class="bold">-metadata</span> parameter.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-473C3412-6AE7-4BCB-982E-173D2DF77904">
+                                 <!-- --></a>-expObsolete
+                           </dt>
+                           <dd>Exports obsolete pricing and setup data along
+                                                  with the other pricing and configuration data. By
+                                                  default, the utility does not export obsolete
+                                                  pricing and setup data.</dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-027D645F-3AB4-4AE5-91E4-4C9F2E88C581">
+                                 <!-- --></a>-ma <span class="italic">time</span> | -modifiedAfter
+                                                  <span class="italic">time</span></dt>
+                           <dd>
+                              
+                              <p>Exports pricing components modified
+                                                  on or after the specified <span class="italic">time</span>. Enter the
+                                                  <span class="italic">time</span> in the format
+                                                  <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>.
+                                                  For example: 2010-01-05T19:05:09GMT+05:30.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-35B5FC07-DEF2-4A91-956C-F4F67FB993D7">
+                                 <!-- --></a>-mby <span class="italic">user1, user2,… |</span> -modifiedBy<span class="italic">
+                                 <span class="italic">user1, user2,...</span></span></dt>
+                           <dd>
+                              
+                              <p>Exports the pricing components
+                                                  created or modified by the specified users. </p>
+                              
+                              <div class="infoboxnote" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-0C16F733-9871-4C59-AB41-FE8A5A4DF46C">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>This parameter<span class="bold"> </span>and<span class="bold">
+                                                  -productSpecName</span> are mutually exclusive. 
+                                 </p>
+                                 
+                              </div>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-DBD171CC-FA9A-4370-AED1-CFC9707DF891">
+                                 <!-- --></a>-l <span class="italic">loglevel</span> | -loglevel
+                                                  <span class="italic">loglevel</span></dt>
+                           <dd>
+                              
+                              <p>Specifies how much information the
+                                                  utility should log. The logs are stored in the
+                                                  <span class="bold">ImportExportPricing_</span><span class="italic">username</span><span class="bold">_</span><span class="italic">timestamp</span><span class="bold">.log</span>
+                                                  file, where <span class="italic">username</span> is the name of user
+                                                  who used the utility and <span class="italic">timestamp</span> is the
+                                                  time the log file was created in the format
+                                                  <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>. 
+                              </p>
+                              
+                              <p>Set <span class="italic">loglevel</span> to one of the
+                                                  following:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__UL_PF2_GPR_XLB">
+                                 <li>
+                                    
+                                    <p>FINE</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>FINER</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>FINEST</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>INFO </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>OFF</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>SEVERE</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>WARNING</p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>The default is <span class="bold">INFO</span>.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-12BBA730-28A1-4E79-8567-74D6BDB4C338">
+                                 <!-- --></a>-v | -verbose
+                           </dt>
+                           <dd>
+                              
+                              <p>Displays information about
+                                                  successful or failed processing as the utility
+                                                  runs.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-072FEF91-B502-4162-974F-0A71E6720265">
+                                 <!-- --></a>-ow | -overwrite
+                           </dt>
+                           <dd>
+                              
+                              <p>Overwrites any existing XML file
+                                                  containing the exported pricing or setup
+                                                  components with the file specified in the
+                                                  <span class="bold">-export [</span><span class="italic">Prefix</span><span class="bold">]</span> parameter. 
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-EC3FD450-AEE7-4720-8606-B0F04E1656C0">
+                                 <!-- --></a>-appsvruser
+                                                  <span class="italic">ApplicationServerUserName </span></dt>
+                           <dd>
+                              
+                              <p>Specifies the user name to access
+                                                  the Oracle WebLogic Server. If you do not specify
+                                                  this parameter, the utility prompts you to enter
+                                                  the user name at the command prompt.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-5881427C-BDB8-4A19-AD06-3645B318BB91">
+                                 <!-- --></a>-pdcuser <span class="italic">PdcUserName</span></dt>
+                           <dd>
+                              
+                              <p>Specifies the user name to access
+                                                  PDC. If you do not specify this parameter, the
+                                                  utility prompts you to enter the user name at the
+                                                  command prompt.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-4A732EEC-B04E-4DC6-A91F-6157A3BD04CD">
+                                 <!-- --></a>-url <span class="italic">appSvrUrl</span></dt>
+                           <dd>Specifies the application server
+                                                  URL, which has the format
+                                                  <span class="bold">t3://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span>.
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__GUID-DF2321DD-9752-4278-9E2D-93F98B2F3BCE">
+                                 <!-- --></a>-h
+                           </dt>
+                           <dd>
+                              
+                              <p>Displays the syntax for this
+                                                  utility.</p>
+                              
+                           </dd>
+                        </dl>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B" name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B"></a><h4 id="BRMPR-GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B" class="sect4">Import Mode</h4>
+                  <div>
+                     <p>The <span class="bold">import</span> mode imports the component data from or more
+                              XML files into the PDC database. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-8C5367A9-1149-4051-BD77-5F338AE38143">Importing Pricing and Setup Components</a>"</span> for more information.
+                     </p>
+                     <div class="section" id="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__SECTION_CDQ_GPR_XLB">
+                        <p class="subhead3" id="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-8855EAE5-5FBC-4053-AD8D-480936835E9E">import Mode
+                                        Syntax</p>
+                        
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span> <span class="bold">-import</span>  <span class="bold">-metadata</span> <span class="italic">FileOrDirectoryName</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;<span class="bold">-config</span> <span class="italic">FileOrDirectoryName</span> [<span class="bold">-d|-delete</span>]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;&nbsp;<span class="bold">-pricing</span> <span class="italic">FileOrDirectoryName</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;&nbsp;&nbsp;&nbsp;<span class="bold">-profile</span> <span class="italic">FileName</span>
+                             <span class="bold">-customfields</span> <span class="italic">FileName</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;&nbsp;&nbsp;[<span class="bold">-l</span><span class="bold">|-loglevel</span> <span class="italic">loglevel</span>] [<span class="bold">-v</span><span class="bold">|-verbose</span>] [<span class="bold">-ow</span><span class="bold">|-overwrite</span>]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;[<span class="bold">-changeSetName</span> <span class="italic">ChangeSetName</span>]
+                             <span class="bold">-ignoreID</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;&nbsp;&nbsp;<span class="bold">-submitCS</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;&nbsp;<span class="bold">-appsvruser</span> <span class="italic">ApplicationServerUserName</span> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         &nbsp;&nbsp;<span class="bold">-pdcuser</span> <span class="italic">PdcUserName</span> <span class="bold">-url</span> <span class="italic">appSvrUrl</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;         [<span class="bold">-h|-help</span>]</pre>
+                        </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-C9678539-F400-4B3D-86DB-7361A9BA84B4">import Mode Parameters</p>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-83AC6908-3CF4-456F-8524-DD7064A580FF">
+                                 <!-- --></a>-import 
+                           </dt>
+                           <dd>
+                              <p>Imports data from one or more XML files that conform to the format detailed in the
+                                                  XSD file to the PDC database. In addition to the
+                                                  <span class="bold">-import</span> parameter, you must also include
+                                                  the <span class="bold">-metadata</span>, <span class="bold">-config</span>,
+                                                  <span class="bold">-pricing</span>, <span class="bold">-profile</span>, or
+                                                  <span class="bold">-customfields</span> parameter. 
+                              </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-7701DC1C-CD6E-4AAB-8A00-BA465C090073">
+                                 <!-- --></a>-metadata <span class="italic">FileOrDirectoryName</span></dt>
+                           <dd>
+                              <p>Imports the metadata objects from <span class="italic">FileOrDirectoryName</span> to the PDC database. 
+                              </p>
+                              
+                              <p><span class="italic">FileOrDirectoryName</span>
+                                                  specifies either the full path and file name of
+                                                  the import XML file or the full path to the
+                                                  directory in which your import XML files reside.
+                                                  Ensure the user has at least read permission for
+                                                  the input directory, its subdirectories, and its
+                                                  files. See <span class="q">"<a href="importing-and-exporting-pricing-and-setup-components1.html#GUID-38AF36B1-7C5A-4844-A620-B9EB3B238514">Importing Multiple XML Files from a Directory</a>"</span> for more information.
+                              </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-96C3B515-B10F-43AE-A28E-0D6E035A60C9">
+                                 <!-- --></a>-config <span class="italic">FileOrDirectoryName</span></dt>
+                           <dd>
+                              <p>Imports the setup components from <span class="italic">FileOrDirectoryName</span> to the PDC
+                                                  database.
+                              </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-26212330-E301-4CD1-A032-7213E3A7B7B0">
+                                 <!-- --></a>-pricing <span class="italic">FileOrDirectoryName</span></dt>
+                           <dd>
+                              <p>Imports the pricing components from <span class="italic">FileOrDirectoryName</span> to the PDC
+                                                  database.
+                              </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-662EB5AF-0EBB-4CB5-9294-596EAB1C62E8">
+                                 <!-- --></a>-profile <span class="italic">FileName</span>
+                              
+                           </dt>
+                           <dd>
+                              <p>Imports the profile data from <span class="italic">FileName</span> to the PDC database, where
+                                                  <span class="italic">FileName</span> is the name and path to the XML
+                                                  file that contains your profile data. 
+                              </p>
+                              
+                              <p>If you specify <span class="bold">-pricing</span> and
+                                                  <span class="bold">-config</span> parameters along with
+                                                  <span class="bold">-profile</span>, the utility imports profile data
+                                                  and setup components before importing the pricing
+                                                  components. If the import of the profile data and
+                                                  setup components is not successful, the utility
+                                                  does not import the pricing components.
+                              </p>
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-39B7458C-D2F5-4A14-8E89-4C408280FF49">
+                                 <!-- --></a>-customfields <span class="italic">FileName</span>
+                              
+                           </dt>
+                           <dd>
+                              
+                              <p>Imports the profile data from
+                                                  <span class="italic">FileName</span> to the PDC database.
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-91216F14-4B80-4109-8A83-F342B2625B7D">
+                                 <!-- --></a>-ignoreID
+                           </dt>
+                           <dd>
+                              <p>Ignores the internal IDs in the specified XML file. The utility looks up the
+                                                  internal IDs by object name or generates internal
+                                                  IDs for new objects. Use this option to avoid
+                                                  conflicts when importing data from another
+                                                  environment.</p>
+                              
+                              <p>Use this parameter with the <span class="bold">-ow</span>
+                                                  parameter when importing existing data.
+                              </p>
+                           </dd>
+                        </dl>
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-A1E8072B-7BEE-45E9-A4E6-A3D75A1A2892">
+                                 <!-- --></a>-submitCS
+                           </dt>
+                           <dd>
+                              
+                              <p>Creates new or modified pricing
+                                                  data and adds it to a changeset for the user to
+                                                  process at a later time. When this option is not
+                                                  specified, the changes to pricing data in the
+                                                  changeset are committed and published to the
+                                                  target engine.</p>
+                              
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-FA6149E1-9838-48CC-810C-7DD79668FBBC">
+                                 <!-- --></a>-l <span class="italic">loglevel</span></dt>
+                           <dd>
+                              <p>Specifies how much information the utility should log. The logs are stored in the <span class="bold">ImportExportPricing_</span><span class="italic">username</span><span class="bold">_</span><span class="italic">timestamp</span><span class="bold">.log</span> file, where <span class="italic">username</span> is the name of user who used the utility and <span class="italic">timestamp</span> is the time the log file was created in the format <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>. 
+                              </p>
+                              <p>Set <span class="italic">loglevel</span> to one of the following:
+                              </p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p><span class="bold">FINE</span></p>
+                                 </li>
+                                 <li>
+                                    <p><span class="bold">FINER</span></p>
+                                 </li>
+                                 <li>
+                                    <p><span class="bold">FINEST</span></p>
+                                 </li>
+                                 <li>
+                                    <p><span class="bold">INFO</span> (This is the default.)
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p><span class="bold">OFF</span></p>
+                                 </li>
+                                 <li>
+                                    <p><span class="bold">SEVERE</span></p>
+                                 </li>
+                                 <li>
+                                    <p><span class="bold">WARNING</span></p>
+                                 </li>
+                              </ul>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-0B4F5246-6676-40F0-981C-D901D4F8DB85">
+                                 <!-- --></a>-v
+                           </dt>
+                           <dd>
+                              <p>Displays information about successful or failed processing as the utility runs. </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-1B4540DB-6CC9-4279-9C38-ED53DE293D69">
+                                 <!-- --></a>-ow
+                           </dt>
+                           <dd>
+                              <p>Overwrites any existing pricing or setup components available in the PDC database with the specified components. If the specified pricing or setup component does not exist in PDC, the utility creates new pricing or setup components.</p>
+                              <div class="infoboxnote" id="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-B6075D7F-7123-4810-B7A8-C68E7C16E4F6">
+                                 <p class="notep1">Note:</p>
+                                 <p>If you do not use the<span class="bold"> -ow</span> parameter when importing data, the utility generates an error if an object with the same name already exists in PDC.
+                                 </p>
+                              </div>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-2BED99CC-FA13-41D8-BE36-6C7EEE633A9E">
+                                 <!-- --></a>[-changeSetName <span class="italic">ChangeSetName</span>]
+                           </dt>
+                           <dd>
+                              <p>Specifies the name of the changeset used to import setup and pricing components into the PDC database. If you do not specify <span class="italic">ChangeSetName</span>, the utility generates the changeset name as <span class="bold">ieChangeSet</span><span class="italic">timestamp</span>, where <span class="italic">timestamp</span> is the current timestamp in the format <span class="italic">yyyy</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">dd</span><span class="bold">_</span><span class="italic">hh</span><span class="bold">-</span><span class="italic">mm</span><span class="bold">-</span><span class="italic">ss</span>. 
+                              </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-138B9FB5-3D1E-4AC4-BA28-1CFEA6153C23">
+                                 <!-- --></a>-appsvruser <span class="italic">ApplicationServerUserName </span></dt>
+                           <dd>
+                              <p>Specifies the user name to access the WebLogic Server. If you do not specify this
+                                                  parameter, the utility prompts you to enter the
+                                                  user name at the command prompt.</p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-553E0644-F6D1-401E-93F7-E672000EED8A">
+                                 <!-- --></a>-pdcuser <span class="italic">PdcUserName</span></dt>
+                           <dd>
+                              <p>Specifies the user name to access PDC. If you do not specify this parameter, the utility prompts you to enter the user name at the command prompt.</p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-5820EEE6-90C4-4E4E-80A3-1966D601715B__GUID-4A75D3B6-D330-4661-B968-E80D7D28D2ED">
+                                 <!-- --></a>-h|-help
+                           </dt>
+                           <dd>
+                              <p>Displays the syntax for this utility.</p>
+                           </dd>
+                        </dl>
+                     </div>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-380DBB68-4010-45B5-A3DD-3129659318B1" name="GUID-380DBB68-4010-45B5-A3DD-3129659318B1"></a><h4 id="BRMPR-GUID-380DBB68-4010-45B5-A3DD-3129659318B1" class="sect4">Publish Mode</h4>
+                  <div>
+                     <p>The <span class="bold">publish</span> mode publishes setup components from PDC to
+                              the specified target engines, such as the batch rating engine, the
+                              real-time rating engine, and Oracle Communications Elastic Charging
+                              Engine (ECE).
+                     </p>
+                     <div class="section" id="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__SECTION_ODJ_HPR_XLB">
+                        <p class="subhead3" id="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__GUID-94397A96-36E0-4A6E-9FE7-C6E1E3C06E73">publish Mode Syntax</p>
+                        
+                        
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing </span><span class="bold">-publish</span> [<span class="bold">metadata|config|pricing|all</span>] [<span class="italic">ObjectType1,ObjectType2,…</span>]
+<span class="bold">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;          -target</span> [<span class="bold">rre|bre|ece|all</span>]</pre>
+                        </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__GUID-4AE5C5A1-2468-4CBB-A9D4-6C3535ABBB70">publish Mode Parameters</p>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__GUID-2C845339-AB86-43F0-940F-BD1F28B5A4D5">
+                                 <!-- --></a><span class="bold">-publish </span>[metadata | config | pricing | all]
+                           </dt>
+                           <dd>
+                              <p>Publishes the following components from PDC to the specified target engines:</p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p><span class="bold">metadata</span>: Publishes the metadata components in PDC to the specified target
+                                                  engine.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">config</span>: Publishes the setup
+                                                  components in PDC to the specified target
+                                                  engine.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">pricing</span>: Publishes the
+                                                  pricing components in PDC to the specified target
+                                                  engine.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">all</span>: Publishes all
+                                                  components in PDC to the specified target
+                                                  engine.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>If you do not specify a component type, the
+                                                  utility publishes all components in PDC to the
+                                                  specified target engine.</p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__GUID-B5F04494-7F73-4AC9-AF79-2783EF0227A1">
+                                 <!-- --></a>-Publish [<span class="italic">ObjectType1,ObjectType2,…</span>]
+                           </dt>
+                           <dd>
+                              <p>Publishes the specified components to the target engine; for example,
+                                                  BALANCE_ELEMENT. You can specify
+                                                  [<span class="italic">Component</span>] or [<span class="italic">ObjectType</span>] for
+                                                  publishing the components. For the list of
+                                                  component types, see <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_CWP_WR2_FXB" title="This table lists the pricing component types and the pricing components they represent.">Table 38-3</a>.
+                              </p>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__GUID-55CB127F-ADC1-4F93-853F-93F9799BC802">
+                                 <!-- --></a>-target [rre  | bre | ece | all]
+                           </dt>
+                           <dd>
+                              <p>Publishes the components or object types to the specified target engine:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-380DBB68-4010-45B5-A3DD-3129659318B1__UL_JFC_HRR_XLB">
+                                 <li>
+                                    
+                                    <p><span class="bold">rre</span>: Publishes the
+                                                  components or object types to the real-time rating
+                                                  target engine.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">bre</span>: Publishes the
+                                                  components or object types to the batch rating
+                                                  target engine.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ece</span>: Publishes the
+                                                  components or object types to the ECE rating
+                                                  target engine.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">all</span>: Publishes the
+                                                  components or object types to all target engines
+                                                  mentioned above.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>If you do not specify a target
+                                                  engine, the utility publishes to all target
+                                                  engines.</p>
+                           </dd>
+                        </dl>
+                     </div>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-E48B5355-092E-4319-9300-3F66946E4E50" name="GUID-E48B5355-092E-4319-9300-3F66946E4E50"></a><h4 id="BRMPR-GUID-E48B5355-092E-4319-9300-3F66946E4E50" class="sect4">Keep Mode</h4>
+                  <div>
+                     <p>The <span class="bold">keep</span> mode retains the latest versions of successfully
+                              promoted PDC components, but deletes the older versions.
+                     </p>
+                     <div class="section" id="GUID-E48B5355-092E-4319-9300-3F66946E4E50__SECTION_VMD_3PR_XLB">
+                        <p class="subhead3" id="GUID-E48B5355-092E-4319-9300-3F66946E4E50__GUID-F0CE7CD9-748D-4E0B-AF0E-754BAEE17661">keep Mode Syntax</p>
+                        
+                        
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span>&nbsp;<span class="bold">-keep</span> [<span class="bold">config|pricing|all</span><span class="bold">|</span><span class="bold">metadata</span>] [<span class="bold">-numVersion</span> <span class="italic">N</span>]</pre>
+                        </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-E48B5355-092E-4319-9300-3F66946E4E50__GUID-49F3E799-FEDB-47F7-B2AB-244C7BC3F860">keep Mode Parameters</p>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-E48B5355-092E-4319-9300-3F66946E4E50__GUID-31DD3C39-7034-4859-A6E2-A60A8E780B2E">
+                                 <!-- --></a>-keep [config | pricing | all | metadata]
+                           </dt>
+                           <dd>
+                              <p>Keeps only the latest versions of successfully promoted PDC components, and deletes
+                                                  older versions of the specified components that
+                                                  are obsolete in PDC or the associated target
+                                                  engines (for example ECE). The default value is
+                                                  <span class="bold">all</span>.
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-E48B5355-092E-4319-9300-3F66946E4E50__UL_DLD_LV5_V4B">
+                                 <li>
+                                    
+                                    <p><span class="bold">config</span>: Keeps the latest
+                                                  versions of setup components, but deletes older
+                                                  versions that are obsolete.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">pricing</span>: Keeps the latest
+                                                  versions of pricing components, but deletes older
+                                                  versions that are obsolete. See <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_CWP_WR2_FXB" title="This table lists the pricing component types and the pricing components they represent.">Table 38-3</a>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">all</span>: Keeps the latest
+                                                  version of all PDC components.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">metadata</span>: Keeps only the
+                                                  metadata components that are supported in your PDC
+                                                  system. By default, PDC supports the following
+                                                  metadata object types.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                           </dd>
+                        </dl>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-E48B5355-092E-4319-9300-3F66946E4E50__GUID-599F2CFA-3A95-4D41-87B3-B1043DD9A2DE">
+                                 <!-- --></a>-numVersion <span class="italic">N</span></dt>
+                           <dd>
+                              <p>Keeps the specified number of the most recent versions of all successfully promoted
+                                                  objects in the PDC database and deletes the
+                                                  remaining versions, where <span class="italic">N</span> is a positive
+                                                  integer that specifies the number of latest
+                                                  successful versions to be kept in the PDC
+                                                  database. If you do not specify a number, the
+                                                  utility keeps two by default.
+                              </p>
+                           </dd>
+                        </dl>
+                     </div>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6" name="GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6"></a><h4 id="BRMPR-GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6" class="sect4">Delete Mode</h4>
+                  <div>
+                     <p>The <span class="bold">delete</span> mode deletes the specified setup components,
+                              as long as they are not used by other entities.
+                     </p>
+                     <div class="section" id="GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6__SECTION_ZZN_3PR_XLB">
+                        <p class="subhead3" id="GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6__GUID-DA41A65D-193F-46D0-9D9E-1BC2E13D14CB">delete Mode
+                                        Syntax</p>
+                        
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span> <span class="bold">-d|-delete</span> <span class="italic">FileName</span></pre>
+                        </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6__GUID-BE8852D5-DEEE-4D84-996E-7C35831736E5">delete Mode
+                                        Parameters</p>
+                        
+                        
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-4C8372E3-1FC6-480F-B52A-AE371EE1C8A6__GUID-B33DDC1D-0D20-4286-98D9-1FAE26F0A22E">
+                                 <!-- --></a>-d | -delete <span class="italic">
+                                                  FileName</span></dt>
+                           <dd>
+                              
+                              <p>Deletes the setup components
+                                                  contained in <span class="italic">FileName</span> from the PDC
+                                                  database, where <span class="italic">FileName</span> is the XML file
+                                                  containing the setup components. The utility
+                                                  displays an error message if the data being
+                                                  deleted is dependent on other data. 
+                              </p>
+                              
+                           </dd>
+                        </dl>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18" name="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18"></a><h4 id="BRMPR-GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18" class="sect4">Type Mode</h4>
+                  <div>
+                     <p>The <span class="bold">type</span> mode displays the list of component types that
+                              are supported in your PDC system.
+                     </p>
+                     <div class="section" id="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18__SECTION_GS1_ZTR_XLB">
+                        <p class="subhead3" id="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18__GUID-201B9F7F-7B76-4202-A5EE-38B527C96A23">type Mode Syntax</p>
+                        
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ImportExportPricing</span>  <span class="bold">-type|-t </span>[<span class="bold"><span class="bold">config|pricing|brmObject</span>|<span class="bold">metadata</span></span>]</pre>
+                        </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18__GUID-527BB80F-B581-44B8-B771-01E2DF01F31E">type Mode Parameters</p>
+                        <dl>
+                           <dt class="dlterm"><a name="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18__GUID-9D105C26-1BC5-4503-A450-4BB230647040">
+                                 <!-- --></a>-type|-t [<span class="bold">config | pricing | brmObject </span>|<span class="bold"> metadata</span>]
+                           </dt>
+                           <dd>
+                              
+                              <p>Displays the specified component
+                                                  types that are supported in your PDC system.</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-DDD7B425-75D3-4D84-ADD4-2174F3337C18__UL_AS3_R55_V4B">
+                                 <li>
+                                    
+                                    <p><span class="bold">config</span>: Displays only the
+                                                  setup components that are supported in your PDC
+                                                  system.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">pricing</span>: Displays only the
+                                                  pricing components that are supported in your PDC
+                                                  system. See <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_CWP_WR2_FXB" title="This table lists the pricing component types and the pricing components they represent.">Table 38-3</a>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">brmObject</span>: Displays only the
+                                                  BRM objects that are supported in your PDC
+                                                  system.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">metadata</span>: Displays only the
+                                                  metadata components that are supported in your PDC
+                                                  system. See <a href="pricing-utilities2.html#GUID-5C8C8D33-6DD0-4537-B529-41E42A716356__TABLE_XBM_5R2_FXB" title="This table lists the metadata component types and the metadata components they represent.">Table 38-2</a>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>If you do not specify a component type, the
+                                                  utility displays all components.</p>
+                              
+                           </dd>
+                        </dl>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPR1733"></a><a id="BRMPR1733"></a><div class="props_rev_3"><a id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810" name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810"></a><h3 id="BRMPR-GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810" class="sect3">PDCWalletUtil.sh</h3>
+               <div>
+                  <p>Use the <span class="bold">PDCWalletUtil.sh</span> utility to create the PDC wallet, set the passwords
+            stored in the wallet, or retrieve the passwords stored in the wallet. For example, you
+            can set or retrieve the passwords for the WebLogic Server domain, PDC user, and
+            database.
+                  </p>
+                  <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA242" target="_blank">Changing the Password in the PDC Wallet</a>"</span>
+            in <span class="italic">BRM System Administrator's Guide</span>.
+                  </p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-A9CFC429-B202-40F4-88E5-278D640FC23C">Location</p>
+                     <p><span class="italic">PDC_home</span><span class="bold">/apps/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-1ABCAA70-8572-4560-8C62-F756B8C4C155">Syntax Overview</p>
+                     
+                     
+                     <p>You can run the <span class="bold">PDCWalletUtil.sh</span> utility in the following modes:
+                     </p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__UL_SC2_N3H_FPB">
+                        <li>
+                           
+                           <p><span class="bold">create</span>: Create the PDC wallet in the specified location and with the
+                        specified password. See <span class="q">"<a href="pricing-utilities2.html#GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__SECTION_KGN_3NH_FPB">create Mode Syntax</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">set</span>: Set or change a password in the specified configuration entry.
+                        See <span class="q">"<a href="pricing-utilities2.html#GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__SECTION_O4X_3NH_FPB">set Mode Syntax</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">get</span>: Retrieves the password from the specified configuration entry.
+                        See <span class="q">"<a href="pricing-utilities2.html#GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__SECTION_BMR_KNH_FPB">get Mode Syntax</a>"</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <div class="section" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__SECTION_KGN_3NH_FPB">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-9E69E2BC-A4B5-4394-8156-0B859DA55582">create Mode Syntax</p>
+                     
+                     <pre class="pre codeblock"><code><span class="bold">./PDCWalletUtil.sh</span> <span class="bold">create</span> <span class="italic">walletLocation</span>
+Enter wallet password: <span class="italic">walletPassword</span></code></pre>
+                     <p>The <span class="bold">create</span> mode creates the PDC wallet in the specified location and with the
+                specified password.
+                     </p>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-DFFD9207-022F-45A8-A17B-6E8AA436E4D2">create Mode Parameters</p>
+                     
+                     
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-898B17F1-1BC0-43E6-AB4E-56A96F0C7FDA">
+                              <!-- --></a><span class="italic">walletLocation</span></dt>
+                        <dd>
+                           
+                           <p>The location in which to create the PDC wallet.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-F9234751-B783-4863-A423-209A85924609">
+                              <!-- --></a><span class="italic">walletPassword</span></dt>
+                        <dd>
+                           
+                           <p>The PDC wallet password.</p>
+                           
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__SECTION_O4X_3NH_FPB">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-520FE773-746E-499B-B95F-EED6DC58CB65">set Mode Syntax</p>
+                     
+                     <pre class="pre codeblock"><code><span class="bold">./PDCWalletUtil.sh set</span> <span class="italic">walletLocation</span> <span class="italic">configEntry</span>
+Enter wallet password: <span class="italic">walletPassword</span>
+Enter key password: <span class="italic">keyPassword</span>
+Enter key password again: <span class="italic">keyPassword</span></code></pre>
+                     <p>The <span class="bold">set</span> mode sets or changes the password in the specified
+                configuration entry.
+                     </p>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-33EEAFAC-9528-48C5-A751-F2508A6ADDAB">set Mode Parameters</p>
+                     
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-3C569A30-6E96-42EC-9100-D1C263FC3646">
+                              <!-- --></a><span class="italic">walletLocation</span></dt>
+                        <dd>
+                           
+                           <p>The location in which the PDC wallet resides.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-48EE83E2-A7CD-4740-9502-A79090E5DBF3">
+                              <!-- --></a><span class="italic">configEntry</span></dt>
+                        <dd>
+                           
+                           <p>The configuration entry in which to store the password. The
+                            valid values are:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__UL_H1Z_5KH_FPB">
+                              <li>
+                                 
+                                 <p><span class="bold">PDC_APP_SERVER_USER_PASSWORD</span>: The Oracle
+                                    WebLogic Server user password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">PDC_APP_USER_PASSWORD</span>: The PDC user
+                                    password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">TARGET_PDC_ADMIN_PASSWORD</span>: The password of
+                                    the Oracle WebLogic Server user in the target system.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">SOURCE_PDC_ADMIN_PASSWORD</span>: The password of
+                                    the Oracle WebLogic Server user in the source system.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">TARGET_PDC_USER_PASSWORD</span>: The password of the
+                                    PDC user in the target system.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">SOURCE_PDC_USER_PASSWORD</span>: The password of the
+                                    PDC user in the source system.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-9DD9FE4A-053F-435C-9962-5CBD8CD91A1A">
+                              <!-- --></a><span class="italic">walletPassword</span></dt>
+                        <dd>
+                           
+                           <p>The PDC wallet password.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-937ADC86-3E03-4BCD-B88D-81AC20E9DCE7">
+                              <!-- --></a><span class="italic">keyPassword</span></dt>
+                        <dd>
+                           
+                           <p>The password to store in the configuration entry.</p>
+                           
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__SECTION_BMR_KNH_FPB">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-B75D9FA8-A217-433B-8920-9CA5B837EC06">get Mode Syntax</p>
+                     
+                     <pre class="pre codeblock"><code><span class="bold">./PDCWalletUtil.sh get</span> <span class="italic">walletLocation</span> <span class="italic">configEntry</span>
+Enter wallet password: <span class="italic">walletPassword</span></code></pre>
+                     <p>The <span class="bold">get</span> mode retrieves the password from the specified
+                configuration entry.
+                     </p>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-93E11FD7-4457-4520-9A80-21CBE8700279">get Mode Parameters</p>
+                     
+                     
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-281354B7-062D-464A-8609-6D24A66F4819">
+                              <!-- --></a><span class="italic">walletLocation</span></dt>
+                        <dd>
+                           
+                           <p>The location in which the PDC wallet resides.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-E97DEAC3-02AB-4814-9396-14F23FB9E032">
+                              <!-- --></a><span class="italic">configEntry</span></dt>
+                        <dd>
+                           
+                           <p>The configuration entry from which to retrieve the password.
+                            The valid values are:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__UL_W1L_LNH_FPB">
+                              <li>
+                                 
+                                 <p><span class="bold">PDC_APP_SERVER_USER_PASSWORD</span>: The Oracle
+                                    WebLogic Server user password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">PDC_APP_USER_PASSWORD</span>: The PDC user
+                                    password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">TARGET_PDC_ADMIN_PASSWORD</span>: The password of
+                                    the Oracle WebLogic Server user in the target system.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">SOURCE_PDC_ADMIN_PASSWORD</span>: The password of
+                                    the Oracle WebLogic Server user in the source system.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">TARGET_PDC_USER_PASSWORD</span>: The password of the
+                                    PDC user in the target system.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">SOURCE_PDC_USER_PASSWORD</span>: The password of the
+                                    PDC user in the source system.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-F7ECF1E1-80D0-4EB1-846E-196D5B7DC6B3">
+                              <!-- --></a><span class="italic">walletPassword</span></dt>
+                        <dd>
+                           
+                           <p>The PDC wallet password.</p>
+                           
+                        </dd>
+                     </dl>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-9CCE923B-1EEE-432B-BA04-2B77200EE810__GUID-EC7F69BC-21C4-4263-B2AC-7F08F013EC5E">Results</p>
+                     <p>The <span class="bold">PDCWalletUtil.sh</span> utility notifies you when it successfully creates the wallet or stores the password in the PDC wallet.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPR1734"></a><a id="BRMPR1734"></a><div class="props_rev_3"><a id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343" name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343"></a><h3 id="BRMPR-GUID-EEFD3428-D4EB-4DDE-9166-347718900343" class="sect3">PDCBRMWalletUtil.sh</h3>
+               <div>
+                  <p>Use the <span class="bold">PDCBRMWalletUtil.sh</span> utility to create the BRM Integration Pack wallet
+            and to set passwords stored in that wallet. For example, you can set passwords for the
+            transformation cross-reference database, migration cross-reference database, and BRM
+            database.
+                  </p>
+                  <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA-GUID-CC2F119B-F18B-4FB6-A234-C5595B7B93D0" target="_blank">Changing Passwords in the Wallet</a>"</span> in <span class="italic">BRM System
+                Administrator's Guide</span>.
+                  </p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-339488BB-9B75-4201-A6D7-71FB396B688F">Location</p>
+                     <p><span class="italic">BRM_Integration_Pack_home</span><span class="bold">/apps/bin</span></p>
+                  </div>
+                  <div class="section" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__SECTION_ACY_QSH_FPB">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-1ABCAA70-8572-4560-8C62-F756B8C4C155">Syntax Overview</p>
+                     
+                     
+                     <p>You can run the <span class="bold">PDCBRMWalletUtil.sh</span> utility in the following
+                modes:
+                     </p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__UL_SC2_N3H_FPB">
+                        <li>
+                           
+                           <p><span class="bold">create</span>: Create the BRM Integration Pack wallet in the
+                        specified location and with the specified password. See <span class="q">"<a href="pricing-utilities2.html#GUID-EEFD3428-D4EB-4DDE-9166-347718900343__SECTION_PMP_RSH_FPB">create Mode Syntax</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">set</span>: Set or change the password in the specified
+                        configuration entry. See <span class="q">"<a href="pricing-utilities2.html#GUID-EEFD3428-D4EB-4DDE-9166-347718900343__SECTION_HTL_HTH_FPB">set Mode Syntax</a>"</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <div class="section" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__SECTION_PMP_RSH_FPB">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-9E69E2BC-A4B5-4394-8156-0B859DA55582">create Mode Syntax</p>
+                     
+                     <pre class="pre codeblock"><code><span class="bold">./PDCBRMWalletUtil.sh</span> <span class="bold">create</span> <span class="italic">walletLocation</span>
+Enter wallet password: <span class="italic">walletPassword</span></code></pre>
+                     <p>The <span class="bold">create</span> mode creates the BRM Integration Pack wallet in the
+                specified location and with the specified password.
+                     </p>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-410722EB-E218-44A4-8DFB-336AED935CB7">create Mode Parameters</p>
+                     
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-898B17F1-1BC0-43E6-AB4E-56A96F0C7FDA">
+                              <!-- --></a><span class="italic">walletLocation</span></dt>
+                        <dd>
+                           
+                           <p>The location in which to create the BRM Integration Packet
+                            wallet.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-F9234751-B783-4863-A423-209A85924609">
+                              <!-- --></a><span class="italic">walletPassword</span></dt>
+                        <dd>
+                           
+                           <p>The password for the BRM Integration Pack wallet.</p>
+                           
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__SECTION_HTL_HTH_FPB">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-0C379CBE-C0D0-4E3E-9FBA-C937CC3CB931">set Mode Syntax</p>
+                     
+                     <pre class="pre codeblock"><code><span class="bold">./PDCBRMWalletUtil.sh</span> <span class="bold">set</span> <span class="italic">walletLocation</span> <span class="italic">configEntry</span>
+Enter wallet password: <span class="italic">walletPassword</span>
+Enter key password: <span class="italic">keyPassword</span>
+Enter key password again: <span class="italic">keyPassword</span></code></pre>
+                     <p>The <span class="bold">set</span> mode sets or changes the password in the specified
+                configuration entry.
+                     </p>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-37C6D344-3DBC-459C-A09A-A35E6759B6CB">set Mode Parameters</p>
+                     
+                     
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-3649D6AA-CC03-4CE9-9C22-5646AC1526E7">
+                              <!-- --></a><span class="italic">walletLocation</span></dt>
+                        <dd>
+                           
+                           <p>The location in which the BRM Integration Packet wallet
+                            resides.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-FE989306-D270-4230-BA6D-4FB7BA29E3D8">
+                              <!-- --></a><span class="italic">configEntry</span></dt>
+                        <dd>
+                           
+                           <p>The configuration entry in which to store the password. The
+                            valid values are:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__UL_C1K_1TH_FPB">
+                              <li>
+                                 
+                                 <p><span class="bold">MIGRATION_DB_PASSWORD</span>: The migration
+                                    cross-reference database user password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">TRANS_XREF_DB_PASSWORD</span>: The transformation
+                                    cross-reference database user password.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">BRM_DB_PASSWORD</span>: The BRM database user
+                                    password.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-49F3750B-8FDC-43F7-9CDB-5CDDBF580337">
+                              <!-- --></a><span class="italic">walletPassword</span></dt>
+                        <dd>
+                           
+                           <p>The password for the BRM Integration Pack.</p>
+                           
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-E84C6767-1687-4D1C-A254-5992B8E15DC1">
+                              <!-- --></a><span class="italic">keyPassword</span></dt>
+                        <dd>
+                           
+                           <p>The password to be stored in the configuration entry.</p>
+                           
+                        </dd>
+                     </dl>
+                     
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-EEFD3428-D4EB-4DDE-9166-347718900343__GUID-F38930CF-6595-4F77-A9D2-361F2C80C6CB">Results</p>
+                     <p>The <span class="bold">PDCBRMWalletUtil.sh</span> utility notifies you when it successfully creates the wallet or stores the password in the BRM Integration Pack wallet.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPR1564"></a><a id="BRMPR1564"></a><div class="props_rev_3"><a id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3" name="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3"></a><h3 id="BRMPR-GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3" class="sect3">load_pin_snowball_distribution</h3>
+               <div>
+                  <div class="section">
+                     <p>Use the <span class="bold">load_pin_snowball_distribution</span> utility to load snowball discount distribution rules into the <span class="bold">/config/snowball_distribution</span> object in the BRM database. You define how snowball discounts are distributed in the <span class="bold">pin_snowball_distribution</span> file in <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/data/pricing/example</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-D703DB11-CCE5-4449-B354-6A91D940C032">
+                        <p class="notep1">Note:</p>
+                        
+                        <p></p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__UL_ZVF_X45_V4B">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_snowball_distribution</span> utility overwrites
+                            existing distribution rules. If you are updating distribution rules, you
+                            cannot load new distribution rules only. You must load complete sets of
+                            distribution rules each time you run the
+                                <span class="bold">load_pin_snowball_distribution</span> utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the
+                                <span class="bold">load_pin_snowball_distribution</span> utility needs a configuration
+                            file in the directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA301" target="_blank">Connecting BRM Utilities</a>"</span>
+                            in <span class="italic">BRM System Administrator's Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-B59A40A9-CBBE-49CB-8D20-C13EE43BA2CA">Location</p>
+                     <p><span class="variable" translate="no">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-CF3F93E1-C34A-4158-A27C-F8D2CF6A3EB1">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_snowball_distribution</span> [<span class="bold">-d</span>] [<span class="bold">-v</span>] [<span class="variable" translate="no">pin_snowball_distribution_file</span>]</pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-F16183E5-8211-4358-9E6C-ED24F7C24EAC">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-A6EAB61A-531F-4E1A-8E62-81F6F011CF2D">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for debugging when the utility appears to have run with no errors, but the data has not been loaded into the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-D28A1E3F-6CBA-4C5D-A85F-E274547A9907">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-A0188B21-14BC-4C12-8EE2-6448D33B1D8C">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used in conjunction with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="variable" translate="no">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><code class="codeph"><span class="bold">load_pin_snowball_distribution</span>
+                                    </code><code class="codeph"><span class="codeinlineitalic">other_parameters</span>
+                                    </code><code class="codeph"><span class="bold">&#x2013;v</span> &gt;
+                                    </code><code class="codeph"><span class="codeinlineitalic">filename</span></code><code class="codeph"><span class="bold">.log</span></code></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-88C888EE-8C48-46B9-9BE3-D034E7058EB3__GUID-5AAC9C7F-84BD-4CFB-AECC-B7FEF5F8CEAC">
+                              <!-- --></a><span class="variable" translate="no">pin_snowball_distribution_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that defines the snowball distribution rules. The default <span class="bold">pin_snowball_distribution</span> file is in <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/data/pricing/example</span>.
+                           </p>
+                           <p>If you do not run the utility from the directory in which the file is located, you must include the complete path to the file, for example:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_snowball_distribution </span><span class="variable" translate="no">BRM_home</span><span class="bold">/sys/data/pricing/example</span></pre></dd>
+                     </dl>
+                  </div>
+               </div>
+            </div><a id="BRMPR968"></a><a id="BRMPR968"></a><div class="props_rev_3"><a id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA" name="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA"></a><h3 id="BRMPR-GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA" class="sect3">load_pin_spec_rates</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to set up customized rating by loading the contents of the <span class="bold">pin_spec_rates</span> file into the BRM database. 
+                     </p>
+                     <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMPI-GUID-DFA040AA-0A5E-4E80-9CF9-085AF866F98F" target="_blank">Charging for Custom Events and Attributes</a>"</span> in
+                    <span class="italic">BRM Configuring Pipeline Rating and Discounting</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-51AED416-57EE-4807-A7CD-1A24CBBFF64E">
+                        <p class="notep1">Note:</p>
+                        
+                        <p></p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__UL_CPS_DP5_V4B">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_spec_rates</span> overwrites the existing setup
+                            for administrative events charges. If you are updating a set of
+                            administrative events charges, you cannot load new charges only. You
+                            load complete sets of charges each time you run the
+                                <span class="bold">load_pin_spec_rates</span> utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the
+                                <span class="bold">load_pin_spec_rates</span> utility needs a configuration file in the
+                            directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA301" target="_blank">Creating Configuration Files for BRM Utilities</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-F8C235B4-1738-4684-9DE2-3C6B99C29821">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-ED8F8D13-6460-4B4E-8160-1A7C160D4001">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_spec_rates</span> [<span class="italic">pin_spec_rates_file</span>]</pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-6A9A22EC-4DA6-4818-A67A-9FDE9BA6069B">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-40DD7F36-9CFF-4B43-8FA0-332FD1218E46">
+                              <!-- --></a><span class="italic">pin_spec_rates_file</span></dt>
+                        <dd>
+                           <p>The name and location of the file that maps opcodes to event types to be rated. The default is <span class="italic">BRM_home</span><span class="bold">/sys/data/config/pin_spec_rates</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_spec_rates</span> file to the same directory from which you run the <span class="bold">load_pin_spec_rates</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-803AD843-879D-43A5-ABC7-E9DE51CDAF6A">Results</p>
+                     <p>If the utility does not notify you that it was successful, look in the
+                    <span class="bold">default.pinlog</span> file to find any errors. This file is either in the
+                directory from which the utility was started or in a directory specified in the
+                utility configuration file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-38C3BE51-B6D6-4CAC-BC97-3D3436C350EA__GUID-204CC92E-4DD2-48E6-B006-7302C0CD4041">
+                        <p class="notep1">Note:</p>
+                        <p>You must restart the Connection Manager for the new administrative event charges to take effect.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPR969"></a><a id="BRMPR969"></a><div class="props_rev_3"><a id="GUID-89C25350-76FE-48ED-A679-573405B570F3" name="GUID-89C25350-76FE-48ED-A679-573405B570F3"></a><h3 id="BRMPR-GUID-89C25350-76FE-48ED-A679-573405B570F3" class="sect3">load_pin_sub_bal_contributors</h3>
+               <div>
+                  <div class="section">
+                     <p>Use this utility to load the configuration for contributor-based sub-balances into the BRM database. You define the sub-balance configuration in the <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/example/pin_sub_bal_contributor</span> file.
+                     </p>
+                     <p>For more information, see <span class="q">"<a href="managing-sub-balances1.html#GUID-73CED169-EF00-4A22-B576-D4D41EC9F9A6">Defining and Loading Custom Sub-Balances</a>"</span>.
+                     </p>
+                     <div class="infoboxnote" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-A0D3588A-BBFC-4643-9E75-4F39A8DC490C">
+                        <p class="notep1">Note:</p>
+                        
+                        <p></p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__UL_WFQ_HQG_FPB">
+                           <li>
+                              
+                              <p>The <span class="bold">load_pin_sub_bal_contributor</span> utility overwrites
+                            the existing sub-balance configurations. If you are updating a set of
+                            sub-balance configurations, you cannot load new configurations only. You
+                            load complete sets of sub-balance configurations each time you run the
+                                <span class="bold">load_pin_sub_bal_contributor</span> utility.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>To connect to the BRM database, the
+                                <span class="bold">load_pin_sub_bal_contributor</span> utility needs a configuration
+                            file in the directory from which you run the utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMSA-GUID-43138F6F-6992-48C7-923F-8D1453541010" target="_blank">Connecting BRM
+                                Utilities</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-E1BCD3F1-FB33-4F70-94CE-2B1910CC24B0">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-BD77193F-BEAA-4638-BB38-E6F8B70CCE1B">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_pin_sub_bal_contributor</span> [<span class="bold">-d</span>] [<span class="bold">-v</span>] <span class="italic">pin_sub_bal_contributor_file</span></pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-CEC502A2-A8B5-4C43-8971-79F8E4F8B430">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-628A14BD-C725-4B36-8096-1E653B6791C6">
+                              <!-- --></a><span class="bold">-d</span></dt>
+                        <dd>
+                           <p>Creates a log file for debugging purposes. Use this parameter for debugging when the utility appears to have run with no errors, but the sub-balance configurations have not been loaded into the database.</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-3D8A04F1-1B8F-4278-BF40-13C2E19245B8">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-9A46D68C-DA03-4049-AC91-15594808C4D9">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used with other parameters and commands. It is not position dependent. For example, you can enter <span class="bold">-v </span>at the beginning or end of a command to initiate the verbose parameter. To redirect the output to a log file, use the following syntax with the verbose<span class="bold"> </span>parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the name of the log file:
+                              </p>
+                              <p><span class="bold">load_pin_sub_bal_contributor </span><span class="italic">other_parameter</span> <span class="bold">&#x2013;v &gt; </span><span class="italic">filename</span><span class="bold">.log</span></p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-CAA56F25-97B4-47AC-A081-E87BA2CB6D7C">
+                              <!-- --></a><span class="bold"><span class="italic">pin_sub_bal_contributor_file</span></span></dt>
+                        <dd>
+                           <p>The name and location of the file that defines the configuration for contributor-based sub-balances. The default <span class="bold">pin_sub_bal_contributor</span> file is in <span class="italic">BRM_home</span><span class="bold">/sys/data/pricing/sample</span>.
+                           </p>
+                           <p>If you copy the <span class="bold">pin_sub_bal_contributor</span> file to the directory from which you run the <span class="bold">load_pin_sub_bal_contributor</span> utility, you do not have to specify either the path or the file name.
+                           </p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-A6F8B553-3163-4ED4-B1D4-73F1AC9389D8">Results</p>
+                     <p>The <span class="bold">load_pin_sub_bal_contributor</span> utility notifies you when it successfully creates the <span class="bold">/config/sub_bal_contributor</span> object.
+                     </p>
+                     <p>If the <span class="bold">load_pin_sub_bal_contributor</span> utility does not notify you that it was successful, look in the <span class="bold">default.pinlog</span> file to find any errors. This log file is either in the directory from which the utility was started or in a directory specified in the utility configuration file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-89C25350-76FE-48ED-A679-573405B570F3__GUID-75F6C1C0-21C5-4068-B13D-85B4EB69321D">
+                        <p class="notep1">Note:</p>
+                        <p>You must restart the Connection Manager to make the new sub-balance configurations available.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPR1565"></a><a id="BRMPR1565"></a><div class="props_rev_3"><a id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4" name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4"></a><h3 id="BRMPR-GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4" class="sect3">pin_discount_cleanup</h3>
+               <div>
+                  <p>Use this utility to specify how to handle expired discounts:</p>
+                  <ul style="list-style-type: disc;" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__UL_CJF_SSG_FPB">
+                     <li>
+                        
+                        <p>Change the status of active, expired discounts to canceled</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Change the status of inactive, expired discounts to canceled</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Delete expired discounts</p>
+                        
+                     </li>
+                  </ul>
+                  <p>You use this utility when you set discount midcycle purchase or cancel options that grant a full discount when the discount is canceled in the middle of an accounting cycle. </p>
+                  <p>You can run this utility nightly or add it to the <span class="bold">pin_bill_day</span> script to be
+            run automatically. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pdc-product-offerings&amp;id=BRMBL467" target="_blank">Running Billing Utilities</a>"</span> in <span class="italic">BRM Configuring and
+                Running Billing</span>.
+                  </p>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-1B23A94C-8C68-4B60-BDB7-D8EAC7737417">Location</p>
+                     <p><span class="italic">BRM_home</span><span class="bold">/bin</span></p>
+                     <p>where <span class="variable" translate="no">BRM_home</span> is the directory in which the BRM server software is installed.
+                     </p>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-A6A35592-8EA2-434D-AE2C-D549262C6145">Syntax</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_discount_cleanup</span> <span class="bold">-m</span> <span class="bold">close</span><span class="bold">|close_inactive|</span><span class="bold">delete</span> [<span class="bold">-n</span> <span class="variable" translate="no">days</span>] [<span class="bold">-d</span> <span class="variable" translate="no">date</span>] [<span class="bold">-v</span>] [<span class="bold">-t</span>] [<span class="bold">-help</span>] </pre></div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-8F98B514-8B3A-4DA1-90B7-B933CDED1708">Parameters</p>
+                     <dl>
+                        <dt class="dlterm"><a name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-08E6255D-1261-45CF-A204-F880A61F1CB5">
+                              <!-- --></a><span class="bold">-m</span>
+                           <span class="bold">close </span>| <span class="bold">close_inactive | delete</span></dt>
+                        <dd>
+                           <p>Specifies how to handle discounts that expire on the specified date. The default
+                            date is the current date.</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">close</span> 
+                                 </p>
+                                 <p>Changes the status of all active, expired discounts to canceled without deleting the discounts.</p>
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">close_inactive</span></p>
+                                 
+                                 <p>Changes the status of all inactive, expired
+                                    discounts to canceled without deleting the discounts.</p>
+                                 
+                              </li>
+                              <li>
+                                 <p><span class="bold">delete</span> 
+                                 </p>
+                                 <p>Deletes all expired discounts.</p>
+                              </li>
+                           </ul>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-46F57102-015E-4C5A-A88D-510B0C1376A0">
+                              <!-- --></a><span class="bold">-n</span>
+                           <span class="bold"><span class="italic">days</span></span></dt>
+                        <dd>
+                           <p>The number of days prior to <span class="bold">-d</span>
+                              <span class="variable" translate="no">date</span> for which to cancel or delete
+                            expired discounts. This is used in conjunction with the <span class="bold">-d</span>
+                              <span class="italic">date</span> parameter to determine the actual dates for canceling or
+                            deleting expired discounts. The default is 0.
+                           </p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-D4E888A3-D0CA-41B0-9587-ABE40006234D">
+                              <!-- --></a><span class="bold">-d</span>
+                           <span class="bold"><span class="italic">date</span></span></dt>
+                        <dd>
+                           <p>The end date (in the format <span class="italic">MM/DD/YYYY</span>) for which to cancel or delete expired
+                            discounts. This is used in conjunction with the <span class="bold">-n</span>
+                              <span class="italic">days</span> parameter to determine the actual dates for canceling or
+                            deleting discounts. The default is the current date.
+                           </p>
+                           <p>For example, if you enter <span class="bold">-n</span>
+                              <span class="bold">5</span> and <span class="bold">-d</span>
+                              <span class="bold">07/15/2021</span>, the utility cancels or deletes all discounts that
+                            expired on 7/10/2021.
+                           </p>
+                           <div class="infoboxnote" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-ED59EF34-F6C0-41F7-9480-96479890C45A">
+                              <p class="notep1">Note:</p>
+                              <p></p>
+                              <ul style="list-style-type: disc;">
+                                 <li>
+                                    <p>The expire date cannot be greater than the current date. For instance, in the
+                                        example above, if 7/10/2021 is greater than the current
+                                        date, <span class="bold">pin_discount_cleanup</span> returns an error.
+                                    </p>
+                                 </li>
+                                 <li>
+                                    <p>If neither the -<span class="bold">n</span> or <span class="bold">-d</span> parameters are specified, the current date is
+                                        used.
+                                    </p>
+                                 </li>
+                              </ul>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-4623EB63-BE9D-4A4D-A345-E96FEFD50785">
+                              <!-- --></a><span class="bold">-v </span></dt>
+                        <dd>
+                           <p>Displays information about successful or failed processing as the utility runs.</p>
+                           <div class="infoboxnote" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-ECDE3B2A-8F47-4786-9528-6B63077CB016">
+                              <p class="notep1">Note:</p>
+                              <p>This parameter is always used in conjunction with other parameters and commands. It
+                                is not position dependent. For example, you can enter <span class="bold">-v</span> at
+                                the beginning or end of a command to initiate the verbose parameter.
+                                To redirect the output to a log file, use the following syntax with
+                                the verbose parameter. Replace <span class="italic">filename</span><span class="bold">.log</span> with the
+                                name of the log file: 
+                              </p>
+                              <p><span class="bold">pin_discount_cleanup</span> <span class="italic">other_parameters</span> <span class="bold">&#x2013;v</span> &gt; <span class="italic">filename</span>.<span class="bold">log</span> 
+                              </p>
+                           </div>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-082125DC-CA14-4E5A-A2EB-15AC7B73B6DC">
+                              <!-- --></a><span class="bold">-t</span></dt>
+                        <dd>
+                           <p>Displays the number of records processed (the number of expired discounts that were
+                            canceled or deleted).</p>
+                        </dd>
+                        <dt class="dlterm"><a name="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-EF70BF49-D365-4400-BB68-463F2603C93C">
+                              <!-- --></a><span class="bold">-help</span></dt>
+                        <dd>
+                           <p>Displays the syntax and parameters for this utility.</p>
+                        </dd>
+                     </dl>
+                  </div>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-76EC7AFF-8D59-4E0F-A0A9-BE389059A4F4__GUID-706A1384-9C84-4083-A9F2-1941E44C1B92">Results</p>
+                     <p>To check the results of running this utility, look in the log file (normally
+                    <span class="bold">default.pinlog</span>) for error messages. The log file is located in the
+                directory from which the utility was started or in a directory specified in the
+                utility's configuration file (<span class="bold">pin.conf</span>).
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

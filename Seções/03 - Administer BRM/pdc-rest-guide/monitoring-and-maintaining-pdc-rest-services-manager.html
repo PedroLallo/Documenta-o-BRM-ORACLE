@@ -1,0 +1,942 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring PDC REST Services Manager">
+      <meta name="abstract" content="You can use logs, tracing, metrics, and system health data to monitor Oracle Communications Pricing Design Center (PDC) REST Services Manager.">
+      <meta name="description" content="You can use logs, tracing, metrics, and system health data to monitor Oracle Communications Pricing Design Center (PDC) REST Services Manager.">
+      <meta name="DC.Publisher" content="June2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-256703A2-5038-4648-B17B-D2FF0E73B102">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="You can use logs, tracing, metrics, and system health data to monitor Oracle Communications Pricing Design Center (PDC) REST Services Manager.">
+      <meta name="description" content="You can use logs, tracing, metrics, and system health data to monitor Oracle Communications Pricing Design Center (PDC) REST Services Manager.">
+      <title>Monitoring PDC REST Services Manager</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="PDC REST Services Manager Integration Guide">
+      <meta property="og:description" content="You can use logs, tracing, metrics, and system health data to monitor Oracle Communications Pricing Design Center (PDC) REST Services Manager.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="PDC REST Services Manager Integration Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="pdc-rest-services-manager-integration-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-06-10T05:08:09-07:00">
+      <meta name="dcterms.title" content="PDC REST Services Manager Integration Guide">
+      <meta name="dcterms.dateCopyrighted" content="2020, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86186-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="mapping-product-offerings1.html" title="Previous" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PDC-REST-GUIDE">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Monitoring PDC REST Services Manager","description":"You can use logs, tracing, metrics, and system health data to monitor Oracle Communications Pricing Design Center (PDC) REST Services Manager.","datePublished":"2024-02-09 06:01:25 GMT","dateModified":"2024-06-10 12:12:43 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="mapping-product-offerings1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="#" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">PDC REST Services Manager Integration Guide</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Monitoring PDC REST Services
+                Manager</li>
+            </ol>
+            <a id="GUID-256703A2-5038-4648-B17B-D2FF0E73B102" name="GUID-256703A2-5038-4648-B17B-D2FF0E73B102"></a>
+            
+            <h2 id="BRMRS-GUID-256703A2-5038-4648-B17B-D2FF0E73B102" class="sect2"><span class="enumeration_chapter">4 </span>Monitoring PDC REST Services
+                Manager
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>You can use logs, tracing, metrics, and system health data to monitor
+                Oracle Communications Pricing Design Center (PDC) REST Services Manager.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-256703A2-5038-4648-B17B-D2FF0E73B102__UL_DDH_PKR_JNB">
+                  <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-95672100-3222-41F7-AD74-98390C9416EA" title="You can review the PDC REST Services Manager logs to troubleshoot errors and monitor system activity.">About Logging</a></li>
+                  <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-9E6ACC92-1992-44D8-8801-0AF912327081">About Tracing</a></li>
+                  <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-F68D161F-22E4-4866-A794-41BEFE78F06C" title="You can monitor the PDC REST Services Manager metrics by using the Metrics REST endpoint. The metrics count successful and failed messages passing through the PDC REST Services Manager integration points.">About Metrics</a></li>
+                  <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-75E47512-CD5D-4683-835F-92C6D3A080EC" title="You can assess the health of the PDC REST Services Manager system by monitoring the process status and overall rates of failure in logs, traces, and metrics.">About Monitoring System Health</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-95672100-3222-41F7-AD74-98390C9416EA" name="GUID-95672100-3222-41F7-AD74-98390C9416EA"></a><h3 id="BRMRS-GUID-95672100-3222-41F7-AD74-98390C9416EA" class="sect3">About Logging</h3>
+               <div>
+                  <p>You can review the PDC REST Services Manager logs to troubleshoot errors and
+        monitor system activity.</p>
+                  <div class="p">PDC REST Services Manager uses the Apache Log4j Java logging utility to log
+            information and errors about the following:
+                     <ul style="list-style-type: disc;" id="GUID-95672100-3222-41F7-AD74-98390C9416EA__UL_KDB_5NR_JNB">
+                        <li>Start up and shut down activity</li>
+                        <li>Interaction with other applications at integration points while
+                    processing publication events. This includes interactions with PDC, Oracle
+                    Identity Cloud Service, and your enterprise product catalog.</li>
+                        <li>Authorization requests</li>
+                        <li>Authentication requests</li>
+                        <li>Tracing (see <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-9E6ACC92-1992-44D8-8801-0AF912327081">About Tracing</a>"</span>)
+                        </li>
+                     </ul>
+                  </div>
+                  <p>You access the logs as the user who installed PDC REST Services Manager. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-B7B884E9-C366-4CEB-8C6E-C4D2881E75AB" title="You access the logs to monitor and troubleshoot your system.">Accessing the Logs</a>"</span>.
+                  </p>
+                  <p>The logs support the standard Log4j logging levels. By default, the framework
+            log levels are set to <span class="bold">INFO</span>, and the application log levels are set to
+                <span class="bold">DEBUG</span>. You can change the levels after installation. For example, setting the
+            log levels to <span class="bold">ALL</span> allows you to log detailed authentication or authorization
+            errors for Helidon security providers. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B" title="You can change the global log level and the level for PDC REST Services Manager application-specific log entries.">Changing the Log Levels</a>"</span>. 
+                  </p>
+                  <p>You can configure the format of the logs. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C" title="Configure the log format to change the order and number of elements that appear in the logs.">Configuring the Log Format</a>."</span></p>
+                  <p>By default, PDC REST Services Manager routes Java logging to the Log4j log
+            manager. After setting up PDC REST Services Manager, you can change the log manager. See
+                <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-E1052DB9-53CE-4134-B0D8-0ABBA2E8076E" title="By default, PDC REST Services Manager uses the Log4J Log Manager. You can change this after configuring PDC REST Services Manager.">Changing the Default Log Manager</a>"</span>.
+                  </p>
+                  <p>For information about Java logging, see <span class="q">"<a href="https://docs.oracle.com/en/java/javase/20/core/java-logging-overview.html" target="_blank">Java Logging Overview</a>"</span> in <span class="italic">Java
+                Platform, Standard Edition Core Libraries</span>. For information about Log4j, see
+                <a href="https://logging.apache.org/log4j/2.x/manual/index.html" target="_blank">https://logging.apache.org/log4j/2.x/manual/index.html</a>.
+                  </p>
+                  <p>Oracle recommends using automated log file rotation for PDC REST Services
+            Manager logs. For information about configuring log file rotation, see My Oracle Support
+            article 2087525.1 at <a href="https://support.oracle.com/knowledge/Oracle%20Linux%20and%20Virtualization/2087525_1.html" target="_blank">https://support.oracle.com/knowledge/Oracle%20Linux%20and%20Virtualization/2087525_1.html</a>.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-B7B884E9-C366-4CEB-8C6E-C4D2881E75AB" name="GUID-B7B884E9-C366-4CEB-8C6E-C4D2881E75AB"></a><h4 id="BRMRS-GUID-B7B884E9-C366-4CEB-8C6E-C4D2881E75AB" class="sect4">Accessing the Logs</h4>
+                  <div>
+                     <p>You access the logs to monitor and troubleshoot your
+                system.</p>
+                     <div class="section">To access the logs:</div>
+                     <!-- class="section" -->
+                     <ol>
+                        <li class="stepexpand"><span>Log in to the system where PDC REST Services Manager was installed as the
+                    installation user.</span></li>
+                        <li class="stepexpand"><span>Run the following command: </span><div>
+                              <pre class="pre codeblock"><code><span class="bold">tail -f </span><span class="italic">PDC_RSM_home</span><span class="bold">/log/rsm.log</span></code></pre>
+                              <p>where <span class="italic">PDC_RSM_home</span> is the directory
+                                                in which you installed PDC REST Services
+                                                Manager.
+                              </p>
+                              
+                           </div>
+                        </li>
+                     </ol>
+                     <div class="example" id="GUID-B7B884E9-C366-4CEB-8C6E-C4D2881E75AB__GUID-B85AFBE9-641C-492E-9F6A-68A5E9A2A385">The following is an example
+            of the logs for updating the <span class="bold">500FreeMinutes</span> product offering:
+                <pre class="pre codeblock"><code>2020-09-05T20:19:28.399-0700 START RestServicesManager.sh
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:06.702Z |  INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | ctPublishEventServiceImpl | Processing Publish Event 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40-&gt;500FreeMinutes
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:07.303Z |  INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | ductOfferingServiceLaunch | Retrieving ProductOffering for ID OOO_DayTech201_OOO
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:09.088Z |  INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | .c.b.i.d.PdcRmiConnection | Attempting to connect to PDC using t3s://pdc-service:8002 ...
+pdcrsm-6f88869785-vtbw2 pdcrsm Handshake failed: TLSv1.3, error = No appropriate protocol (protocol is disabled or cipher suites are inappropriate)
+pdcrsm-6f88869785-vtbw2 pdcrsm Handshake succeeded: TLSv1.2
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:12.437Z |  INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | c.b.i.d.PdcDatasourceImpl | Checking if PDC object with the name "500FreeMinutes" exists
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:12.479Z |  INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | o.c.b.i.s.PdcServiceImpl  | Updating the PDC object "500FreeMinutes"
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:16.134Z |  INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | o.c.b.i.s.PdcServiceImpl  | PDC object successfully updated for "500FreeMinutes"
+</code></pre><p>See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C" title="Configure the log format to change the order and number of elements that appear in the logs.">Configuring the Log Format</a>"</span> for information about the format of the
+            logs.
+                        </p>
+                     </div>
+                     <!-- class="example" -->
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B" name="GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B"></a><h4 id="BRMRS-GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B" class="sect4">Changing the Log Levels</h4>
+                  <div>
+                     <p>You can change the global log level and the level for PDC REST Services
+        Manager application-specific log entries.</p>
+                     <p>To change the log levels:</p>
+                     <ol id="GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B__OL_E44_R5W_NNB">
+                        <li>Open the <span class="italic">PDC_RSM_home</span><span class="bold">/apps/conf/logging-config.yaml</span> file
+                in a text editor, where <span class="italic">PDC_RSM_home</span> is the directory in which you installed
+                PDC REST Services Manager.
+                        </li>
+                        <li>To change the global log level:
+                           <ol type="a" id="GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B__OL_I5R_RVW_NNB">
+                              <li>Search for the following property: <code class="codeph">-name:
+                            ROOT_LOG_LEVEL</code>.
+                              </li>
+                              <li>Set the value to
+              <code class="codeph">"${env:ROOT_LOG_LEVEL:-<span class="codeinlineitalic">LEVEL</span>}"</code>, where <span class="italic">LEVEL</span> is the new
+            log level.
+                              </li>
+                           </ol>
+                        </li>
+                        <li>To change the PDC REST Services Manager application log level:
+                           <ol type="a" id="GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B__OL_IR3_5VW_NNB">
+                              <li>Search for the following property: <code class="codeph">-name:
+                            PDC_RSM_LOG_LEVEL</code>.
+                              </li>
+                              <li>Set the value to
+              <code class="codeph">"${env:PDC_RSM_LOG_LEVEL:-<span class="codeinlineitalic">LEVEL</span>}"</code>, where <span class="italic">LEVEL</span> is the
+            new log level.
+                              </li>
+                           </ol>
+                        </li>
+                        <li>Save and close the file.</li>
+                        <li>Restart PDC REST Services Manager using the control script located in
+        the <span class="bold">bin</span>
+        directory:<pre class="pre codeblock"><code><span class="italic">PDC_RSM_home</span><span class="bold">/apps/bin/RestServicesManager.sh restart</span></code></pre></li>
+                     </ol>
+                     <p>The following shows sample entries in the <span class="bold">logging-config.yaml</span> file,
+      with the relevant lines and default values in bold:
+                     </p><pre class="pre codeblock"><code>Configuration:
+  name: Default
+ 
+  Properties:
+    Property:
+      <span class="bold">- name: ROOT_LOG_LEVEL
+        value: "${env:ROOT_LOG_LEVEL:-INFO}"
+      - name: PDC_RSM_LOG_LEVEL
+        value: "${env:PDC_RSM_LOG_LEVEL:-INFO}"</span>
+ 
+  Appenders:
+    Console:
+      name: LogToConsole
+      target: SYSTEM_OUT
+      PatternLayout:
+        Pattern: "%d{ISO8601_OFFSET_DATE_TIME_HHCMM} | %5p | %X{eventId} | %X{projectId} | %X{productOfferId} | %X{traceId} | %-20.20thread | %-25.25logger{25} | %m%n"
+ 
+  loggers:
+    Root:
+      level: "${ROOT_LOG_LEVEL}"
+      AppenderRef:
+        - ref: LogToConsole
+ 
+ 
+    Logger:
+      - name: io.jaegertracing.internal.JaegerSpan
+        level: error
+        AppenderRef:
+          - ref: LogToConsole
+      - name: io.jaegertracing.internal.reporters
+        level: warn
+        AppenderRef:
+          - ref: LogToConsole
+      - name: oracle.communications
+        level: "${PDC_RSM_LOG_LEVEL}"
+        additivity: false
+        AppenderRef:
+          - ref: LogToConsole</code></pre><div class="infoboxnote" id="GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B__GUID-C63FDB18-153B-4B60-9E53-1D8EFADF58AE">
+                        <p class="notep1">Note:</p>The Zipkin tracing logs that appear under
+        <span class="bold">Logger</span> are filtered from the logs, so you do not need to adjust their levels.
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C" name="GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C"></a><h4 id="BRMRS-GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C" class="sect4">Configuring the Log
+        Format</h4>
+                  <div>
+                     <p>Configure the log format to change the order and number of elements that
+        appear in the logs.</p>
+                     <p>The default log format is:</p><pre class="pre codeblock"><code>%d{ISO8601_OFFSET_DATE_TIME_HHCMM} | %5p | %X{eventId} | %X{projectId} | %X{productOfferId} | %X{traceId} | %-20.20thread | %-25.25logger{25} | %m%n</code></pre><div class="p">where:
+                        <ul style="list-style-type: disc;" id="GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C__UL_DK1_NDD_SNB">
+                           <li><span class="bold">%d</span> is the date and time of the log, in ISO 8601 format.
+                           </li>
+                           <li><span class="bold">%5p</span> is the log level. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-F749A5C7-B447-45D5-B24C-1DFBDA476E3B" title="You can change the global log level and the level for PDC REST Services Manager application-specific log entries.">Changing the Log Levels</a>"</span>. 
+                           </li>
+                           <li><span class="bold">eventId</span>, <span class="bold">projectId</span>, <span class="bold">productOfferId</span>, and
+                        <span class="bold">traceId</span> are tags added for tracing events and objects through the
+                    system. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120">Using Trace Tags to Troubleshoot Issues</a>"</span>.
+                           </li>
+                           <li><span class="bold">%-20.20thread</span> is the thread pool for the logged event.
+                           </li>
+                           <li><span class="bold">%-25.25logger</span> is the service logging the event.
+                           </li>
+                           <li><span class="bold">%m%n</span> is the message associated with the event.
+                           </li>
+                        </ul>
+                     </div>
+                     <p>To configure the log format:</p>
+                     <ol id="GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C__OL_ED1_2BD_SNB">
+                        <li>Open the <span class="italic">PDC_RSM_home</span><span class="bold">/apps/conf/logging-config.yaml</span> file
+                in a text editor, where <span class="italic">PDC_RSM_home</span> is the directory in which you installed
+                PDC REST Services Manager.
+                        </li>
+                        <li>Under <span class="bold">Appenders</span>, locate the <span class="bold">PatternLayout</span> property. 
+                        </li>
+                        <li>In the value for <span class="bold">Pattern</span>, change the order of the elements or
+                remove any unwanted elements.
+                           <div class="infoboxnote" id="GUID-CB3DCA12-766F-46DE-82D8-919CF5F9234C__GUID-F57C8D36-A140-4854-B285-42DBB438DDE8">
+                              <p class="notep1">Note:</p>Removing elements from the logs might reduce your ability to troubleshoot
+                    issues and trace messages.
+                           </div>
+                        </li>
+                        <li>Save and close the file.</li>
+                        <li>Restart PDC REST Services Manager using the control script located in
+                the <span class="bold">bin</span>
+                directory:<pre class="pre codeblock"><code><span class="italic">PDC_RSM_home</span><span class="bold">/apps/bin/RestServicesManager.sh restart</span></code></pre></li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-E1052DB9-53CE-4134-B0D8-0ABBA2E8076E" name="GUID-E1052DB9-53CE-4134-B0D8-0ABBA2E8076E"></a><h4 id="BRMRS-GUID-E1052DB9-53CE-4134-B0D8-0ABBA2E8076E" class="sect4">Changing the Default Log
+        Manager</h4>
+                  <div>
+                     <p>By default, PDC REST Services Manager uses the Log4J Log Manager. You  can
+        change this after configuring PDC REST Services Manager.</p>
+                     <p>To change the log manager, run the following command:</p><pre class="pre codeblock"><code><span class="italic">Java_home</span><span class="bold">/bin/java -Djava.util.logging.manager=</span><span class="italic">logManager</span></code></pre><p>where:</p>
+                     <ul style="list-style-type: disc;" id="GUID-E1052DB9-53CE-4134-B0D8-0ABBA2E8076E__UL_N4T_4DB_RTB">
+                        <li><span class="italic">Java_home</span> is the directory where you installed the latest
+                compatible version of Java.
+                        </li>
+                        <li><span class="italic">logManager</span> is the log manager you want to use. By default, this
+                is set to <span class="bold">org.apache.logging.log4j.jul.LogManager</span> when you install PDC REST
+                Services Manager. To use your system default, leave this empty.
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9E6ACC92-1992-44D8-8801-0AF912327081" name="GUID-9E6ACC92-1992-44D8-8801-0AF912327081"></a><h3 id="BRMRS-GUID-9E6ACC92-1992-44D8-8801-0AF912327081" class="sect3">About Tracing</h3>
+               <div>
+                  <p>You can trace the flow of messages through PDC REST Services Manager by using the Zipkin
+            tracer integrated with the Helidon framework, or another transaction tracing tool of
+            your choice.</p>
+                  <p>Helidon is a collection of Java libraries used by PDC REST Services Manager. Zipkin is an
+            open-source tracing system integrated with Helidon. You can use the Zipkin interface to
+            monitor the PDC REST Services Manager traces.</p>
+                  <p><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-9E6ACC92-1992-44D8-8801-0AF912327081__FIG_QKY_RFG_2VB">Figure 4-1</a> shows an example of tracing an event through the system in the Zipkin tracer.
+                  </p>
+                  <div class="figure" id="GUID-9E6ACC92-1992-44D8-8801-0AF912327081__FIG_QKY_RFG_2VB">
+                     <p class="titleinfigure">Figure 4-1 Example Event Tracing</p><br><div class="imageleft"><img class="imageleft" id="GUID-9E6ACC92-1992-44D8-8801-0AF912327081__IMAGE_NKQ_TXT_TNB" height="626" width="786" src="img/pdc_rsm_arch_jaeger.gif" alt="Description of Figure 4-1 follows" title="Description of Figure 4-1 follows" longdesc="img_text/pdc_rsm_arch_jaeger.html"><br><a href="img_text/pdc_rsm_arch_jaeger.html">Description of "Figure 4-1 Example Event Tracing"</a></div><br></div>
+                  <!-- class="figure" -->
+                  <p>For more information about Helidon and Zipkin, see:</p>
+                  <ul style="list-style-type: disc;" id="GUID-9E6ACC92-1992-44D8-8801-0AF912327081__UL_LW3_DNN_KNB">
+                     <li>
+                        
+                        <p>The Helidon project website: <a href="https://helidon.io/" target="_blank">https://helidon.io/</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The discussion of Zipkin tracing in the Helidon documentation: <a href="https://helidon.io/docs/v2/#/se/tracing/02_zipkin" target="_blank">https://helidon.io/docs/v2/#/se/tracing/02_zipkin</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The Zipkin website: <a href="https://zipkin.io/" target="_blank">https://zipkin.io/</a></p>
+                        
+                     </li>
+                  </ul>
+                  <p>To set up tracing in PDC REST Services Manager:</p>
+                  <ol id="GUID-9E6ACC92-1992-44D8-8801-0AF912327081__OL_AHK_WYN_CVB">
+                     <li>
+                        
+                        <p>Do one of the following:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9E6ACC92-1992-44D8-8801-0AF912327081__UL_A3T_DZN_CVB">
+                           <li>
+                              
+                              <p>Install Zipkin. See the Zipkin Quickstart documentation:
+                                <a href="https://zipkin.io/pages/quickstart.html" target="_blank">https://zipkin.io/pages/quickstart.html</a>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Integrate Zipkin tracing with Helidon SE. See the Helidon SE
+                            Tracing Guide documentation: <a href="https://helidon.io/docs/v2/#/se/guides/06_tracing" target="_blank">https://helidon.io/docs/v2/#/se/guides/06_tracing</a>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable Zipkin tracing in PDC REST Services Manager. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-AA9362C8-CDE4-4DB0-A0CC-422079BD6A7F">Enabling Tracing in PDC REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Optionally, add trace tags to help troubleshoot and trace messages
+                    and objects through the system. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120">Using Trace Tags to Troubleshoot Issues</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+                  <p>Afterward, you can start tracing the flow of messages by using the Zipkin UI
+            or Zipkin API.</p>
+               </div>
+               <div class="sect3"><a id="GUID-AA9362C8-CDE4-4DB0-A0CC-422079BD6A7F" name="GUID-AA9362C8-CDE4-4DB0-A0CC-422079BD6A7F"></a><h4 id="BRMRS-GUID-AA9362C8-CDE4-4DB0-A0CC-422079BD6A7F" class="sect4">Enabling Tracing in PDC REST
+        Services Manager</h4>
+                  <div>
+                     <div class="section">To enable tracing:</div>
+                     <!-- class="section" -->
+                     <ol>
+                        <li class="stepexpand"><span>Configure tracing in your Helidon project, as described in the Helidon
+                    documentation: <a href="https://helidon.io/docs/latest/#/mp/tracing/01_tracing" target="_blank">https://helidon.io/docs/latest/#/mp/tracing/01_tracing</a>.</span></li>
+                        <li class="stepexpand"><span>Open the <span class="italic">PDC_RSM_home</span><span class="bold">/apps/conf/application.yaml</span> file in a text
+                    editor, where <span class="italic">PDC_RSM_home</span> is the directory in which you installed PDC
+                    REST Services Manager.</span></li>
+                        <li class="stepexpand"><span>Under <span class="bold">tracing</span>, set <span class="bold">enabled </span>to <span class="bold">true</span>. </span><div>The following is a sample of the <span class="bold">tracing </span>section in the
+                        <span class="bold">application.yaml</span>
+                    file:<pre class="pre codeblock"><code>tracing:  
+    <span class="bold">enabled: true</span>
+    service: "rsm"<span class="bold">  </span>
+    host: "localhost" 
+    paths:
+        - path: "/metrics"      
+          enabled: false
+    propagation: "zipkin"  
+    log-spans: true  
+    max-queue-size: 42  
+    flush-interval-ms: 10001</code></pre></div>
+                        </li>
+                        <li class="stepexpand"><span>Save and close the <span class="bold">application.yaml</span> file.</span></li>
+                        <li class="stepexpand"><span>Restart PDC REST Services Manager by running the following command from the
+                        <span class="italic">PDC_RSM_home</span><span class="bold">/apps/bin</span> directory:</span><div><span class="bold"><code>./RestServicesManager.sh restart</code></span></div>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120" name="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120"></a><h4 id="BRMRS-GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120" class="sect4">Using Trace Tags to Troubleshoot
+        Issues</h4>
+                  <div>
+                     <p>Instead of reading through logs to identify and troubleshoot issues, you can use
+      trace tags in PDC REST Services Manager to correlate logs and traces.</p>
+                     <p>PDC REST Services Manager tags events with the following trace tags:</p>
+                     <ul style="list-style-type: disc;" id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__UL_JJH_LRR_SNB">
+                        <li><span class="bold">publishId</span>: A general tag for the event. In the example below, this is
+        the first <span class="bold">id</span>.
+                        </li>
+                        <li><span class="bold">eventId</span>: A tag for the event that is specific to PDC REST Services
+        Manager. In the example below, this is the <span class="bold">eventId</span>.
+                        </li>
+                        <li><span class="bold">projectId</span>: A tag for the project in the enterprise product catalog. In
+        the example below, this is the ID under <span class="bold">project</span>.
+                        </li>
+                        <li><span class="bold">productOfferId</span>: A tag for a product offering. The example below shows
+        the ID under each entry in the <span class="bold">projectItems</span> array.
+                        </li>
+                        <li><span class="bold">productSpecificationId</span>: A tag for product specifications. This does
+        not appear in the example below but would appear in log messages. You use the productOfferId
+        tag to filter logs and locate related productSpecificationId tags as needed.
+                        </li>
+                     </ul>
+                     <p>The following shows an example event for publishing updates to two product
+      offerings from an enterprise product catalog to PDC. To illustrate an error scenario, a URL in
+      the payload for the <span class="bold">testInit4Offer</span> product offering has become corrupt. The IDs
+      corresponding to trace tags are shown in bold. 
+                     </p><pre class="pre codeblock"><code>{
+  <span class="bold">"id": "d64066bd-2954-4f43-b8f2-69603c88c683"</span>,
+  <span class="bold">"eventId": "<span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span>"</span>,
+  "eventTime": "2030-11-18T09:31:50.001Z",
+  "eventType": "projectPublishEvent",
+  "correlationId": "UC4Fcfc6a70f-60f5-456c-93d5-d8e038215201",
+  "domain": "productCatalogManagement",
+  "timeOccurred": "2030-11-18T09:31:50.001Z",
+  "event": {
+    "project": {
+      <span class="bold">"id": "demopackage11"</span>,
+      "lifecycleStatus": "IN_DESIGN",
+      "name": "Project01",
+      "acknowledgementUrl": "http://<span class="italic">host</span>:<span class="italic">port</span>/mobile/custom/PublishingAPI",
+      "projectItems": [
+        {
+         <span class="bold"> "id": "55c8362b32d36b49"</span>,
+          "href": "http://<span class="italic">host</span>:<span class="italic">port</span>/mobile/custom/catalogManagement/productOffering/testSuccess",
+          "name": "testSuccess",
+          "version": "1.0",
+          "@referredType": "ProductOfferingOracle"
+        },
+        {
+          <span class="bold">"id": "55c8362b32d36b55"</span>,
+          "href": "http://<span class="italic">host</span>:<span class="italic">port</span>/mobile/custom/CORRUPTDATA/productOffering/testInit4Offer",
+          "name": "100Minutes",
+          "version": "1.0",
+          "@referredType": "ProductOfferingOracle"
+        }
+      ]
+    }
+  }
+}</code></pre></div>
+                  <div class="sect4"><a id="GUID-9A4EB152-CB61-4C63-B84D-6E061CBAE7AE" name="GUID-9A4EB152-CB61-4C63-B84D-6E061CBAE7AE"></a><h5 id="BRMRS-GUID-9A4EB152-CB61-4C63-B84D-6E061CBAE7AE" class="sect5">Trace Tags in Tracer Tools</h5>
+                     <div>
+                        <div class="section">
+                           
+                           <p>After submitting the event, you can follow its progress and look for the
+                trace tags in a tracer tool like Zipkin.</p>
+                           
+                           <p><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-9A4EB152-CB61-4C63-B84D-6E061CBAE7AE__FIG_EM5_GHB_T1C">Figure 4-2</a> shows excerpts from a tracer. You can immediately see that the error occurred in the GET
+        request of the getProductOfferingDetails operation. You can expand the trace spans to get
+        the IDs for the event and the object in question, then search in the logs for those tags, as
+        well as the span and trace IDs, to troubleshoot the issue.
+                           </p>
+                           
+                           <div class="p">
+                              
+                              <div class="figure" id="GUID-9A4EB152-CB61-4C63-B84D-6E061CBAE7AE__FIG_EM5_GHB_T1C">
+                                 <p class="titleinfigure">Figure 4-2  Sample Tracer Excerpts</p><br><div class="imageleft"><img class="imageleft" id="GUID-9A4EB152-CB61-4C63-B84D-6E061CBAE7AE__IMAGE_EKP_NYR_DVB" height="626" width="786" src="img/pdc_rsm_arch_jaeger.gif" alt="Description of Figure 4-2 follows" title="Description of Figure 4-2 follows" longdesc="img_text/pdc_rsm_arch_jaeger.html"><br><a href="img_text/pdc_rsm_arch_jaeger.html">Description of "Figure 4-2  Sample Tracer Excerpts"</a></div><br></div>
+                              <!-- class="figure" -->
+                              
+                           </div>
+                           
+                        </div>
+                        <!-- class="section" -->
+                        <div class="section">The following is the same data for listenToProjectPublishEvent and
+            getProductOfferingDetails in JSON format, with the relevant IDs in the tags arrays in
+            bold:<pre class="pre codeblock"><code>{
+  "traceID": "55c8362b32d36b49",
+  "spanID": "bad2ef5f3ff26084",
+  "flags": 1,
+  "operationName": "listenToProjectPublishEvent",
+  "references": [
+    {
+      "refType": "CHILD_OF",
+      "traceID": "f2f902949ee8e661",
+      "spanID": "8ce5e8f8cda38d3b"
+    }
+  ],
+  "startTime": 1605709909244000,
+  "duration": 18160,
+  "tags": [
+    {
+      "key": "eventId",
+      "type": "string",
+      "value": "ea09ae5a-8098-4fb2-b634-ee8048b9cc1d"
+    },
+    {
+      "key": "http.status_code",
+      "type": "int64",
+      "value": 201
+    },
+    {
+      "key": "component",
+      "type": "string",
+      "value": "jaxrs"
+    },
+    {
+      "key": "span.kind",
+      "type": "string",
+      "value": "server"
+    },
+    {
+      "key": "http.url",
+      "type": "string",
+      "value": "http://host:port/productCatalogManagement/v1/projectPublishEvent"
+    },
+    {
+      "key": "http.method",
+      "type": "string",
+      "value": "POST"
+    },
+    {
+      "key": "projectId",
+      "type": "string",
+      "value": "demopackage11"
+    },
+    {
+      "key": "publishId",
+      "type": "string",
+      "value": "d64066bd-2954-4f43-b8f2-69603c88c683"
+    },
+    {
+      "key": "internal.span.format",
+      "type": "string",
+      "value": "Zipkin"
+    }
+  ],
+  "logs": [],
+  "processID": "p1",
+  "warnings": null
+},
+...
+{
+  "traceID": "f2f902949ee8e661",
+  "spans": [
+    {
+      "traceID": "f2f902949ee8e661",
+      "spanID": "03031b1c18e679f2",
+      "flags": 1,
+      "operationName": "getProductOfferingDetails",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f2f902949ee8e661",
+          "spanID": "528a32ac350706e2"
+        }
+      ],
+      "startTime": 1605709909256000,
+      "duration": 688729,
+      "tags": [
+        {
+          "key": "productOfferId",
+          "type": "string",
+          "value": "testInit4Offer"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "Zipkin"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f2f902949ee8e661",
+      "spanID": "303707dcd9c9d1ef",
+      "flags": 1,
+      "operationName": "getProductOfferingDetails",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f2f902949ee8e661",
+          "spanID": "d1d2c068248a5542"
+        }
+      ],
+      "startTime": 1605709909277000,
+      "duration": 529234,
+      "tags": [
+        {
+          "key": "error",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "productOfferId",
+          "type": "string",
+          "value": "testInit4Offer"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "Zipkin"
+        }
+      ],
+      "logs": [
+        {
+          "timestamp": 1605709909807000,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "error"
+            },
+            {
+              "key": "error.object",
+              "type": "string",
+              "value": "oracle.communications.brm.integration.exceptions.EccServiceException"
+            }
+          ]
+        }
+      ],
+      "processID": "p1",
+      "warnings": null
+    }
+  ]
+}</code></pre></div>
+                        <!-- class="section" -->
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-B5928A45-AA18-4895-B2A5-646362B7A253" name="GUID-B5928A45-AA18-4895-B2A5-646362B7A253"></a><h5 id="BRMRS-GUID-B5928A45-AA18-4895-B2A5-646362B7A253" class="sect5">Trace Tags in Logs</h5>
+                     <div>
+                        <p>After finding the trace tags in the tracer tool, you can search the logs for
+            them. You can do simple searches in the raw log data or search and filter by the tags
+            using a logging tool, such as Grafana Loki.</p>
+                        <div class="p">The trace tags appear in the following format in PDC REST Service Manager
+            logs:<pre class="pre codeblock"><code><span class="italic">yyyy-MM-dd'T'HH:mm:ss.SSSXXX, UTC | level | <span class="bold">eventId</span> | <span class="bold">projectId</span> | <span class="bold">productOfferId</span> | <span class="bold">traceId</span> | thread | logging service | message</span></code></pre></div>
+                        <div class="p">The following shows the success message in the logs for updating the
+                <span class="bold">testInit4Offer</span> product, with the relevant trace tags from the event in
+            bold:<pre class="pre codeblock"><code>2030-10-11T11:34:36,231+05:30 | INFO | <span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span> | <span class="bold">demopackage11</span> | <span class="bold">testInit4Offer</span> | <span class="bold">55c8362b32d36b49</span> | pool-4-thread-1 | ctPublishEventServiceImpl | Processing Publish Event ea09ae5a-8098-4fb2-b634-ee8048b9cc1d-&gt;testInit4Offer</code></pre></div>
+                        <p>For the <span class="bold">testInit4Offer</span> product, the following error log appears:
+                        </p><pre class="pre codeblock"><code>2020-11-18T14:31:49.814Z | ERROR | <span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span> | <span class="bold">demopackage11</span> | <span class="bold">testInit4Offer</span> | <span class="bold">f2f902949ee8e661</span> | pool-3-thread-4 | .s.LaunchPdcItemPublisher | Error calling API service 'Product Offering Service' for 'testInit4Offer'. Status Code: 404 Error: '</code></pre><p>Based on this message and what you saw in the tracer, you would know that PDC REST
+            Services Manager couldn't call the enterprise product catalog to request information
+            about the <span class="bold">testInit4Offer</span> product offering. Expanding and inspecting the GET span
+            in the tracer would reveal the corrupt URL. You could then review the message from your
+            enterprise product catalog to confirm and make appropriate changes to resolve the
+            issue.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-F68D161F-22E4-4866-A794-41BEFE78F06C" name="GUID-F68D161F-22E4-4866-A794-41BEFE78F06C"></a><h3 id="BRMRS-GUID-F68D161F-22E4-4866-A794-41BEFE78F06C" class="sect3">About Metrics</h3>
+               <div>
+                  <p>You can monitor the PDC REST Services Manager metrics by using the Metrics
+        REST endpoint. The metrics count successful and failed messages passing through the PDC REST
+        Services Manager integration points.</p>
+                  <p>Use a monitoring tool that scrapes metrics data, such as Prometheus, to
+            monitor the metrics available from the PDC REST Services Manager Metrics endpoint. You
+            can get the metrics in plain text format, which is compatible with Prometheus, or JSON
+            format. See <span class="q">"<a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-8D5BA7EC-FAF1-4047-A50A-C3C1D6335020" title="You can access the PDC REST Services Manager metrics from any tool that can access REST API endpoints using an OAuth token generated by Oracle Identity Cloud Service for PDC REST Services Manager. You can check whether you have access by using cURL commands.">Checking Access to Metrics</a>"</span> for information about accessing the metrics endpoint and
+            requesting different formats. For more information about Prometheus, see: <a href="https://prometheus.io/" target="_blank">https://prometheus.io/</a>.
+                  </p>
+                  <p><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-F68D161F-22E4-4866-A794-41BEFE78F06C__TABLE_VNL_5XN_KNB" title="Lists the PDC REST Services Manager metrics available from the Metrics endpoint.">Table 4-1</a> shows the available metrics.
+                  </p>
+                  <div class="tblformal" id="GUID-F68D161F-22E4-4866-A794-41BEFE78F06C__TABLE_VNL_5XN_KNB">
+                     <p class="titleintable">Table 4-1 PDC REST Services Manager
+                Metrics</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="PDC REST Services Manager&#xA;                Metrics" summary="Lists the PDC REST Services Manager metrics available from the Metrics&#xA;                endpoint." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="0%" id="d34724e882">Metric</th>
+                              <th align="left" valign="bottom" width="0%" id="d34724e884">Description</th>
+                              <th align="left" valign="bottom" width="0%" id="d34724e886">Example</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d34724e890" headers="d34724e882 ">http-request-duration</td>
+                              <td align="left" valign="top" width="0%" headers="d34724e890 d34724e884 ">The total return time taken for executing HTTP Resource
+                            by Method Type and Status Code.</td>
+                              <td align="left" valign="top" width="0%" headers="d34724e890 d34724e886 ">For total time taken for executing<span class="bold"> /productOffering</span> Resource
+                            on HTTP GET:
+                                 <p>http_request_duration("path=productOffering",
+                                "method=GET")</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="0%" id="d34724e902" headers="d34724e882 ">http-request-total</td>
+                              <td align="left" valign="top" width="0%" headers="d34724e902 d34724e884 ">The total return requests for HTTP Resource by Method
+                            Type and Status Code.</td>
+                              <td align="left" valign="top" width="0%" headers="d34724e902 d34724e886 ">For total number of requests made for <span class="bold">/productOffering</span>
+                            Resource on HTTP GET with 200
+                                Status:
+                                 <p>http_request_total("path=productOffering", "method=GET",
+                                "statusCode=200")</p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <p>You can also use built-in Helidon metrics. See the Helidon documentation for more
+            information: <a href="https://helidon.io/docs/latest/#/mp/metrics/01_introduction" target="_blank">https://helidon.io/docs/latest/#/mp/metrics/01_introduction</a>.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-C324C9EB-FC38-4546-B93B-0A3ACB2276A5" name="GUID-C324C9EB-FC38-4546-B93B-0A3ACB2276A5"></a><h4 id="BRMRS-GUID-C324C9EB-FC38-4546-B93B-0A3ACB2276A5" class="sect4">Installing Prometheus</h4>
+                  <div>
+                     <p>Follow the instructions in this section to install Prometheus Operator.
+        Prometheus Operator is an extension to Kubernetes that manages Prometheus monitoring
+        instances in a more automated and effective way. It optimizes the running of Prometheus with
+        Kubernetes, while retaining the native configuration options of Kubernetes. For more
+        information on installing Prometheus, See <span class="q">"<a href="https://prometheus.io/docs/prometheus/latest/installation/" target="_blank">Installation</a>"</span> in the Prometheus
+        documentation.
+                     </p>
+                     <p>Topics in this section:</p>
+                     <ul style="list-style-type: disc;" id="GUID-C324C9EB-FC38-4546-B93B-0A3ACB2276A5__UL_DDH_PKR_JNB">
+                        <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-A6F4F3D0-7358-4EDE-88AB-E04F99753841">Prerequisites Required before Installing Prometheus</a></li>
+                        <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-CB4359FF-E817-46EC-8EDA-A6A22EA318EB">Downloading the Prometheus Operator Helm Chart</a></li>
+                        <li><a href="monitoring-and-maintaining-pdc-rest-services-manager.html#GUID-D5EB017B-106E-4968-98D3-61A0A3EFDA42">Installing Prometheus Operator</a></li>
+                     </ul>
+                  </div>
+                  <div class="sect4"><a id="GUID-A6F4F3D0-7358-4EDE-88AB-E04F99753841" name="GUID-A6F4F3D0-7358-4EDE-88AB-E04F99753841"></a><h5 id="BRMRS-GUID-A6F4F3D0-7358-4EDE-88AB-E04F99753841" class="sect5">Prerequisites Required before Installing
+        Prometheus</h5>
+                     <div>
+                        <p>Before you install Prometheus, you must fulfil the following prerequisites in your
+            system:</p>
+                        <ul style="list-style-type: disc;" id="GUID-A6F4F3D0-7358-4EDE-88AB-E04F99753841__UL_DMY_KTS_VZB">
+                           <li>You must have Kubernetes cluster running before you start configuring Prometheus
+                operator.</li>
+                           <li>Helm software must be configured.</li>
+                           <li>You must create a namespace for monitoring. You can do this with the following
+                command:<pre class="pre codeblock"><code>kubectl create namespace monitoring</code></pre></li>
+                           <li>You must set up HTTP proxy on all cluster nodes. You can do this with
+                the following
+                command:<pre class="pre codeblock"><code>export HTTP_PROXY="<span class="italic">proxy_host</span>:<span class="italic">proxy_port</span>"
+export HTTPS_PROXY=$HTTP_PROXY</code></pre></li>
+                           <li>Git must be installed on client node from where the helm chart will be run. If not,
+                use `yum install git-all` with sudo user to install Git.</li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-CB4359FF-E817-46EC-8EDA-A6A22EA318EB" name="GUID-CB4359FF-E817-46EC-8EDA-A6A22EA318EB"></a><h5 id="BRMRS-GUID-CB4359FF-E817-46EC-8EDA-A6A22EA318EB" class="sect5">Downloading the Prometheus Operator Helm
+        Chart</h5>
+                     <div>
+                        <p>Follow the following commands to download the Prometheus Operator Helm Chart:</p><pre class="pre codeblock"><code>helm repo add stable https://charts.helm.sh/stable
+helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+helm repo update
+helm fetch prometheus-community/kube-prometheus-stack</code></pre><div class="infoboxnote" id="GUID-CB4359FF-E817-46EC-8EDA-A6A22EA318EB__GUID-3348F51A-AB2D-4E06-8736-A9E56750A856">
+                           <p class="notep1">Note:</p>Use the following command to remove proxy settings while installing the Prometheus
+            operator with helm
+            chart:<pre class="pre codeblock"><code>unset HTTP_PROXY
+unset HTTPS_PROXY</code></pre></div>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-D5EB017B-106E-4968-98D3-61A0A3EFDA42" name="GUID-D5EB017B-106E-4968-98D3-61A0A3EFDA42"></a><h5 id="BRMRS-GUID-D5EB017B-106E-4968-98D3-61A0A3EFDA42" class="sect5">Installing Prometheus Operator</h5>
+                     <div>
+                        <ol id="GUID-D5EB017B-106E-4968-98D3-61A0A3EFDA42__OL_QW5_WVS_VZB">
+                           <li>To install Prometheus operator, You must create the
+          <span class="bold">override-values.yaml</span> file including service modification, alert rules, and Grafana
+        alerts. The following are the contents of the
+        <span class="bold">override-values.yaml</span>:<pre class="pre codeblock"><code>additionalPrometheusRulesMap:
+  - rule-name: PDC-RSM-rule
+    groups:
+    - name: pdc-rsm-alert-rules
+      rules:
+      - alert: CPU_UsageWarning
+        annotations:
+          message: CPU has reached 80% utilization
+        expr: avg without(cpu) (rate(node_cpu_seconds_total{job="node-exporter", instance="100.77.52.71:9100", mode!="idle"}[5m])) &gt; 0.8
+        for: 5m
+        labels:
+          severity: critical
+      - alert: Memory_UsageWarning
+        annotations:
+          message: Memory has reached 80% utilization
+        expr: node_memory_MemTotal_bytes{job="node-exporter", instance="100.77.52.71:9100"} - node_memory_MemFree_bytes{job="node-exporter", instance="100.77.52.71:9100"} - node_memory_Cached_bytes{job="node-exporter",instance="100.77.52.71:9100"} - node_memory_Buffers_bytes{job="node-exporter", instance="100.77.52.71:9100"} &gt; 22322927872
+        for: 5m
+        labels:
+          severity: critical
+alertmanager:
+  service:
+    type: LoadBalancer
+grafana:
+  service:
+    type: LoadBalancer
+  grafana.ini:
+    smtp:
+      enabled: true
+      host: internal-mail-router.example.com:25
+      user: "xxxxx.xxxxx@example.com"
+      password: "password"
+      skip_verify: true
+prometheus:
+  service:
+    type: LoadBalancer</code></pre></li>
+                           <li>Install the Prometheus operator with kube-prometheus-stack chart in the monitoring
+                namespace with the following
+                command:<pre class="pre codeblock"><code>helm install prometheus kube-prometheus-stack --values override-values.yaml -n monitoring</code></pre></li>
+                           <li>Verify the installation and its components with the following
+                command:<pre class="pre codeblock"><code>kubectl get all -n monitoring</code></pre></li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-8D5BA7EC-FAF1-4047-A50A-C3C1D6335020" name="GUID-8D5BA7EC-FAF1-4047-A50A-C3C1D6335020"></a><h4 id="BRMRS-GUID-8D5BA7EC-FAF1-4047-A50A-C3C1D6335020" class="sect4">Checking Access to
+        Metrics</h4>
+                  <div>
+                     <p>You can access the PDC REST Services Manager metrics from any tool that can
+        access REST API endpoints using an OAuth token generated by Oracle Identity Cloud Service
+        for PDC REST Services Manager. You can check whether you have access by using cURL
+        commands.</p>
+                     <div class="section">To check whether you have access to the PDC REST Services Manager
+            metrics:</div>
+                     <!-- class="section" -->
+                     <ol>
+                        <li class="stepexpand"><span>In the command line on the system where cURL and your scraping tool are
+                    installed, export your OAuth access token with the following command:</span><div>
+                              <pre class="pre codeblock"><code><span class="bold">export TOKEN=</span><span class="italic">OAuth_metrics_token</span></code></pre>
+                              <p>where <span class="italic">OAuth_metrics_token</span> is the token you requested for
+                        the Metrics endpoint in <span class="q">"<a href="securing-pdc-rest-services-manager-communications1.html#GUID-BEE8A58B-9F47-417E-A063-E55D22667B9E">Requesting an OAuth Access Token from Oracle Identity Cloud Service</a>"</span>.
+                              </p>
+                              
+                           </div>
+                        </li>
+                        <li class="stepexpand"><span>Enter one of the following commands:</span><ul id="GUID-8D5BA7EC-FAF1-4047-A50A-C3C1D6335020__CHOICES_B1K_LD4_KNB">
+                              <li>To get the metrics in plain text
+                        format:<pre class="pre codeblock"><code><span class="bold">curl --insecure -H "Authorization: Bearer $TOKEN" https://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span><span class="bold">/metrics</span></code></pre>
+                            where:<ul style="list-style-type: disc;" id="GUID-8D5BA7EC-FAF1-4047-A50A-C3C1D6335020__UL_M42_WD4_KNB">
+                                    <li><span class="italic">hostname</span> is the URL for the PDC REST Services
+                                Manager server.
+                                    </li>
+                                    <li><span class="italic">port</span> is the TLS port for the PDC REST Services
+                                Manager server.
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>To get the metrics in JSON format:
+                        <pre class="pre codeblock"><code><span class="bold">curl --insecure -H "Authorization: Bearer $TOKEN" -H "Accept: application/json" https://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span><span class="bold">/metrics</span></code></pre></li>
+                           </ul>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-732A4296-2897-427B-BD11-CCF03DFDF24D" name="GUID-732A4296-2897-427B-BD11-CCF03DFDF24D"></a><h4 id="BRMRS-GUID-732A4296-2897-427B-BD11-CCF03DFDF24D" class="sect4">Service Monitor Configuration</h4>
+                  <div>
+                     <p>PDC REST Services Manager supports Helidon provided metrics endpoint. Prometheus can
+      directly read from the <span class="bold">/metrics</span> endpoint which is exposed by the PDC REST Services
+      Manager to fetch System and Application Metrics. Service Monitor describes and manages
+      monitoring targets to be scraped by Prometheus, which then understands what applications have
+      to be scraped.
+                     </p>
+                     <p>To enable Service Monitor Configuration, you must follow these steps:</p>
+                     <div class="p">
+                        
+                        <ol id="GUID-732A4296-2897-427B-BD11-CCF03DFDF24D__OL_CCL_SKT_VZB">
+                           <li>Create a <span class="bold">pdcrsm-sm.yaml</span> file with the following
+            content:<pre class="pre codeblock"><code>apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  annotations:
+    meta.helm.sh/release-name: pdcrsm-(release version)
+    meta.helm.sh/release-namespace: op
+  labels:
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/name: pdcrsm-(release version)
+    app.kubernetes.io/version: (release version)
+    chart: pdcrsm-(release version)
+    heritage: Helm
+    release: prometheus
+  name: pdcrsm-monitoring
+  namespace: monitoring
+spec:
+  endpoints:
+  - path: /metrics
+    port: ocpdcrsm-port
+  namespaceSelector:
+    matchNames:
+    - op
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: pdcrsm</code></pre><div class="infoboxnote" id="GUID-732A4296-2897-427B-BD11-CCF03DFDF24D__GUID-E42054E8-2979-477F-A51C-2C2D7096EC60">
+                                 <p class="notep1">Note:</p>You must modify the <span class="italic"> release-name</span>
+            and <span class="italic">namespace</span> according to the PDC REST Services Manager deployment.
+                              </div>
+                           </li>
+                           <li>Use the following command to apply your
+                    changes:<pre class="pre codeblock"><code>kubectl apply -f pdcrsm-sm.yaml -n monitoring</code></pre></li>
+                           <li>You can verify if Prometheus is scraping the endpoints by navigating to the
+                    Prometheus user interface and clicking on <span class="italic">Targets</span> under the <span class="italic">Status</span>
+                    drop down menu. Ensure to refresh the page.
+                           </li>
+                        </ol>
+                        
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-75E47512-CD5D-4683-835F-92C6D3A080EC" name="GUID-75E47512-CD5D-4683-835F-92C6D3A080EC"></a><h3 id="BRMRS-GUID-75E47512-CD5D-4683-835F-92C6D3A080EC" class="sect3">About Monitoring System
+        Health</h3>
+               <div>
+                  <p>You can assess the health of the PDC REST Services Manager system by
+        monitoring the process status and overall rates of failure in logs, traces, and
+        metrics.</p>
+                  <div class="p">To monitor process status, use the control script in <span class="italic">PDC_RSM_home</span><span class="bold">/apps/bin
+            </span>directory, where <span class="italic">PDC_RSM_home</span> is the directory in which you installed PDC
+            REST Services
+            Manager:<pre class="pre codeblock"><code><span class="bold">RestServicesManager.sh status</span></code></pre></div>
+                  <p>To maintain an active system, Oracle recommends using a service from your
+            operating system, such as <span class="bold">systemd</span> on Linux, to automatically start, monitor, and
+            restart the PDC REST Services Manager system.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

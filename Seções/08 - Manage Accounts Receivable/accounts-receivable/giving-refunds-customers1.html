@@ -1,0 +1,258 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Giving Refunds to Customers">
+      <meta name="abstract" content="Learn how to create refunds to return money that your company owes to its customers in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to create refunds to return money that your company owes to its customers in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-85BD3880-EA77-4CB6-9824-E8D90FD61DC0">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to create refunds to return money that your company owes to its customers in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to create refunds to return money that your company owes to its customers in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Giving Refunds to Customers</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Managing Accounts Receivable">
+      <meta property="og:description" content="Learn how to create refunds to return money that your company owes to its customers in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Managing Accounts Receivable">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="managing-accounts-receivable.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:29-07:00">
+      <meta name="dcterms.title" content="Managing Accounts Receivable">
+      <meta name="dcterms.dateCopyrighted" content="2023, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86249-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="configuring-reasons-adjustments-disputes-and-settlements1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-write-offs1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="ACCOUNTS-RECEIVABLE">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Giving Refunds to Customers","description":"Learn how to create refunds to return money that your company owes to its customers in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2023-12-20 07:16:01 GMT","dateModified":"2024-09-12 14:41:08 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="configuring-reasons-adjustments-disputes-and-settlements1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-write-offs1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Managing Accounts Receivable</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Giving Refunds to Customers</li>
+            </ol>
+            <a id="GUID-85BD3880-EA77-4CB6-9824-E8D90FD61DC0" name="GUID-85BD3880-EA77-4CB6-9824-E8D90FD61DC0"></a><a id="BRMAR636"></a><a id="BRMAR636"></a>
+            
+            <h2 id="BRMAR-GUID-85BD3880-EA77-4CB6-9824-E8D90FD61DC0" class="sect2"><span class="enumeration_chapter">5 </span>Giving Refunds to Customers
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to create refunds to return money that your company owes to its
+        customers in Oracle Communications Billing and Revenue Management (BRM).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-66EE314E-FA6B-4289-AF83-F85BA1B5E2FE">About Refunds</a></p>
+                  </li>
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-E8AD9967-218D-421D-8C5A-7E7852E7B18A">Creating Refund Items for All Accounts with a Credit Balance</a></p>
+                  </li>
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-FC97A5F9-D2C2-42BB-BA4D-E109CB99D6D4">Giving Refunds for BRM-Initiated Payments</a></p>
+                  </li>
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-7FD22612-6D93-4882-8212-0A765740674A">Giving Refunds for Externally Initiated Payments</a></p>
+                  </li>
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-242AC9AB-0F85-45A7-86F8-1B32A192E947">Specifying the Minimum Amount to Refund</a></p>
+                  </li>
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-3F9283C9-CF23-42BB-97D8-EB1FF3CF8E39">Defining Non-refundable Items</a></p>
+                  </li>
+                  <li>
+                     <p><a href="giving-refunds-customers1.html#GUID-9ED56885-FF34-4C83-B5A4-A8E80B8156C1">Reversing Refunds</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMAR637"></a><a id="BRMAR637"></a><div class="sect2"><a id="GUID-66EE314E-FA6B-4289-AF83-F85BA1B5E2FE" name="GUID-66EE314E-FA6B-4289-AF83-F85BA1B5E2FE"></a><h3 id="BRMAR-GUID-66EE314E-FA6B-4289-AF83-F85BA1B5E2FE" class="sect3">About Refunds </h3>
+               <div>
+                  <p>You can give customers a refund whenever your company owes them money. Unlike an adjustment, which credits the customer's account balances, a refund returns money that your company owes a customer directly to the customer. </p>
+                  <p>Refunds for BRM-initiated payments return money to the direct debit or credit card account the customer uses to make payments. For customers who pay invoices, your company makes a refund by check or other externally initiated payment method.</p>
+                  <div class="infoboxnote" id="GUID-66EE314E-FA6B-4289-AF83-F85BA1B5E2FE__GUID-8074E6FE-A82C-4827-8B4C-20A2122CCF61">
+                     <p class="notep1">Note:</p>
+                     <p>You cannot refund suspended payments. </p>
+                  </div>
+                  <p>Giving refunds to customers is a two-step process. You first create refunds as refund items in the BRM database. You then run the <span class="bold">pin_refund</span> utility to deposit the refunds and close the refund items. 
+                  </p>
+                  <p>There are two ways to create refund items:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Use Billing Care or Customer Center to create refund items for individual accounts.
+                    You can create refunds for accounts or bills that have a credit balance. </p>
+                     </li>
+                     <li>
+                        <p>Use the <span class="bold">pin_mass_refund</span> utility to create refund items for all accounts that
+                                        have a credit balance (that is, all accounts that your
+                                        company owes money). 
+                        </p>
+                     </li>
+                  </ul>
+                  <p>When creating a refund item, the BRM evaluates the open bill items and A/R action items for the account, transfers credit among the items to close as many as possible, creates a refund item to contain the remaining credit, and closes the remaining open items that had a credit in Due. </p>
+                  <p>When you refund an account whose bill unit is nonpaying, the refund is applied to
+            the account that owns the paying parent bill unit. BRM associates the refund item with
+            the parent bill unit's balance group that has the greatest amount due. If the parent
+            bill unit has no amount due, the refund item is associated with the default balance
+            group of the account that owns the parent bill unit. For more information about bill
+            unit hierarchies, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMCU-GUID-84399A6E-74F7-4051-BF80-7A497A84ED7C" target="_blank">Managing Account and Bill Unit Hierarchies</a>"</span> in <span class="italic">BRM
+                Managing Customers</span>.
+                  </p>
+               </div>
+            </div><a id="BRMAR638"></a><a id="BRMAR638"></a><div class="sect2"><a id="GUID-E8AD9967-218D-421D-8C5A-7E7852E7B18A" name="GUID-E8AD9967-218D-421D-8C5A-7E7852E7B18A"></a><h3 id="BRMAR-GUID-E8AD9967-218D-421D-8C5A-7E7852E7B18A" class="sect3">Creating Refund Items for All Accounts with a Credit Balance</h3>
+               <div>
+                  <p>Run the <span class="bold">pin_mass_refund</span> utility to create a refund item for accounts that have a credit balance. See <span class="q">"<a href="accounts-receivable-utilities1.html#GUID-2AD51AFA-5CBA-4CB4-B029-767AAD5AD8B5">pin_mass_refund</a>"</span>.
+                  </p>
+                  <p>Include the <span class="bold">pin_mass_refund</span> utility in any of the billing scripts, such as
+                <span class="bold">pin_bill_day</span>. Run the <span class="bold">pin_mass_refund</span> utility before you run the
+                <span class="bold">pin_refund</span> utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMBL-GUID-62578CC3-EFF4-4600-A374-83E4E0511463" target="_blank">Running the Billing Scripts</a>"</span> in <span class="italic">BRM Configuring
+                and Running Billing</span>.
+                  </p>
+               </div>
+            </div><a id="BRMAR640"></a><a id="BRMAR640"></a><div class="sect2"><a id="GUID-FC97A5F9-D2C2-42BB-BA4D-E109CB99D6D4" name="GUID-FC97A5F9-D2C2-42BB-BA4D-E109CB99D6D4"></a><h3 id="BRMAR-GUID-FC97A5F9-D2C2-42BB-BA4D-E109CB99D6D4" class="sect3">Giving Refunds for BRM-Initiated Payments</h3>
+               <div>
+                  <p>Run the <span class="bold">pin_refund</span> utility to give refunds to all accounts that have open refund items. See <span class="q">"<a href="accounts-receivable-utilities1.html#GUID-40F37453-E07B-470D-9467-5E6B866D9199">pin_refund</a>"</span>.
+                  </p>
+                  <p>You do not specify start and end date parameters when you run this utility. If you
+            miss a billing day, the <span class="bold">pin_refund</span> utility processes all existing refund items. 
+                  </p>
+                  <p>The <span class="bold">pin_refund</span> utility is included by default in the <span class="bold">pin_bill_day</span>,
+                <span class="bold">pin_bill_week</span>, and <span class="bold">pin_bill_month</span> scripts. For information about these
+            billing scripts, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMBL-GUID-62578CC3-EFF4-4600-A374-83E4E0511463" target="_blank">Running the Billing Scripts</a>"</span> in <span class="italic">BRM Configuring
+                and Running Billing</span>.
+                  </p>
+                  <div class="infoboxnote" id="GUID-FC97A5F9-D2C2-42BB-BA4D-E109CB99D6D4__GUID-50C5006E-4BC8-4885-A31A-61373959A876">
+                     <p class="notep1">Note:</p>
+                     <p>When you use multiple clearing house vendors, you run this utility for each clearing house. </p>
+                  </div>
+               </div>
+            </div><a id="BRMAR652"></a><a id="BRMAR652"></a><div class="sect2"><a id="GUID-7FD22612-6D93-4882-8212-0A765740674A" name="GUID-7FD22612-6D93-4882-8212-0A765740674A"></a><h3 id="BRMAR-GUID-7FD22612-6D93-4882-8212-0A765740674A" class="sect3">Giving Refunds for Externally Initiated Payments </h3>
+               <div>
+                  <p>To make refunds for externally initiated payments, you first create the refund items.
+            You then make the refund payments by check or by an externally initiated payment
+            method.</p>
+                  <p>Create the payments outside of your BRM system and then manually record them in
+                                    BRM.</p>
+                  <div class="infobox-tip" id="GUID-7FD22612-6D93-4882-8212-0A765740674A__GUID-07E74030-925B-4057-B709-CEB1C7E22F08">
+                     <p class="notep1">Tip:</p>
+                     <p>You can create a custom application that finds refund items and sends the amount and account identification to a check-writing program.</p>
+                  </div>
+               </div>
+            </div><a id="BRMAR653"></a><a id="BRMAR653"></a><div class="sect2"><a id="GUID-242AC9AB-0F85-45A7-86F8-1B32A192E947" name="GUID-242AC9AB-0F85-45A7-86F8-1B32A192E947"></a><h3 id="BRMAR-GUID-242AC9AB-0F85-45A7-86F8-1B32A192E947" class="sect3">Specifying the Minimum Amount to Refund</h3>
+               <div>
+                  <p>You can specify the minimum amount to give as a refund. The <span class="bold">pin_refund</span> billing utility processes refund items with an amount greater than the minimum you specify.
+                  </p>
+                  <p>The minimum value is expressed in terms of the account currency. By default, the minimum amount is 2. </p>
+                  <p>To specify the minimum amount to refund:</p>
+                  <ol>
+                     <li>
+                        <p>Open the CM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>) in a text editor.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Change the value of the <span class="bold">minimum_refund</span> entry. For example, to process refund items only for amounts greater than 3:
+                        </p><pre class="oac_no_warn" dir="ltr">- fm_pymt_pol minimum_refund <span class="bold">3</span></pre></li>
+                     <li>
+                        <p>Save the file.</p>
+                     </li>
+                  </ol>
+                  <p>You do not need to restart the CM to enable this entry.</p>
+               </div>
+            </div><a id="BRMAR654"></a><a id="BRMAR654"></a><div class="sect2"><a id="GUID-3F9283C9-CF23-42BB-97D8-EB1FF3CF8E39" name="GUID-3F9283C9-CF23-42BB-97D8-EB1FF3CF8E39"></a><h3 id="BRMAR-GUID-3F9283C9-CF23-42BB-97D8-EB1FF3CF8E39" class="sect3">Defining Non-refundable Items</h3>
+               <div>
+                  <p>By default, only refund items are non-refundable. To make other credit items
+            non-refundable, run the <span class="bold">pin_bus_params</span> utility to change the
+                <span class="bold">NonrefundableCreditItems</span> business parameter. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMDR-GUID-A9660134-E0CE-4EA6-B421-DDE666BD87A5" target="_blank">pin_bus_params</a>"</span> in <span class="italic"><span>BRM Developer's Guide</span></span> for more information.
+                  </p>
+                  <p>To add non-refundable item types:</p>
+                  <ol>
+                     <li>
+                        <p>Go to <span class="italic">BRM_home</span><span class="bold">/sys/data/config</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Create an XML file from the <span class="bold">/config/business_params</span> object:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_bus_params -r BusParamsAR bus_params_AR.xml  </span></pre></li>
+                     <li>
+                        <p>In the XML file, add the non-refundable <span class="bold">/item</span> objects after the
+                        <span class="bold">/item/refund </span>entry, separated by commas:
+                        </p><pre class="oac_no_warn" dir="ltr">&lt;NonrefundableCreditItems&gt;<span class="bold">/item/refund</span>&lt;/NonrefundableCreditItems&gt;</pre><div class="infoboxnote" id="GUID-3F9283C9-CF23-42BB-97D8-EB1FF3CF8E39__GUID-494468E6-01B1-4419-A778-E69DE1130C9B">
+                           <p class="notep1">Note:</p>
+                           <p>Do not remove <span class="bold">/item/refund</span>. 
+                           </p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Save the file as <span class="bold">bus_params_AR.xml</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Load the XML file into the BRM database:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_bus_params bus_params_AR.xml  </span></pre></li>
+                     <li>
+                        <p>Stop and restart the CM.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMAR648"></a><a id="BRMAR648"></a><div class="sect2"><a id="GUID-9ED56885-FF34-4C83-B5A4-A8E80B8156C1" name="GUID-9ED56885-FF34-4C83-B5A4-A8E80B8156C1"></a><h3 id="BRMAR-GUID-9ED56885-FF34-4C83-B5A4-A8E80B8156C1" class="sect3">Reversing Refunds</h3>
+               <div>
+                  <p>If a refund fails, you can reverse the refund. Refunds can fail because of returned checks and invalid credit cards.</p>
+                  <div class="infoboxnote" id="GUID-9ED56885-FF34-4C83-B5A4-A8E80B8156C1__GUID-4330C998-745A-497C-8ED0-478B104A6703">
+                     <p class="notep1">Note:</p>
+                     
+                     <ul style="list-style-type: disc;" id="GUID-9ED56885-FF34-4C83-B5A4-A8E80B8156C1__UL_I3N_HV1_FTB">
+                        <li>
+                           
+                           <p>You can reverse only failed refunds.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>A refund can be reversed only once. You cannot reverse a refund
+                        that has been reversed before.</p>
+                           
+                        </li>
+                     </ul>
+                     
+                  </div>
+                  <p>To reverse a refund, write a custom application that calls the
+            PCM_OP_AR_REVERSE_REFUND opcode. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMOP-GUID-DA65A7B5-1083-48C6-9E52-98C8DB58F9CB" target="_blank">Reversing Refunds</a>"</span> in <span class="italic">BRM Opcode Guide</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

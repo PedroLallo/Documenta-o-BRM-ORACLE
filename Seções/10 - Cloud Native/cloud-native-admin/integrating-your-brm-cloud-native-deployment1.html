@@ -1,0 +1,1483 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Integrating with Your BRM Cloud Native Deployment">
+      <meta name="abstract" content="Learn how to integrate the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment with external systems, such as Oracle Analytics Publisher.">
+      <meta name="description" content="Learn how to integrate the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment with external systems, such as Oracle Analytics Publisher.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-B0F22812-A51E-4A45-8666-D91512F2A9E4">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to integrate the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment with external systems, such as Oracle Analytics Publisher.">
+      <meta name="description" content="Learn how to integrate the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment with external systems, such as Oracle Analytics Publisher.">
+      <title>Integrating with Your BRM Cloud Native Deployment</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to integrate the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment with external systems, such as Oracle Analytics Publisher.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="integrating-brm-cloud-native.html" title="Previous" type="text/html">
+      <link rel="next" href="part-administering-pricing-design-center.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Integrating with Your BRM Cloud Native Deployment","description":"Learn how to integrate the Oracle Communications Billing and Revenue Management (BRM) cloud native deployment with external systems, such as Oracle Analytics Publisher.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="integrating-brm-cloud-native.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="part-administering-pricing-design-center.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-B0F22812-A51E-4A45-8666-D91512F2A9E4" name="GUID-B0F22812-A51E-4A45-8666-D91512F2A9E4"></a>
+         
+         <h2 id="BRMNS-GUID-B0F22812-A51E-4A45-8666-D91512F2A9E4" class="sect2"><span class="enumeration_chapter">17 </span>Integrating with Your BRM Cloud
+                Native Deployment
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to integrate the Oracle Communications Billing and Revenue
+                Management (BRM) cloud native deployment with external systems, such as Oracle
+                Analytics Publisher.</p>
+               <div class="section">
+                  
+                  <p>Topics in this document:</p>
+                  
+                  <ul style="list-style-type: disc;" id="GUID-B0F22812-A51E-4A45-8666-D91512F2A9E4__UL_QHT_SJK_X3B">
+                     <li>
+                        
+                        <p><a href="integrating-your-brm-cloud-native-deployment1.html#GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E">Integrating with Thick Clients</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="integrating-your-brm-cloud-native-deployment1.html#GUID-8D7D344E-F84D-419E-8280-175D0DD333AE">Using a Custom TLS Certificate</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="integrating-your-brm-cloud-native-deployment1.html#GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531">Integrating with JCA Resource Adapter</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="integrating-your-brm-cloud-native-deployment1.html#GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD">Integrating with Kafka Servers</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="integrating-your-brm-cloud-native-deployment1.html#GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB">Integrating with Oracle Analytics Publisher</a></p>
+                        
+                     </li>
+                  </ul>
+                  
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E" name="GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E"></a><h3 id="BRMNS-GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E" class="sect3">Integrating with Thick
+        Clients</h3>
+               <div>
+                  <p>You can integrate BRM cloud native with thick clients, such as Customer
+            Center and Pricing Center. To do so:</p>
+                  <ol id="GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E__OL_RZW_ST5_JLB">
+                     <li>
+                        
+                        <p>Set these entries in the <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-helm-chart</span>:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E__UL_DTC_J55_JLB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.cm.serviceFqdn</span>: Set this to the CM's TLS
+                            certificate Subject Alternative Name, such as dns:node1.brm.com.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.isSSLEnabled</span>: Set this to <span class="bold">1</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Copy the client wallet from the CM service to your thick client's wallet on
+                    Windows.</p>
+                        
+                        <div class="infoboxnote" id="GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E__GUID-2EDCCBE8-84EF-4381-848B-831DB27E0A64">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>All thick clients installed in standard mode (that is, in
+                        non-WebStart mode) can be integrated with the BRM cloud native deployment.
+                        This is not relevant for self-care applications.</p>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the BRM Helm
+                    release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E__UL_W44_Q5N_VPB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-helm-chart</span> and is used to track this installation
+                            instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-8D7D344E-F84D-419E-8280-175D0DD333AE" name="GUID-8D7D344E-F84D-419E-8280-175D0DD333AE"></a><h3 id="BRMNS-GUID-8D7D344E-F84D-419E-8280-175D0DD333AE" class="sect3">Using a Custom TLS
+        Certificate</h3>
+               <div>
+                  <p>You can secure connections between your BRM cloud native deployment and
+            external service providers, such as payment processors and tax calculators, by using
+            Secure Sockets Layer (SSL) certificates. By default, the BRM cloud native deployment
+            uses the TLS certificate provided with the BRM cloud native deployment package.</p>
+                  <p>You can configure the BRM cloud native deployment to use your custom TLS
+            certificate instead. You might do this, for example, to allow client applications
+            outside of the cloud environment to access the BRM cloud native Connection Manager (CM).
+            In this case, the CM is exposed as a Kubernetes NodePort service.</p>
+                  <p>To use a custom TLS certificate, do this:</p>
+                  <ol id="GUID-8D7D344E-F84D-419E-8280-175D0DD333AE__OL_DMQ_4MT_VKB">
+                     <li>
+                        
+                        <p>When you generate your custom TLS certificate, ensure that its
+                    Subject Alternative Name (SAN) includes these: </p>
+                        <pre class="pre codeblock"><code><span class="bold">dns:cm</span><span class="bold">
+dns:</span><span class="italic">HostName</span></code></pre>
+                        <p>where <span class="italic">HostName</span> is the host name used to connect to the CM
+                    from outside the Kubernetes cluster.
+                        </p>
+                        
+                        <p>For example, if your CM is running on the <span class="bold">ocbrm.example.com</span>
+                    server and you use the Java <span class="bold">keytool</span> utility to generate the custom SAN
+                    certificate, you'd enter this command:
+                        </p>
+                        <pre class="pre codeblock"><code>keytool -genkey -keyalg RSA -alias brm -keystore brm_custom.jks -validity 365 -keysize 2048 -ext san=dns:cm,dns:ocbrm.example.com</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Create an Oracle wallet named <span class="bold">brm_custom_wallet</span> in the
+                    staging area and then copy it to the top level of <span class="bold">oc-cn-helm-chart</span>:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">mkdir brm_custom_wallet</span><span class="bold">
+orapki -nologo wallet create -wallet brm_custom_wallet -auto_login -pwd</span> <span class="italic">Password</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Convert the Java KeyStore to the Oracle wallet:</p>
+                        <pre class="pre codeblock"><code><span class="bold">orapki wallet jks_to_pkcs12 -wallet brm_custom_wallet -pwd </span><span class="italic">Password</span><span class="bold"> -keystore brm_custom.jks -jkspwd</span> <span class="italic">Password</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Verify the contents of the wallet:</p>
+                        <pre class="pre codeblock"><code><span class="bold">orapki wallet display -wallet brm_custom_wallet</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Move your custom TLS certificate to
+                        <span class="bold">oc-cn-helm-chart/brm_custom_wallet</span>.
+                        </p>
+                        
+                        <p>The wallet containing the custom certificate will be mounted at
+                        <span class="bold">/oms/wallet/custom</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Update these keys in your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-helm-chart</span> and <span class="bold">oc-cn-op-job-helm-chart</span>:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-8D7D344E-F84D-419E-8280-175D0DD333AE__UL_V3W_F4T_VKB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.isSSLEnabled</span>: Set this to <span class="bold">1</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.cmSSLTermination</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.isSSLEnabled</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.customSSLWallet</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.wallet.client_location</span>: Set this to
+                                <span class="bold">/oms/wallet/custom</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.wallet.server_location</span>: Set this to
+                                <span class="bold">/oms/wallet/custom</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install BRM cloud native services by entering this command from the
+                        <span class="bold">helmcharts</span> directory.
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm install</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-8D7D344E-F84D-419E-8280-175D0DD333AE__UL_MYT_B2V_YMB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-helm-chart</span> and is used to track this installation
+                            instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the path to a YAML file that
+                            overrides the default configurations in the chart's<span class="bold"> values.yaml</span>
+                            file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531" name="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531"></a><h3 id="BRMNS-GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531" class="sect3">Integrating with JCA Resource
+        Adapter</h3>
+               <div>
+                  <p>You can deploy the BRM JCA Resource Adapter in WebLogic Server and use it to
+            run opcodes in the BRM cloud native deployment. For more information about JCA Resource
+            Adapter, see <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMJC-GUID-22BEDDEC-BF05-4563-BDBA-386197DD334F" target="_blank">BRM JCA Resource
+            Adapter</a></span>.
+                  </p>
+                  <div class="infoboxnote" id="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__GUID-7D5F3970-E9E4-4065-BF44-25F5210CCE78">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>To allow the JCA Resource Adapter to communicate with the BRM cloud native
+                deployment, expose the CM service as NodePort. For information, see <span class="q">"<a href="integrating-your-brm-cloud-native-deployment1.html#GUID-4202F1A9-A508-416E-9CE4-9113661D5E3E">Integrating with Thick Clients</a>"</span>.
+                     </p>
+                     
+                  </div>
+                  <p>To deploy JCA Resource Adapter in your BRM cloud native deployment:</p>
+                  <ol id="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__OL_CWY_KNJ_41C">
+                     <li>
+                        
+                        <p>Enable the brm-sdk pod by setting these keys in your <span class="bold">override-values.yaml</span>
+                    file for <span class="bold">oc-cn-helm-chart</span>:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">brm_sdk:</span>
+   <span class="bold">isEnabled: true</span>
+   <span class="bold">deployment: </span> 
+      <span class="bold">imageName: brm_sdk</span>
+      <span class="bold">imageTag: 15.0.</span><span class="italic">x</span><span class="bold">.0.0</span>
+   <span class="bold">pvc:</span>             
+      <span class="bold">storage: 50Mi </span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command for <span class="bold">oc-cn-helm-chart</span>:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        </li>
+                     <li id="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__LI_C2C_NXJ_41C">
+                        
+                        <p>Find the name of the brm-sdk pod:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl get pods -n </span><span class="italic">BrmNameSpace</span> <span class="bold">| grep brm-sdk</span></pre>
+                        <p>You should see something similar to this:</p>
+                        <pre class="oac_no_warn" dir="ltr">NAME                       READY    STATUS     RESTARTS    AGE
+brm-sdk-f67b95777-bf8j5    1/1      Running    0           18m</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Enter the brm-sdk pod:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl exec -n</span> <span class="italic">BrmNameSpace</span> <span class="bold">-it</span> <span class="italic">BrmSdkPodName</span> <span class="bold">bash</span></pre>
+                        <p>where <span class="italic">BrmSdkPodName</span> is the name of the pod from step <a href="integrating-your-brm-cloud-native-deployment1.html#GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__LI_C2C_NXJ_41C">3</a>.
+                        </p>
+                        
+                        <p>For example:</p>
+                        <pre class="oac_no_warn" dir="ltr">kubectl exec -n MyNameSpace -it brm-sdk-f67b95777-bf8j5 bash</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Go to the <span class="bold">apps/brm_integrations/jca_adapter/</span> directory and
+                    copy the <span class="bold">OracleBRMJCA15Adapter.rar</span> file to a new staging directory:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">cd apps/brm_integrations/jca_adapter/</span>
+<span class="bold">mkdir staging</span>
+<span class="bold">cp OracleBRMJCA15Adapter.rar staging/</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Go to your staging directory and extract the files from the
+                        <span class="bold">OracleBRMJCA15Adapter.rar</span> archive file:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">cd staging</span>
+<span class="bold">jar xvf OracleBRMJCA15Adapter.rar</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Update the following parameters in your <span class="bold">META-INF/weblogic-ra.xml</span> file:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__UL_BCM_PYJ_41C">
+                           <li>
+                              
+                              <p><span class="bold">ConnectionString</span>: Set this to the string for connecting to the BRM
+                            service in the format:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="italic">protocol</span> <span class="italic">host</span> <span class="italic">port</span></pre>
+                              <p>For example: <span class="bold">ip cm 11960</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">Password</span>: Set this to the password for the BRM
+                                <span class="bold">root</span> user.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">JavaPcmSSL</span>: Set this to <span class="bold">true</span> if SSL is enabled
+                            for BRM.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">SslWalletLocation</span>: Set this to the location of the Oracle wallet
+                            that contains the BRM client TLS certificate. This can be copied from
+                            the BRM installation.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>From your staging directory, delete the <span class="bold">OracleBRMJCA15Adapter.rar</span> file and
+                    then build a new archive file using the updated <span class="bold">META-INF/weblogic-ra.xml</span>
+                    file:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">rm OracleBRMJCA15Adapter.rar</span>
+<span class="bold">jar cvf OracleBRMJCA15Adapter.rar  .</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Copy the new <span class="bold">OracleBRMJCA15Adapter.rar</span> into the brm-sdk PVC storage
+                    class:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">cp OracleBRMJCA15Adapter.rar /oms/ext/</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Copy the client wallet to the brm-sdk PVC storage class:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">cp -r /oms/wallet/client/ /oms/ext/wallet/</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Exit the brm-sdk pod.</p>
+                        
+                     </li>
+                     <li id="GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__LI_ADV_5BK_41C">
+                        
+                        <p>Retrieve the name of the PVC volume for the brm-sdk pod:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl get pvc -n</span> <span class="italic">BrmNameSpace</span> <span class="bold">| grep brm-sdk</span></pre>
+                        <p>You should see something similar to this:</p>
+                        <pre class="oac_no_warn" dir="ltr">NAME      STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGE CLASS  AGE
+brm-sdk   Bound    pvc-094feae0-4d11-4887-83a0-b47a0fc6a3f4   50Mi       RWX            myclass        24h</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Copy the <span class="bold">OracleBRMJCA15Adapter.rar</span> archive file from the PVC to the
+                    working directory
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">cp</span> <span class="italic">NfsMountPath</span><span class="bold">/</span><span class="italic">BrmNameSpace</span><span class="bold">/</span><span class="italic">BrmSdkPvc</span><span class="bold">/OracleBRMJCA15Adapter.rar  .</span></pre>
+                        <p>where <span class="italic">BrmSdkPvc</span> is the name of the PVC volume from step <a href="integrating-your-brm-cloud-native-deployment1.html#GUID-E0B406B7-0CA3-434E-859A-5D62FAFE7531__LI_ADV_5BK_41C">12</a>.
+                        </p>
+                        
+                        <p>For example:</p>
+                        <pre class="oac_no_warn" dir="ltr">cp -r /mnt/oke_test/MyNameSpace/pvc-094feae0-4d11-4887-83a0-b47a0fc6a3f4/OracleBRMJCA15Adapter.rar .</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Copy the client wallet from the PVC to the working directory:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">cp -r</span> <span class="italic">NfsMountPath</span><span class="bold">/</span><span class="italic">BrmNameSpace</span><span class="bold">/</span><span class="italic">BrmSdkPvc</span><span class="bold">/</span><span class="italic">WalletFolder</span> <span class="bold">.</span></pre>
+                        <p>For example:</p>
+                        <pre class="oac_no_warn" dir="ltr">cp -r /mnt/oke_test/MyNameSpace/pvc-094feae0-4d11-4887-83a0-b47a0fc6a3f4/wallet .</pre>
+                        </li>
+                     <li>
+                        
+                        <p>Copy the client wallet to the appropriate path and deploy
+                        <span class="bold">OracleBRMJCA15Adapter.rar</span> on AIA.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-0D2A0E7E-D0B0-4976-A2AF-634B8C356B53" name="GUID-0D2A0E7E-D0B0-4976-A2AF-634B8C356B53"></a><h3 id="BRMNS-GUID-0D2A0E7E-D0B0-4976-A2AF-634B8C356B53" class="sect3">Securing BRM Connections with JCA Resource
+        Adapter and WebLogic 12.x over SSL</h3>
+               <div>
+                  <p>The BRM 15.0.x release uses the latest version of the <span class="bold">orapki.jar</span> utility to
+            create client wallets for authenticating clients with the BRM Server. In the 15.0.x
+            release, the JCA Resource Adapter is deployed on WebLogic Server 12.x, which uses an
+            older version of the <span class="bold">orapki.jar</span> utility. This is regardless of the JCA Resource
+            Adapter being packaged with the latest <span class="bold">orapki.jar</span> because the WebLogic server's
+            CLASSPATH gives precedence to its internal <span class="bold">orapki.jar</span>. This causes BRM client
+            wallets generated using the latest <span class="bold">orapki.jar</span> to fail when trying to connect the
+            BRM Server to the JCA Resource Adapter.
+                  </p>
+                  <p>To enable the BRM Server and JCA Resource Adapter to communicate with each
+            other, you must create custom BRM client wallets using the <span class="bold">orapki.jar</span> version
+            supported by WebLogic server 12.x.
+                  </p>
+                  <p>For more information about orapki, see <span class="q">"<a href="https://docs.oracle.com/en/middleware/fusion-middleware/12.2.1.3/asadm/orapki.html#GUID-F62D422F-3D56-4E80-BD60-0C266C57F5EA" target="_blank">G orapki</a>"</span> in
+                <span class="italic">Administering Oracle Fusion Middleware</span>.
+                  </p>
+                  <p>To create a custom client wallet using an <span class="bold">orapki.jar</span> version that is
+            supported by WebLogic server 12.x over Secure Sockets Layer (SSL):
+                  </p>
+                  <ol id="GUID-0D2A0E7E-D0B0-4976-A2AF-634B8C356B53__OL_ZTZ_FFG_L2C">
+                     <li>
+                        
+                        <p>Go to the <span class="italic">BRM_home</span><span class="bold">/bin</span> directory.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the following command to display the list of trusted certificate
+                    chains to export:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">orapki wallet display -wallet wallet/client</span></pre>
+                        <p>The utility displays the list of trusted certificate chains in the
+                    client wallet. For example:</p>
+                        <pre class="pre codeblock"><code>Subject: CN=brm_sample_CA,DC=us,DC=oracle,DC=com 
+Subject: OU=Class 1 Public Primary Certification Authority,O=VeriSign\, Inc.,C=US 
+Subject: OU=Class 3 Public Primary Certification Authority,O=VeriSign\, Inc.,C=US 
+Subject: OU=Class 2 Public Primary Certification Authority,O=VeriSign\, Inc.,C=US 
+Subject: CN=GTE CyberTrust Global Root,OU=GTE CyberTrust Solutions\, Inc.,O=GTE Corporation,C=US
+</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Use the following command to export all trusted certificate chains
+                    from the root wallet:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">orapki -nologo wallet export_trust_chain -wallet wallet/root -certchain wallet/root/</span><span class="italic">trust_chain.txt</span> <span class="bold">-dn cn=brm_sample_CA,dc=us,dc=oracle,dc=com</span></pre>
+                        <p>where <span class="italic">trust_chain.txt</span> is the name of the file to contain the
+                    exported trusted certificate chain. Provide a unique name to each of these
+                        <span class="bold">.txt</span> files.
+                        </p>
+                        
+                        <p>This is to ensure that the list of trusted certificate chains from
+                    the root wallet and newly created client wallet align with each other.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Copy the following files to a location the WebLogic Server can
+                    access:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-0D2A0E7E-D0B0-4976-A2AF-634B8C356B53__UL_S1P_ZFG_L2C">
+                           <li>
+                              
+                              <p>The exported trusted certificate chains</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>The root wallet from <span class="bold">/oms/wallet/root</span> in the
+                            Connection Manager (CM) pod
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>The <span class="bold">orapki</span> utility from <span class="bold">/oms/bin/orapki</span> in the
+                            CM pod
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Copy the root wallet and exported trust certificate chains to your
+                    local or client system where JCA Resource Adapter will run.</p>
+                        
+                        <div class="infoboxnote" id="GUID-0D2A0E7E-D0B0-4976-A2AF-634B8C356B53__GUID-C62F5FA1-1639-4595-AFBA-59C054121164">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>You may optionally delete the exported trusted certificate chains
+                        from the root wallet on the BRM server after downloading it.</p>
+                           
+                        </div>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Find the following JAR files in the WebLogic Server managed server
+                    where JCA Resource Adapter will be deployed:</p>
+                        <pre class="pre codeblock"><code>./oracle_common/modules/oracle.pki/oraclepki.jar
+./oracle_common/modules/oracle.rsa/cryptoj.jar
+./oracle_common/modules/oracle.osdt/osdt_core.jar
+./oracle_common/rda/da/lib/osdt_cert.jar
+./oracle_common/modules/oracle.ldap/ojmisc.jar</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In the <span class="bold">orapki</span> utility copied from <span class="bold">/oms/bin/orapki</span>, edit
+                    the following lines to point to the location of the JAR files:
+                        </p>
+                        <pre class="pre codeblock"><code>PKI=./oracle_common/modules/oracle.pki/oraclepki.jar
+RSA=./oracle_common/modules/oracle.rsa/cryptoj.jar
+OSDT_CORE=./oracle_common/modules/oracle.osdt/osdt_core.jar
+OSDT_CERT=./oracle_common/rda/da/lib/osdt_cert.jar
+OJMISC=./oracle_common/modules/oracle.ldap/ojmisc.jar</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Use the following commands to create a new client wallet:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">mkdir wallet/client 
+orapki wallet create -wallet wallet/client</span></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Add the exported trusted certificate chains to the new client wallet
+                    by running the following command for each of the exported trusted chains:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">orapki -nologo wallet add -wallet wallet/client -trusted_cert -cert wallet/root/</span><span class="italic">trust_chain.txt</span></pre>
+                        <p>where <span class="italic">trust_chain.txt</span> is the name of the file containing the
+                    exported chain.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Use the following command to enable auto-login for the client
+                    wallet:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">orapki wallet create -wallet wallet/client -auto_login</span></pre>
+                        </li>
+                  </ol>
+                  <p>You can use the newly created client wallet for JCA Resource Adapter to
+            communicate securely with the BRM Server. The exported root wallet can now be deleted to
+            address security concerns.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD" name="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD"></a><h3 id="BRMNS-GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD" class="sect3">Integrating with Kafka
+        Servers</h3>
+               <div>
+                  <p>You can integrate your BRM cloud native system with a Kafka server to keep
+            data synchronized between BRM cloud native and your external applications that are
+            connected to the Kafka server. To synchronize account, pricing, and other data, BRM
+            cloud native takes data from internal notification events and constructs a business
+            event that is published to a topic in your Kafka server. Your external applications can
+            then retrieve and process the data from the Kafka topic. For more information, see
+                    <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMDR-GUID-FD1E3BE4-009F-4E45-86D9-2A15F12CA631" target="_blank">About Integrating BRM with an Apache Kafka
+                    Server</a>"</span> in <span class="italic">BRM Developer's Guide</span>.
+                  </p>
+                  <p>You integrate BRM cloud native with a Kafka server and configure it to
+            publish data to a Kafka server using the CM, Kafka DM, and Enterprise Application
+            Integration (EAI) framework.</p>
+                  <p>To integrate BRM cloud native with a Kafka Server:</p>
+                  <ol id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD__OL_SS2_B4C_3QB">
+                     <li>
+                        
+                        <p>(Optional) Configure the KeyStores required for secure communication between the
+                    Kafka DM and Kafka Server.</p>
+                        
+                        <ol type="a" id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD__OL_VR1_QRK_PTB">
+                           <li>
+                              
+                              <p>Create the client certificate, client KeyStore, and client TrustStore.
+                            See <span class="q">"<a href="https://kafka.apache.org/documentation/#security" target="_blank">Security</a>"</span> in the Apache
+                            Kafka documentation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Verify that the server KeyStore and TrustStore are set up properly by
+                            running the following command:</p>
+                              <pre class="pre codeblock"><code><span class="bold">openssl s_client -debug -connect </span><span class="italic">DomainName</span><span class="bold">:</span><span class="italic">PortNumber</span><span class="bold"> -tls1_2</span></code></pre>
+                              <p>If successful, the certificate is displayed. If the certificate isn't
+                            displayed or if there are any other error messages, the KeyStore isn't
+                            set up properly.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Move the client's KeyStore files, such as <span class="bold">identity.p12</span> and
+                                <span class="bold">trust.p12</span>, under the <span class="bold">oc-cn-helm-chart/keystores
+                            </span>directory.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable and configure the Kafka DM by editing the following keys:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD__UL_PWL_24C_3QB">
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.is_enabled</span>: Set this to <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.kafkaAsyncMode</span>: Specify whether to use asynchronous
+                            mode (<span class="bold">true</span>), in which the Kafka DM records all business events
+                            that fail to publish to a log file. In synchronous mode (<span class="bold">false</span>),
+                            the Kafka DM returns errors to BRM when a business event fails to
+                            publish to the Kafka server.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.kafka_bootstrap_server_list</span>: Set this to
+                            a comma-separated list of addresses for the Kafka brokers in this
+                            format: <span class="italic">hostname1</span>:<span class="italic">port1</span>, <span class="italic">hostname</span>2:<span class="italic">port</span>2.
+                            The default is <span class="bold">ece-kafka:9093</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.poolSize</span>: Set this to the number of
+                            threads that can run in the JS server to accept requests from the CM.
+                            Enter a number from 1 through 2000. The default is <span class="bold">64</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.topicName</span>: Set this to the name of the
+                            default Kafka topic. The default name is BRM.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.topicFormat</span>: Set this to the format of
+                            the payload that is published to the default Kafka topic: <span class="bold">XML</span> or
+                                <span class="bold">JSON</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.topicStyle</span>: Set this to the style of all
+                            field names in XML payloads:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD__UL_CLM_1QK_PTB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ShortName</span>: The XML field names are in all capitals, such
+                                    as &lt;POID&gt;, &lt;ACCOUNT_OBJ&gt;, and
+                                    &lt;SUBSCRIBER_PREFERENCES_INFO&gt;. This is the default.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">CamelCase</span>: The XML field names are in CamelCase, such as
+                                    &lt;Poid&gt;, &lt;AccountObj&gt;, and
+                                    &lt;SubscriberPreferencesInfo&gt;.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">NewShortName</span>: The XML field names are in CamelCase and are
+                                    prefixed with fld, such as &lt;fldPoid&gt;, &lt;fldAccountObj&gt;, and
+                                    &lt;fldString&gt;.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">OC3CNotification</span>: The input is transformed to match the
+                                    field and formatting requirements of Oracle Communications
+                                    Convergent Charging Controller. Use this style if Convergent
+                                    Charging Controller is your external notification
+                                    application.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.isSecurityEnabled</span>: Specifies whether SSL
+                            is enabled between the Kafka DM and Kafka Server.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.trustStorePassword</span>: Specifies the
+                            TrustStore password in Base64 format.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.keyStorePassword</span>: Specifies the KeyStore
+                            password in Base64 format.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.keyPassword</span>: Specifies the key password
+                            in Base64 format.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbrm.dm_kafka.deployment.password</span>: Specifies the password in
+                            Base64 format.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure the EAI Java Server (JS) to use the Kafka DM event
+                    notification file by setting the <span class="bold">ocbrm.eai_js.deployment.eaiConfigFile</span>
+                    key to <span class="bold">payloadconfig_ifw_kafka_sync_merged.xml</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>To create additional Kafka topics or configure the Kafka DM to publish different
+                    business events to a Kafka topic, edit the <span class="bold">dm-kafka-config</span> ConfigMap.
+                        </p>
+                        
+                        <p>For more information about editing this ConfigMap, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMDR-GUID-736F4310-AC6A-42EB-9CBA-29203938C010" target="_blank">Mapping Business Events to Kafka
+                            Topics</a>"</span> in <span class="italic">BRM Developer's Guide</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update your BRM Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD__UL_GM5_ZRC_3QB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name for <span class="bold">oc-cn-helm-chart</span> and
+                            is used to track this installation instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the BRM Helm chart.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-CA0CB7CB-7105-4858-9EC5-CCD824A466BD__GUID-D09A20C3-7694-4CBA-AEFF-8F9626A12003">Example: Integrating BRM Cloud
+                Native with a Kafka Server</p>
+                     
+                     
+                     <p>The following shows sample <span class="bold">override-values.yaml</span> entries for
+                integrating a BRM cloud native system with a Kafka Server:
+                     </p>
+                     <pre class="pre codeblock"><code>ocbrm:
+    dm_kafka:
+        isEnabled: true
+        kafkaAsyncMode: true
+        deployment:
+            imageName: dm_kafka
+            imageTag: $BRM_VERSION
+            replicaCount: 1
+            kafka_bootstrap_server_list: ece-kafka:9093
+            poolSize: 64
+            topicName: BRMTopic
+            topicFormat: XML
+            topicStyle: CamelCase
+            isSecurityEnabled: true
+            trustStorePassword: <span class="italic">TrustStorePassword</span>
+            keyStorePassword: <span class="italic">KeyStorePassword</span>
+            keyPassword: <span class="italic">KeyPassword</span>
+            password: <span class="italic">Password</span>
+    eai_js:
+        deployment:
+            imageName: eai_js
+            imageTag: $BRM_VERSION
+            eaiConfigFile: payloadconfig_ifw_sync.xml</code></pre>
+                     </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB" name="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB"></a><h3 id="BRMNS-GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB" class="sect3">Integrating with Oracle Analytics
+        Publisher</h3>
+               <div>
+                  <p>You can optionally integrate your BRM cloud native deployment with invoicing
+            software such as Oracle Analytics Publisher. This integration enables you to generate
+            more detailed and stylized customer invoices that can be viewed in your invoicing
+            software or Billing Care. </p>
+                  <p>To integrate your BRM cloud native deployment with Oracle Analytics
+            Publisher:</p>
+                  <ol id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__OL_GMS_2GB_WKB">
+                     <li>
+                        
+                        <p>If you have not already done so, install Oracle Analytics
+                    Publisher.</p>
+                        
+                        <p>For a list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCM-GUID-72FA0577-E265-43FA-9612-F2DBA86C4C91" target="_blank">BRM Software
+                            Compatibility</a>"</span> in <span class="italic">BRM Compatibility Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install the BRM-Oracle Analytics Publisher invoicing integration
+                    package using the OUI installer on your Oracle Analytics Publisher server. This
+                    copies invoice layout templates, such as for corporate invoices and consumer
+                    invoices, to the Oracle Analytics Publisher server.</p>
+                        
+                        <p>The steps for installing the package on BRM cloud native are similar
+                    to those on BRM on-premises. For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMIN-GUID-B189FC56-3167-4F51-B443-FED2316AF2FF" target="_blank">Installing the BRM-Oracle
+                            Analytics Publisher Invoicing Integration Package</a>"</span> in <span class="italic">BRM
+                        Designing and Generating Invoices</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure how to connect your Billing Care and Billing Care REST API
+                    cloud native services with Oracle Analytics Publisher. </p>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-op-job-helm-chart</span>, set these keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_LY1_ZCH_45B">
+                           <li>
+                              
+                              <p><span class="bold">ocbc.bc.configEnv.bipUrl</span>: The URL for
+                                <span class="bold">PublicReportService_v11</span> from your Oracle Analytics Publisher
+                            instance, which Billing Care uses to show invoices.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbc.bc.configEnv.bipUserId</span>: The name of the user with
+                            access to the Oracle Analytics Publisher instance for viewing invoices
+                            from Billing Care. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbc.bc.secretVal.bipPassword</span>: The Base64-encoded
+                            password for the Oracle Analytics Publisher user. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbc.bcws.configEnv.bipUrl</span>: The URL for
+                                <span class="bold">PublicReportService_v11</span> from your Oracle Analytics Publisher
+                            instance, which is used by the Billing Care REST API when accessing PDF
+                            invoices.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbc.bcws.configEnv.bipUserId</span>: The name of the user
+                            with access to the Oracle Analytics Publisher instance for accessing
+                            invoices from the Billing Care REST API. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">ocbc.bcws.secretVal.bipPassword</span>: The Base64-encoded
+                            password for the Oracle Analytics Publisher user.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Do one of the following:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_E33_CXW_45B">
+                           <li>
+                              
+                              <p>Deploy your Billing Care and Billing Care REST API cloud
+                            native services. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMNV-GUID-F28A43F1-0A96-4071-AAE1-54D27FA33606" target="_blank">Deploying BRM Cloud
+                                    Native Services</a>"</span> in <span class="italic">BRM Cloud Native Deployment
+                                Guide</span>. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Upgrade your Billing Care and Billing Care REST API cloud
+                            native services. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMNV-GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5" target="_blank">Upgrading Your
+                                    Billing Care and Billing Care REST API Cloud Native
+                                    Services</a>"</span> in <span class="italic">BRM Cloud Native Deployment
+                            Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure how to connect BRM cloud native with Oracle Analytics
+                    Publisher. </p>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>,
+                    set these keys under <span class="bold">ocbrm.brm_apps.deployment.pin_inv_doc_gen</span>: 
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_GK5_X4M_QQB">
+                           <li>
+                              
+                              <p><span class="bold">bipServer</span>: The name of the server on which Oracle
+                            Analytics Publisher is installed.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">bipPort</span>: The port number for Oracle Analytics
+                            Publisher. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">bipUsername</span>: The name of the user with access to the
+                            Oracle Analytics Publisher instance.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">bipPassword</span>: The Base64-encoded password for the
+                            Oracle Analytics Publisher user. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">schedulerDBServer</span>: The name of the server on which the
+                            Scheduler database is installed.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">schedulerDBPort</span>: The port number for communicating
+                            with the Scheduler database.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">schedulerDBService</span>: The service name for the Scheduler
+                            database. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">schedulerDBUsername</span>: The user name for the Scheduler
+                            database.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">schedulerDBServiceCredentials</span>: The security credentials for
+                            connecting to the Scheduler database.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">jdbcPoolSize</span>: The initial number of connections maintained in the
+                            pool. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">jdbcPoolMaxSize</span>: The maximum number of connections that can be
+                            created.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">securityCredentials</span>: The password for the Oracle wallet.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In the BRM Helm chart's <span class="bold">configmap_pin_conf_brm_apps_1.yaml</span>
+                    file, set the following entries:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_RMH_FGB_PQB">
+                           <li>
+                              
+                              <p><span class="bold">pin_inv_export</span>
+                                 <span class="bold">export_dir</span>: Set this to <span class="bold">./invoice_dir</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">pin_inv_export</span>
+                                 <span class="bold">invoice_fmt</span>: Set this to <span class="bold">text/xml</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For example:</p>
+                        <pre class="pre codeblock"><code><span class="bold">- pin_inv_export  export_dir  ./invoice_dir</span>
+<span class="bold">- pin_inv_export  invoice_fmt  text/xml</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where <span class="italic">BrmReleaseName</span> is the release name assigned to your
+                    existing <span class="bold">oc-cn-helm-chart</span> installation.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">bus_params_Invoicing.xml</span> file, set the following
+                    entries:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_V2X_WRB_PQB">
+                           <li>
+                              
+                              <p><span class="bold">xsi:schemaLocation</span>: Set this to
+                                <span class="bold">http://www.portal.com/schemas/BusinessConfig/oms/xsd/business_configuration.xsd</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">EnableInvoicingIntegration</span>: Set this to
+                                <span class="bold">enabled</span> to integrate BRM with your invoicing software.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">InvoiceStorageType</span>: Set this to <span class="bold">1</span> to store
+                            invoices in XML format.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For example:</p>
+                        <pre class="pre codeblock"><code>&lt;BusinessConfiguration
+    xmlns="http://www.portal.com/schemas/BusinessConfig"        
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"        
+    <span class="bold">xsi:schemaLocation="http://www.portal.com/schemas/BusinessConfig 
+/oms/xsd/business_configuration.xsd"</span>&gt;
+...
+&lt;EnableInvoicingIntegration&gt;<span class="bold">enabled</span>&lt;/EnableInvoicingIntegration&gt;
+&lt;InvoiceStorageType&gt;<span class="bold">1</span>&lt;/InvoiceStorageType&gt;</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">bus_params_billing.xml</span> file, set the following
+                    entries:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_KT5_4MC_PQB">
+                           <li>
+                              
+                              <p><span class="bold">RerateDuringBilling</span>: Specify whether delayed events
+                            that arrive after the end of the accounting cycle but during the delayed
+                            billing period can borrow against the rollover of the current cycle
+                                (<span class="bold">enabled</span>) or not (<span class="bold">disabled</span>).
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">EnableCorrectiveInvoices</span>: Specify whether to enable
+                            corrective billing and corrective invoicing (<span class="bold">enabled</span>) or not
+                                (<span class="bold">disabled</span>).
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">AllowCorrectivePaidBills</span>: Specify whether to allow a
+                            corrective bill to be generated for a bill that has been fully or
+                            partially paid (<span class="bold">enabled</span>) or not (<span class="bold">disabled</span>).
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">RejectPaymentsForPreviousBill</span>: Specify whether to
+                            reject payments when the bill number associated with a payment does not
+                            match the last bill (<span class="bold">enabled</span>) or to accept them
+                            (<span class="bold">disabled</span>).
+                              </p>
+                              
+                           </li>
+                           <li><span class="bold">CorrectiveBillThreshold</span>: Specify the minimum bill amount
+                        that triggers a corrective bill.
+                           </li>
+                           <li><span class="bold">GenerateCorrectiveBillNo</span>: Specify whether corrective
+                        invoices use corrective bill numbers (<span class="bold">enabled</span>) or the original bill
+                        numbers (<span class="bold">disabled</span>).
+                           </li>
+                        </ul>
+                        
+                        <p>For example:</p>
+                        <pre class="pre codeblock"><code>&lt;RerateDuringBilling&gt;<span class="bold">enabled</span>&lt;/RerateDuringBilling&gt;
+&lt;EnableCorrectiveInvoices&gt;<span class="bold">enabled</span>&lt;/EnableCorrectiveInvoices&gt;
+&lt;AllowCorrectivePaidBills&gt;<span class="bold">enabled</span>&lt;/AllowCorrectivePaidBills&gt;
+&lt;RejectPaymentsForPreviousBill&gt;<span class="bold">enabled</span>&lt;/RejectPaymentsForPreviousBill&gt;
+&lt;CorrectiveBillThreshold&gt;<span class="bold">0</span>&lt;/CorrectiveBillThreshold&gt;
+&lt;GenerateCorrectiveBillNo&gt;<span class="bold">enabled</span>&lt;/GenerateCorrectiveBillNo&gt;</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">events.file</span> file, specify which events to include in
+                    your invoices. 
+                        </p>
+                        
+                        <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMIN-GUID-6F5E8C6D-B465-4E8E-A53C-F70E6A094443" target="_blank">Including Payment, A/R, and
+                            Tax Details in Invoices</a>"</span> in <span class="italic">BRM Designing and Generating
+                        Invoices</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">pin_business_profile.xml</span> file, configure your
+                    business profiles and validation templates.
+                        </p>
+                        
+                        <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMCU-GUID-6335558F-5003-4CBE-9B5B-3F003592D403" target="_blank">Setting Up Business Profiles
+                            and Validation Templates</a>"</span> in <span class="italic">BRM Managing
+                    Customers</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>In your <span class="bold">pin_invoice_data_map</span> file, create or modify the data
+                    invoice templates.
+                        </p>
+                        
+                        <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMIN-GUID-7ACB47EC-F9AD-4E82-AEBC-86A077C3B102" target="_blank">Using Data Map
+                            Templates</a>"</span> in <span class="italic">BRM Designing and Generating
+                    Invoices</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Add the following lines to the
+                        <span class="bold">oc-cn-helm-chart/config_scripts/loadme.sh</span> script:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">#!/bin/sh</span> 
+
+<span class="bold">cd /oms/sys/data/config; pin_bus_params -v /oms/load/bus_params_Invoicing.xml</span>
+<span class="bold">cd /oms/sys/data/config; pin_bus_params -v /oms/load/bus_params_billing.xml</span> 
+<span class="bold">cd /oms/sys/data/config; pin_load_invoice_events -reload -brand "0.0.0.1/account 1 0" -eventfile /oms/load/events.file</span>
+<span class="bold">cd /oms/sys/data/config; load_pin_business_profile /oms/load/pin_business_profile.xml
+cd /oms/sys/data/config; load_pin_invoice_data_map -dv /oms/load/pin_invoice_data_map</span>
+<span class="bold">exit 0;</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Move the following input files to the
+                        <span class="bold">oc-cn-helm-chart/config_scripts</span> directory:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_QJ4_4PB_PQB">
+                           <li>
+                              
+                              <p><span class="bold">bus_params_invoicing.xml</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">bus_params_billing.xml</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">events.file</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">pin_business_profile.xml</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">pin_invoice_data_map</span></p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable the configurator job. </p>
+                        
+                        <p>In your <span class="bold">override-values.yaml</span> file for
+                    <span class="bold">oc-cn-helm-chart</span>, set <span class="bold">ocbrm.config_jobs.run_apps</span> to
+                    <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>The configurator job runs the utilities specified in the
+                        <span class="bold">loadme.sh</span> script.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Restart the CM because it is required by <span class="bold">pin_bus_params</span>.
+                        </p>
+                        
+                        <ol type="a" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__OL_HVQ_YPB_PQB">
+                           <li>
+                              
+                              <p>Set these keys in the <span class="bold">override-values.yaml</span> file:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-9022CC6E-46CE-4005-86F7-372B4CA9F1FB__UL_IVQ_YPB_PQB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment the
+                                    existing value by 1
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                        <span class="bold">false</span></p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Update the Helm release again:</p>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+                  <p>When configuring Oracle Analytics Publisher, ensure that the
+                <span class="bold">Create_Xmlp_Invoice_Job.sql</span> script is run in the schema in which the
+            scheduler database is installed. This script creates the XMLP_INVOICE_JOB table, which
+            should be present in the scheduler database.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-10A1B9AC-FD88-4BE3-8019-C47A68C6C744" name="GUID-10A1B9AC-FD88-4BE3-8019-C47A68C6C744"></a><h4 id="BRMNS-GUID-10A1B9AC-FD88-4BE3-8019-C47A68C6C744" class="sect4">Generating Invoices in Oracle
+        Analytics Publisher</h4>
+                  <div>
+                     <p>After integration is complete, you can generate your customers' invoices in
+            Oracle Analytics Publisher by doing the following:</p>
+                     <ol id="GUID-10A1B9AC-FD88-4BE3-8019-C47A68C6C744__OL_UTH_KTB_PQB">
+                        <li>
+                           
+                           <p>Creating <span class="bold">/invoice</span> objects for your customers by doing one of the
+                    following:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-10A1B9AC-FD88-4BE3-8019-C47A68C6C744__UL_OVV_ZHC_PQB">
+                              <li>
+                                 
+                                 <p>Running an invoicing job in Business Operations Center. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BOCOP-GUID-0962955C-BF7F-4E2D-AEB3-F00D473E9F8C" target="_blank">Generating Invoices</a>"</span> in
+                                <span class="italic">Business Operations Center Help</span> for more information.
+                                 </p>
+                                 
+                              </li>
+                              <li>Running the <span class="bold">pin_inv_accts</span> utility through a brm-apps job. See
+                                <span class="q">"<a href="running-applications-utilities-outside-pods.html#GUID-A9A0DC98-8FC3-4809-9EF4-F5395F889DD1">Running Applications and Utilities through brm-apps Jobs</a>"</span>.
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Generating your customer invoice documents using Oracle Analytics
+                    Publisher templates by running the <span class="bold">pin_inv_doc_gen</span> utility through a
+                    brm-apps job. See <span class="q">"<a href="running-applications-utilities-outside-pods.html#GUID-A9A0DC98-8FC3-4809-9EF4-F5395F889DD1">Running Applications and Utilities through brm-apps Jobs</a>"</span>.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

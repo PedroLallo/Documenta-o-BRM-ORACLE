@@ -1,0 +1,707 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Managing Deposits">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-2AF89C9F-3EE1-47D8-8CC8-60A8F063299F">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <title>Managing Deposits</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Managing Customers">
+      <meta property="og:description" content>
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Managing Customers">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="managing-customers.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:53:27-07:00">
+      <meta name="dcterms.title" content="Managing Customers">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86243-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="managing-customer-deposits.html" title="Previous" type="text/html">
+      <link rel="next" href="managing-customer-groups.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="MANAGING-CUSTOMERS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Managing Deposits","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="managing-customer-deposits.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="managing-customer-groups.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-2AF89C9F-3EE1-47D8-8CC8-60A8F063299F" name="GUID-2AF89C9F-3EE1-47D8-8CC8-60A8F063299F"></a>
+         
+         <h2 id="BRMCU-GUID-2AF89C9F-3EE1-47D8-8CC8-60A8F063299F" class="sect2"><span class="enumeration_chapter">19 </span>Managing Deposits
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to manage your customers’ deposits in Oracle Communications Billing and
+      Revenue Management (BRM).</p>
+               <p> Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="managing-deposits1.html#GUID-73671B7F-87CE-4173-AE8C-B3EB68F6F679">About Deposits</a></li>
+                  <li><a href="managing-deposits1.html#GUID-A0A0A3E5-EB09-47C5-8180-BED5558BE7F4">Updating Deposits</a></li>
+                  <li><a href="managing-deposits1.html#GUID-82C6BECB-D1A3-44FE-9AC5-EF23B54633D6">Setting up Your System to Support Deposits</a></li>
+                  <li><a href="managing-deposits1.html#GUID-41E0B70E-68B6-4362-BD87-3C5E16C2F198">Customizing Deposit Management</a></li>
+                  <li><a href="managing-deposits1.html#GUID-3228330C-C51A-4E98-A1F8-ECEFB0D4647A">Specifying the Minimum Deposit Amount to Refund</a></li>
+                  <li><a href="managing-deposits1.html#GUID-BAE78E15-F570-4E05-ADA5-BDF0B62ADEA6">Specifying the Minimum Days to Refund after Account Closure</a></li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-73671B7F-87CE-4173-AE8C-B3EB68F6F679" name="GUID-73671B7F-87CE-4173-AE8C-B3EB68F6F679"></a><h3 id="BRMCU-GUID-73671B7F-87CE-4173-AE8C-B3EB68F6F679" class="sect3">About Deposits</h3>
+               <div>
+                  <p>Deposits are security amounts you can collect from customers to help avoid
+      credit risks.</p>
+                  <p>For example, you might want a customer deposit option for plans that include a
+      modem or other equipment, or for international roaming plans. </p>
+               </div>
+               <div class="sect3"><a id="GUID-CF51733A-3ED0-4D78-8207-CA8CD6164F92" name="GUID-CF51733A-3ED0-4D78-8207-CA8CD6164F92"></a><h4 id="BRMCU-GUID-CF51733A-3ED0-4D78-8207-CA8CD6164F92" class="sect4">About Configuring Deposits</h4>
+                  <div>
+                     <p>Using Oracle Communications Billing Care, you create deposit specification
+      profiles and deposit specifications that define rules and properties for deposits you create
+      for customers. A specification includes a specification profile. An individual customer
+      deposit includes a specification.</p>
+                     <p>Each specification includes a single specification profile, but you can use the
+      same profile with multiple specifications. You can use the same specification for any number
+      of customer deposits. </p>
+                     <p>Deposit specification profiles define the common business rules for the deposits
+      in your organization, including:</p>
+                     <ul style="list-style-type: disc;" id="GUID-CF51733A-3ED0-4D78-8207-CA8CD6164F92__UL_VQK_GZR_LSB">
+                        <li>
+                           
+                           <p><span class="bold">Validity end date:</span> The date after which the deposit specification
+          profile is no longer available for creating new deposit specifications. The profile
+          doesn't expire for specifications already using it. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Release type:</span> The default for releasing a deposit to the customer
+          after its validity expires. The options are prepayment and refund.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Refunds:</span> If refunds are allowed, if they need approval, and if there
+          are associated fees.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Transfers: </span>Ability to transfer a deposit amount between the
+          accounts.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Overrides:</span> Whether CSRs can override the configured charge at the
+          time of purchase.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Exemptibility:</span> If CSRs can waive the deposit.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Interest:</span> If the deposit accrues interest, and the details of the
+          interest amount and how it's calculated.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p>Deposit specifications define the charging and billing behavior for deposits,
+      including:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p><span class="bold">Type:</span> Whether the specification is for accounts, devices, packages, or
+          services.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Charge offer:</span> A charge offer with the purchase deposit event that determines the
+          charge for deposits.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Validity end date:</span> The date after which the deposit specification is
+          no longer available for creating deposits. 
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Billing:</span> Whether the deposit is billed immediately or with the next
+          bill.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Credit limit:</span> Whether to enable increasing a customer's credit limit
+          on the deposit amount. 
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p>When creating the deposit specification, you can save it as a draft. You can
+      modify or delete draft specifications. A specification needs to be in active status before you
+      can use it to create deposits, and you can't modify or delete active specifications. After a
+      specification's end date is past, its status is expired.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-83386484-8DA2-41F5-B0F2-E53C2EF28AF3" name="GUID-83386484-8DA2-41F5-B0F2-E53C2EF28AF3"></a><h4 id="BRMCU-GUID-83386484-8DA2-41F5-B0F2-E53C2EF28AF3" class="sect4">About Creating and Managing Customer
+      Deposits</h4>
+                  <div>
+                     <p>Use Billing Care or a custom client application calling BRM deposit opcodes to
+         work with customer deposits. For more information, see: </p>
+                     <ul style="list-style-type: disc;" id="GUID-83386484-8DA2-41F5-B0F2-E53C2EF28AF3__UL_GMF_L15_LSB">
+                        <li><span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/managing-customers&amp;id=CCOHL-GUID-11428FE7-7882-4C4B-B1A5-3B8FFA7AE013" target="_blank">Deposits</a>"</span> in <span class="italic">Billing Care
+               Online Help</span></li>
+                        <li><span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/managing-customers&amp;id=BRMOP-GUID-6A9D861D-1EB8-4736-B163-8816D044A4E9" target="_blank">Deposit Opcode Workflows</a>"</span> in
+               <span class="italic">BRM Opcode Guide</span></li>
+                     </ul>
+                     <p>To create deposits, you need a package or bundle containing a charge offer
+         that has a purchase deposit event mapped to the charging rule of the deposit. Customers
+         then purchase the package, bundle, or device with the deposit charge offer.</p>
+                     <p>For example, a package or bundle includes a $50 per month connection fee, an
+         iPhone, and a $500 security deposit. After the package is purchased, BRM charges the $50
+         connection fee and the $500 deposit.</p>
+                     <p>If you use a custom client application instead of Billing Care, call the
+         PCM_OP_DEPOSIT_PURCHASE_DEPOSIT opcode to purchase the deposit and charge the customer.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-36ADC74F-AED8-4B29-8A20-2DD01D209993" name="GUID-36ADC74F-AED8-4B29-8A20-2DD01D209993"></a><h4 id="BRMCU-GUID-36ADC74F-AED8-4B29-8A20-2DD01D209993" class="sect4">About Deposit Payments</h4>
+                  <div>
+                     <p>Customers can pay for deposits in the following ways:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p>Pay all or part of the deposit amount immediately.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Pay the amount with the next billing cycle. In this case, the entire deposit
+          amount is billed with other charges in the next bill on the customer’s next billing day. A
+          customer pays the bill as part of their regular bill payment.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Pay with an advance payment. If a customer already has a payment credit in
+          the account from a previous overpayment, they can use that to pay for the deposit.</p>
+                           
+                        </li>
+                     </ul>
+                     <p>Customers can also use a combination of these methods. For example, they can pay
+      a $50 deposit from a $30 advanced payment and a $20 credit card payment.</p>
+                     <p>After purchasing the deposit, payments can be made for an already purchased but
+      partially paid deposit, using standard BRM payment functionality.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-709EFD89-A4FD-4CD2-A2D1-3C618C4FAE61" name="GUID-709EFD89-A4FD-4CD2-A2D1-3C618C4FAE61"></a><h4 id="BRMCU-GUID-709EFD89-A4FD-4CD2-A2D1-3C618C4FAE61" class="sect4">About Deposit Reversals</h4>
+                  <div>
+                     <p>If a deposit is purchased by mistake, you can reverse the deposit amount in
+      Billing Care or by using the PCM_OP_DEPOSIT_REVERSE_DEPOSIT opcode.</p>
+                     <p>After the deposit is reversed, the charge is negated with a credit of an equal
+      amount. If any payment is made towards the deposit, the payments are available as credit.
+      Customers can use the credit to pay other charges or you can refund it.</p>
+                     <div class="infoboxnote" id="GUID-709EFD89-A4FD-4CD2-A2D1-3C618C4FAE61__GUID-CF311199-C6D6-464D-BE56-3DE5D0B5E707">
+                        <p class="notep1">Note:</p> Ensure that the deposit is
+      reversed as soon as possible after it is created or purchased. You can't reverse transactions
+      after releasing or transferring a deposit, or after interest is calculated. 
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-7D2F8F6D-3BB3-421D-9B38-5218DFED174A" name="GUID-7D2F8F6D-3BB3-421D-9B38-5218DFED174A"></a><h4 id="BRMCU-GUID-7D2F8F6D-3BB3-421D-9B38-5218DFED174A" class="sect4">About Interest Calculations</h4>
+                  <div>
+                     <p>BRM calculates deposit interest according to the rules set in deposit
+      specification profiles. Deposits can use one of three types of interest calculations:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p><span class="bold">Simple:</span> The interest is calculated on the principal deposit
+          amount.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Compound:</span> The interest is calculated on the principal deposit amount
+          plus the already accumulated interest.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Absolute:</span> The interest is a specified amount instead of a
+          percentage.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p>In deposit specification profiles, you set a percentage or amount, how often
+      interest is calculated, whether to calculate interest on partial payments, and optionally a
+      G/L ID for tracking interest payments.</p>
+                     <p>You can calculate interest using the <span class="bold">pin_deposit_calc_interest</span> MTA
+      application in the billing job. This utility calls the PCM_OP_DEPOSIT_ADD_INTEREST opcode to
+      calculate interest.
+                     </p>
+                     <div class="infoboxnote" id="GUID-7D2F8F6D-3BB3-421D-9B38-5218DFED174A__GUID-839567BC-5DC2-442D-9B0F-64C48E12FFD6">
+                        <p class="notep1">Note:</p> When you release or transfer
+      part or all of a deposit, interest is calculated on the released or transferred amount.
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-415E6D22-E928-4836-97DA-0D8D0114CEFA" name="GUID-415E6D22-E928-4836-97DA-0D8D0114CEFA"></a><h4 id="BRMCU-GUID-415E6D22-E928-4836-97DA-0D8D0114CEFA" class="sect4">About Transferring Deposits</h4>
+                  <div>
+                     <p>You can transfer a customer’s deposit amount from one service or account to
+         another service or account. You can do this using Billing Care or the
+         PCM_OP_TRANSFER_DEPOSIT opcode. When the transfer happens, BRM closes the deposit from
+         which the amount is transferred and creates a new deposit.</p>
+                     <p>For example, a customer purchases a plan or service. After a few months, you
+         cancel the service and give the customer the option to either transfer the deposit amount
+         to pay for another service under the same account or transfer the amount to another
+         account, maybe to a friend or family member.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-21284A19-1266-4DAC-8085-A6A82FE882E7" name="GUID-21284A19-1266-4DAC-8085-A6A82FE882E7"></a><h4 id="BRMCU-GUID-21284A19-1266-4DAC-8085-A6A82FE882E7" class="sect4">About Transferring Multiple Deposits
+      Simultaneously</h4>
+                  <div>
+                     <p>You can transfer multiple deposits simultaneously to other accounts or
+         services. For example, if a service has been stopped, multiple customers subscribing to
+         that service might want to transfer their deposit amount to another service.</p>
+                     <p>This type of transfer is called a bulk transfer and runs as a batch job from
+         the command line. The batch file for the bulk transfer defines the purchased deposits
+         involved in the transfer. The file is in CSV format and is typically supplied by an
+         external source program. Bulk transfers use the BRM multithreaded application (MTA)
+         framework to process the batch file and perform the transfers defined in this file for each
+         listed deposit. For information on the MTA framework, see "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/managing-customers&amp;id=BRMDR-GUID-4B40127D-FF57-45C9-B846-DB5066531AF2" target="_blank">About the BRM MTA Framework</a>" in <span class="italic">BRM Developer's
+            Guide</span>. 
+                     </p>
+                     <p>When BRM processes a bulk transfer, it performs each transfer as a separate
+         transaction. Therefore, there is no need to roll back the successful transfers if some
+         transfers fail. BRM reports any deposit transfers that failed the bulk transfer in a log
+         file so that you can examine them and correct the problem.</p>
+                  </div>
+                  <div class="sect4"><a id="GUID-5010AB04-0DF8-47DC-9663-8B7A781B95DD" name="GUID-5010AB04-0DF8-47DC-9663-8B7A781B95DD"></a><h5 id="BRMCU-GUID-5010AB04-0DF8-47DC-9663-8B7A781B95DD" class="sect5">About CSV Files for Bulk Deposit
+    Transfers</h5>
+                     <div>
+                        <p>For a bulk transfer, you generate a CSV file that lists each deposit being
+      transferred. BRM creates an input flist for each transfer in the CSV file.</p>
+                        <p>Create a standard CSV file with commas as field delimiters, line breaks as record
+      delimiters, and no blank lines. Use the following format for each record:</p>
+                        <p>
+                           <span class="italic">purchased_deposit_POID, target_account_POID, target_billinfo_POID, target_service_POID,
+        transfer_amount</span>
+                           
+                        </p>
+                        <p>In this record:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              
+                              <p>These fields are required: <span class="italic">purchased_deposit_POID</span>,
+            <span class="italic">target_account_POID</span> or <span class="italic">target_service_POID,</span> and <span class="italic">transfer_amount</span>.
+          Make sure to include a comma for each omitted field.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If you omit <span class="italic">target_billinfo_POID</span>, BRM transfers the deposit to the
+          account.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        <p>This is an example of records from a CSV file for bulk transfers:</p><pre class="oac_no_warn" dir="ltr">0.0.0.1 /purchased_deposit 1702640 0, 0.0.0.1 /account 1720950 0, 0.0.0.1/billinfo 1724022 0, 0.0.0.1 /service 1727894 0, 1500</pre><pre class="oac_no_warn" dir="ltr">0.0.0.1 /purchased_deposit 1726823 0, 0.0.0.1 /account 17355482 0, 0.0.0.1 /billinfo 1732794 0, 0.0.0.1 /service 1724901 0, 10000</pre><p>The first record in this example shows a transfer of 1500 to the target
+      account.</p>
+                        <p>Check the CSV file you create for format problems and spurious blank lines.</p>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-D9117E3B-2DE6-4162-95BE-5063B0963057" name="GUID-D9117E3B-2DE6-4162-95BE-5063B0963057"></a><h5 id="BRMCU-GUID-D9117E3B-2DE6-4162-95BE-5063B0963057" class="sect5">Running a Bulk Deposit Transfer</h5>
+                     <div>
+                        <p>To do a bulk deposit transfer, run the <span class="bold">pin_deposit_transfer_deposit</span>
+      utility with the CSV file you created.
+                        </p>
+                        <div class="infoboxnote" id="GUID-D9117E3B-2DE6-4162-95BE-5063B0963057__GUID-77BD0C39-2BF3-4B3F-AB12-914DFDDA16E1">
+                           <p class="notep1">Note:</p>To connect to the BRM
+      database, <span class="bold">pin_deposit_transfer_deposit</span> needs a configuration file in the
+        <span class="italic">BRM_home</span><span class="bold">/apps/pin_deposits/pin_deposit_transfer_deposit</span> directory. Run
+        <span class="bold">pin_deposit_transfer_deposit</span> from this directory.
+                        </div>
+                        <ol>
+                           <li>
+                              
+                              <p>Run the following command:</p>
+                              <pre class="oac_no_warn" dir="ltr"> <span class="bold">pin_deposit_transfer_deposit -f</span> <span class="italic">input_file</span><span class="bold">.csv</span> </pre>
+                              <p>If the CSV file is not in your working directory, use the full path to the
+          file.</p>
+                              <pre class="oac_no_warn" dir="ltr"> <span class="bold">pin_deposit_transfer_deposit -f /files/bulk_transfer/</span><span class="italic">input_file</span><span class="bold">.csv</span> </pre>
+                              </li>
+                           <li>
+                              
+                              <p>Check the
+            ${PIN_LOG_DIR}<span class="bold">/pin_deposits/pin_deposit_transfer_deposit.pinlog</span> file for any
+          failed transfers.
+                              </p>
+                              
+                              <p>The bulk deposit transfer application generates an intermediate file in
+          flist format. The default name of this file is <span class="bold">pin_mta_search.flist</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-521F6068-554D-4EB9-8FA5-0F124D0A98CC" name="GUID-521F6068-554D-4EB9-8FA5-0F124D0A98CC"></a><h4 id="BRMCU-GUID-521F6068-554D-4EB9-8FA5-0F124D0A98CC" class="sect4">About Releasing Deposits</h4>
+                  <div>
+                     <p>If a service is canceled or the deposit is about to reach the end of its
+      validity period, the subscriber can get back the deposit amount. You set this up in deposit
+      specification profiles, using Billing Care or the PCM_OP_RELEASE_DEPOSIT opcode.</p>
+                     <p>You can release deposits in one of the following ways:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p><span class="bold">Convert to prepayments: </span>All or part of the deposit pays other billed
+          charges. Customers can use any extra amount to pay off future billed charges.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Refunds: </span>You refund the deposit to customers using standard payment
+          methods. If the deposit specification is configured to require a refund review, then the
+          refund request must be approved before you can issue it. You can use Billing Care or the
+          PCM_OP_DEPOSIT_UPDATE_REFUND_REQUEST opcode to approve or reject a refund request.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p><span class="bold">Zeroize: </span>You can release the customer deposit if you need to settle a
+          customer's account balance. For example, when a service is disconnected, the customer
+          might want to close the account and settle the account balance. When this happens, the
+          entire deposit amount is refunded to the subscriber after settling any billed and unbilled
+          balances. The account balance then becomes zero.
+                           </p>
+                           
+                           <p>This method is not available in Billing Care.</p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-C2A80149-3DA7-4DA5-B9D4-79C04D8D69AB" name="GUID-C2A80149-3DA7-4DA5-B9D4-79C04D8D69AB"></a><h4 id="BRMCU-GUID-C2A80149-3DA7-4DA5-B9D4-79C04D8D69AB" class="sect4">About Refunding Deposits</h4>
+                  <div>
+                     <p>BRM refunds deposits based on their configurations and release types.</p>
+                     <p>Before refunding the deposit amount, validations are performed and, if
+         required, an authorized person approves the refund request after reviewing it.</p>
+                     <p>If any deposits have refund handling fees, the transaction is recorded to the
+         G/L ID, a charge is applied on the deposit, the refund fee is deducted from the deposit
+         amount, and the remaining amount is refunded to the customer.</p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-5E2C95BA-2AF9-4083-87E4-5ED590832161" name="GUID-5E2C95BA-2AF9-4083-87E4-5ED590832161"></a><h4 id="BRMCU-GUID-5E2C95BA-2AF9-4083-87E4-5ED590832161" class="sect4">About the Deposit Utilities</h4>
+                  <div>
+                     <p>The deposit utilities perform the following actions:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p>
+                              <span class="bold">pin_deposit_calc_interest</span>: Finds the purchased deposits for which interest must be
+          calculated, then calculates the interest amount based on the specified interest type and
+          frequency.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>
+                              <span class="bold">pin_deposit_transfer_deposit</span>: Transfers the deposit balance to a specified account
+          or service.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>
+                              <span class="bold">pin_deposit_release_purchased_deposit</span>: Searches purchased deposits whose end date
+          is less than the current system date and releases the deposit amount based on the release
+          type.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <p>See "<a href="customer-management-utilities1.html#GUID-443B567E-EB20-4C5B-B027-88AC8D50F7D6" title="Learn about the Oracle Communications Billing and Revenue Management (BRM) customer management utilities.">Customer Management Utilities</a>".
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A0A0A3E5-EB09-47C5-8180-BED5558BE7F4" name="GUID-A0A0A3E5-EB09-47C5-8180-BED5558BE7F4"></a><h3 id="BRMCU-GUID-A0A0A3E5-EB09-47C5-8180-BED5558BE7F4" class="sect3">Updating Deposits</h3>
+               <div>
+                  <p>You can update the following in an existing deposit:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p><span class="bold">Validity:</span> For example, you can change the validity period from 6
+          months to 3 months by changing the end date.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Release type:</span> For example, you can change the release type from
+          prepayment to refund.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>You can update using Billing Care or the PCM_OP_DEPOSIT_UPDATE_DEPOSIT
+      opcode.</p>
+                  <p>You can also use PCM_OP_DEPOSIT_UPDATE_DEPOSIT to update the deposit amount. If
+      the deposit amount needs to be increased or decreased, the system reverses the old deposit and
+      purchases a new deposit with the new amount. Any payment collected for the old deposit is
+      allocated to the new deposit. If the new deposit amount is larger and the previous payment
+      insufficient, you collect an additional payment. See "<a href="managing-deposits1.html#GUID-36ADC74F-AED8-4B29-8A20-2DD01D209993">About Deposit Payments</a>". 
+                  </p>
+                  <p>You can't update the amount in Billing Care. </p>
+                  <p>Any additional deposit amount that remains after allocation is refunded to the
+      customer or allocated against any other billed charges through standard BRM business
+      processes.</p>
+                  <div class="infoboxnote" id="GUID-A0A0A3E5-EB09-47C5-8180-BED5558BE7F4__GUID-CB6EAC1F-900E-44E0-9184-2D5F6D06CB68">
+                     <p class="notep1">Note:</p>Ensure that the deposit is
+      updated as soon as possible after it is created or purchased. No transactions can be reversed
+      after a deposit is released or transferred or if the interest is calculated. This can also
+      cause bad debt to the service providers.
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-82C6BECB-D1A3-44FE-9AC5-EF23B54633D6" name="GUID-82C6BECB-D1A3-44FE-9AC5-EF23B54633D6"></a><h3 id="BRMCU-GUID-82C6BECB-D1A3-44FE-9AC5-EF23B54633D6" class="sect3">Setting up Your System to Support
+    Deposits</h3>
+               <div>
+                  <p>To set up BRM to support deposits, do the following:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Create deposit specification profiles, deposit specifications, and deposits
+          in Billing Care or your third-party tool. See "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/managing-customers&amp;id=CCOHL-GUID-11428FE7-7882-4C4B-B1A5-3B8FFA7AE013" target="_blank">Deposits</a>" in <span class="italic">Billing Care Online Help</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Create nightly cron jobs to run the following utilities:</p>
+                        
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              
+                              <p><span class="bold">pin_deposit_release_purchased_deposit</span>. See "<a href="managing-deposits1.html#GUID-521F6068-554D-4EB9-8FA5-0F124D0A98CC">About Releasing Deposits</a>".
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">pin_deposit_calc_interest</span>. See "<a href="managing-deposits1.html#GUID-7D2F8F6D-3BB3-421D-9B38-5218DFED174A">About Interest Calculations</a>".
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">pin_deposit_transfer_deposit</span>. See "<a href="managing-deposits1.html#GUID-415E6D22-E928-4836-97DA-0D8D0114CEFA">About Transferring Deposits</a>".
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Customize the deposit process as needed by using the deposit policy opcodes.
+          See "<a href="managing-deposits1.html#GUID-41E0B70E-68B6-4362-BD87-3C5E16C2F198">Customizing Deposit Management</a>".
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-41E0B70E-68B6-4362-BD87-3C5E16C2F198" name="GUID-41E0B70E-68B6-4362-BD87-3C5E16C2F198"></a><h3 id="BRMCU-GUID-41E0B70E-68B6-4362-BD87-3C5E16C2F198" class="sect3">Customizing Deposit Management</h3>
+               <div>
+                  <p>You can customize deposit management with policy opcodes in these ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p>Validate and implement deposit specification profile information by using
+          the PCM_OP_DEPOSIT_POL_VALID_SPECIFICATION_PROFILE policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement deposit specification information by using the
+          PCM_OP_DEPOSIT_POL_VALID_SPECIFICATION policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while purchasing a deposit by using
+          the PCM_OP_DEPOSIT_POL_VALID_PURCHASE_DEPOSIT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while updating a deposit by using
+          the PCM_OP_DEPOSIT_POL_VALID_UPDATE_DEPOSIT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while collecting the deposit
+          payments by using the PCM_OP_DEPOSIT_POL_VALID_COLLECT_PAYMENT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while reversing the deposit by
+          using the PCM_OP_DEPOSIT_POL_VALID_REVERSE_DEPOSIT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while releasing the deposit by
+          using the PCM_OP_DEPOSIT_POL_VALID_RELEASE_DEPOSIT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while transferring the deposit by
+          using the PCM_OP_DEPOSIT_POL_VALID_TRANSFER_DEPOSIT policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Modify the effective date for calculating interest for the purchased deposit
+          by using the PCM_OP_DEPOSIT_POL_PRE_ADD_INTEREST policy opcode. Modify the calculated
+          interest amount and interest period as needed with the
+          PCM_OP_DEPOSIT_POL_POST_ADD_INTEREST policy opcode.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Validate and implement any customizations while requesting a refund of the
+          deposit amount by using the PCM_OP_DEPOSIT_POL_VALID_REFUND_REQUEST policy opcode.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>For more information, see "<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/managing-customers&amp;id=BRMOP-GUID-6A9D861D-1EB8-4736-B163-8816D044A4E9" target="_blank">Deposit Opcode Workflows</a>" in <span class="italic">BRM Opcode Guide</span>.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-3228330C-C51A-4E98-A1F8-ECEFB0D4647A" name="GUID-3228330C-C51A-4E98-A1F8-ECEFB0D4647A"></a><h3 id="BRMCU-GUID-3228330C-C51A-4E98-A1F8-ECEFB0D4647A" class="sect3">Specifying the Minimum Deposit Amount to
+    Refund</h3>
+               <div>
+                  <p>You can specify the minimum amount to provide as a refund. The deposit refund
+      action validates the configuration if an amount is greater than the amount you specified.</p>
+                  <p>The minimum value is expressed in terms of the account currency. By default, the
+      minimum amount is 0.</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Open the CM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>) in a
+          text editor.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Change the value of the <span class="bold">MinimumRefundValue</span> entry. For example, to
+          process refund items only for amounts greater than 0:
+                        </p>
+                        <pre class="oac_no_warn" dir="ltr">- fm_deposit_pol MinimumRefundValue <span class="bold">10.00</span> </pre>
+                        </li>
+                     <li>
+                        
+                        <p>Save the file.</p>
+                        
+                     </li>
+                  </ol>
+                  <p>You do not need to restart the CM to enable this entry.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-BAE78E15-F570-4E05-ADA5-BDF0B62ADEA6" name="GUID-BAE78E15-F570-4E05-ADA5-BDF0B62ADEA6"></a><h3 id="BRMCU-GUID-BAE78E15-F570-4E05-ADA5-BDF0B62ADEA6" class="sect3">Specifying the Minimum Days to Refund after
+    Account Closure</h3>
+               <div>
+                  <p>You can specify the minimum number of days to refund a deposit after closing an
+      account or service. The deposit refund action validates the configuration days. The refund
+      request will be raised only if the current date is less than the number of days of the account
+      or service termination date.</p>
+                  <p>The minimum value is expressed in terms of days. By default, the minimum number
+      of days is 0.</p>
+                  <ol>
+                     <li>
+                        
+                        <p>Open the CM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>) in a
+          text editor.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Change the value of the <span class="bold">RefundMechanismStartDays</span> entry. For example,
+          to process the refund items only 3 days after the service closure date:
+                        </p>
+                        <pre class="oac_no_warn" id="GUID-BAE78E15-F570-4E05-ADA5-BDF0B62ADEA6__PRE_DW1_DBF_JSB" dir="ltr">- fm_deposit_pol RefundMechanismStartDays <span class="bold">3</span> </pre>
+                        </li>
+                     <li>
+                        
+                        <p>Save the file.</p>
+                        
+                     </li>
+                  </ol>
+                  <p>You do not need to restart the CM to enable this entry.</p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

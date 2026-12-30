@@ -1,0 +1,1465 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Connecting ECE to a Diameter Client">
+      <meta name="abstract" content="You can set up network integration for online charging by using the Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.">
+      <meta name="description" content="You can set up network integration for online charging by using the Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-DC9457FF-57B6-485C-AE56-E8B6DCEE8BB5">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="You can set up network integration for online charging by using the Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.">
+      <meta name="description" content="You can set up network integration for online charging by using the Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.">
+      <title>Connecting ECE to a Diameter Client</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="ECE Implementing Charging">
+      <meta property="og:description" content="You can set up network integration for online charging by using the Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="ECE Implementing Charging">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="ece-implementing-charging.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:50:20-07:00">
+      <meta name="dcterms.title" content="ECE Implementing Charging">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86247-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="generating-cdrs-external-systems.html" title="Previous" type="text/html">
+      <link rel="next" href="connecting-ece-radius-client1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="CHARGING">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Connecting ECE to a Diameter Client","description":"You can set up network integration for online charging by using the Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="generating-cdrs-external-systems.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="connecting-ece-radius-client1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-DC9457FF-57B6-485C-AE56-E8B6DCEE8BB5" name="GUID-DC9457FF-57B6-485C-AE56-E8B6DCEE8BB5"></a><a id="BRMCH631"></a><a id="BRMCH631"></a>
+         
+         <h2 id="BRMCH-GUID-DC9457FF-57B6-485C-AE56-E8B6DCEE8BB5" class="sect2"><span class="enumeration_chapter">20 </span>Connecting ECE to a Diameter Client
+         </h2>
+         <div class="ind">
+            <div>
+               <p>You can set up network integration for online charging by using the
+        Oracle Communications Elastic Charging Engine (ECE) Diameter Gateway.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-67461B7E-F29E-4967-92A8-828A8609768A">Overview of Network Integration Using Diameter Gateway</a></p>
+                  </li>
+                  <li>
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-0261F10E-C06D-47C0-9FE1-50E9516591E6">Network Integration for Sp and Sy Interface (Policy) Requests</a></p>
+                  </li>
+                  <li>
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-B815F2AF-725F-40EB-8116-5F00FF90A889">Network Integration for Gy Interface Requests</a></p>
+                  </li>
+                  <li>
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-AEA247B0-09E7-4039-AF8D-3F2430A1FE16">Adding Custom AVPs for Usage Requests</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-83138861-B987-4D32-8528-EA43B64B06C4">Using Incremental or Cumulative Accounting for Usage Requests</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-D01193E4-DDAC-4119-B469-C939459E7DED">Configuring WebLogic Queues for Notifications</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29">Configuring ECE for Apache Kafka</a></p>
+                     
+                  </li>
+                  <li>
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-3BFE088B-5E00-42C6-A364-9CD401BAD823">Handling Requests When Charging Servers Are Unavailable</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4">Recording Failed ECE Usage Requests</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="connecting-ece-diameter-client1.html#GUID-ECCFEFD2-2968-450C-83E5-28BFF4D8420C">Including Loan Sub-Balance in Balance Queries</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMCH632"></a><a id="BRMCH632"></a><div class="props_rev_3"><a id="GUID-67461B7E-F29E-4967-92A8-828A8609768A" name="GUID-67461B7E-F29E-4967-92A8-828A8609768A"></a><h3 id="BRMCH-GUID-67461B7E-F29E-4967-92A8-828A8609768A" class="sect3">Overview of Network Integration Using Diameter Gateway</h3>
+               <div>
+                  <p>The following steps summarize how to set up network integration for online charging using Diameter Gateway, which enables Diameter Gateway to do the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Receive Gy, Sp, and Sy Diameter requests from Diameter clients and translate them into ECE requests.</p>
+                     </li>
+                     <li>
+                        <p>Submit ECE requests to ECE charging servers for credit-control processing. </p>
+                     </li>
+                     <li>
+                        <p>Receive ECE request responses and translate them into respective Gy, Sp, and Sy Diameter message responses.</p>
+                     </li>
+                     <li>
+                        <p>Send Diameter message responses to Diameter clients.</p>
+                     </li>
+                     <li>
+                        <p>Consume notifications from the ECE Notification queue or topic, create Diameter
+                    notification messages from them, and send the notification messages to the
+                    appropriate Diameter clients.</p>
+                     </li>
+                  </ul>
+                  <p>For information about conformance with industry standards, see <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=BRMDP-GUID-2FF0C659-F4C5-4253-8E3B-9FEFBB8B889E" target="_blank">ECE Diameter Gateway Protocol Implementation Conformance
+                    Statement</a></span>.
+                  </p>
+                  <p>To implement Diameter Gateway:</p>
+                  <ol>
+                     <li>
+                        
+                        <p>When you install ECE, do this: </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-67461B7E-F29E-4967-92A8-828A8609768A__UL_VZ2_2LV_KLB">
+                           <li>
+                              
+                              <p>Add Diameter Gateway node instances required for your topology and
+                            configure each instance.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If you are using Oracle WebLogic for notification handling,
+                            specify to create WebLogic queues and enter the details for your ECE
+                            Notification queue and Suspense queue.  </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If you are using Apache Kafka for notification handling,
+                            specify to create Kafka topics and enter the details for your ECE
+                            Notification topic, Suspense topic, ECE failure topic, and ECE overage
+                            topic.</p>
+                              
+                              <div class="infoboxnote" id="GUID-67461B7E-F29E-4967-92A8-828A8609768A__GUID-F81F35B0-3C8F-4A00-B202-B060E6A25039">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>Systems that support 5G networks must use Apache Kafka for
+                                notification handling.</p>
+                                 
+                              </div>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=ECEIN-GUID-8EE6EA07-1701-4E63-A6BF-C79BD015D1FD" target="_blank">Installing Elastic Charging
+                        Engine</a>"</span> in <span class="italic">Elastic Charging Engine Installation Guide</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>During the ECE postinstallation process, do this:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-67461B7E-F29E-4967-92A8-828A8609768A__UL_K5K_KCC_LLB">
+                           <li>If you are using Oracle WebLogic for notification handling, run the
+                            <span class="bold">post_Install.pl</span> script to create your ECE Notification queue and
+                        Suspense queue. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=ECEIN-GUID-E8121394-A5FE-479D-B2EE-17F7C56F988E" target="_blank">Creating WebLogic JMS Queues for
+                                BRM</a>"</span> in <span class="italic">Elastic Charging Engine Installation
+                        Guide</span>.
+                           </li>
+                           <li>
+                              
+                              <p>If you are using Apache Kafka for notification handling, run
+                            the <span class="bold">kafka_post_install.sh</span> script to create your ECE Notification
+                            topic and Suspense topic. Then, run the <span class="bold">post_Install.sh</span> script
+                            and choose to create only the Acknowledgment queue. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=ECEIN-GUID-C585EEA3-9DCA-4D9A-87FA-B342A97B33C5" target="_blank">Creating Kafka Topics
+                                    for ECE</a>"</span> and  <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=ECEIN-GUID-E8121394-A5FE-479D-B2EE-17F7C56F988E" target="_blank">Creating WebLogic JMS
+                                    Queues for BRM</a>"</span> in <span class="italic">Elastic Charging Engine
+                                Installation Guide</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        <p>For all of the request types you receive from the network, ensure that your credit
+                    control request (CCR) message formats adhere to the attribute value pair (AVP)
+                    fields that Diameter Gateway supports and requires.</p>
+                     </li>
+                     <li>
+                        <p>For Gy interface Diameter requests, ensure that you have done the following:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Defined any custom service/event mappings in PDC.</p>
+                           </li>
+                           <li>
+                              <p>Edited your mediation specification file and loaded it into ECE.</p>
+                              <p>The mediation specification enables Diameter Gateway to associate each Gy interface Diameter request with its respective usage-request builder.</p>
+                              <p>See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-B815F2AF-725F-40EB-8116-5F00FF90A889">Network Integration for Gy Interface Requests</a>"</span>.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Configure notifications for Diameter Gateway. You can set up Diameter Gateway to
+                    consume notifications from either:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-67461B7E-F29E-4967-92A8-828A8609768A__UL_TWK_S2W_KLB">
+                           <li>
+                              
+                              <p>Oracle WebLogic queues. To use WebLogic queues, see <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-D01193E4-DDAC-4119-B469-C939459E7DED">Configuring WebLogic Queues for Notifications</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Apache Kafka topics. To use Kafka topics, see <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29">Configuring ECE for Apache Kafka</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        
+                        <p>(Optional) Configure ECE to send information about failed usage requests to the
+                    ECE failure topic. See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4">Recording Failed ECE Usage Requests</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>(Optional) Configure ECE to generate CDRs for any prepaid usage overage and send
+                    them to the ECE overage topic. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-9FD42AB4-0775-4669-9454-22B2FE8A51CF">Configuring ECE to Support Prepaid Usage Overage</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Start the Diameter Gateway nodes.</p>
+                        <p>When the Diameter Gateway nodes start, they automatically join the Coherence cluster
+                    gaining access to ECE caches and invocation services that it uses to send
+                    requests to ECE. At start up, the Diameter Gateway instances read from the ECE
+                    Notification queue or topic for notifications.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMCH633"></a><a id="BRMCH633"></a><div class="props_rev_3"><a id="GUID-0261F10E-C06D-47C0-9FE1-50E9516591E6" name="GUID-0261F10E-C06D-47C0-9FE1-50E9516591E6"></a><h3 id="BRMCH-GUID-0261F10E-C06D-47C0-9FE1-50E9516591E6" class="sect3">Network Integration for Sp and Sy Interface (Policy) Requests</h3>
+               <div>
+                  <p>This section provides information about network integration for policy requests using Diameter Gateway.</p>
+                  <p>Given that the technical implementation of Sp has not been defined by the 3GPP standards body, Diameter Gateway uses the Sh interface as the implementation to request and subscribe to policy-related information in the ECE server.</p>
+                  <p>Diameter Gateway retrieves Sp and Sy information from ECE charging servers and sends the information to the Policy and Charging Rule Function (PCRF). </p>
+                  <p>The following Sp (implemented as Sh) and Sy interface policy request types are processed by Diameter Gateway (using the ECE policy-request builders).</p>
+                  <p>Sy:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Spending Limit Report Request (SLR/SLA)</p>
+                     </li>
+                     <li>
+                        <p>Subscribe Notification Request</p>
+                     </li>
+                  </ul>
+                  <p>Sp/Sh:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>User-Data-Request (UDR)</p>
+                     </li>
+                     <li>
+                        <p>Subscribe-Notifications-Request (SNR)</p>
+                     </li>
+                     <li>
+                        <p>Push-Notification-Request (PNR)</p>
+                     </li>
+                  </ul>
+                  <p>Diameter Gateway manages notification subscriptions (when the PCRF subscribes and
+            unsubscribes) for notifications due to Sy- and Sp-related updates.</p>
+                  <p>Diameter Gateway listens for notifications on the ECE (JSM) notification queue (for push notifications from the Elastic Charging Server). For policy-driven charging, when changes occur to policy counters (balances) or to policy-related subscriber preferences associated with charge offers that have an active policy session, ECE charging servers publish asynchronous notifications to the JMS notification queue. Diameter Gateway receives the policy notifications at startup and processes them as follows:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>From spending-limit JMS notifications, Diameter Gateway creates Sy (Spending-Status-Notification-Request (SNR)) messages for all subscribed sessions and routes them to the appropriate Diameter clients.</p>
+                     </li>
+                     <li>
+                        <p>From subscriber-preferences JMS notifications, Diameter Gateway creates Sp/Sh (Push-Notification-Request (PNR)) messages for all subscribed sessions and routes them to the appropriate Diameter clients.</p>
+                     </li>
+                  </ul>
+                  <p>For information about how Diameter Gateway uses the ECE policy management APIs to retrieve Sy-interface and Sp-interface data from the ECE server, see <span class="q">"<a href="configuring-policy-driven-charging2.html#GUID-3A6DC56C-0331-4720-9927-72F7C7A5A83E" title="You can implement policy-driven charging in Oracle Communications Elastic Charging Engine (ECE).">Configuring Policy-Driven Charging</a>"</span>.
+                  </p>
+                  <p>To enable Diameter Gateway to create ECE requests for policy-driven charging, you must configure notifications for Diameter Gateway. See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-D01193E4-DDAC-4119-B469-C939459E7DED">Configuring WebLogic Queues for Notifications</a>"</span>. You can configure alternative Diameter peers for each peer to which a Diameter Gateway instance connects for routing notifications. See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-40A28CD7-2012-4289-A708-2CBD6A8B18EB">Configuring Alternative Diameter Peers for Notifications</a>"</span>.
+                  </p>
+                  <p>Ensure that your policy CCR message formats adhere to the well-known AVP fields of
+            the 3GPP standard for Sh and Sy policy requests.</p>
+               </div>
+            </div><a id="BRMCH634"></a><a id="BRMCH634"></a><div class="props_rev_3"><a id="GUID-B815F2AF-725F-40EB-8116-5F00FF90A889" name="GUID-B815F2AF-725F-40EB-8116-5F00FF90A889"></a><h3 id="BRMCH-GUID-B815F2AF-725F-40EB-8116-5F00FF90A889" class="sect3">Network Integration for Gy Interface Requests</h3>
+               <div>
+                  <p>This section provides information about network integration for Gy interface online charging requests using Diameter Gateway.</p>
+                  <p>The following Gy interface credit-control request types are processed by Diameter Gateway (using ECE usage-request builders):</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Session-based requests</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Initiate</p>
+                           </li>
+                           <li>
+                              <p>Update</p>
+                           </li>
+                           <li>
+                              <p>Terminate</p>
+                           </li>
+                           <li>
+                              <p>Cancel</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Price inquiry</p>
+                     </li>
+                     <li>
+                        <p>Direct debit </p>
+                     </li>
+                     <li>
+                        <p>Refund</p>
+                     </li>
+                  </ul>
+                  <p>For Gy interface credit-control requests, you must do the following for Diameter Gateway to process the requests successfully:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Present Gy interface request types inside of a Multiple-Service Credit Control (MSCC)
+                    group.</p>
+                        <p>MSCC AVPs are part of the CCR and Diameter Gateway expects each Gy interface request
+                    type to be included in the MSCC group, even if the request contains only one
+                    service. Contain the following Gy interface request types in an MSCC group:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>Initiate</p>
+                           </li>
+                           <li>
+                              <p>Update</p>
+                           </li>
+                           <li>
+                              <p>Terminate</p>
+                           </li>
+                           <li>
+                              <p>Cancel</p>
+                           </li>
+                           <li>
+                              <p>Price inquiry</p>
+                           </li>
+                           <li>
+                              <p>Direct debit</p>
+                           </li>
+                           <li>
+                              <p>Refund</p>
+                           </li>
+                        </ul>
+                        <p>For more information about MSCC requests and ECE, see "<a href="configuring-multiple-services-credit-control1.html#GUID-9AF5637C-D4C3-4946-A556-1426F03F881C" title="You can configure Multiple Services Credit Control in Oracle Communications Elastic Charging Engine (ECE).">Configuring Multiple Services Credit Control</a>".
+                        </p>
+                     </li>
+                     <li>
+                        <p>Add network attributes for all event attributes in the event definition that apply to usage-request charging operations.</p>
+                        <p>Diameter Gateway uses the network specification and corresponding network attributes to dynamically populate the event attributes of ECE requests with the CCR AVP data of your incoming Diameter request.</p>
+                        <p>See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-61CA0DC3-7BD1-48B9-A47C-6CBB78B7CBEA">How Diameter Gateway Creates Usage Requests</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Edit your mediation specification file and load your mediation specification into ECE.</p>
+                        <p>The mediation specification enables Diameter Gateway to associate each Gy interface Diameter request with its respective usage-request builder.</p>
+                        <p>See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-28543A67-C193-4924-B8A8-9A2FBE203EF0">Editing the Mediation Specification File</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>Diameter Gateway uses incremental-based accounting behavior when processing usage
+            requests.</p>
+                  <p>Diameter Gateway listens for notifications on the ECE (JSM) notification queue (for push notifications from the Elastic Charging Server). From the ECE reauthorization-request JMS notifications it receives, Diameter Gateway creates Gy RAR messages and sends them to Diameter clients running the applicable active Gy sessions.</p>
+                  <p>The Diameter Gateway uses ECE usage-request builders to create request and response messages for Gy interface request types.</p>
+               </div><a id="BRMCH646"></a><a id="BRMCH646"></a><div class="props_rev_3"><a id="GUID-61CA0DC3-7BD1-48B9-A47C-6CBB78B7CBEA" name="GUID-61CA0DC3-7BD1-48B9-A47C-6CBB78B7CBEA"></a><h4 id="BRMCH-GUID-61CA0DC3-7BD1-48B9-A47C-6CBB78B7CBEA" class="sect4">How Diameter Gateway Creates Usage Requests</h4>
+                  <div>
+                     <p>Diameter Gateway creates usage requests based on the event definitions sent from PDC
+            to ECE. Diameter Gateway includes a usage-request builder for creating usage requests
+            (as well as different builders for building other requests ECE supports, such as balance
+            query requests, top-up requests, and so on). When you start Diameter Gateway nodes, the
+            usage-request builder reads the event definition data and sends requests that adhere to
+            the specifications. See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-3F8BD772-367F-4F1A-AFA3-6DF0F86BA5A0">About Usage Request Fixed Attributes</a>"</span> for more information on the attributes.
+                     </p>
+                     <p>When you perform network enrichment of the event definition for your events in PDC, you add network attributes for all event attributes in the event definition that apply to usage-request charging operations. Diameter Gateway uses the network specification and corresponding network attributes to dynamically populate the event attributes of ECE requests with the CCR AVP data of your incoming Diameter request.</p>
+                     <p>You can have Diameter Gateway dynamically populate some fields using the event
+                                    attribute to network attribute you map in PDC, and you can have
+                                    Diameter Gateway explicitly populate other fields using your own
+                                    custom extension code (for example, when using the Pre-OCS
+                                    extension, you can explicitly populate the ECE payload for
+                                    fields using your Pre-OCS extension mechanism).</p>
+                  </div><a id="BRMCH841"></a><a id="BRMCH841"></a><div class="props_rev_3"><a id="GUID-3F8BD772-367F-4F1A-AFA3-6DF0F86BA5A0" name="GUID-3F8BD772-367F-4F1A-AFA3-6DF0F86BA5A0"></a><h5 id="BRMCH-GUID-3F8BD772-367F-4F1A-AFA3-6DF0F86BA5A0" class="sect5">About Usage Request Fixed Attributes</h5>
+                     <div>
+                        <p>Usage requests contain a set of well known or <span class="italic">fixed attributes</span> that must be provided. Fixed attributes are required fields directly exposed by the UsageRequest interface. Fixed attributes are applicable for all the events in ECE.
+                        </p>
+                        <p>You cannot pass in null for any of the fixed attributes. For non-duration requests, you can pass the same timestamp for both <span class="bold">requestStart</span> and <span class="bold">requestEnd</span>.
+                        </p>
+                        <p>Fixed attributes within a usage request include the following:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">userIdentity</span></p>
+                              <p>The userIdentity attribute is the fixed attribute name representing the public user
+                                                  identity of the person or entity using the product
+                                                  (phone number, email address, and so on). It is a
+                                                  generic way of identifying who is being charged
+                                                  for the usage.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">requestId</span></p>
+                              <p>The requestId is an identifier that uniquely identifies the usage interaction. If
+                                                  the usage is session based, the requestId must be
+                                                  the same across different operation types
+                                                  (Initiate, Update, and Terminate). The requestId
+                                                  is used to locate the active session associated
+                                                  with the charging customer.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">requestStart</span></p>
+                              <p>The requestStart is the time at which the usage started.</p>
+                              <p>For session-based usage requests, ECE observes the requestStart value for Initiate operation-type usage requests.</p>
+                           </li>
+                           <li>
+                              <p><span class="bold">requestEnd</span></p>
+                              <p>The requestEnd is the time at which the usage ended.</p>
+                              <p>If the usage interaction has no duration, such as for event-based charging, the requestStart is equal to the requestEnd.</p>
+                              <div class="infoboxnote" id="GUID-3F8BD772-367F-4F1A-AFA3-6DF0F86BA5A0__GUID-387F7145-CE20-4524-B970-9D0699F3DEEE">
+                                 <p class="notep1">Note:</p>
+                                 <p>If the payload contains a non-null <span class="bold">"DURATION"</span> attribute (either as a top-level attribute or under a Requested Service Units (RSU) and Used Service Units (USU) block, its value will override the value of the <span class="bold">requestEnd</span> attribute.
+                                 </p>
+                              </div>
+                           </li>
+                           <li>
+                              <p><span class="bold">requestMode</span></p>
+                              <p>The requestMode defines the mode of the usage request. Valid values are <span class="bold">OFFLINE
+                    </span>and <span class="bold">ONLINE</span>. For backward compatibility, the default value is
+                        <span class="bold">ONLINE</span>.
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">sequenceNumber</span></p>
+                              <p>The sequenceNumber is the sequential session-centric attribute and is a type of subID you can apply for different types of charging within a session.</p>
+                              <p>You cannot change the name of the fixed attributes.</p>
+                              <p>Usage requests also contain configurable (dynamic) attributes. Configurable attributes are defined in the payload blocks of the event definition (request specification data defined in PDC when you enrich event definitions).</p>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div><a id="BRMCH636"></a><a id="BRMCH636"></a><div class="props_rev_3"><a id="GUID-28543A67-C193-4924-B8A8-9A2FBE203EF0" name="GUID-28543A67-C193-4924-B8A8-9A2FBE203EF0"></a><h4 id="BRMCH-GUID-28543A67-C193-4924-B8A8-9A2FBE203EF0" class="sect4">Editing the Mediation Specification File</h4>
+                  <div>
+                     <p>The mediation specification enables Diameter Gateway to associate each Diameter request with its respective usage-request builder. Diameter Gateway uses the mediation specification to determine which service and event combination applies to an incoming Diameter request, enabling it to select the event definition that applies to the event to be rated.</p>
+                     <p>You configure Diameter Gateway to base its selection of event definitions on any combination of the following AVPs in the request:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Service-Context-Id</p>
+                        </li>
+                        <li>
+                           <p>Service-Identifier</p>
+                        </li>
+                        <li>
+                           <p>Rating-Group</p>
+                        </li>
+                        <li>
+                           <p>Event-Timestamp</p>
+                        </li>
+                     </ul>
+                     <p>From the preceding AVP values, Diameter Gateway derives the following fields, which uniquely identify the event definition to use for building the ECE request:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>ProductType (service)</p>
+                        </li>
+                        <li>
+                           <p>EventType</p>
+                        </li>
+                        <li>
+                           <p>Version</p>
+                        </li>
+                     </ul>
+                     <p>You can configure Diameter Gateway to base its event definition on a custom AVP by using the Diameter Gateway Request-Received extension. You use that extension to modify one of the AVP values in the request so that a different Diameter mediation mapping is produced for a service, event, and version.</p>
+                     <p>To edit the mediation specification:</p>
+                     <ol>
+                        <li>
+                           <p>Create a mediation specification file or edit an existing one.</p>
+                           <p>A sample mediation specification file is available at
+      <span class="italic">ECE_home</span><span class="bold">/sample_data/config_data/specifications/ece_end2end/diameter_mediation.spec</span>.
+                           </p>
+                           <p>It is recommended to create only one mediation specification file to represent your mediation specification. You can have only one mediation specification loaded in the ECE cluster and the last one loaded takes precedence.</p>
+                        </li>
+                        <li>
+                           <p>In the mediation specification file, add a row (in the table) for each event to be rated that specifies the following information:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>Rating-Group AVP</p>
+                                 <p>The Rating-Group AVP value sent in the Diameter message.</p>
+                                 <p>Null is an acceptable value if the field is not expected to be present on the CCR. </p>
+                              </li>
+                              <li>
+                                 <p>Service-Context-Id AVP</p>
+                                 <p>The Service-Context-Id AVP value sent in the Diameter message.</p>
+                                 <p>Null is an acceptable value if the field is not expected to be present on the CCR.</p>
+                              </li>
+                              <li>
+                                 <p>Service-Identifier AVP</p>
+                                 <p>The Service-Identifier AVP value sent in the Diameter message.</p>
+                                 <p>Null is an acceptable value if the field is not expected to be present on the CCR. </p>
+                              </li>
+                              <li>
+                                 <p>ProductType </p>
+                                 <p>The service you have defined for the event.</p>
+                              </li>
+                              <li>
+                                 <p>EventType</p>
+                                 <p>The event definition you have defined for the event.</p>
+                              </li>
+                              <li>
+                                 <p>Version</p>
+                                 <p>The version number of the event definition object that you want to apply to the event.</p>
+                              </li>
+                           </ul>
+                           <p>Define the Service-Identifier, Rating-Group, and Service-Context-Id for each event definition object defined in the mediation table.</p>
+                           <p>For each received Diameter request, Diameter Gateway correlates the Service-Context-Id, Service-Identifier, Rating-Group, and Event-Timestamp AVP values (that you defined in the mediation specification) to the usage-request builder that applies to the event to be rated (for the applicable version, service, and event).</p>
+                        </li>
+                        <li>
+                           <p>(Optional) In the <span class="bold">ValidFrom</span> field of the table, set a future date and time when you want Diameter Gateway to recognize a newly deployed event definition object.
+                           </p>
+                           <p>For example, to have requests processed according to a new specification on April 16, 2015, you would enter:</p><pre class="oac_no_warn" dir="ltr">|   ValidFrom
+ | "2015-04-16T12:01:01"</pre><p>You can also specify a time zone. For example,</p><pre class="oac_no_warn" dir="ltr">|   ValidFrom
+ | "2015-04-16T12:01:01 PST"</pre><p>If a time zone is not sent, then the <span class="bold">ValidFrom</span> field is assumed as UTC.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save the mediation specification file with a <span class="bold">.spec</span> suffix (for example, <span class="bold">diameter_mediation.spec</span>) into the directory where you save your configuration data.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Verify that the directory specified in the
+      <span class="italic">ECE_home</span><span class="bold">/config/management/migration-configuration.xml</span> file is the directory
+     where you save your configuration data.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the <span class="bold">configLoader</span> utility:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">start configLoader</span></pre><p>The utility deploys your mediation specification to the ECE cluster. Any earlier mediation specification that was in the ECE cluster is overwritten.</p>
+                           <p>Any time you deploy a new version of a mediation specification into the repository, Diameter Gateway recreates its in-memory usage-request builder map and begins using the mapping definitions (to send requests that adhere to the specifications) provided that the <span class="bold">validFrom</span> date is reached.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Perform a rolling restart of Diameter Gateway node instances.</p>
+                        </li>
+                        <li>
+                           <p>Load the mediation specification file into the ECE server by using the <span class="bold">configLoader</span> utility. 
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMCH637"></a><a id="BRMCH637"></a><div class="props_rev_3"><a id="GUID-B7FE46B5-F3F4-4348-B4FC-7C0C585482FD" name="GUID-B7FE46B5-F3F4-4348-B4FC-7C0C585482FD"></a><h4 id="BRMCH-GUID-B7FE46B5-F3F4-4348-B4FC-7C0C585482FD" class="sect4">Network Integration for Gy Balance Query Requests</h4>
+                  <div>
+                     <p>This section provides information about network integration for balance query requests using Diameter Gateway.</p>
+                     <p>Diameter Gateway uses custom AVPs for querying for remaining-balance customer data; these Oracle AVPs have an ORA- prefix.</p>
+                     <p>For a balance query, the CC-Request-Type AVP in the CCR must be set to <span class="bold">4</span> (EVENT_REQUEST) and the Requested-Action AVP must be set to <span class="bold">5</span> (which is an undefined value in the 3GPP standard specification).
+                     </p>
+                     <p>For information about the data types for custom balance-query AVP fields, see the
+                <span class="italic">ECE_home</span><span class="bold">/config/diameter/dictionary_main.xml</span> file.
+                     </p>
+                  </div>
+               </div><a id="BRMCH638"></a><a id="BRMCH638"></a><div class="props_rev_3"><a id="GUID-0FB8A4D7-ABE3-4407-9E3F-CC1AB000524D" name="GUID-0FB8A4D7-ABE3-4407-9E3F-CC1AB000524D"></a><h4 id="BRMCH-GUID-0FB8A4D7-ABE3-4407-9E3F-CC1AB000524D" class="sect4">Network Integration for Gy Top-Up Requests</h4>
+                  <div>
+                     <p>This section provides information about network integration for top-up requests using Diameter Gateway.</p>
+                     <p>Diameter Gateway exposes a custom event request for top-up operations that does the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Credits the specified balances, optionally setting valid-from and valid-to dates</p>
+                        </li>
+                        <li>
+                           <p>Optionally extends the validity of existing balances credited by the top-up</p>
+                        </li>
+                        <li>
+                           <p>Return that the top-up succeeded or failed</p>
+                        </li>
+                        <li>
+                           <p>Return updated balance information in the top-up response</p>
+                        </li>
+                     </ul>
+                     <p>Diameter Gateway uses custom AVPs for processing top-up requests; these Oracle AVPs have an ORA- prefix.</p>
+                     <p>For a top-up, the CC-Request-Type AVP in the CCR must be set to <span class="bold">4</span> (EVENT_REQUEST) and the Requested-Action AVP must be set to <span class="bold">4</span> (which is an undefined value in the 3GPP standard specification). 
+                     </p>
+                     <p>Diameter Gateway uses custom AVPs for processing top-up requests; these Oracle AVPs have an ORA- prefix.</p>
+                     <p>For information about the data types for custom top-up-request AVP fields, see the
+                <span class="italic">ECE_home</span><span class="bold">/config/diameter/dictionary_main.xml</span> file.
+                     </p>
+                  </div>
+               </div><a id="BRMCH639"></a><a id="BRMCH639"></a><div class="props_rev_3"><a id="GUID-14E9F877-87DD-48DD-97E3-C0C0F84B6B66" name="GUID-14E9F877-87DD-48DD-97E3-C0C0F84B6B66"></a><h4 id="BRMCH-GUID-14E9F877-87DD-48DD-97E3-C0C0F84B6B66" class="sect4">Sending Multiple-Service Credit Control (MSCC) Requests from Diameter Gateway</h4>
+                  <div>
+                     <p>Diameter Gateway supports MSCC requests in which a Diameter application performs
+            credit control for multiple services within the same session.</p>
+                     <p>Diameter Gateway only supports Multiple-Service Credit Control (MSCC) requests for
+            usage request processing (all usage-request charging operations must be contained in an
+            MSCC group, even if the request contains only a single service).</p>
+                  </div>
+               </div><a id="BRMCH647"></a><a id="BRMCH647"></a><div class="props_rev_3"><a id="GUID-A749E036-854B-4396-ADE5-B90AB5EC3BA7" name="GUID-A749E036-854B-4396-ADE5-B90AB5EC3BA7"></a><h4 id="BRMCH-GUID-A749E036-854B-4396-ADE5-B90AB5EC3BA7" class="sect4">Configuring Subscriber ID Lookups</h4>
+                  <div>
+                     <p>When multiple subscriber ID types come in on the CCR message, not all subscription identifiers may be provisioned for your ECE system. For example, you might have separate online charging systems for handling different subscription services. You can configure Diameter Gateway to look up customer public user identity information based only on the subscription identifier types for which you have provisioned your ECE system.</p>
+                     <p>The possible customer subscription IDs that pertain to various customer services are
+            defined by the Subscription-Id grouped AVP in the CCR message. Multiple subscription
+            identifier types can be provided in the group's Subscription-Id-Type AVP field. The
+            customer may have all of the following subscription identifiers for various networks on
+            which the customer uses services: MSISDN, IMSI, SIP, NAI, and PRIVATE.</p>
+                     <p>For Diameter Gateway to look up customer public user identity information based on your subscription-identifier-type configuration, do the following:</p>
+                     <ol>
+                        <li>
+                           <p>Open your mediation specification file, <span class="bold">diameter_mediation.spec</span>.
+                           </p>
+                           <p>The file is in the directory specified by the <span class="bold">configObjectsDataDirectory</span>
+                    parameter in the
+                        <span class="italic">ECE_home</span><span class="bold">/config/management/migration-configuration.xml</span>
+                    file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Where multiple subscription types are expected in the CCR for the event to be rated, locate the row that specifies the rating group, service identifier, and service context ID for the event.</p>
+                           <p>Your subscription-identifier-type configuration is relevant for the combination of the given Service-Context-Id, Service-Identifier, and Rating-Group AVP values specified in the row for the event to be rated.</p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Subscription-Id-Type</span> column for that row, enter the subscription-identifier-type configuration of your choice.
+                           </p>
+                           <p>For each received CCR Diameter message that includes multiple subscriber ID types, Diameter Gateway uses your subscription-identifier-type configuration for looking up the public user identity.</p>
+                           <p>The subscription-identifier-type configuration options are as follows:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>For Diameter Gateway to perform a customer lookup by using <span class="italic">only one subscription ID type</span>, enter the full string name of that Subscription-Id-Type.
+                                 </p>
+                                 <p>Enter the name exactly as it is defined in the RFC specification (in capitals) and enclose it with quotation marks. </p>
+                                 <p>The possible values you can enter in the <span class="bold">Subscription-Id-Type</span> column for the Subscription-Id-Type are as follows (values in bold):
+                                 </p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p><span class="bold">"END_USER_E164"</span></p>
+                                       <p>The identifier is in international E.164 format (for example, MSISDN), according to the ITU-T E.164 numbering plan defined in [E164] and [CE164].</p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">"END_USER_IMSI"</span></p>
+                                       <p>The identifier is in international IMSI format, according to the ITU-T E.212 numbering plan as defined in [E212] and [CE212].</p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">"END_USER_SIP_URI"</span></p>
+                                       <p>The identifier is in the form of a SIP URI, as defined in [SIP].</p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">"END_USER_NAI"</span></p>
+                                       <p>The identifier is in the form of a Network Access Identifier, as defined in [NAI].</p>
+                                    </li>
+                                 </ul>
+                                 <p>For example, if you enter <span class="bold">"END_USER_NAI"</span> in the <span class="bold">Subscription-Id-Type</span> column for that event, Diameter Gateway uses only the subscription identifier type END_USER_NAI to perform a customer public user identity lookup for those events and ignores all other subscription identifier types that may be included in the CCR for those events. 
+                                 </p><pre class="oac_no_warn" dir="ltr">DiameterMediationTable {
+    Service-Context-Id | Service-Identifier | Rating-Group | ProductType | EventType | Version | Subscription-Id-Type | ValidFrom |
+    "gy.service@example.com" | "1" | "10" | "VOICE" | "V_USAGE" | 1.0 | "END_USER_NAI" | "2012-12-31T12:01:01 PST" |
+    "gy.service@example.com" | "1" | "11" | "DATA" | "D_USAGE" | 1.0 | "END_USER_IMSI" | "2012-12-31T12:01:01 PST" |
+}</pre></li>
+                              <li>
+                                 <p>For Diameter Gateway to perform a customer lookup by using a subscription ID type determined by <span class="italic">the order that you list subscription ID types</span> in the mediation specification, enter a comma-delimited list in the order that Diameter Gateway is to resolve the subscription ID type.
+                                 </p>
+                                 <p>The following example shows a comma-delimited list for which Diameter Gateway first looks up the public user identity of the customer based on the SIP URI subscription identifier, and secondly based on the IMSI. In this case Diameter Gateway ignores all other subscription ID types that may be included in the CCR.</p><pre class="oac_no_warn" dir="ltr">DiameterMediationTable {
+    Service-Context-Id | Service-Identifier | Rating-Group | ProductType | EventType | Version | Subscription-Id-Type | ValidFrom |
+    "gy.service@example.com" | "1" | "12" | "DATA" | "D_USAGE" | 1.0 | "END_USER_SIP_URI, END_USER_IMSI" | "2012-12-31T12:01:01 PST" |
+}</pre></li>
+                              <li>
+                                 <p>For Diameter Gateway to perform a customer lookup by using the first subscription ID type that is read in the CCR (all other subscription ID types that may be included in the CCR are ignored), leave the <span class="bold">Subscription-Id-Type</span> column blank. This type of configuration is shown in the fourth row of the sample mediation specification.
+                                 </p><pre class="oac_no_warn" dir="ltr">DiameterMediationTable {
+    Service-Context-Id | Service-Identifier | Rating-Group | ProductType | EventType | Version | Subscription-Id-Type | ValidFrom |
+    "gy.service@example.com" | "1" | "13" | "SMS" | "S_USAGE" | 1.0 | "" | "2012-12-31T12:01:01 PST" |
+}</pre></li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>Save the mediation specification file.</p>
+                        </li>
+                        <li>
+                           <p>Run the <span class="bold">configLoader</span> utility to load your mediation specification in the ECE cluster:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">start configLoader</span></pre><p>When your mediation specification is loaded, the earlier version of your mediation specification (that was in the ECE cluster) is overwritten and Diameter Gateway uses the configuration of the newly loaded mediation specification.</p>
+                        </li>
+                     </ol>
+                     <p>Your subscription-identifier-type configuration is used by Diameter Gateway for all usage-charging operation types: Initiate, Update, Terminate, PriceEnquiry, BalanceQuery, TopUp, Debit, and Refund.</p>
+                     <p>To troubleshoot issues that may occur with your subscription-identifier-type configuration, note the following points:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If the subscription IDs cannot be resolved correctly with the values supplied in the <span class="bold">diameter_mediation.spec</span> file, errors are logged in the Diameter Gateway log files.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In a DEBUGGING environment, you can enable DEBUG messages in the <span class="bold">log4j.properties</span> file as shown here:
+                           </p><pre class="oac_no_warn" dir="ltr">log4j.logger.oracle.communication.brm.charging.ecegateway.diameter.framework=DEBUG
+log4j.logger.oracle.communication.brm.charging.ecegateway.diameter.gy=DEBUG</pre></li>
+                        <li>
+                           <p>If the subscription IDs cannot be found as configured in the <span class="bold">diameter_mediation.spec</span> file, you can expect an Errant result-code of DIAMETER_MISSING_AVP (5005) or DIAMETER_INVALID_AVP_VALUE (5004).
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMCH640"></a><a id="BRMCH640"></a><div class="props_rev_3"><a id="GUID-AEA247B0-09E7-4039-AF8D-3F2430A1FE16" name="GUID-AEA247B0-09E7-4039-AF8D-3F2430A1FE16"></a><h3 id="BRMCH-GUID-AEA247B0-09E7-4039-AF8D-3F2430A1FE16" class="sect3">Adding Custom AVPs for Usage Requests</h3>
+               <div>
+                  <p>If you introduce custom AVPs (to introduce new ways for charging for your services),
+            you define your custom AVPs in the
+                <span class="italic">ECE_home</span><span class="bold">/config/diameter/dictionary_custom.xml</span> file to define their
+            data types.
+                  </p>
+                  <p>After modifying the <span class="bold">dictionary_custom.xml</span> file, perform a rolling restart of Diameter Gateway nodes in your topology.
+                  </p>
+                  <p>For AVPs that apply to usage-request processing, you add network attributes for all event attributes in the event definition so that they can be dynamically mapped to ECE payload fields by Diameter Gateway. You also put a path to your AVP field to an MSCC group block.</p>
+               </div>
+            </div><a id="BRMCH842"></a><a id="BRMCH842"></a><div class="props_rev_3"><a id="GUID-83138861-B987-4D32-8528-EA43B64B06C4" name="GUID-83138861-B987-4D32-8528-EA43B64B06C4"></a><h3 id="BRMCH-GUID-83138861-B987-4D32-8528-EA43B64B06C4" class="sect3">Using Incremental or Cumulative Accounting for Usage Requests</h3>
+               <div>
+                  <p>ECE supports incremental and cumulative-based accounting behavior when processing
+            usage requests.</p>
+                  <ul style="list-style-type: disc;" id="GUID-83138861-B987-4D32-8528-EA43B64B06C4__UL_GQ4_Q33_MYB">
+                     <li>
+                        
+                        <p>Incremental accounting logic is used by the Diameter standard, which
+                    supports Requested Service Units (RSU) and Used Service Units (USU) concepts.
+                    Incremental accounting logic indicates that the creator of the usage request
+                    enables the rating engine (ECE) to calculate the active session duration based
+                    on the units used since the previous session update. </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Cumulative accounting logic is used by the Radius standard, which
+                    indicates that the creator of the usage request always supplies the full
+                    quantity (for example duration, volume, meters, miles, and so on) inclusive of
+                    all previous session requests.</p>
+                        
+                     </li>
+                  </ul>
+                  <p>When creating your usage request builder, specify the accounting behavior using the
+                <span class="bold">UnitReportingMode</span> ECE Java enum. When the usage request builder is
+            instantiated, the enum indicates to ECE whether to use incremental or cumulative
+            accounting behavior.
+                  </p>
+                  <div class="infoboxnote" id="GUID-83138861-B987-4D32-8528-EA43B64B06C4__GUID-07F67C07-8D11-4843-B940-8339AE052EB3">
+                     <p class="notep1">Note:</p>
+                     <p>When there are multiple RUMs and attributes ROUND_UP and ROUND_DOWN of quantity in the rate plan, Granted Service Units that are reported on all attributes may be rounded up or down based on the rate plan configuration.</p>
+                  </div>
+                  <p>For both incremental and cumulative accounting, you must set attributes for the
+            Requested_Units and Used_Units blocks in the payloads of applicable operation types. For
+            example, the Requested_Units block is defined for the payloads of Initiate and Update
+            operation types, and the Used_Units block is defined for the payloads of Update, Update
+            Accounting, and Terminate operation types. </p>
+                  <p>When configuring incremental or cumulative quota for usage requests, the metric name
+            (RUMs) must be the same as the attribute name. For example, when sending the attribute
+            INPUT_VOLUME on the usage request, the RUMs must be defined with the same name.</p>
+               </div><a id="BRMCH843"></a><a id="BRMCH843"></a><div class="props_rev_3"><a id="GUID-EE41DDD5-BB53-4C1B-B4AC-563CB3554317" name="GUID-EE41DDD5-BB53-4C1B-B4AC-563CB3554317"></a><h4 id="BRMCH-GUID-EE41DDD5-BB53-4C1B-B4AC-563CB3554317" class="sect4">Configuring Accounting Mode for Diameter Gateway</h4>
+                  <div>
+                     <p>You can configure Diameter Gateway to use both incremental-based and cumulative-based accounting logic when processing usage requests. You can perform this by specifying the accounting mode in the mediation specification file. The accounting mode indicates to Diameter Gateway whether to use incremental-based or cumulative-based accounting logic.</p>
+                     <p>To configure the accounting mode for Diameter Gateway:</p>
+                     <ol>
+                        <li>
+                           <p>Open the Diameter mediation specification file, <span class="bold">diameter_mediation.spec</span>.
+                           </p>
+                           <p>For the location of the <span class="bold">diameter_mediation.spec</span> file, see the
+                        <span class="bold">configObjectsDataDirectory</span> parameter in the
+                        <span class="italic">ECE_home</span><span class="bold">/config/management/migration-configuration.xml
+                    </span>file.
+                           </p>
+                        </li>
+                        <li>
+                           <p>For each event to be rated (in each row), specify the accounting mode in the <span class="bold">UnitReportingMode</span> column. Valid values are:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">INCREMENTAL</span></p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">CUMULATIVE</span></p>
+                              </li>
+                           </ul>
+                           <p>For example:</p><pre class="oac_no_warn" dir="ltr">Service-Context-Id       | Service-Identifier | Rating-Group | ProductType | EventType | Version | Subscription-Id-Type | ValidFrom                | UnitReportingMode |
+"gy.service@example.com" | "1"                | "10"         | "VOICE"     | "V_USAGE" | 1.0     | ""                   | "2024-3-31T12:01:01 PST" | <span class="bold">"INCREMENTAL"</span>     |
+"gy.service@example.com" | "1"                | "11"         | "DATA"      | "D_USAGE" | 1.0     | ""                   | "2024-3-31T12:01:01 PST" | <span class="bold">"CUMULATIVE"      </span>|</pre><p>The default accounting mode is <span class="bold">Incremental</span>. If you specify null or if you do not specify a mode in the <span class="bold">UnitReportingMode</span> column, Diameter Gateway uses the default accounting mode when processing usage requests. This supports backward compatibility.
+                           </p>
+                           <p>Your accounting mode configuration is applicable for the combination of the given values specified in the row for the event to be rated. You can also configure different accounting modes for the same product and event type combination.</p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Run the <span class="bold">configLoader</span> utility to load your mediation specification in the ECE cluster:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">start configLoader</span></pre><p>When the mediation specification is loaded, the earlier version of your mediation
+                    specification (that was in the ECE cluster) is overwritten, and Diameter Gateway
+                    uses the configuration of the newly loaded mediation specification.</p>
+                        </li>
+                        <li>
+                           <p>Go to the <span class="italic">ECE_home</span><span class="bold">/bin</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start ECC:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">./ecc</span></pre></li>
+                        <li>
+                           <p>Do one of the following:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If the Diameter Gateway instance is <span class="italic">not</span> running, start it.
+                                 </p>
+                                 <p>The instance reads its configuration information by name at startup.</p>
+                              </li>
+                              <li>
+                                 <p>If the Diameter Gateway instance is running, stop and restart it.</p>
+                              </li>
+                           </ul>
+                           <p>For information about stopping and starting Diameter Gateway instances, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/charging&amp;id=BRMSA-GUID-EDB0A35C-1739-4DB3-A832-23F89F8990C7" target="_blank">Starting and Stopping ECE</a>"</span> in
+                        <span class="italic">BRM System Administrator's Guide</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMCH641"></a><a id="BRMCH641"></a><div class="props_rev_3"><a id="GUID-D01193E4-DDAC-4119-B469-C939459E7DED" name="GUID-D01193E4-DDAC-4119-B469-C939459E7DED"></a><h3 id="BRMCH-GUID-D01193E4-DDAC-4119-B469-C939459E7DED" class="sect3">Configuring WebLogic Queues for
+        Notifications</h3>
+               <div>
+                  <p>To configure Diameter Gateway to listen for notifications from ECE, you must
+            specify the types of notifications that ECE generates.</p>
+                  <p>If a Diameter client fails or becomes unavailable before receiving a
+            notification message from a Diameter Gateway instance, Diameter Gateway can route the
+            notification message to another available Diameter peer. For information, see <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-40A28CD7-2012-4289-A708-2CBD6A8B18EB">Configuring Alternative Diameter Peers for Notifications</a>"</span>.
+                  </p>
+                  <p>To enable Diameter Gateway to consume notifications from an ECE notification queue
+            set up in WebLogic:</p>
+                  <div class="infoboxnote" id="GUID-D01193E4-DDAC-4119-B469-C939459E7DED__GUID-88EE4564-62E9-407D-9CD6-F517530CC050">
+                     <p class="notep1">Note:</p>
+                     <p>The following steps assume that ECE is installed and that the required ECE
+                postinstallation tasks have been completed.</p>
+                  </div>
+                  <ol>
+                     <li>
+                        <p>On the Oracle WebLogic server, verify that the ECE notification queue (a JMS topic)
+                    was created.</p>
+                     </li>
+                     <li>
+                        <p>In ECE, verify that JMS credentials were configured correctly so that ECE can publish notifications to the ECE notification queue.</p>
+                        <p>See <span class="q">"<a href="configuring-notifications-ece.html#GUID-D83E2EFC-82BD-4DB6-A74D-F0BAC96BBD8D">About ECE Notifications</a>"</span> for information.
+                        </p>
+                     </li>
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-BB8AD0F4-79AF-4E9D-9B05-BD27C40A5E1B">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">charging.notification</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Expand <span class="bold">Attributes</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Set the appropriate type of notification (such as top-up or advice of charge) to the
+                    appropriate value. See <span class="q">"<a href="configuring-notifications-ece.html#GUID-D83E2EFC-82BD-4DB6-A74D-F0BAC96BBD8D">About ECE Notifications</a>"</span> for information.
+                        </p>
+                     </li>
+                  </ol>
+               </div><a id="BRMCH642"></a><a id="BRMCH642"></a><div class="props_rev_3"><a id="GUID-40A28CD7-2012-4289-A708-2CBD6A8B18EB" name="GUID-40A28CD7-2012-4289-A708-2CBD6A8B18EB"></a><h4 id="BRMCH-GUID-40A28CD7-2012-4289-A708-2CBD6A8B18EB" class="sect4">Configuring Alternative Diameter Peers for Notifications</h4>
+                  <div>
+                     <p>Peer details are configured in Diameter Gateway to filter and route the notifications for the peers to which Diameter Gateway connects. Each Diameter Gateway instance listens to a registered peer. The connection is initiated from the peer to send the respective notifications. If a Diameter Gateway instance sends a notification message to its peer and the peer is unavailable or the peer fails after receiving the notification message, the Diameter Gateway instance retains the notification messages and sends them to another available peer based on your alternative-peer configuration.</p>
+                     <p>To configure alternative Diameter peers for notifications:</p>
+                     <ol>
+                        <li>
+                           
+                           <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-BB8AD0F4-79AF-4E9D-9B05-BD27C40A5E1B">Accessing ECE Configuration MBeans</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Expand the <span class="bold">ECE Configuration</span> node.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Expand <span class="bold">charging.diameterGatewayPeerConfigurations</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Expand <span class="bold">Attributes</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>For each peer connected to the Diameter Gateway, configure alternative peers by specifying values for the following attributes:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">peerName</span>: Enter the name of the Diameter peer.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">alternatePeerName</span>: Enter the name of the alternative peer for the specified Diameter peer. You can specify two alternative peers for each Diameter peer.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>Go to the <span class="italic">ECE_home</span><span class="bold">/bin</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start the Elastic Charging Controller:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">./ecc</span></pre></li>
+                        <li>
+                           <p>Do one of the following:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If the Diameter Gateway instance is <span class="italic">not</span> running, start it.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>If the Diameter Gateway instance is running, stop and restart it.</p>
+                              </li>
+                           </ul>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMCH844"></a><a id="BRMCH844"></a><div class="sect3"><a id="GUID-F9CA6583-4D74-4250-ABF8-F4421535B192" name="GUID-F9CA6583-4D74-4250-ABF8-F4421535B192"></a><h4 id="BRMCH-GUID-F9CA6583-4D74-4250-ABF8-F4421535B192" class="sect4">Viewing Active Diameter Peers</h4>
+                  <div>
+                     <p>To view all the active diameter peers:</p>
+                     <ol>
+                        <li>
+                           
+                           <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-BB8AD0F4-79AF-4E9D-9B05-BD27C40A5E1B">Accessing ECE Configuration MBeans</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Expand the <span class="bold">DiameterGateway</span> node.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Expand <span class="bold">PeerConnectionsTracker</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Expand <span class="bold">Attributes</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Click the <span class="bold">peerConnections</span> value.
+                           </p>
+                           <p>The diameter peers that are active (which are currently connected to the specific Diameter Gateway instance) are displayed.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29" name="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29"></a><h3 id="BRMCH-GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29" class="sect3">Configuring ECE for Apache
+        Kafka</h3>
+               <div>
+                  <p>You can connect ECE to the following ECE Kafka topics so that ECE can publish
+            notifications, failed usage requests, and CDRs with usage overage information to
+            them:</p>
+                  <ul style="list-style-type: disc;" id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__UL_OYV_RQM_3XB">
+                     <li>
+                        
+                        <p><span class="bold">ECE notification topic</span>: Stores notifications from ECE.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Suspense topic</span>: Stores failed notifications from ECE.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">ECE failure topic</span>: Stores details about failed ECE usage requests, such as
+                    the user ID and request payload. See "<a href="connecting-ece-diameter-client1.html#GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4">Recording Failed ECE Usage Requests</a>" for more information.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">ECE overage topic</span>: Stores overage records, which contain
+                    details about usage overage amounts for prepaid customers. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-9FD42AB4-0775-4669-9454-22B2FE8A51CF">Configuring ECE to Support Prepaid Usage Overage</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>To configure ECE to work with Apache Kafka:</p>
+                  <ol id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__OL_ZLM_ZRF_HLB">
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-BB8AD0F4-79AF-4E9D-9B05-BD27C40A5E1B">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable ECE to send notifications to Kafka topics:</p>
+                        
+                        <ol type="a" id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__OL_ZFV_DTM_GXB">
+                           <li>
+                              
+                              <p>Expand <span class="bold">charging.server</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Attributes</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set the <span class="bold">kafkaEnabledForNotifications</span> property to
+                                <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Connect ECE to your Kafka Server and Kafka topics:</p>
+                        
+                        <ol type="a" id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__OL_YLV_HTM_GXB">
+                           <li>
+                              
+                              <p>Expand <span class="bold">charging.kafkaConfigurations</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Attributes</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Specify the Kafka configuration values for the attributes in
+                                <a href="connecting-ece-diameter-client1.html#GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__TABLE_BR1_NXF_HLB" title="This table shows the properties in the charging-settings.xml file for connecting ECE to your Kafka topic.">Table 20-1</a>.
+                              </p>
+                              
+                              <div class="tblformal" id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__TABLE_BR1_NXF_HLB">
+                                 <p class="titleintable">Table 20-1 kafkaConfiguration
+                                Properties</p>
+                                 <table cellpadding="4" cellspacing="0" class="Formal" title="kafkaConfiguration&#xA;                                Properties" summary="This table shows the properties in the&#xA;                                    charging-settings.xml file for connecting ECE to your&#xA;                                Kafka topic." frame="hsides" border="1" rules="rows">
+                                    <thead>
+                                       <tr align="left" valign="top">
+                                          <th align="left" valign="bottom" id="d39114e1603">
+                                            Property Name
+                                        </th>
+                                          <th align="left" valign="bottom" id="d39114e1608">
+                                            Description
+                                        </th>
+                                       </tr>
+                                    </thead>
+                                    <tbody>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1615" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">name</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1615 d39114e1608 ">
+                                             
+                                             <p>The name of your ECE cluster.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1627" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">hostname</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1627 d39114e1608 ">
+                                             
+                                             <p>The host name and port number of the
+                                                machine in which Apache Kafka is installed. </p>
+                                             
+                                             <p>If it contains multiple Kafka brokers,
+                                                create a comma-separated list.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1642" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">topicName</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1642 d39114e1608 ">
+                                             
+                                             <p>The name of the Kafka topic where ECE
+                                                will publish notifications.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1654" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">suspenseTopicName</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1654 d39114e1608 ">
+                                             
+                                             <p>The name of the Kafka topic where failed
+                                                notifications are published.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1666" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">failureTopicName</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1666 d39114e1608 ">
+                                             
+                                             <p>The name of the Kafka topic where ECE
+                                                will publish details about failed usage requests.
+                                                See <span class="q">"<a href="connecting-ece-diameter-client1.html#GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4">Recording Failed ECE Usage Requests</a>"</span>.
+                                             </p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1682" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">overageTopicName</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1682 d39114e1608 ">
+                                             
+                                             <p>The name of the Kafka topic where ECE
+                                                will publish overage records with information about
+                                                your prepaid customer's usage overage during online
+                                                sessions. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-9FD42AB4-0775-4669-9454-22B2FE8A51CF">Configuring ECE to Support Prepaid Usage Overage</a>"</span>.
+                                             </p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1698" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">partitions</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1698 d39114e1608 ">
+                                             
+                                             <p>The number of Kafka partitions in your
+                                                topics.</p>
+                                             
+                                             <p>The recommended number to create is
+                                                calculated as follows: </p>
+                                             
+                                             <p>[(Max HTTP Gateway Nodes) + (Max
+                                                Diameter Gateway Nodes * Max Diameter Clients) + (1
+                                                for BRM Gateway) + (1 for Internal
+                                                Notifications)]</p>
+                                             
+                                             <p>For example, if you have 2 HTTP Gateway
+                                                nodes, 4 Diameter Gateway nodes, 10 Diameter Gateway
+                                                clients, and a BRM Gateway, you would need [(2 + (4
+                                                * 10) + 1 + 1) = 44 Kafka partitions.</p>
+                                             
+                                             <p>Arbitrarily, you can set this to a
+                                                maximum value.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1722" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">failurePartitions</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1722 d39114e1608 ">
+                                             
+                                             <p>The number of Kafka partitions in your
+                                                ECE failure topic.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1734" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaProducerReconnectionInterval</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1734 d39114e1608 ">
+                                             
+                                             <p>The amount of time, in milliseconds, the
+                                                Notification Publisher waits before attempting to
+                                                reconnect to the Kafka topic.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1746" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaProducerReconnectionMax</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1746 d39114e1608 ">
+                                             
+                                             <p>The maximum amount of time, in
+                                                milliseconds, the Notification Publisher waits
+                                                before attempting to reconnect to a broker that has
+                                                repeatedly failed to connect. </p>
+                                             
+                                             <p>The
+                                                  <span class="bold">kafkaProducerReconnectionInterval</span> will
+                                                increase exponentially for each consecutive
+                                                connection failure up to this maximum.
+                                             </p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1764" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaDGWReconnectionInterval</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1764 d39114e1608 ">
+                                             
+                                             <p>The amount of time, in milliseconds,
+                                                Diameter Gateway waits before attempting to
+                                                reconnect to the Kafka topic.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1777" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaDGWReconnectionMax</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1777 d39114e1608 ">
+                                             
+                                             <p>The maximum amount of time, in
+                                                milliseconds, Diameter Gateway waits before
+                                                attempting to reconnect to a broker that has
+                                                repeatedly failed to connect. </p>
+                                             
+                                             <p>The <span class="bold">kafkaDGWReconnectionInterval</span>
+                                                will increase exponentially for each consecutive
+                                                connection failure up to this maximum.
+                                             </p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1795" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaBRMReconnectionInterval</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1795 d39114e1608 ">
+                                             
+                                             <p>The amount of time, in milliseconds, BRM
+                                                Gateway waits before attempting to reconnect to the
+                                                Kafka topic.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1807" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaBRMReconnectionMax</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1807 d39114e1608 ">
+                                             
+                                             <p>The maximum amount of time, in
+                                                milliseconds, BRM Gateway waits before attempting to
+                                                reconnect to a broker that has repeatedly failed to
+                                                connect. </p>
+                                             
+                                             <p>The <span class="bold">kafkaBRMReconnectionInterval</span>
+                                                will increase exponentially for each consecutive
+                                                connection failure up to this maximum.
+                                             </p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1825" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaHTTPReconnectionInterval</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1825 d39114e1608 ">
+                                             
+                                             <p>The amount of time, in milliseconds,
+                                                HTTP Gateway waits before attempting to reconnect to
+                                                the Kafka topic.</p>
+                                             
+                                          </td>
+                                       </tr>
+                                       <tr align="left" valign="top">
+                                          <td align="left" valign="top" id="d39114e1837" headers="d39114e1603 ">
+                                             
+                                             <p><span class="bold">kafkaHTTPReconnectionMax</span></p>
+                                             
+                                          </td>
+                                          <td align="left" valign="top" headers="d39114e1837 d39114e1608 ">
+                                             
+                                             <p>The maximum amount of time, in
+                                                milliseconds, HTTP Gateway waits before attempting
+                                                to reconnect to a broker that has repeatedly failed
+                                                to connect. </p>
+                                             
+                                             <p>The <span class="bold">kafkaHTTPReconnectionInterval</span>
+                                                will increase exponentially for each consecutive
+                                                connection failure up to this maximum.
+                                             </p>
+                                             
+                                          </td>
+                                       </tr>
+                                    </tbody>
+                                 </table>
+                              </div>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure ECE to generate your desired notification types:</p>
+                        
+                        <ol type="a" id="GUID-2A2959CE-85C0-4A8B-ACFB-E4B86835CA29__OL_E11_V5M_GXB">
+                           <li>
+                              
+                              <p>Expand <span class="bold">charging.notification</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Expand <span class="bold">Attributes</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Specify which type of notifications to send to your ECE
+                            Notification topic. For example, to send asynchronous notifications when
+                            an ongoing session requires a reauthorization request, set
+                                <span class="bold">rarNotificationMode</span> to <span class="bold">ASYNCHRONOUS</span>. See <span class="q">"<a href="configuring-notifications-ece.html#GUID-2BEDF16C-E8C8-448D-8595-F5EC8C1EFF37">Enabling Specific Notification Types</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMCH643"></a><a id="BRMCH643"></a><div class="props_rev_3"><a id="GUID-3BFE088B-5E00-42C6-A364-9CD401BAD823" name="GUID-3BFE088B-5E00-42C6-A364-9CD401BAD823"></a><h3 id="BRMCH-GUID-3BFE088B-5E00-42C6-A364-9CD401BAD823" class="sect3">Handling Requests When Charging Servers Are Unavailable</h3>
+               <div>
+                  <p>Diameter Gateway can be configured to use a <span class="italic">degraded mode</span> operating mode if the Elastic Charging Server (charging server nodes) become unavailable.
+                  </p>
+                  <p>Diameter Gateway actively monitors the health of the Elastic Charging Server. If the Elastic Charging Server becomes unavailable (such as going below the charging-server health threshold), Diameter Gateway sends the DIAMETER_TOO_BUSY result code response to network requests.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4" name="GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4"></a><h3 id="BRMCH-GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4" class="sect3">Recording Failed ECE Usage
+        Requests</h3>
+               <div>
+                  <p>ECE may occasionally fail to process usage requests. For example, a data usage request
+            could fail because a customer has insufficient funds. You can configure ECE to publish
+            details about failed usage requests, such as the user ID and request payload, to the ECE
+            failure topic in your Kafka server. Later on, you can reprocess the usage requests or
+            view the failure details for analysis and reporting.</p>
+                  <p>To enable the recording of failed ECE usage requests:</p>
+                  <ol id="GUID-8B2085A6-0196-4236-A78C-B95C09F64EF4__OL_ZLM_ZRF_HLB">
+                     <li>
+                        
+                        <p>Access the ECE configuration MBeans in a JMX editor, such as
+                    JConsole. See <span class="q">"<a href="managing-online-charging-sessions2.html#GUID-BB8AD0F4-79AF-4E9D-9B05-BD27C40A5E1B">Accessing ECE Configuration MBeans</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand the <span class="bold">ECE Configuration</span> node.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">charging.kafkaConfigurations</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Expand <span class="bold">Attributes</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set the <span class="bold">persistFailedRequestsToKafkaTopic</span> property to
+                        <span class="bold">true</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-ECCFEFD2-2968-450C-83E5-28BFF4D8420C" name="GUID-ECCFEFD2-2968-450C-83E5-28BFF4D8420C"></a><h3 id="BRMCH-GUID-ECCFEFD2-2968-450C-83E5-28BFF4D8420C" class="sect3">Including Loan Sub-Balance in Balance
+        Queries</h3>
+               <div>
+                  <div class="p">By default, Diameter Gateway includes information about the main currency balance in
+            balance query responses. You can configure Diameter Gateway to include both the main and
+            loan balance information in balance query responses. To configure it to do so, in the
+            ECE Balance Java API, set the <span class="bold">balancequerymode</span> to <span class="bold">TURBO</span>. For
+            example:<pre class="pre codeblock"><code>ORA-Balance-Query-Mode (248,VM,v=3512,I=16) = TURBO_MODE (4)</code></pre></div>
+                  <p>For more information about <span class="bold">balancequerymode</span>, see the documentation
+            for <span class="bold">oracle.communication.brm.charging.messages.query</span> in <a href="https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/ece-java-api/index.html" target="_blank"><span class="italic">Elastic Charging Engine Java API
+                    Reference</span></a>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

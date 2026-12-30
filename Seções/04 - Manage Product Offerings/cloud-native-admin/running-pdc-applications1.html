@@ -1,0 +1,946 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Running PDC Applications">
+      <meta name="abstract" content="Learn how to run Oracle Communications Pricing Design Center (PDC) applications, such as ImportExportPricing and SyncPDC, in an Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <meta name="description" content="Learn how to run Oracle Communications Pricing Design Center (PDC) applications, such as ImportExportPricing and SyncPDC, in an Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-A2D5EEFD-40C0-4DD0-9550-49058607F7C0">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to run Oracle Communications Pricing Design Center (PDC) applications, such as ImportExportPricing and SyncPDC, in an Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <meta name="description" content="Learn how to run Oracle Communications Pricing Design Center (PDC) applications, such as ImportExportPricing and SyncPDC, in an Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <title>Running PDC Applications</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to run Oracle Communications Pricing Design Center (PDC) applications, such as ImportExportPricing and SyncPDC, in an Oracle Communications Billing and Revenue Management (BRM) cloud native environment.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="administering-pdc-cloud-native-services-topic.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-pdc-cloud-native-environment1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Running PDC Applications","description":"Learn how to run Oracle Communications Pricing Design Center (PDC) applications, such as ImportExportPricing and SyncPDC, in an Oracle Communications Billing and Revenue Management (BRM) cloud native environment.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="administering-pdc-cloud-native-services-topic.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-pdc-cloud-native-environment1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-A2D5EEFD-40C0-4DD0-9550-49058607F7C0" name="GUID-A2D5EEFD-40C0-4DD0-9550-49058607F7C0"></a>
+         
+         <h2 id="BRMNS-GUID-A2D5EEFD-40C0-4DD0-9550-49058607F7C0" class="sect2"><span class="enumeration_chapter">19 </span>Running PDC Applications
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to run Oracle Communications Pricing Design Center (PDC)
+        applications, such as <span class="bold">ImportExportPricing</span> and <span class="bold">SyncPDC</span>, in an Oracle
+        Communications Billing and Revenue Management (BRM) cloud native environment.
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-A2D5EEFD-40C0-4DD0-9550-49058607F7C0__UL_KMH_VKN_JPB">
+                  <li>
+                     
+                     <p><a href="running-pdc-applications1.html#GUID-529637AC-4B68-43E4-9516-60714EE34783">About Running the PDC Utilities</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="running-pdc-applications1.html#GUID-9230932A-1F3A-4917-AA18-4102407710A1">Importing Pricing and Setup Components with ImportExportPricing</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="running-pdc-applications1.html#GUID-A8932688-460A-44A4-9438-4C39863946E6">Exporting Pricing and Setup Components with ImportExportPricing</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="running-pdc-applications1.html#GUID-365228C0-06DA-4129-946E-3C7CC4AFC217">Using SyncPDC to Synchronize Setup Components</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-529637AC-4B68-43E4-9516-60714EE34783" name="GUID-529637AC-4B68-43E4-9516-60714EE34783"></a><h3 id="BRMNS-GUID-529637AC-4B68-43E4-9516-60714EE34783" class="sect3">About Running the PDC
+        Utilities</h3>
+               <div>
+                  <p>You can create your pricing and setup components by using these PDC
+            utilities:</p>
+                  <ul style="list-style-type: disc;" id="GUID-529637AC-4B68-43E4-9516-60714EE34783__UL_JZV_GNN_JPB">
+                     <li>
+                        
+                        <p><span class="bold">ImportExportPricing</span>: Use this utility to import, export, display, delete,
+                    or publish the pricing and setup components that are defined in PDC.
+                        </p>
+                        
+                        <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMPR-GUID-3514A304-3DE4-4397-8218-456A114602D7" target="_blank">Importing and Exporting Pricing and Setup
+                            Components</a>"</span> in <span class="italic">PDC Creating Product Offerings</span> for more
+                    information.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">SyncPDC</span>: Use this utility to synchronize setup components that are defined
+                    in BRM with PDC.
+                        </p>
+                        
+                        <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMPR-GUID-01B07B03-9785-4D29-82DB-2901144D6953" target="_blank">Synchronizing Pricing Setup
+                            Components</a>"</span> in <span class="italic">PDC Creating Product Offerings</span> for more
+                    information.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>In a BRM cloud native environment, you run these utilities by setting keys
+            in your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span> and then running
+            the <span class="bold">helm upgrade</span> command.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-9230932A-1F3A-4917-AA18-4102407710A1" name="GUID-9230932A-1F3A-4917-AA18-4102407710A1"></a><h3 id="BRMNS-GUID-9230932A-1F3A-4917-AA18-4102407710A1" class="sect3">Importing Pricing and Setup
+        Components with ImportExportPricing</h3>
+               <div>
+                  <p>After you deploy PDC, you can create pricing and setup components by defining
+            them in one or more XML files and importing them into the PDC database with the
+                <span class="bold">ImportExportPricing</span> utility.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18" name="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18"></a><h4 id="BRMNS-GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18" class="sect4">Importing from a Single XML
+        File</h4>
+                  <div>
+                     <p>You can import data from a single XML file that contains your pricing and
+            setup components.</p>
+                     <p>To import from a single XML file:</p>
+                     <ol id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18__OL_HNK_5RF_JPB">
+                        <li>
+                           
+                           <p>Delete the <span class="bold">pdc-import-export-job</span> Kubernetes job:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl delete job pdc-import-export-job</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Copy your import XML file to one of these: </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18__UL_FLH_JTC_FXB">
+                              <li>
+                                 
+                                 <p>The HostPath that you specified in
+                                <span class="bold">ocpdc.volMnt.pdcBRMHostPath</span></p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">pdc-brm-pvc</span></p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Under the <span class="bold">ocpdc.configEnv</span><span class="bold">.importExport</span> section, set
+                    these keys:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18__UL_UGT_HSF_JPB">
+                              <li>
+                                 
+                                 <p><span class="bold">IE_Operation</span>: Set this to <span class="bold">import</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">IE_Component</span>: Set this to one of the following
+                            component and object types to import into the PDC database:
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18__UL_YGT_HJF_JPB">
+                                    <li>
+                                       
+                                       <p><span class="bold">config</span>: Imports pricing setup components, such as tax
+                                    codes, business profiles, and general ledger IDs.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">pricing</span>: Imports pricing components, such as events,
+                                    charges, and chargeshares.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">metadata</span>: Imports event, service, account, and profile
+                                    attribute specifications.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">profile</span>: Imports pricing profile data.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">customfields</span>: Imports custom fields.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">all</span>: Imports all objects and components.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">IE_File_OR_Dir_Name</span>: Set this to the name of your
+                            import XML file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">extraCmdLineArgs</span>: Set this to any extra command-line
+                            arguments for <span class="bold">ImportExportPricing</span>, apart from operation,
+                            component, and file name. The value must be surrounded by quotes. For
+                            example: "<span class="bold">-n</span>
+                                    <span class="italic">ObjectName</span>".
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For more information about the utility's commands, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMPR-GUID-9075C43F-F702-4720-BA1A-66021E0CB97F" target="_blank">ImportExportPricing</a>"</span> in <span class="italic">PDC Creating Product
+                    Offerings</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save and close the file.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18__UL_GFL_FXF_JPB">
+                              <li>
+                                 
+                                 <p><span class="italic">BrmReleaseName</span> is the release name assigned to your existing
+                                <span class="bold">oc-cn-helm-chart</span> installation.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">OverrideValuesFile</span> is the file name and path of your
+                                <span class="bold">override-values.yaml</span> file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">BrmNameSpace</span> is the namespace for your existing BRM
+                            deployment.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>PDC cloud native runs the <span class="bold">ImportExportPricing</span> utility at the
+                    command line, and the specified pricing and setup components are imported into
+                    the PDC database.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-0BFDCF07-30BB-41BF-8DA6-9F30ED947A18__GUID-BCE8378D-1B75-4598-86C0-E69106FD451F">Example: Importing Pricing Setup
+                Components from a Single File</p>
+                        
+                        
+                        <p>This shows sample YAML settings for importing pricing components, such
+                as charge offers, into the PDC database: </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ocpdc: 
+   configEnv:
+      importExport: 
+         IE_<span class="bold">Operation: import</span>
+         IE_Component: pricing 
+         <span class="bold">IE_File_OR_Dir_Name</span>: PDC_ChargeOffers.xml 
+         extraCmdLineArgs: "-ow -ignoreID" </span></pre>
+                        <p>In this case, PDC cloud native runs the following command:</p>
+                        <pre class="pre codeblock"><code><span class="bold">./ImportExportPricing -import -pricing PDC_ChargeOffers.xml -ow -ignoreID</span></code></pre>
+                        </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD" name="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD"></a><h4 id="BRMNS-GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD" class="sect4">Importing Multiple XML Files from
+        a Directory</h4>
+                  <div>
+                     <p>The <span class="bold">ImportExportPricing</span> utility can import pricing components, setup
+            components, or metadata objects from a directory containing multiple import XML
+            files.
+                     </p>
+                     <div class="infoboxnote" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__GUID-42579872-5BB0-44D7-A7BE-946BC643422C">
+                        <p class="notep1">Note:</p>The XML files in the directory must
+            contain only one type of configuration object: only metadata objects, only setup
+            components, or only pricing components.
+                     </div>
+                     <p>To import data from multiple XML files in a directory:</p>
+                     <ol id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__OL_HNK_5RF_JPB">
+                        <li>
+                           
+                           <p>Delete the <span class="bold">pdc-import-export-job</span> Kubernetes job:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl delete job pdc-import-export-job</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Create your import XML files. Ensure the files contain only one type
+                    of configuration object: only pricing components, only setup components, or only
+                    metadata objects.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>(Optional) Create an <span class="bold">import_order.cfg</span> file listing the order
+                    in which to import the XML files. For example, you could specify to import
+                        <span class="bold">chargeRatePlans.xml</span> before <span class="bold">chargeOffers.xml</span>. 
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__GUID-32E074DF-AC42-498D-87F9-82F5C78057E0">
+                              <p class="notep1">Note:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__UL_LLK_QTS_3XB">
+                                 <li>
+                                    
+                                    <p>Ensure <span class="bold">import_order.cfg</span> does not contain empty
+                                lines.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Without the file, <span class="bold">ImportExportPricing</span> imports your
+                                XML files in a random order.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy your import XML files and <span class="bold">import_order.cfg</span> file to one of
+                    these:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__UL_FLH_JTC_FXB">
+                              <li>
+                                 
+                                 <p>The HostPath that you specified in
+                                <span class="bold">ocpdc.volMnt.pdcBRMHostPath</span></p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">pdc-brm-pvc</span></p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>The input directory can include one or more subdirectories, but the
+                        <span class="bold">import_order.cfg</span> file must be at the top level of your input
+                    directory.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Set the appropriate read and write permissions, and set ownership of the input
+                    directory, its subdirectories, your import XML files, and
+                        <span class="bold">import_order.cfg</span> file to <span class="bold">chown </span><span class="italic">runAsUser</span><span class="bold">:0</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Under the <span class="bold">ocpdc.configEnv</span><span class="bold">.importExport</span> section, set
+                    these keys:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__UL_UGT_HSF_JPB">
+                              <li>
+                                 
+                                 <p><span class="bold">IE_Operation</span>: Set this to <span class="bold">import</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">IE_Component</span>: Set this to one of the following
+                            component and object types to import into the PDC database:
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__UL_YGT_HJF_JPB">
+                                    <li>
+                                       
+                                       <p><span class="bold">config</span>: Imports pricing setup components, such as tax
+                                    codes, business profiles, and general ledger IDs.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">pricing</span>: Imports pricing components, such as events,
+                                    charges, and chargeshares.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">metadata</span>: Imports event, service, account, and profile
+                                    attribute specifications.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">IE_File_OR_Dir_Name</span>: Set this to the path in which
+                            your import XML files reside. 
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">extraCmdLineArgs</span>: Set this to any extra command-line
+                            arguments for <span class="bold">ImportExportPricing</span>, apart from operation,
+                            component, and file name. The value must be surrounded by quotes. For
+                            example: "<span class="bold">-n</span>
+                                    <span class="italic">ObjectName</span>".
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>For more information about the utility's commands, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMPR-GUID-9075C43F-F702-4720-BA1A-66021E0CB97F" target="_blank">ImportExportPricing</a>"</span> in <span class="italic">PDC Creating Product
+                    Offerings</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save and close the file.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command to update the release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__UL_GFL_FXF_JPB">
+                              <li>
+                                 
+                                 <p><span class="italic">BrmReleaseName</span> is the release name assigned to your existing
+                                <span class="bold">oc-cn-helm-chart</span> installation.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">OverrideValuesFile</span> is the file name and path of your
+                                <span class="bold">override-values.yaml</span> file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">BrmNameSpace</span> is the namespace for your existing BRM
+                            deployment.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>PDC cloud native runs the <span class="bold">ImportExportPricing</span> utility at the
+                    command line, and the specified pricing and setup components are imported into
+                    the PDC database.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-D1C6AD3F-1388-4298-A3DD-0565332D50FD__GUID-BCE8378D-1B75-4598-86C0-E69106FD451F">Example: Importing Pricing Setup
+                Components from a Directory</p>
+                        
+                        
+                        <p>This shows sample YAML settings for importing setup components, such as
+                tax codes, business profiles, and general ledger IDs, into the PDC database: </p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">ocpdc: 
+   configEnv:
+      importExport: 
+         IE_<span class="bold">Operation: import</span>
+         IE_Component: config 
+         <span class="bold">IE_File_OR_Dir_Name</span>: MyDirectory 
+         extraCmdLineArgs: "-ow -ignoreID" </span></pre>
+                        <p>In this case, PDC cloud native runs the following command:</p>
+                        <pre class="pre codeblock"><code><span class="bold">./ImportExportPricing -import -config MyDirectory -ow -ignoreID</span></code></pre>
+                        </div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-A8932688-460A-44A4-9438-4C39863946E6" name="GUID-A8932688-460A-44A4-9438-4C39863946E6"></a><h3 id="BRMNS-GUID-A8932688-460A-44A4-9438-4C39863946E6" class="sect3">Exporting Pricing and Setup
+        Components with ImportExportPricing</h3>
+               <div>
+                  <p>You can export pricing and setup components from the PDC database into one or
+            more XML files by using the <span class="bold">ImportExportPricing</span> utility.
+                  </p>
+                  <div class="infoboxnote" id="GUID-A8932688-460A-44A4-9438-4C39863946E6__GUID-20FB11B6-0DE0-495A-BAD8-C68DBBABBFD5">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>To export large XML files, increase the WebLogic transaction timeout settings. For
+                more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMNV-GUID-2246446F-38F0-4E6E-92CE-4D1E7C638118" target="_blank">Customizing WebLogic for PDC</a>"</span> in <span class="italic">BRM Cloud
+                    Native Deployment Guide</span>.
+                     </p>
+                     
+                  </div>
+                  <p>To export pricing and setup components from the PDC database:</p>
+                  <ol id="GUID-A8932688-460A-44A4-9438-4C39863946E6__OL_HNK_5RF_JPB">
+                     <li>
+                        
+                        <p>Delete the <span class="bold">pdc-import-export-job</span> Kubernetes job:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">kubectl delete job pdc-import-export-job</span></code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Under the <span class="bold">ocpdc.configEnv.importExport</span> section, set these
+                    keys:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A8932688-460A-44A4-9438-4C39863946E6__UL_UGT_HSF_JPB">
+                           <li>
+                              
+                              <p><span class="bold">IE_Operation</span>: Set this to <span class="bold">export</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">IE_Component</span>: Set this to one of the following
+                            component and object types to export from the PDC database into an XML
+                            file:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-A8932688-460A-44A4-9438-4C39863946E6__UL_YGT_HJF_JPB">
+                                 <li>
+                                    
+                                    <p><span class="bold">config</span>: Exports pricing setup components, such as tax
+                                    codes, business profiles, and general ledger IDs.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">pricing</span>: Exports pricing components, such as events,
+                                    charges, and chargeshares.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">metadata</span>: Exports event, service, account, and profile
+                                    attribute specifications.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">profile</span>: Exports pricing profile data.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">customfields</span>: Exports custom fields.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">brmObject</span>: Exports all BRM-mastered setup
+                                    components from PDC.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">all</span>: Exports all objects and components.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">extraCmdLineArgs</span>: Set this to any extra command-line
+                            arguments for <span class="bold">ImportExportPricing</span>, apart from operation,
+                            component, and file name. The value must be surrounded by quotes. For
+                            example: "<span class="bold">-n</span>
+                                 <span class="italic">ObjectName</span>".
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>For more information about the utility's commands, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMPR-GUID-9075C43F-F702-4720-BA1A-66021E0CB97F" target="_blank">ImportExportPricing</a>"</span> in <span class="italic">PDC Creating Product
+                    Offerings</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update your Helm release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A8932688-460A-44A4-9438-4C39863946E6__UL_GFL_FXF_JPB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name assigned to your existing
+                                <span class="bold">oc-cn-helm-chart</span> installation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the file name and path of your
+                                <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace for your existing BRM
+                            deployment.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                        <p>PDC cloud native runs the <span class="bold">ImportExportPricing</span> utility, which
+                    generates one or more of the following output files to the HostPath specified in
+                    the <span class="bold">ocpdc.volMnt.pdcBRMHostPath</span> key:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-A8932688-460A-44A4-9438-4C39863946E6__UL_DWB_YGG_JPB">
+                           <li>
+                              
+                              <p><span class="bold">export_pricing.xml</span> for the file containing pricing
+                            components. If this file already exists in PDC, the utility generates
+                            the file name as <span class="bold">export_pricing_</span><span class="italic">timestamp</span><span class="bold">.xml</span>,
+                            where <span class="italic">timestamp</span> is the server's local time in the format
+                                <span class="italic">yyyy-mm-dd_hh-mm-ss</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">export_config.xml</span> for the file containing setup
+                            components. If this file already exists in PDC, the utility generates
+                            the file name as <span class="bold">export_config_</span><span class="italic">timestamp</span><span class="bold">.xml</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">export_profile.xml</span> for the file containing pricing
+                            profile data. If this file already exists in PDC, the utility generates
+                            the file name as <span class="bold">export_profile_</span><span class="italic">timestamp</span><span class="bold">.xml</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+                  <div class="section">
+                     <p class="subhead2" id="GUID-A8932688-460A-44A4-9438-4C39863946E6__GUID-BCE8378D-1B75-4598-86C0-E69106FD451F">Example: Exporting Pricing
+                Components</p>
+                     
+                     
+                     <p>This shows sample YAML settings for exporting pricing components, such
+                as charge offers and discount offers, from the PDC database: </p>
+                     <pre class="oac_no_warn" dir="ltr"><span class="bold">ocpdc: 
+   configEnv: 
+      importExport:
+<span class="bold">         IE_Operation: export</span>
+         IE_Component: pricing 
+         extraCmdLineArgs: "-v"</span></pre>
+                     <p>In this case, PDC cloud native runs the following command and then
+                exports the pricing data from the PDC database to a file named
+                    <span class="bold">export_pricing.xml</span>.
+                     </p>
+                     <pre class="pre codeblock"><code><span class="bold">./ImportExportPricing -export -pricing -v</span></code></pre>
+                     </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217" name="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217"></a><h3 id="BRMNS-GUID-365228C0-06DA-4129-946E-3C7CC4AFC217" class="sect3">Using SyncPDC to Synchronize Setup
+        Components</h3>
+               <div>
+                  <p>After you define the following setup components in BRM, you can synchronize
+            the components with PDC regularly basis by using the <span class="bold">SyncPDC</span> process:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217__UL_E3V_25T_JPB">
+                     <li>
+                        
+                        <p>Service definitions</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Event definitions</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Account definitions</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>General ledger (G/L) IDs</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Provisioning tags</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Tax codes</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Tax suppliers</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Business profiles</p>
+                        
+                     </li>
+                  </ul>
+                  <p>The <span class="bold">SyncPDC</span> process determines which BRM components to synchronize
+            with PDC using the <span class="bold">ECEEventEnrichmentSpec.xml</span> file. The default file specifies to
+            synchronize all BRM setup components with PDC, but you can edit it at any time to meet
+            your business needs. The <span class="bold">ECEEventEnrichmentSpec.xml</span> file is located in the
+            HostPath specified in the <span class="bold">ocpdc.volMnt.pdcBrmHostPath</span> key.
+                  </p>
+                  <p>You specify the schedule and frequency at which to run the <span class="bold">SyncPDC</span>
+            process when you deploy PDC by using these <span class="bold">override-values.yaml</span> keys for
+                <span class="bold">oc-cn-helm-chart</span>:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217__UL_TW2_3WM_VPB">
+                     <li>
+                        
+                        <p><span class="bold">ocpdc.configEnv.syncPDC.SyncPDCStartAt</span>: Specifies the schedule
+                    for running the <span class="bold">SyncPDC</span> process, such as when the job was scheduled or at
+                    14:00.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">ocpdc.configEnv.syncPDC.SyncPDCInterval</span>: Specifies the
+                    frequency at which to run the <span class="bold">SyncPDC</span> process, such as daily or every 2
+                    hours.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMNV-GUID-5324529B-C1F8-423D-86BE-25FD782B172D" target="_blank">Adding PDC Keys for oc-cn-helm-chart</a>"</span> in
+                <span class="italic">BRM Cloud Native Deployment Guide</span>.
+                  </p>
+                  <p>After PDC is deployed, you can start or stop the synchronization process by
+            creating or deleting the SyncPDC pod. When the pod is created, it automatically begins
+            the BRM-to-PDC synchronization process. It runs as a server process in the background,
+            continuously checking for data to synchronize from BRM or the rating system with
+            PDC.</p>
+                  <p>To start or stop the synchronization process:</p>
+                  <ol id="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217__OL_V51_HNV_1QB">
+                     <li>
+                        
+                        <p>Open your <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Under the <span class="bold">ocpdc.configEnv.syncPDC</span> section, set the <span class="bold">runSyncPDC</span> key
+                    to one of the following:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217__UL_W51_HNV_1QB">
+                           <li>
+                              
+                              <p><span class="bold">true</span> to create the SyncPDC pod and start the
+                            synchronization process.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">false</span> to delete the SyncPDC pod and stop the
+                            synchronization process.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the release:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                        <p>where:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-365228C0-06DA-4129-946E-3C7CC4AFC217__UL_X51_HNV_1QB">
+                           <li>
+                              
+                              <p><span class="italic">BrmReleaseName</span> is the release name assigned to your existing
+                                <span class="bold">oc-cn-helm-chart</span> installation.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">OverrideValuesFile</span> is the file name and path of your
+                                <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="italic">BrmNameSpace</span> is the namespace for your existing BRM
+                            deployment.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-B92C9D30-1CCB-4335-AF45-FA82F8323513" name="GUID-B92C9D30-1CCB-4335-AF45-FA82F8323513"></a><h3 id="BRMNS-GUID-B92C9D30-1CCB-4335-AF45-FA82F8323513" class="sect3">Troubleshooting ImportExportPricing
+        Errors</h3>
+               <div>
+                  <p>When running the ImportExportPricing utility in a BRM cloud native environment, it may
+            generate the following error:</p><pre class="pre codeblock"><code>oracle.communications.brm.pdc.server.transformation.Transformer commitChanges
+
+SEVERE: Error while committing transaction
+
+oracle.communications.brm.pdc.server.transformation.TransformationException: Error in database operation for [committing connection]</code></pre><p>To resolve the issue:</p>
+                  <ol id="GUID-B92C9D30-1CCB-4335-AF45-FA82F8323513__OL_I2S_53T_Q1C">
+                     <li>Verify the connectivity to the database for both the Cross Reference
+                (XREF) schema and the BRM schema.</li>
+                     <li>Redeploy PDC.</li>
+                  </ol>
+                  <div class="infoboxnote" id="GUID-B92C9D30-1CCB-4335-AF45-FA82F8323513__GUID-415D06C4-60BF-45C4-AFCA-CAF17F47F9B7">
+                     <p class="notep1">Note:</p>For an XREF schema error, redeploy PDC. For a BRM schema error, redeploy BRM and PDC
+            both.
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

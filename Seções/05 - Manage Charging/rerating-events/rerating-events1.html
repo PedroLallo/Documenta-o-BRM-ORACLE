@@ -1,0 +1,526 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="About Rerating Events">
+      <meta name="abstract" content="Learn about rerating events in Oracle Communications Billing and Revenue Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).">
+      <meta name="description" content="Learn about rerating events in Oracle Communications Billing and Revenue Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).">
+      <meta name="DC.Publisher" content="December2023">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-9C91ECDB-22CE-471F-A295-CE4A6EDF014F">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about rerating events in Oracle Communications Billing and Revenue Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).">
+      <meta name="description" content="Learn about rerating events in Oracle Communications Billing and Revenue Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).">
+      <title>About Rerating Events</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Rerating Events ">
+      <meta property="og:description" content="Learn about rerating events in Oracle Communications Billing and Revenue Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Rerating Events">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="rerating-events.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2023-12-18T08:09:22-08:00">
+      <meta name="dcterms.title" content=" Rerating Events ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2023">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86205-01">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-brm-rerate-events1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="RERATING-EVENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"About Rerating Events","description":"Learn about rerating events in Oracle Communications Billing and Revenue Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).","datePublished":"2023-12-18 16:13:45 GMT","dateModified":"2023-12-18 16:13:45 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-brm-rerate-events1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Rerating Events </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">About Rerating Events</li>
+            </ol>
+            <a id="GUID-9C91ECDB-22CE-471F-A295-CE4A6EDF014F" name="GUID-9C91ECDB-22CE-471F-A295-CE4A6EDF014F"></a><a id="BRMRR469"></a><a id="BRMRR469"></a>
+            
+            <h2 id="BRMRR-GUID-9C91ECDB-22CE-471F-A295-CE4A6EDF014F" class="sect2"><span class="enumeration_chapter">1 </span>About Rerating Events
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn about rerating events in Oracle Communications Billing and Revenue
+        Management (BRM) using Oracle Communications Elastic Charging Engine (ECE).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="rerating-events1.html#GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73">About Rerating Events</a></p>
+                  </li>
+                  <li>
+                     <p><a href="rerating-events1.html#GUID-484998E3-F46C-4976-9EE6-C8FA80FE4249">Run-time Options for Rerating</a></p>
+                  </li>
+                  <li>
+                     <p><a href="rerating-events1.html#GUID-F5D7945D-FBD9-43FE-A7A8-B4DE71620B95">How BRM Applies the Balance Impacts of Rerating</a></p>
+                  </li>
+                  <li>
+                     <p><a href="rerating-events1.html#GUID-FA70252B-B60D-4B0D-B133-A0976A88AD94">How BRM Generates Rerated Events</a></p>
+                  </li>
+               </ul>
+               <p>If you are using the BRM real-time rating and batch rating engines for usage
+            rating, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/rerating-events&amp;id=BRMPI761" target="_blank">Setting Up Rerating</a>"</span> in <span class="italic">BRM Configuring Pipeline
+                Rating and Discounting</span> for information about rerating events.
+               </p>
+            </div><a id="BRMRR470"></a><a id="BRMRR470"></a><div class="sect2"><a id="GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73" name="GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73"></a><h3 id="BRMRR-GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73" class="sect3">About Rerating Events</h3>
+               <div>
+                  <p>You might need to rerate events for several reasons. For example:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>To correct charges. </p>
+                        
+                        <p>For example, if several customers
+                    are charged the wrong price for using a service, you can rerate the events for
+                    all those customers.</p>
+                     </li>
+                     <li>
+                        <p>To rerate an account when a CSR backdates a subscriber's purchase or cancellation. </p>
+                        
+                        <p>For example, if a customer
+                    upgrades a service and purchases a backdated charge offer, you can rerate events
+                    based on the old charge offer using the upgraded charge offer.</p>
+                     </li>
+                     <li>
+                        <p>To rerate events that should have been rated using a different charge offer.</p>
+                     </li>
+                     <li>
+                        <p>To correct rollover amounts consumed by offline charging. </p>
+                        
+                        <p>This can occur if a delayed event
+                    arrives after the end of the accounting cycle and during the delayed billing
+                    period. The event can borrow against the rollover of the current cycle even when
+                    events of the current cycle consume the current rollover.</p>
+                     </li>
+                     <li>
+                        <p>To reset first-usage validity dates for recurring charges associated with offers or
+                    balances that start on the first usage. </p>
+                        
+                        <p>For example, suppose the first
+                                                  event rated was not the first event to use the
+                                                  offer's service. In that case, rerating corrects
+                                                  the order of events and resets the validity period
+                                                  based on the first-usage event.</p>
+                     </li>
+                     <li>
+                        <p>To perform backout-only rerating.</p>
+                        
+                        <p>Backout-only rerating backs out the
+                                                  balance impacts of rating without reapplying new
+                                                  balance impacts.</p>
+                     </li>
+                  </ul>
+                  <p>BRM rerates events in two separate processes:</p>
+                  <ol id="GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73__OL_UCJ_TK2_PXB">
+                     <li>
+                        
+                        <p>It finds the events to rerate and groups them into a rerate job. For
+                    example, it could find all events associated with a charge offer and then group
+                    them into a rerate job.</p>
+                        
+                        <p>You can perform this task in two different ways: </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73__UL_T1B_DJ2_PXB">
+                           <li>
+                              
+                              <p>Manually using the <span class="bold">pin_rerate</span> utility. See <span class="q">"<a href="manually-creating-rerate-jobs1.html#GUID-B965391B-3C1F-4292-B16F-3160B6811CCF" title="Learn how to create rerate jobs manually by running the pin_rerate utility in Oracle Communications Billing and Revenue Management (BRM).">Manually Creating Rerate Jobs</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Automatically through the BRM automatic rerating mechanism.
+                            In this case, when an event occurs, such as backdating a customer's
+                            purchase, BRM creates rerate jobs to rerate those events. You must
+                            configure BRM to create rerate jobs automatically. See <span class="q">"<a href="configuring-brm-rerate-jobs-automatically1.html#GUID-A5261945-A458-48A9-86DA-007E8DFEFCA2" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) to automatically create rerate jobs when specified events occur in the system, such as events being backdated.">Configuring BRM to Create Rerate Jobs Automatically</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>It rerates the events in the rerate job. You perform this task by
+                    running the <span class="bold">pin_rerate</span> utility manually or through a cron job. See
+                            <span class="q">"<a href="processing-events-rerate-jobs1.html#GUID-0EB33BC0-F36C-4245-8A86-CB7A42266690" title="Learn how Oracle Communications Billing and Revenue Management (BRM) rerates the events in your jobs when you run the pin_rerate utility in processing mode.">Processing Events in Rerate Jobs</a>"</span>.
+                        </p>
+                        
+                        <p>If you use ECE for usage rating, the BRM server sends the usage
+                    events to ECE to rerate. ECE rerates the events and sends the new balance
+                    impacts to the BRM server.</p>
+                        
+                        <p>If you use the BRM real-time rating and batch rating engines for
+                    usage rating, BRM rerates the events. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/rerating-events&amp;id=BRMPI761" target="_blank">Setting
+                            Up Rerating</a>"</span> in <span class="italic">BRM Configuring Pipeline Rating and
+                        Discounting</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+                  <p>BRM uses rerate jobs for two purposes:</p>
+                  <ul style="list-style-type: disc;" id="GUID-EC0ECBF5-19A0-4148-A620-80ACA5F7BF73__UL_KLN_KJ2_PXB">
+                     <li>
+                        
+                        <p>To manage the processing of many events in an efficient,
+                    transactional way. Multiple rerate jobs are created for every rerate
+                    request.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>To manage the status of the accounts selected for rerating. For
+                    example, if an account is part of a rerate job in progress, it cannot be
+                    migrated to another database until rerating has finished.</p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMRR472"></a><a id="BRMRR472"></a><div class="props_rev_3"><a id="GUID-484998E3-F46C-4976-9EE6-C8FA80FE4249" name="GUID-484998E3-F46C-4976-9EE6-C8FA80FE4249"></a><h3 id="BRMRR-GUID-484998E3-F46C-4976-9EE6-C8FA80FE4249" class="sect3">Run-time Options for Rerating</h3>
+               <div>
+                  <p>When you rerate events, you have the following options:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>You can select events for rerating based on various criteria such as the time the event occurred, the account number, bundles, charge offers, discount offers, event, service, and so on. See <span class="q">"<a href="manually-creating-rerate-jobs1.html#GUID-08C071BC-4AA3-43A2-A83D-C4D4CE0835CF">About Manually Selecting Events for Rerate Jobs</a>"</span> for information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>You can control the order in which rerating occurs by creating reason codes. For example, to rerate events that impact future rating, such as volume-based discounting, use reason codes to rerate those events first. See <span class="q">"<a href="processing-events-rerate-jobs1.html#GUID-89822B16-5172-4CA3-97AE-586F65740346">Specifying the Order to Process Rerate Jobs</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>You can specify the order in which events are rated by either the order that they were created in the BRM database, or by the order in which the events occurred. See <span class="q">"<a href="manually-creating-rerate-jobs1.html#GUID-0B78B040-8DA7-4044-A1C5-025C39F7E6C0">Specifying the Event Sequence in a Rerate Job</a>"</span> for information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>You can run reports during rerating that include statistics such as the original amount, rerated amount, and the difference between them. See <span class="q">"<a href="processing-events-rerate-jobs1.html#GUID-CE85AE72-2BE8-425A-A4E5-A71D9E764C21">Generating Reports During Rerating</a>"</span> for information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>You can rerate events without reapplying a charge. This is known as back-out rerating. You typically use this only for usage charges that should not have occurred. See <span class="q">"<a href="manually-creating-rerate-jobs1.html#GUID-20AA5EFB-778D-40AD-9D78-02B2809FE992">Backing Out Rating for Select Events</a>"</span> for information.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMRR474"></a><a id="BRMRR474"></a><div class="sect2"><a id="GUID-F5D7945D-FBD9-43FE-A7A8-B4DE71620B95" name="GUID-F5D7945D-FBD9-43FE-A7A8-B4DE71620B95"></a><h3 id="BRMRR-GUID-F5D7945D-FBD9-43FE-A7A8-B4DE71620B95" class="sect3">How BRM Applies the Balance Impacts of Rerating</h3>
+               <div>
+                  <p>BRM rerates both billed and unbilled events and can rerate events that belong to
+            multiple billing cycles. Therefore, BRM might need to distribute balance impacts across
+            numerous balances.</p>
+                  <p>When rerated events include noncurrency balance impacts, BRM rerating charges or
+            credits the account accordingly. Financial effects on accounts receivable (A/R), general
+            ledger (G/L), and taxation are considered during rerating.</p>
+                  <p>When an event is rerated, BRM backs out the event from the BRM database by creating
+            an adjustment event that entirely negates the original balance impacts. Adjustments are
+            handled differently depending on if the event is billed or unbilled.</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If the event is unbilled, a shadow adjustment event is created. This event is called a <span class="italic">shadow event</span> because its balance impact is added to the original event's bill item rather than an adjustment item. See <span class="q">"<a href="rerating-events1.html#GUID-4A30CD88-1F11-42B3-8E3D-5B4024554AA8">About Rerating Unbilled Events</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>If the event has already been billed or posted to the G/L, a regular adjustment event is created. See <span class="q">"<a href="rerating-events1.html#GUID-A0F07652-63C5-4403-BE3D-593530B69DF5">About Rerating Billed and Posted Events</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>When the total rerating adjustment is zero, BRM does not generate a rerating
+            adjustment event if the balance impacts of rerating and previous rating are equivalent.
+            To determine if the balance impacts are equal, BRM compares the values of certain
+            balance impact fields for rerating with the previous rating, such as the balance element
+            ID and balance group. You can customize how BRM determines whether the balance impacts
+            of rerating and the previous rating are equivalent by modifying the event balance impact
+            fields used for comparison. See <span class="q">"<a href="configuring-brm-rerate-events1.html#GUID-D4778683-0120-4BF7-8D47-997742106122">Configuring Rerating Adjustment Events</a>"</span>.
+                  </p>
+               </div><a id="BRMRR475"></a><a id="BRMRR475"></a><div class="sect3"><a id="GUID-4A30CD88-1F11-42B3-8E3D-5B4024554AA8" name="GUID-4A30CD88-1F11-42B3-8E3D-5B4024554AA8"></a><h4 id="BRMRR-GUID-4A30CD88-1F11-42B3-8E3D-5B4024554AA8" class="sect4">About Rerating Unbilled Events</h4>
+                  <div>
+                     <p>When unbilled events are rerated, a shadow adjustment event is added to the original
+            event's bill item instead of an adjustment item. </p>
+                     <div class="infoboxnote" id="GUID-4A30CD88-1F11-42B3-8E3D-5B4024554AA8__GUID-611165F1-64F0-4D57-9B6F-3E2ECF166982">
+                        <p class="notep1">Note:</p>
+                        <p>When recording a shadow event, you can customize your invoice to either show the
+                details of rerating or show the result only in an end balance. See <span class="italic">BRM Designing
+                    and Generating Invoices</span> for information. 
+                        </p>
+                     </div>
+                     <p>Shadow events are handled differently for usage events and recurring events:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>When unbilled usage events are rerated, the shadow adjustment event fully negates the original balance impacts and applies new balance impacts for the rerated amount.</p>
+                        </li>
+                        <li>
+                           <p>When unbilled recurring events are rerated, the shadow adjustment event fully negates the original balance impacts. Then a new recurring event is created that applies the rerated balance impacts. The new recurring event is the same type of event as the original event.</p>
+                        </li>
+                     </ul>
+                  </div><a id="BRMRR476"></a><a id="BRMRR476"></a><div class="sect4"><a id="GUID-B78B281F-43E9-456B-B5C8-BECA285FE618" name="GUID-B78B281F-43E9-456B-B5C8-BECA285FE618"></a><h5 id="BRMRR-GUID-B78B281F-43E9-456B-B5C8-BECA285FE618" class="sect5">Adjustments When Billing Follows Rerating</h5>
+                     <div>
+                        <p>When the purchase start time is the same as the current accounting cycle end date, the cycle forward fee balance impact is applied to the next month's bill instead of the current month's bill when billing is run after rerating is performed. </p>
+                        <p>For example, suppose an account is created on January 1 with a cycle forward fee of
+            $20, and the purchase start time is deferred by one month (set to the accounting cycle
+            end date). When <span class="bold">pin_rerate</span> is run on February 1, rerating internally triggers
+            automatic billing because the purchase start time is the same as the accounting cycle
+            end date. The billing process changes the status of the bill item to open. Because the
+            bill item status is now open, rerating applies the rerate adjustments to the next bill.
+            When regular billing is run on February 2, the cycle fee is not applied to the January
+            bill and is instead applied to the February bill. 
+                        </p>
+                     </div>
+                  </div>
+               </div><a id="BRMRR477"></a><a id="BRMRR477"></a><div class="sect3"><a id="GUID-A0F07652-63C5-4403-BE3D-593530B69DF5" name="GUID-A0F07652-63C5-4403-BE3D-593530B69DF5"></a><h4 id="BRMRR-GUID-A0F07652-63C5-4403-BE3D-593530B69DF5" class="sect4">About Rerating Billed and Posted Events</h4>
+                  <div>
+                     <p>When you rerate events that have already been billed, and unbilled events already
+            posted to the G/L, an adjustment event entirely negates the original balance impacts. It
+            applies new balance impacts for the rerated amount. The results of rerating are applied
+            to the adjustment item in the next bill, which is the bill for the current cycle. For
+            billed cycle fee, fold, rollover, and cycle discount events, a new cycle event is then
+            created that applies the rerated balance impacts. </p>
+                     <p>When billing is run, if a noncurrency balance is zero, no cycle event is generated
+            for that balance. For example, no rollover event is created if there are no remaining
+            minutes to roll over at billing time. However, if rerating creates a nonzero balance
+            that was previously zero when billed, the rerating process generates the appropriate
+            cycle event. </p>
+                  </div>
+               </div><a id="BRMRR478"></a><a id="BRMRR478"></a><div class="sect3"><a id="GUID-431F9287-E7B1-4640-9509-380514B79B49" name="GUID-431F9287-E7B1-4640-9509-380514B79B49"></a><h4 id="BRMRR-GUID-431F9287-E7B1-4640-9509-380514B79B49" class="sect4">Determining the G/L Entry for an Event</h4>
+                  <div>
+                     <p>The general ledger (G/L) entry is determined at rating time. If you rerate due to
+            pricing changes, the G/L entry could change. Whether to record a shadow or adjustment
+            event, you must determine the correct balance to be posted in the G/L. </p>
+                     <p>When recording a shadow event, the G/L ID of the rerating balance impacts has the
+            same G/L ID as the original event's balance impacts. If you changed the G/L ID after the
+            original event was rated, the balance impacts of rerating use the new G/L ID. </p>
+                     <p>When recording an adjustment, you can configure the G/L ID to use. For example, you
+            can use the same G/L ID as the original event, a new G/L ID, or an adjustment G/L ID (a
+            separate G/L ID bucket to record all adjustments as part of rerating). The adjustment
+            G/L ID can be the same or different than the G/L ID used for regular (not rerated) event
+            adjustments. For information about setting up G/L IDs, <span class="italic">BRM Collecting General Ledger
+                Data</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMRR479"></a><a id="BRMRR479"></a><div class="sect3"><a id="GUID-D42407B1-36E7-438F-A43E-FF4F0C87AD35" name="GUID-D42407B1-36E7-438F-A43E-FF4F0C87AD35"></a><h4 id="BRMRR-GUID-D42407B1-36E7-438F-A43E-FF4F0C87AD35" class="sect4">How Rerating Affects Account Migration</h4>
+                  <div>
+                     <p>When an account is selected for rerating, the account cannot be migrated to another
+            database until rerating is complete. Otherwise, the account is not rerated. For this
+            reason, the Account Migration Manager (AMM) does not allow the migration of an account
+            to another database if it is being rerated.</p>
+                     <p>However, the account is migrated if the rerate job status is NEW. In this case, the AMM deletes the account from the rerate job in the source database and creates a new rerate job with the account in the destination database.</p>
+                     <div class="infoboxnote" id="GUID-D42407B1-36E7-438F-A43E-FF4F0C87AD35__GUID-DA2B9BFD-C8C0-45A4-A3D9-47E78DF974B5">
+                        <p class="notep1">Note:</p>
+                        <p>After the account migration, you must run <span class="bold">pin_rerate</span> in the destination
+                database to rerate the account.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMRR481"></a><a id="BRMRR480"></a><a id="BRMRR481"></a><a id="BRMRR480"></a><div class="sect2"><a id="GUID-FA70252B-B60D-4B0D-B133-A0976A88AD94" name="GUID-FA70252B-B60D-4B0D-B133-A0976A88AD94"></a><h3 id="BRMRR-GUID-FA70252B-B60D-4B0D-B133-A0976A88AD94" class="sect3">How BRM Generates Rerated Events</h3>
+               <div>
+                  <p>BRM rerates events in chronological order:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Usage events are rerated in order starting with the earliest usage event. </p>
+                     </li>
+                     <li>
+                        <p>Rollover, fold, cycle discount, and cycle fee events are generated in the order they
+                    logically occur. For example, billing-time discount events are generated before
+                    rollover events. </p>
+                     </li>
+                  </ul>
+                  <p>There are three ways in which rerating generates events:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Rerate the original event. </p>
+                        <p>This process passes the event being rerated to ECE for rerating. This is the most basic rerating process. </p>
+                     </li>
+                     <li>
+                        <p>Reapply business logic based on information in the original event. </p>
+                        <p>This process passes information from the event being rerated to the opcode that generated the event. The opcode may or may not generate a new event. This process is used when the event attributes may be different after rerating. For example, a charge offer's purchase fee may have been changed since the purchase fee event was generated. </p>
+                        <p>Usually, purchase events and cancellation events are not directly rerated. Instead, information in the original purchase event and cancel event is used to generate new fee events, if applicable. </p>
+                     </li>
+                     <li>
+                        <p>Reapply business logic independent of the original event. </p>
+                        <p>This process performs business logic that might generate new events even if no
+                    existing event exists. With this process, information from the original event is
+                    not used. Instead, the original event's business logic is reapplied, and a new
+                    event is generated, if appropriate.</p>
+                        <p>For example, when rerating an account for a specific period, if the events selected for rerating are associated with charge offers that have a cycle fee, rerating calls the cycle fee opcode and generates a new cycle fee event based on the charge offer's current rates. This is done independent of any existing cycle fee event. If there is an existing cycle fee event, it is replaced by the corresponding new cycle fee event generated by rerating. </p>
+                        <p>In some cases, the purchase- and cancellation-fee events are directly rerated
+                    because the purchase and cancellation events may not be available for rerating.
+                    For example, when rerating deferred purchase fees or when using selective
+                    rerating in which only purchase or cancellation-fee events are specified. </p>
+                     </li>
+                  </ul>
+                  <p>The following events are not rerated but are reapplied because they were not originally generated by rating: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">/event/billing/adjustment </span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/debit </span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/dispute</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/item </span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/settlement</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/payment</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/reversal</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/writeoff</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/cycle/tax</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/refund</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">/event/billing/charge</span></p>
+                     </li>
+                  </ul>
+                  <p><a href="rerating-events1.html#GUID-FA70252B-B60D-4B0D-B133-A0976A88AD94__CHDFIHHE" title="This table shows the rating process. The event types are listed in the first (left) column, the order in which they are rerated is listed in the second (center) column, how they are rerated is listed in the third (right) column.">Table 1-1</a> shows the rerating process for specific types of events. 
+                  </p>
+                  <div class="tblformal" id="GUID-FA70252B-B60D-4B0D-B133-A0976A88AD94__CHDFIHHE">
+                     <p class="titleintable">Table 1-1 Rerating Process and Event</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Rerating Process and Event" summary="This table shows the rating process. The event types are listed in the first (left) column, the order in which they are rerated is  listed in the second (center) column, how they are rerated is listed in the third (right) column." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="25%" id="d733e539">Event Type</th>
+                              <th align="left" valign="bottom" width="40%" id="d733e542">Order of Rerating</th>
+                              <th align="left" valign="bottom" width="35%" id="d733e545">How Rerated</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e550" headers="d733e539 ">
+                                 <p>Usage</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e550 d733e542 ">
+                                 <p>Chronological, based on event time.</p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e550 d733e545 ">
+                                 <p>Rerate the original event. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e560" headers="d733e539 ">
+                                 <p>Cycle fee</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e560 d733e542 ">
+                                 <p>Generated according to the time that the charge offer is purchased or canceled or when the associated accounting cycle starts or ends, and based on the logical order of events. </p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e560 d733e545 ">
+                                 <p>Reapply business logic independent of the original event. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e570" headers="d733e539 ">
+                                 <p>Rollover</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e570 d733e542 ">
+                                 <p>Generated according to the time that the associated billing cycle ends, and based on the logical order of events.</p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e570 d733e545 ">
+                                 <p>Reapply business logic independent of the original event. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e580" headers="d733e539 ">
+                                 <p>Fold</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e580 d733e542 ">
+                                 <p>Generated according to the time that the associated billing cycle ends, and based on the logical order of events. </p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e580 d733e545 ">
+                                 <p>Reapply business logic independent of the original event. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e590" headers="d733e539 ">
+                                 <p>Billing-time discount</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e590 d733e542 ">
+                                 <p>Generated according to the time that the associated billing cycle ends, and based on the logical order of events. </p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e590 d733e545 ">
+                                 <p>Reapply business logic independent of the original event. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e600" headers="d733e539 ">
+                                 <p>Purchase</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e600 d733e542 ">
+                                 <p>Chronological, based on event time.</p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e600 d733e545 ">
+                                 <p>Reapply business logic based on information in the original event. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d733e610" headers="d733e539 ">
+                                 <p>Cancellation</p>
+                              </td>
+                              <td align="left" valign="top" width="40%" headers="d733e610 d733e542 ">
+                                 <p>Chronological, based on event time.</p>
+                              </td>
+                              <td align="left" valign="top" width="35%" headers="d733e610 d733e545 ">
+                                 <p>Reapply business logic based on information in the original event. </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div><a id="BRMRR482"></a><a id="BRMRR482"></a><div class="sect3"><a id="GUID-955E7FDE-82A5-4181-AF98-76997ACA6ECC" name="GUID-955E7FDE-82A5-4181-AF98-76997ACA6ECC"></a><h4 id="BRMRR-GUID-955E7FDE-82A5-4181-AF98-76997ACA6ECC" class="sect4">How Failed Rerate Jobs Are Processed</h4>
+                  <div>
+                     <p>The accounts in a rerate job are typically processed individually in separate rerate operations. When rerating fails for one or more accounts in a rerate job, the <span class="bold">pin_rerate</span> utility sets the status of the accounts in the rerate job batch to FAILED. When the rerating process is complete for the rerate job, <span class="bold">pin_rerate</span> creates a new rerate job consisting of only the accounts that failed. The new rerate job is processed the next time <span class="bold">pin_rerate</span> is run.
+                     </p>
+                     <p>If an account selected for rerating is associated with a subscription service that was transferred during the period for which rerating is specified, then the account to which the service was transferred is included in the rerate job and all those accounts are rerated concurrently in a single rerate operation. When rerating fails for one of these accounts, then rerating fails for all accounts in the rerate request. In this case, <span class="bold">pin_rerate</span> creates a new rerate job containing all the accounts in the rerate request. 
+                     </p>
+                     <p>For example, subscription service X is originally owned by Account A and transferred to Account B on June 15. Later in the month, it is transferred from Account B to Account C. Rerating of Account A from June 1 also results in rerating of accounts B and C. Accounts A, B, and C are grouped together in a single rerate request. If rerating fails for any of these accounts, <span class="bold">pin_rerate</span> creates a new rerate job consisting of all three accounts in a single rerate request. The accounts are rerated again the next time <span class="bold">pin_rerate</span> is run.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

@@ -1,0 +1,557 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Understanding Collections Manager">
+      <meta name="abstract" content="Learn how to manage collections for your business by using Collections Manager, in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to manage collections for your business by using Collections Manager, in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-578051DE-EDB7-4B07-B673-F0157F6F0CF9">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to manage collections for your business by using Collections Manager, in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to manage collections for your business by using Collections Manager, in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Understanding Collections Manager</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Collections Manager ">
+      <meta property="og:description" content="Learn how to manage collections for your business by using Collections Manager, in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Collections Manager">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="collections-manager.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:17-07:00">
+      <meta name="dcterms.title" content=" Collections Manager ">
+      <meta name="dcterms.dateCopyrighted" content="2023, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86244-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-and-configuring-collections-manager1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="COLLECTIONS-MANAGER">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Understanding Collections Manager","description":"Learn how to manage collections for your business by using Collections Manager, in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2024-02-09 05:58:16 GMT","dateModified":"2024-09-12 14:41:09 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-and-configuring-collections-manager1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Collections Manager </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Understanding Collections Manager</li>
+            </ol>
+            <a id="GUID-578051DE-EDB7-4B07-B673-F0157F6F0CF9" name="GUID-578051DE-EDB7-4B07-B673-F0157F6F0CF9"></a><a id="BRMCO109"></a><a id="BRMCO109"></a>
+            
+            <h2 id="BRMCO-GUID-578051DE-EDB7-4B07-B673-F0157F6F0CF9" class="sect2"><span class="enumeration_chapter">1 </span>Understanding Collections Manager
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to manage collections for your business by using Collections
+        Manager, in Oracle Communications Billing and Revenue Management (BRM).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-578051DE-EDB7-4B07-B673-F0157F6F0CF9__UL_SN2_CFR_DVB">
+                  <li>
+                     
+                     <p><a href="understanding-collections-manager1.html#GUID-518A2205-4B2E-4DAE-B047-5DCF42714491">About Collections</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="understanding-collections-manager1.html#GUID-D765DBD2-8170-4BEC-91ED-E5D702A2538E">About Collections Manager</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="understanding-collections-manager1.html#GUID-42A18965-D299-4C47-B09F-23F64189824A">How Collections Manager Processes Bill Units</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="understanding-collections-manager1.html#GUID-C2188BCD-D867-4967-917C-A55A6F6AD99B">About Defining Rule-Based Collections Scenario Assignment</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="understanding-collections-manager1.html#GUID-E55691A0-C2DF-49CA-964F-1CF0BD6900AE">About Collections Scenario Replacement</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="understanding-collections-manager1.html#GUID-0DF04479-848A-4DC5-82A0-FA183A676610">Customizing Collections</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMCO111"></a><a id="BRMCO111"></a><div class="sect2"><a id="GUID-518A2205-4B2E-4DAE-B047-5DCF42714491" name="GUID-518A2205-4B2E-4DAE-B047-5DCF42714491"></a><h3 id="BRMCO-GUID-518A2205-4B2E-4DAE-B047-5DCF42714491" class="sect3">About Collections</h3>
+               <div>
+                  <p><span class="italic">Collections</span>, or debt management, is a proactive process used by businesses to
+            collect overdue payments from their customers. Collections include identifying accounts
+            that have overdue balances, determining whether those accounts meet predefined criteria
+            for action, and then taking those actions.
+                  </p>
+                  <p>Every business defines its own processes, but collections generally involves a series of increasingly serious steps taken against the customer: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>There is usually a minimum amount due that qualifies for collections. Very small amounts may not be worth the effort required to collect them.</p>
+                     </li>
+                     <li>
+                        <p>In most cases, businesses allow a grace period after payment is due. If payment is received within the grace period, no action is taken.</p>
+                     </li>
+                     <li>
+                        <p>After the grace period ends, a first action such as a reminder on an invoice, a dunning letter, or a phone call takes place. A late fee may also be assessed.</p>
+                     </li>
+                     <li>
+                        <p>If no payment is received as a result of the first collections action, additional
+                                                  steps can be taken. These actions range from
+                                                  additional letters or phone calls to stopping
+                                                  service to referring the case to a collections
+                                                  agency.</p>
+                     </li>
+                     <li>
+                        <p>An account is removed from collections when the overdue amount and any late fees are paid or when the debt is written off.</p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMCO193"></a><a id="BRMCO112"></a><a id="BRMCO193"></a><a id="BRMCO112"></a><div class="sect2"><a id="GUID-D765DBD2-8170-4BEC-91ED-E5D702A2538E" name="GUID-D765DBD2-8170-4BEC-91ED-E5D702A2538E"></a><h3 id="BRMCO-GUID-D765DBD2-8170-4BEC-91ED-E5D702A2538E" class="sect3">About Collections Manager</h3>
+               <div>
+                  <p>Collections Manager is an optional product that manages in-house debt collection. Collections Manager performs all of its activities at the bill unit (<span class="bold">/billinfo</span> object) level rather than at the account level. When an account has multiple bill units, Collections Manager targets only those bill units that have overdue balances, but it ignores the account's bill units that do not qualify for collections.
+                  </p>
+                  <p>Collections Manager provides tools that enable you to:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Configure collections criteria</p>
+                     </li>
+                     <li>
+                        <p>Determine which bill units have overdue balances</p>
+                     </li>
+                     <li>
+                        <p>Apply your collections criteria to those bill units</p>
+                     </li>
+                     <li>
+                        <p>Perform automatic collections activities, such as imposing late fees and sending dunning letters</p>
+                     </li>
+                     <li>
+                        <p>Manage manual collections activities, such as phone calls by collections agents, or converting payments to installments</p>
+                     </li>
+                     <li>
+                        <p>Replace a billing scenario based on the severity</p>
+                     </li>
+                  </ul>
+                  <p>Collections Manager includes these main components:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Collections Configuration</span>: A GUI application used to define collections scenarios and actions, set up aging buckets, and define user roles for collections personnel. See <span class="q">"<a href="setting-collections-manager1.html#GUID-F959BDC9-0FBC-48AD-B009-9992E378DE8C" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) Collections Manager.">Setting Up Collections Manager</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Collections Reports</span>: A comprehensive reporting feature that you use to
+                    display information such as the bill unit status, the delinquent amount, and the
+                    total balance for all bill units in collections. Reports can be displayed in
+                    summary or detailed form. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMRT-GUID-FEC048ED-4C1A-471C-BE51-8D8A3505C1F4" target="_blank">Collections Manager Reports</a>"</span> in
+                        <span class="italic">BRM Reports</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Utilities</span>: Command-line applications that perform specific collections
+                    tasks:
+                        </p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>The <span class="bold">pin_collections_process</span> utility is a daily batch process that identifies
+                            bill units that should be placed in collections and performs automatic
+                            collections actions. It uses criteria set up in Collections
+                            Configuration to identify bill units. 
+                              </p>
+                           </li>
+                           <li>
+                              <p>The <span class="bold">pin_collections_send_dunning</span> utility is a daily batch process that generates dunning letters based on data collected by <span class="bold">pin_collections_process</span>. Dunning letters can be sent via email or printed. 
+                              </p>
+                           </li>
+                           <li>
+                              <p>The <span class="bold">pin_load_template</span> utility loads dunning letter templates into the database.
+                              </p>
+                           </li>
+                           <li>
+                              <p>The <span class="bold">load_config</span> utility loads additional criteria to be used for assigning a bill unit to a collections scenario.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Collections Manager Facilities Modules (FMs)</span>: Opcodes that are
+                    called by the collections applications and utilities. There are standard opcodes
+                    that perform the basic collections functionality and policy opcodes that you use
+                    to customize that functionality. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMOP-GUID-F404436D-5ACD-4F94-9D54-1C3E1C9E8DEE" target="_blank">Collections Manager FM Standard
+                            Opcodes</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMOP-GUID-12DBDDBE-1009-422F-96FE-5800226C1555" target="_blank">Collections Manager FM Policy
+                            Opcodes</a>"</span>  in <span class="italic">BRM Developer's Reference</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p><span class="bold">Storable classes</span>: New and extended classes, including <span class="bold">/config</span> subclasses, that store collections-related data.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>Collections agents and collections managers perform day-to-day collections tasks by
+            using Billing Care.</p>
+                  <p>You assign collections roles (agent and manager) in the Collections Configuration application. All collections personnel must have customer service representative (CSR) accounts. </p>
+                  <p>Collections agents monitor and run collections activities for the bill units assigned
+            to them. Using Billing Care, collections agents can:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>View collections tasks for bill units assigned to them</p>
+                     </li>
+                     <li>
+                        <p>Monitor the status of both automatic and manual actions defined by the collections
+                    scenario</p>
+                     </li>
+                     <li>
+                        <p>Insert new actions for a particular bill unit</p>
+                     </li>
+                     <li>
+                        <p>Reschedule actions</p>
+                     </li>
+                     <li>
+                        <p>Receive credit card payments</p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMCO113"></a><a id="BRMCO113"></a><div class="sect2"><a id="GUID-42A18965-D299-4C47-B09F-23F64189824A" name="GUID-42A18965-D299-4C47-B09F-23F64189824A"></a><h3 id="BRMCO-GUID-42A18965-D299-4C47-B09F-23F64189824A" class="sect3">How Collections Manager Processes Bill Units</h3>
+               <div>
+                  <p>The main Collections Manager process (triggered by the <span class="bold">pin_collections_process</span> utility) searches the BRM database to find bill units with overdue balances and bill units that are already in collections.
+                  </p>
+                  <div class="infoboxnote" id="GUID-42A18965-D299-4C47-B09F-23F64189824A__GUID-C904867C-DA3A-4A56-A619-57514BE4613D">
+                     <p class="notep1">Note:</p>
+                     <p>You should run <span class="bold">pin_collections_process</span> every day to ensure that bill units enter collections promptly. The timing of actions, such as invoice reminders, dunning letters, and late fees, is based on the day the bill unit enters collections. See <span class="q">"<a href="understanding-collections-manager1.html#GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4">About Overdue and Entry Dates</a>"</span>.
+                     </p>
+                  </div>
+                  <p>Collections Manager processes bill units in two phases:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>During collections preprocessing, the bill unit is evaluated to determine if it should enter, exit, or remain in collections. </p>
+                     </li>
+                     <li>
+                        <p>During scenario processing, a bill unit that enters or remains in collections is processed based on its collections profile. These profiles are used only for collections and are not the same as the customer profiles associated with accounts. </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMCO114"></a><a id="BRMCO114"></a><div class="sect3"><a id="GUID-2CE991F8-1121-404D-AAF4-FB03C84BCAF1" name="GUID-2CE991F8-1121-404D-AAF4-FB03C84BCAF1"></a><h4 id="BRMCO-GUID-2CE991F8-1121-404D-AAF4-FB03C84BCAF1" class="sect4">Collections Manager Preprocessing</h4>
+                  <div>
+                     <p>During preprocessing, Collections Manager determines whether an account's bill unit should enter, exit, or remain in collections. Preprocessing differs depending on whether the bill unit is already in collections.</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">For bill units already in collections</span>, the process compares the current overdue balance to the exit criteria you defined in the collections scenario (see <span class="q">"<a href="understanding-collections-manager1.html#GUID-521B9E83-3A94-41C1-B1F5-7020F94E5731">About Scenario Processing</a>"</span>). If the overdue balance is less than or equal to the exit criteria for the bill unit's scenario, the bill unit is removed from collections. If the overdue balance is greater than the exit criteria, the bill unit remains in collections and enters scenario processing. 
+                           </p>
+                           <p>For example, if the exit criteria is an overdue balance less than or equal to $10, a bill unit with an overdue balance of $8 would be removed from collections, and a bill unit with an overdue balance of $20 would remain in collections.</p>
+                        </li>
+                        <li>
+                           <p><span class="bold">For bill units not in collections</span>, the process compares the current overdue balance to the minimum collections value that you defined. (See <span class="q">"<a href="setting-collections-manager1.html#GUID-3A196937-DCFC-4979-B70E-CAF9FBC4C4CE">Setting the Minimum Overdue Balance to Process</a>"</span>.)
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If the overdue balance is less than the minimum collections value, the bill unit remains out of collections and no further action takes place. </p>
+                              </li>
+                              <li>
+                                 <p>If the overdue balance is greater than the minimum collections value, the bill unit is assigned to a collections profile based on criteria you defined in advance. By default, all bill units belong to a single collections profile, but you can create any number of custom profiles. For example, you can assign bill units to profiles based on credit score or payment history. See <span class="q">"<a href="setting-collections-profiles1.html#GUID-5748124D-5081-441E-8C36-82C53874B49F" title="Learn how to create collections profiles to organize bill units for collections purposes in Oracle Communications Billing and Revenue Management (BRM).">Setting Up Collections Profiles</a>"</span>.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                     </ul>
+                     <p>After a bill unit is assigned to a collections profile, the collections process checks if the bill unit meets the entry criteria for any of the scenarios that are valid for the bill unit's profile. The default entry criteria are based on severity, overdue balance and the number of days overdue. For example, you can specify an overdue balance of $100 that is at least 30 days old. You can define additional parameters for the entry criteria. See <span class="q">"<a href="understanding-collections-manager1.html#GUID-9B6FEECB-1D68-4F59-8FE4-50577A825D25">About Collections Scenarios</a>"</span>. 
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If the bill unit does not meet the entry criteria for any of the scenarios for its collections profile, it remains out of collections and no further action takes place.</p>
+                        </li>
+                        <li>
+                           <p>If the bill unit meets the entry criteria for a scenario, it is assigned to that scenario, enters collections, and proceeds to scenario processing.</p>
+                        </li>
+                        <li>
+                           <p>If the bill unit meets the entry criteria for more than one scenario, it is assigned to the scenario with the highest entry criteria or the highest severity. </p>
+                           <p>For example, you might have the following three scenarios for a collections profile: </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>$50 entry requirement and severity 1</p>
+                              </li>
+                              <li>
+                                 <p>$100 entry requirement and severity 1</p>
+                              </li>
+                              <li>
+                                 <p>$100 entry requirement and severity 2</p>
+                              </li>
+                           </ul>
+                           <p>A bill unit with an overdue balance of $101 is assigned to the scenario with the $100 requirement with severity 1 because it has the highest entry criteria and the highest severity.</p>
+                        </li>
+                        <li>
+                           <p>If you have configured additional parameters for the entry criteria, the bill unit is evaluated for the new scenario. If the new scenario is different from the existing scenario, the bill unit is exited from the existing scenario and is assigned to the new scenario. For example: while in collections, the customer makes a partial payment that reduces the overdue balance sufficiently to allow a scenario replacement to something less severe. The customer service representative (CSR) triggers an automated scenario replacement process that reevaluates the scenario assignment logic on the bill unit and assigns the bill unit to a new scenario.</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMCO115"></a><a id="BRMCO115"></a><div class="sect3"><a id="GUID-521B9E83-3A94-41C1-B1F5-7020F94E5731" name="GUID-521B9E83-3A94-41C1-B1F5-7020F94E5731"></a><h4 id="BRMCO-GUID-521B9E83-3A94-41C1-B1F5-7020F94E5731" class="sect4">About Scenario Processing</h4>
+                  <div>
+                     <p>A collections scenario defines severity, entry and exit criteria as well as the sequence of actions that take place while an account's bill unit is in collections. See <span class="q">"<a href="understanding-collections-manager1.html#GUID-9B6FEECB-1D68-4F59-8FE4-50577A825D25">About Collections Scenarios</a>"</span>.
+                     </p>
+                     <p>During scenario processing, Collections Manager first determines if any actions are due for this bill unit today. The timing of actions is based on the number of days since the bill unit entered the scenario. (For more information about the dates used in scenario processing, see <span class="q">"<a href="understanding-collections-manager1.html#GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4">About Overdue and Entry Dates</a>"</span>.) If an action is due today, Collections Manager then determines whether the action has a <span class="bold">Pending</span> status. (See <span class="q">"<a href="understanding-collections-manager1.html#GUID-0D96C10C-3CBA-4000-8FDE-CDD284749DB7">About Collections Action Dependencies</a>"</span>.)
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If no actions are due, the process moves to the next bill unit.</p>
+                        </li>
+                        <li>
+                           <p>If the scenario includes actions to be carried out today but they have a <span class="bold">Waiting For Dependents</span> status, the process moves to the next bill unit.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If the scenario includes actions to be carried out today and they have a
+                        <span class="bold">Pending</span> status, these actions are processed. Some actions happen
+                    automatically, some require manual intervention.
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>Automatic actions are performed by Collections Manager. They include predefined actions, such as sending dunning letters or invoice reminders, as well as custom actions that you define. See <span class="q">"<a href="defining-collections-actions1.html#GUID-4C05FBB5-A031-49AF-BCB4-2FF073EEC57E">Understanding System Actions</a>"</span> and <span class="q">"<a href="defining-collections-actions1.html#GUID-1B486DD4-A43E-44AD-84F4-FA93B9E8D320">Understanding Custom Actions</a>"</span>.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>Manual actions, such as making phone calls, or converting payments to installments,
+                                                  are performed by collections agents. Collections
+                                                  agents use Billing Care to track the bill units
+                                                  and actions, either mandatory or optional, for
+                                                  which they are responsible. See <span class="q">"<a href="defining-collections-actions1.html#GUID-E76FBD6F-128E-4B67-83C4-793C435BC270">Understanding Manual Actions</a>"</span>.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                     </ul>
+                     <p>After all scheduled actions have taken place, Collections Manager updates the bill unit's balance and checks to see if the bill unit now meets the exit criteria for the scenario. (It is possible that a payment was received as part of a manual action or that the scenario calls for writing off the balance.)</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If the new overdue balance is less than or equal to the amount specified in the scenario's exit criteria, the bill unit exits the scenario and leaves collections.</p>
+                        </li>
+                        <li>
+                           <p>If the overdue balance is still greater than the exit criteria, the bill unit remains in collections. </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMCO194"></a><a id="BRMCO194"></a><div class="sect3"><a id="GUID-9B6FEECB-1D68-4F59-8FE4-50577A825D25" name="GUID-9B6FEECB-1D68-4F59-8FE4-50577A825D25"></a><h4 id="BRMCO-GUID-9B6FEECB-1D68-4F59-8FE4-50577A825D25" class="sect4">About Collections Scenarios</h4>
+                  <div>
+                     <p><span class="italic">Collections scenarios</span> determine the way bill units are handled in Collections
+            Manager. Scenarios define the entry criteria that determine whether a bill unit will be
+            handled by the collections system, the sequence of actions that take place when a bill
+            unit is in collections, the exit criteria that determine when a bill unit leaves
+            collections, and the severity level that determines the priority of the scenario
+            assignment to a bill unit when a bill unit is eligible for two scenarios that have the
+            same entry criteria. 
+                     </p>
+                     <p>For example, you can define a scenario with the following characteristics:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>A bill unit enters collections with a minimum overdue balance of $100 that is at least 30 days old.</p>
+                        </li>
+                        <li>
+                           <p>A bill unit leaves collections when the overdue balance falls below $25.</p>
+                        </li>
+                        <li>
+                           <p>The customer receives a courtesy phone call after 10 days in collections.</p>
+                        </li>
+                        <li>
+                           <p>A late fee is assessed, and a dunning letter is sent after 30 days in
+                                                  collections.</p>
+                        </li>
+                        <li>
+                           <p>A second dunning letter is sent after 45 days. </p>
+                        </li>
+                        <li>
+                           <p>The bill unit is closed, and the debt written off after 120 days.</p>
+                        </li>
+                        <li>
+                           <p>The bill unit is inactivated after 180 days.</p>
+                        </li>
+                        <li>
+                           <p>The severity level that determines the priority of the scenario assignment.</p>
+                        </li>
+                     </ul>
+                     <p>Each scenario includes a list of actions that are performed either:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>On their due date. For example, a manual phone call is made 5 days after the bill unit enters collections, and a dunning letter is sent 10 days after the bill unit enters collections.</p>
+                        </li>
+                        <li>
+                           <p>In a specified order. For example, a CSR must make a courtesy phone call to the customer before the system refers the account to a collections agency.</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMCO116"></a><a id="BRMCO116"></a><div class="sect3"><a id="GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4" name="GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4"></a><h4 id="BRMCO-GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4" class="sect4">About Overdue and Entry Dates</h4>
+                  <div>
+                     <p>There are two important dates that collections managers use when processing bill units:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The <span class="italic">overdue date</span> is the due date of the bill that causes the bill unit to enter collections. By default, Collections Manager uses the due date of the latest overdue bill at the time that the bill unit enters collections. 
+                           </p>
+                           <p>You can configure Collections Manager to use the earliest due date instead. See <span class="q">"<a href="configuring-how-collections-manager-determines-dates1.html#GUID-DEDB5D5F-C054-439E-A246-063B7A571082" title="Learn how to set the overdue and entry dates that Oracle Communications Billing and Revenue Management (BRM) Collections Manager uses for bills that are in collections.">Configuring How Collections Manager Determines Dates</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The <span class="italic">entry date</span> is the date on which the bill unit enters a collections scenario. By default, Collections Manager defines the entry date as the overdue date plus the number of days specified in the scenario's entry criteria. For example, if the bill due date is June 15 and the scenario specifies that the bill must be at least 10 days overdue, the entry date is June 25. You can configure Collections Manager to use the actual date on which the bill unit is processed and enters collections. See <span class="q">"<a href="configuring-how-collections-manager-determines-dates1.html#GUID-DEDB5D5F-C054-439E-A246-063B7A571082" title="Learn how to set the overdue and entry dates that Oracle Communications Billing and Revenue Management (BRM) Collections Manager uses for bills that are in collections.">Configuring How Collections Manager Determines Dates</a>"</span>.
+                           </p>
+                           <div class="infoboxnote" id="GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4__GUID-2A064137-7124-4D86-8202-51BB4BDE364F">
+                              <p class="notep1">Note:</p>
+                              <p>Do not schedule actions for the same calendar date as the entry date. Scheduling
+                                                  actions on the entry date can cancel the
+                                                  actions.</p>
+                           </div>
+                        </li>
+                     </ul>
+                     <p>Collections Manager stores the overdue date in the PIN_FLD_OVERDUE_T field of the <span class="bold">/collections_scenario</span> object.
+                     </p>
+                     <p>Collections Manager uses the overdue date to determine the aging buckets into which
+            a bill unit falls during scenario processing. Aging buckets are used to display
+            information about the age of overdue balances. For example, you could define 30-day,
+            60-day, and 90-day buckets. The 30-day bucket holds balances that are 1 to 30 days
+            overdue. The 60-day bucket holds balances that are 31 to 60 days overdue, and the 90-day
+            bucket holds balances that are 61 to 90 days overdue. Balances older than 90 days fall
+            into an implicit fourth bucket.</p>
+                     <p>Collections Manager uses the entry date to determine when the actions specified in a scenario take place. For example, you can define a scenario so that a dunning letter is sent 30 days after the bill unit enters the scenario.</p>
+                     <div class="infoboxnote" id="GUID-F4FB42AD-BA5F-4CA4-BEFA-45065EACA8B4__GUID-E5FCF509-D5EC-42C9-BE74-843A0DB048FF">
+                        <p class="notep1">Note:</p>
+                        <p>If you run Collections Manager irregularly or at long intervals, the overdue and entry dates for a bill unit could be misleading. For example, if you do not run collections for several months, a bill unit that has not paid its bill during this period will enter collections with overdue and entry dates based on the latest of several overdue bills. As a result, collections actions will begin after a lengthy period of nonpayment. To avoid this risk, you should run collections regularly, preferably daily.</p>
+                     </div>
+                  </div>
+               </div><a id="BRMCO195"></a><a id="BRMCO195"></a><div class="props_rev_3"><a id="GUID-0D96C10C-3CBA-4000-8FDE-CDD284749DB7" name="GUID-0D96C10C-3CBA-4000-8FDE-CDD284749DB7"></a><h4 id="BRMCO-GUID-0D96C10C-3CBA-4000-8FDE-CDD284749DB7" class="sect4">About Collections Action Dependencies</h4>
+                  <div>
+                     <p>Collections action dependencies ensure that all of a scenario's actions are performed in order and maintain the interval between actions. To do this, Collections Manager:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Determines whether a scenario's preceding action has been completed or canceled before performing an action on its due date.</p>
+                        </li>
+                        <li>
+                           <p>After an action is completed or canceled, reschedules the due date of all of the scenario's remaining actions.</p>
+                        </li>
+                     </ul>
+                     <p>For example, assume a collections scenario includes the following actions:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Action 1: Collections agent makes a courtesy phone call two business days after the bill unit enters collections.</p>
+                        </li>
+                        <li>
+                           <p>Action 2: Collections Manager sends an invoice reminder four business days after the bill unit enters collections.</p>
+                        </li>
+                        <li>
+                           <p>Action 3: Collections Manager applies a late fee six business days after the bill unit enters collections.</p>
+                        </li>
+                     </ul>
+                     <p>On day four, Collections Manager determines whether Action 1 has been completed or canceled and, since Action 1 is still open, does not send an invoice reminder. After the collections agent makes the courtesy phone call on day five, Action 1 is marked as completed and then Collections Manager reschedules Action 2 for seven business days after the bill unit enters collections and Action 3 for nine business days after the bill unit enters collections. This ensures that there are two business days between the courtesy phone call and the invoice reminder, and four business days between the courtesy phone call and the late fee.</p>
+                     <p>Collections Manager creates dependencies between actions in a scenario by using action status settings:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p><span class="bold">Pending</span>: This status specifies that the action can be run on its due date.
+                    All preceding actions have been canceled or completed.
+                           </p>
+                        </li>
+                        <li>
+                           <p><span class="bold">Waiting For Dependents</span>: This status specifies that the action cannot be performed until the preceding action is canceled or completed. If an action is set to this status on its due date, Collections Manager does not perform the action and then moves to the next bill unit.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>When a bill unit first enters a collections scenario, Collections Manager sets the first action's status to <span class="bold">Pending</span> and all other actions' status to <span class="bold">Waiting For Dependents</span>. After the first action is completed or canceled, Collections Manager updates the second action's status from <span class="bold">Waiting For Dependents</span> to <span class="bold">Pending</span> and then reschedules the due date of all remaining actions. After the second action is completed or canceled, Collections Manager updates the third action's status from <span class="bold">Waiting For Dependents</span> to <span class="bold">Pending</span> and reschedules the due date of all remaining actions. This process continues for all of the scenario's remaining actions.
+                     </p>
+                  </div>
+               </div><a id="BRMCO196"></a><a id="BRMCO196"></a><div class="sect3"><a id="GUID-C532C043-A200-4296-90C0-D95E11B6A90E" name="GUID-C532C043-A200-4296-90C0-D95E11B6A90E"></a><h4 id="BRMCO-GUID-C532C043-A200-4296-90C0-D95E11B6A90E" class="sect4">About Collections Groups</h4>
+                  <div>
+                     <p>Some countries have legal requirements that prevent actions, such as collections, from being taken against minors. This law applies to minors even when they have their own accounts and pay their own bills. Collections groups enable you to define the legal entity, such as a parent or guardian, who is responsible for a bill if it enters into collections.</p>
+                     <p>When you create an account and its bill units, you can specify whether collections actions must be taken against another account and bill unit. To do this, you create a collections group, which consists of the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>A parent bill unit: During collections processing, Collections Manager enters only the parent bill unit into a collections scenario. The parent bill unit is assigned a collections scenario based on:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>The combined overdue balance from all bill units in the collections group. For example, if one child bill unit is $100 past due and a second child bill unit is $50 past due, the overdue balance is $150.</p>
+                              </li>
+                              <li>
+                                 <p>The oldest due date from all bill units in the collections group. For example, if one child bill unit had a due date of June 1 and the second child bill unit had a due date of June 10, the overdue date is June 1.</p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>One or more child bill units: During collections processing, Collections Manager skips all child bill units in the group. The child bill unit and parent bill unit do not need to be linked hierarchically.</p>
+                        </li>
+                     </ul>
+                     <p>A bill unit can belong to only one collections group, and a parent bill unit cannot be a child bill unit of the same collections group. You can change a collections group's parent and add or remove child bill units at any time.</p>
+                     <p>When you define a collections action in Collections Configuration Center, you can specify whether the action applies to the parent bill unit, to all the child bill units, or to the parent and all the child bill units. For example, you can specify that all "Referring the Account to a Collections Agency" actions apply to the parent bill unit only, and all "Sending a Dunning Letter" actions apply to the parent and all child bill units.</p>
+                  </div>
+               </div><a id="BRMCO189"></a><a id="BRMCO189"></a><div class="props_rev_3"><a id="GUID-C1366474-4336-4506-B972-01B65EC76661" name="GUID-C1366474-4336-4506-B972-01B65EC76661"></a><h4 id="BRMCO-GUID-C1366474-4336-4506-B972-01B65EC76661" class="sect4">Corrective Billing and Collections</h4>
+                  <div>
+                     <p>When BRM generates a corrective bill for a bill that is not yet in collections, the Collections Manager uses the sum of the adjustments for the bill to determine whether an account's bill unit should enter collections.</p>
+                     <p>If BRM generates a corrective bill for a bill already in collections, Collections Manager takes the following actions based on the sum of the adjustments for the bill: </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If the sum of the adjustments for the bill goes below the threshold, BRM moves that bill out of collections.</p>
+                        </li>
+                        <li>
+                           <p>If the sum of the adjustments for the bill remains above the threshold, BRM maintains the account's bill unit in collections but replaces the bill number of that bill with the bill number of the corrective bill.</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMCO198"></a><a id="BRMCO198"></a><div class="props_rev_3"><a id="GUID-C2188BCD-D867-4967-917C-A55A6F6AD99B" name="GUID-C2188BCD-D867-4967-917C-A55A6F6AD99B"></a><h3 id="BRMCO-GUID-C2188BCD-D867-4967-917C-A55A6F6AD99B" class="sect3">About Defining Rule-Based Collections Scenario Assignment</h3>
+               <div>
+                  <p>By default, Collections Manager assigns the collections scenario to the bill unit based on the overdue balance and the number of overdue days. You can use the <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMDR1470" target="_blank"><span class="bold">load_config</span></a> utility to load additional parameters to be used for the collections scenarios assignment. The utility loads the additional parameters into the <span class="bold">/config/collections/scenario_params</span> object that is used to define an evaluation formula. Each formula is in turn linked to the collections scenario assigned to the bill unit.
+                  </p>
+                  <p>Using Collections Configuration, you can add, modify, or delete the value of the additional parameters from the scenario definitions. </p>
+               </div>
+            </div><a id="BRMCO199"></a><a id="BRMCO199"></a><div class="sect2"><a id="GUID-E55691A0-C2DF-49CA-964F-1CF0BD6900AE" name="GUID-E55691A0-C2DF-49CA-964F-1CF0BD6900AE"></a><h3 id="BRMCO-GUID-E55691A0-C2DF-49CA-964F-1CF0BD6900AE" class="sect3">About Collections Scenario Replacement</h3>
+               <div>
+                  <p>When a bill unit meets the entry criteria for a collections scenario, it is assigned to that scenario, enters collections, and proceeds to scenario processing. If there is a change in the criteria, such as the customer making a partial payment, the bill unit may not meet the entry criteria for the collections scenario. Collections Manager reevaluates the entry criteria based on additional parameters and replaces the assigned collections scenario with a new collections scenario. See <span class="italic">BRM Opcode Guide</span> for more information.
+                  </p>
+               </div>
+            </div><a id="BRMCO200"></a><a id="BRMCO200"></a><div class="sect2"><a id="GUID-0DF04479-848A-4DC5-82A0-FA183A676610" name="GUID-0DF04479-848A-4DC5-82A0-FA183A676610"></a><h3 id="BRMCO-GUID-0DF04479-848A-4DC5-82A0-FA183A676610" class="sect3">Customizing Collections</h3>
+               <div>
+                  <p>You can use opcodes to customize collections, for example:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>You can customize dunning letter data before it is stored in the BRM database. For example, you can enrich the standard data with additional information, such as the date on which the account will be inactivated.</p>
+                     </li>
+                     <li>
+                        <p>You can apply finance charges to overdue amounts.</p>
+                     </li>
+                     <li>
+                        <p>You can customize how BRM calculates the collections due date (for example, to take holidays into account).</p>
+                     </li>
+                     <li>
+                        <p>You can customize how BRM charges late fees for overdue charges.</p>
+                     </li>
+                  </ul>
+                  <p>See the chapter about collections opcodes in <span class="italic">BRM Opcode Guide</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

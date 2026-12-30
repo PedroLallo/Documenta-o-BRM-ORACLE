@@ -1,0 +1,870 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Implementing SEPA Payment Processing">
+      <meta name="abstract" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) to process Single Euro Payments Area (SEPA) payments.">
+      <meta name="description" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) to process Single Euro Payments Area (SEPA) payments.">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-BD40B7E5-5AB9-4211-A5A8-86A79D63E183">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) to process Single Euro Payments Area (SEPA) payments.">
+      <meta name="description" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) to process Single Euro Payments Area (SEPA) payments.">
+      <title>Implementing SEPA Payment Processing</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Configuring and Collecting Payments ">
+      <meta property="og:description" content="Learn how to use Oracle Communications Billing and Revenue Management (BRM) to process Single Euro Payments Area (SEPA) payments.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring and Collecting Payments">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-and-collecting-payments.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T14:12:07-07:00">
+      <meta name="dcterms.title" content="Configuring and Collecting Payments ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86229-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="customizing-payment-applications1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-payment-fees1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PAYMENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Implementing SEPA Payment Processing","description":"Learn how to use Oracle Communications Billing and Revenue Management (BRM) to process Single Euro Payments Area (SEPA) payments.","datePublished":"2024-02-09 06:02:16 GMT","dateModified":"2024-09-11 21:15:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="customizing-payment-applications1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-payment-fees1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Configuring and Collecting Payments </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Implementing SEPA Payment Processing</li>
+            </ol>
+            <a id="GUID-BD40B7E5-5AB9-4211-A5A8-86A79D63E183" name="GUID-BD40B7E5-5AB9-4211-A5A8-86A79D63E183"></a><a id="BRMPY609"></a><a id="BRMPY609"></a>
+            
+            <h2 id="BRMPY-GUID-BD40B7E5-5AB9-4211-A5A8-86A79D63E183" class="sect2"><span class="enumeration_chapter">16 </span>Implementing SEPA Payment Processing
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to use Oracle Communications Billing and Revenue Management
+        (BRM) to process Single Euro Payments Area (SEPA) payments. </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-16B80BD7-1990-43B1-A4A7-4B72636ED7EB">About SEPA Payments</a></p>
+                  </li>
+                  <li>
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-8BA32E85-246D-4C75-A7F3-01A1E8A5B0AB">About Specifying SEPA Payment Information During Account Creation</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-066C3B28-46FD-4650-9FC3-65E770DDDC8C">Managing Customer's SEPA Payment Information</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709">Loading Your Creditor Information into the BRM Database</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-51775980-8989-4B67-975D-39D55FDBD30A">Processing SEPA Payments</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-F59B20E0-6915-4FEB-8F7A-39D08656A659">Reversing an Erroneous Payment Collection</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-46B0DDA7-5F35-42A4-9F18-2AE04ACD607C">Using SEPA XML Messages to Exchange Customer's Payment Information</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="implementing-sepa-payment-processing1.html#GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7">Configuring the pin_sepa Utility for Generating and Processing SEPA XML Files</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMPY610"></a><a id="BRMPY610"></a><div class="props_rev_3"><a id="GUID-16B80BD7-1990-43B1-A4A7-4B72636ED7EB" name="GUID-16B80BD7-1990-43B1-A4A7-4B72636ED7EB"></a><h3 id="BRMPY-GUID-16B80BD7-1990-43B1-A4A7-4B72636ED7EB" class="sect3">About SEPA Payments</h3>
+               <div>
+                  <p>SEPA payments are electronic payment transfers between bank accounts in the euro countries that participate in SEPA. </p>
+                  <p>SEPA defines a common set of standards and rules for any organization or individual
+            making or receiving payments in euro. With SEPA, all bank accounts are uniquely
+            identified by the International Bank Account Number (IBAN), and the banks related to the
+            accounts are uniquely identified by the Business Identifier Code (BIC). These standards
+            improve the ability of consumers to transfer money, for example, from their home bank
+            account to an account in another country that participates in SEPA.</p>
+                  <div class="infoboxnote" id="GUID-16B80BD7-1990-43B1-A4A7-4B72636ED7EB__GUID-12F05385-9883-4226-AA83-EBA7DB5B9B73">
+                     <p class="notep1">Note:</p>
+                     <p>BRM supports the SEPA specifications in the SEPA Rulebook Version 7.0.</p>
+                  </div>
+                  <p>SEPA defines two payment schemes: SEPA Direct Debit and SEPA Credit Transfer. Both SEPA Direct Debit and SEPA Credit Transfer are supported as BRM-initiated payments. </p>
+                  <p><span class="bold">SEPA Direct Debit </span>is a payment transfer that is initiated by the service provider for automated payments from the customer's bank account. This type of payment is commonly used for recurring payments such as automated payments for a monthly subscription charge (can also be used for one-time payments) and requires a pre-authorization (mandate) from the customer. 
+                  </p>
+                  <p><span class="bold">SEPA Credit Transfer</span> is a payment transfer that is initiated by the service provider to transfer money from the service provider's bank account to the customer's bank account. SEPA Credit Transfer is used to give refunds to customers. The service provider must provide the customer's IBAN and the customer's bank's BIC to initiate the credit transfer.
+                  </p>
+               </div>
+            </div><a id="BRMPY613"></a><a id="BRMPY613"></a><div class="props_rev_3"><a id="GUID-8BA32E85-246D-4C75-A7F3-01A1E8A5B0AB" name="GUID-8BA32E85-246D-4C75-A7F3-01A1E8A5B0AB"></a><h3 id="BRMPY-GUID-8BA32E85-246D-4C75-A7F3-01A1E8A5B0AB" class="sect3">About Specifying SEPA Payment Information During Account Creation</h3>
+               <div>
+                  <p>When you create an account (or when an existing customer purchases a new service) and the customer wants to pay by SEPA Direct Debit, specify SEPA as the payment method. </p>
+                  <p>In addition to the customer's name and address information, your customer must provide a mandate, a pre-authorization form that is signed by your customer, to debit the customer's bank account automatically through SEPA Direct Debit. </p>
+                  <p>SEPA Direct Debit and SEPA Credit Transfer payments are allowed in euro only. When you create an account, the account's primary currency must be euro.</p>
+               </div><a id="BRMPY615"></a><a id="BRMPY615"></a><div class="sect3"><a id="GUID-1E8F1C50-D78C-4125-80B6-A8001ED4E397" name="GUID-1E8F1C50-D78C-4125-80B6-A8001ED4E397"></a><h4 id="BRMPY-GUID-1E8F1C50-D78C-4125-80B6-A8001ED4E397" class="sect4">About Registering the Mandate for SEPA Direct Debit Payments</h4>
+                  <div>
+                     <p>To pay for services by SEPA Direct Debit, your customer must first fill out and sign a mandate (provided by you) to authorize automatic payments from the customer's bank account.</p>
+                     <p>SEPA requires the service provider to send this mandate information with each collection of the SEPA Direct Debit payment. You are also required to retain the mandate (throughout the period when the customer is using SEPA Direct Debit and according to the national legal requirements and its Terms and Conditions) along with any amendments or information concerning its cancellation or lapse with the service provider's bank.</p>
+                     <p>The mandate must include the following information:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Your customer's name and address </p>
+                        </li>
+                        <li>
+                           <p>Your customer's IBAN</p>
+                        </li>
+                        <li>
+                           <p>Your customer's bank's BIC</p>
+                        </li>
+                        <li>
+                           <p>Your business name and address</p>
+                        </li>
+                        <li>
+                           <p>Your creditor identification number</p>
+                        </li>
+                        <li>
+                           <p>Type of mandate (recurrent or one-off)</p>
+                        </li>
+                        <li>
+                           <p>Your customer's signature</p>
+                        </li>
+                     </ul>
+                     <p>Your customer service representative (CSR) receives the signed mandate and enters the data into the BRM system by using Billing Care.</p>
+                     <p>A mandate is identified by the unique mandate reference (UMR) number. If a unique mandate reference number is not provided, BRM automatically generates one for the mandate.</p>
+                     <p>In BRM, a mandate is associated with a bill unit and is valid for collection of the payment for this bill unit. If your customer has multiple services associated with different bill units and wants to pay for the different services by SEPA Direct Debit, your customer must provide separate mandates for the collection of payments for each service. If the same mandate is associated with multiple services, it is assumed that your customer has authorized collection of payment for all the services using a single mandate.</p>
+                     <p>For information on the requirements for retaining the paper mandate and any amendments to it, refer to the SEPA Direct Debit Rulebook.</p>
+                  </div>
+               </div><a id="BRMPY616"></a><a id="BRMPY616"></a><div class="sect3"><a id="GUID-190C5C82-72D0-4CF5-8241-160ED32A332C" name="GUID-190C5C82-72D0-4CF5-8241-160ED32A332C"></a><h4 id="BRMPY-GUID-190C5C82-72D0-4CF5-8241-160ED32A332C" class="sect4">About the Different Types of Mandates</h4>
+                  <div>
+                     <p>Mandates are of two types: recurrent and one-off. </p>
+                     <p>A <span class="bold">recurrent mandate</span> is used to collect multiple bill payments for a bill unit; for example, to collect a recurring monthly service fee. If a recurrent mandate is not used within a 36-month period, it is considered expired; BRM automatically sets the mandate status to Expired.
+                     </p>
+                     <p>A <span class="bold">one-off mandate</span> is used to collect only one bill payment for a bill unit. For example, your customer pays bills regularly by check or credit card but wants to pay a bill by SEPA Direct Debit. After collection of the one bill payment, the mandate cannot be used to collect other bill payments; BRM automatically sets the mandate status to Expired.
+                     </p>
+                     <p>You cannot re-activate a mandate that is expired. A new mandate is required to process any SEPA payment requests.</p>
+                  </div>
+               </div>
+            </div><a id="BRMPY620"></a><a id="BRMPY620"></a><div class="props_rev_3"><a id="GUID-066C3B28-46FD-4650-9FC3-65E770DDDC8C" name="GUID-066C3B28-46FD-4650-9FC3-65E770DDDC8C"></a><h3 id="BRMPY-GUID-066C3B28-46FD-4650-9FC3-65E770DDDC8C" class="sect3">Managing Customer's SEPA Payment Information</h3>
+               <div>
+                  <p>Use Billing Care to change or delete your customer's SEPA payment information. </p>
+                  <p>You can do the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Change the customer's payment method</span></p>
+                        <p>If your customer wants to change from SEPA to a different payment method, you need to register new payment information and associate the customer's services with the new payment information. Your customer's existing SEPA payment method in the BRM database is not changed.</p>
+                        <p>If your customer wants to change from a different payment method to SEPA, you need to first register the SEPA payment information. For instance, if your customer is currently paying by credit card and wants to pay by SEPA Direct Debit instead, register new payment information that includes the SEPA-related information such as the IBAN, BIC, and the mandate information. Your customer's existing payment information in the BRM database is not changed.</p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Delete the payment method</span></p>
+                        <p>When you delete a SEPA payment method, BRM also cancels the mandate that is associated with the payment method and the mandate cannot be used with any future payment requests; a new mandate is required.</p>
+                        <p>You cannot delete the SEPA payment method if it is associated with a bill unit. </p>
+                        <p>If the SEPA payment method is associated with a payment request that is pending, BRM cancels the mandate only for future payment requests.</p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Change the mandate information</span></p>
+                        <p>To update the creditor information in a mandate, you update the creditor configuration object. See <span class="italic">BRM Opcode Guide</span> for more information.
+                        </p>
+                        <p>BRM stores the new mandate information and also keeps a record of the information that is amended and sends both the new and amended information to the bank with the next SEPA payment collection.</p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMPY656"></a><a id="BRMPY654"></a><a id="BRMPY656"></a><a id="BRMPY654"></a><div class="props_rev_3"><a id="GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709" name="GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709"></a><h3 id="BRMPY-GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709" class="sect3">Loading Your Creditor Information into the BRM Database</h3>
+               <div>
+                  <div class="infoboxnote" id="GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709__GUID-4AD36275-ED3E-4087-BD8A-23D239B9FAC5">
+                     <p class="notep1">Note:</p>
+                     <p>To update creditor information, see <span class="italic">BRM Opcode Guide.</span></p>
+                  </div>
+                  <p>Your creditor information includes your business name and address and the creditor identification number. You load the creditor information into the creditor configuration objects (<span class="bold">/config/creditor</span>) in the BRM database (see <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709">Loading Your Creditor Information into the BRM Database</a>"</span>).
+                  </p>
+                  <p>During account creation, Billing Care or Customer Center retrieves your creditor
+            configuration information from the BRM database.</p>
+                  <p>Creditor information is stored in the <span class="bold">/config/creditor </span>object in the BRM database.
+                  </p>
+                  <p>To set up and load creditor information:</p>
+                  <ol>
+                     <li>
+                        <p>Open the <span class="italic">BRM_home</span><span class="bold">/sys/data/config/config_creditor.xml</span> file in a text editor, where <span class="italic">BRM_home</span> is the directory in which the BRM server software is installed.
+                        </p>
+                     </li>
+                     <li>
+                        <p>In the CREDITOR_INFO child element, provide the values listed in <a href="implementing-sepa-payment-processing1.html#GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709__CEGEEHDG" title="Creditor_Info elements">Table 16-1</a>.
+                        </p>
+                        <div class="tblformal" id="GUID-1F5B799D-11C3-45E5-BF88-B7C1DFD22709__CEGEEHDG">
+                           <p class="titleintable">Table 16-1 Elements in the CREDITOR_INFO Child Element</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="Elements in the CREDITOR_INFO Child Element" summary="Creditor_Info elements" width="90%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="31%" id="d15173e329">Element</th>
+                                    <th align="left" valign="bottom" width="69%" id="d15173e332">Description</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e337" headers="d15173e329 ">
+                                       <p>ADDRESS</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e337 d15173e332 ">
+                                       <p>Your business street address</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e344" headers="d15173e329 ">
+                                       <p>BIC</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e344 d15173e332 ">
+                                       <p>Your Business Identifier Code</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e351" headers="d15173e329 ">
+                                       <p>CITY</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e351 d15173e332 ">
+                                       <p>The city where your business is located</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e358" headers="d15173e329 ">
+                                       <p>COUNTRY</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e358 d15173e332 ">
+                                       <p>The country where your business is located</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e365" headers="d15173e329 ">
+                                       <p>CREDITOR_ID</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e365 d15173e332 ">
+                                       <p>Your creditor identification number</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e372" headers="d15173e329 ">
+                                       <p>CURRENCY</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e372 d15173e332 ">
+                                       <p>Your currency</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e379" headers="d15173e329 ">
+                                       <p>IBAN</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e379 d15173e332 ">
+                                       <p>Your International Bank Account Number</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e386" headers="d15173e329 ">
+                                       <p>NAME</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e386 d15173e332 ">
+                                       <p>Your business name</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e393" headers="d15173e329 ">
+                                       <p>REF_PARTY</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e393 d15173e332 ">
+                                       <p>The name of your reference party</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e400" headers="d15173e329 ">
+                                       <p>REF_PARTY_ID_CODE</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e400 d15173e332 ">
+                                       <p>The identification code of your reference party</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="31%" id="d15173e407" headers="d15173e329 ">
+                                       <p>ZIP</p>
+                                    </td>
+                                    <td align="left" valign="top" width="69%" headers="d15173e407 d15173e332 ">
+                                       <p>The postal code where your business is located</p>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <!-- class="inftblhruleinformal" -->
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p> Run the following command, which loads the contents of the file into the <span class="bold">/config/creditor</span> object:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="italic">BRM_home</span><span class="bold">/apps/</span><span class="bold">load_config/load_config -v config_creditor.xml</span></pre><p>The <span class="bold">load_config</span> utility validates the contents using the <span class="bold">config_creditor.xsd</span> file before loading the data.
+                        </p>
+                        <p>See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMDR1470" target="_blank">"load_config"</a> in <span class="italic">BRM Developer's Guide</span> for more information about the utility's syntax and parameters.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Read the object by using the <span class="bold">robj</span> command with the <span class="bold">testnap</span> utility or
+                    by using Object Browser in Developer Center to verify that the creditor
+                    configurations are loaded.
+                        </p>
+                        <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMDR-GUID-D761BEB2-432C-4B40-986E-C9CDE970384B" target="_blank">Using the testnap Utility to
+                            Test BRM</a>"</span> in <span class="italic">BRM Developer's Guide</span> for general
+                    instructions on using the <span class="bold">testnap</span> utility.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the Connection Manager (CM). </p>
+                     </li>
+                  </ol>
+                  <p>You can use <span class="bold">load_config</span> utility to add new creditor configuration data; it
+            does not overwrite any existing data in the configuration objects. However, to update or
+            delete a creditor configuration object, you need to use opcodes. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMOP-GUID-6E0E512D-B143-4CC2-811E-23DB753DBC52" target="_blank">Amending Creditor Information</a>"</span> in <span class="italic">BRM Opcode
+                Guide</span>.
+                  </p>
+               </div>
+            </div><a id="BRMPY658"></a><a id="BRMPY658"></a><div class="props_rev_3"><a id="GUID-51775980-8989-4B67-975D-39D55FDBD30A" name="GUID-51775980-8989-4B67-975D-39D55FDBD30A"></a><h3 id="BRMPY-GUID-51775980-8989-4B67-975D-39D55FDBD30A" class="sect3">Processing SEPA Payments</h3>
+               <div>
+                  <p>Processing of SEPA payments includes these tasks:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Creating the payment requests in BRM. See <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-7993FA9F-0171-4373-AEBE-3B45589B1EC5">Creating SEPA Direct Debit Payment Requests</a>"</span> and <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-7E66BC68-F3E9-4823-8E20-00F5A9BEC2C4">Creating SEPA Credit Transfer Payment Requests</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Generating the SEPA request files. See <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-45661B2E-C6BA-41D9-86DF-5A6261D5B635">Generating SEPA Request XML Files</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Collecting the payments. See <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-5EA52706-3183-4238-9FA3-A1042C391CBC">Sending the SEPA Request XML Files to Your Bank to Collect Payment</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Handling the failed payments. See <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-1CD5BC62-DCF3-40C7-961C-BD1BF21B1EED">Processing SEPA Response XML Files to Handle Failed Payment Transactions</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMPY659"></a><a id="BRMPY659"></a><div class="sect3"><a id="GUID-7993FA9F-0171-4373-AEBE-3B45589B1EC5" name="GUID-7993FA9F-0171-4373-AEBE-3B45589B1EC5"></a><h4 id="BRMPY-GUID-7993FA9F-0171-4373-AEBE-3B45589B1EC5" class="sect4">Creating SEPA Direct Debit Payment Requests</h4>
+                  <div>
+                     <p>You run the <span class="bold">pin_collect</span> utility to create the SEPA Direct Debit payment requests in the BRM database. 
+                     </p>
+                     <p>The SEPA Direct Debit payment requests record the customer's payment details, such as the amount due and mandate information, and the payment transaction ID.The <span class="bold">pin_collect</span> utility retrieves the pending bills for accounts that use the SEPA payment method and calculates the amount due. For each bill unit, it records the payment details in the payment request (<span class="bold">/sepa/dd</span>) and sets the payment request status to Pending.
+                     </p>
+                     <p>The <span class="bold">pin_collect</span> utility does not create a payment request if the mandate for the bill unit is expired. To collect the payment, your customer has to provide a valid mandate or use another payment method.
+                     </p>
+                     <p>SEPA Direct Debit payments are applied to the accounts at the time payment requests are created (before payment requests are sent to the bank). If your bank is unable to collect the payment from your customer's bank, you reverse the payment recorded in BRM using the <span class="bold">pin_sepa</span> utility (see <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-1CD5BC62-DCF3-40C7-961C-BD1BF21B1EED">Processing SEPA Response XML Files to Handle Failed Payment Transactions</a>"</span>).
+                     </p>
+                     <p>For more information about the <span class="bold">pin_collect</span> utility, see <span class="q">"<a href="payment-utilities1.html#GUID-2462DFE0-CA28-416B-8B54-250AC256F2A9">pin_collect</a>"</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMPY660"></a><a id="BRMPY660"></a><div class="sect3"><a id="GUID-7E66BC68-F3E9-4823-8E20-00F5A9BEC2C4" name="GUID-7E66BC68-F3E9-4823-8E20-00F5A9BEC2C4"></a><h4 id="BRMPY-GUID-7E66BC68-F3E9-4823-8E20-00F5A9BEC2C4" class="sect4">Creating SEPA Credit Transfer Payment Requests</h4>
+                  <div>
+                     <p>You run the <span class="bold">pin_mass_refund</span> and the <span class="bold">pin_refund</span> utilities to create SEPA Credit Transfer refund requests in the BRM database. 
+                     </p>
+                     <p>The SEPA Credit Transfer payment requests record the customer's payment details, such
+                                    as the refund amount and the payment transaction ID. The
+                                                <span class="bold">pin_mass_refund</span> utility aggregates the credit
+                                    balance for each bill unit for each account and generates refund
+                                    items for the aggregated credit amount.
+                     </p>
+                     <p>The <span class="bold">pin_refund</span> utility retrieves the refund items for the accounts that use the SEPA payment method. For each bill unit, it records the payment details in the refund request (<span class="bold">/sepa/ct</span>) and sets the refund request status to Pending. You run the <span class="bold">pin_refund</span> utility after running the <span class="bold">pin_mass_refund</span> utility.
+                     </p>
+                     <p>SEPA Credit Transfer refunds are applied to the accounts at the time refund requests are created (before refund requests are sent to the bank). If your bank is unable to process the refund, you reverse the refund recorded in BRM using the <span class="bold">pin_sepa</span> utility (see <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-1CD5BC62-DCF3-40C7-961C-BD1BF21B1EED">Processing SEPA Response XML Files to Handle Failed Payment Transactions</a>"</span>).
+                     </p>
+                     <p>For more information about the <span class="bold">pin_mass_refund</span> and <span class="bold">pin_refund</span>
+                                    utilities, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMAR-GUID-66EE314E-FA6B-4289-AF83-F85BA1B5E2FE" target="_blank">About
+                                                  Refunds</a>"</span> in <span class="italic">BRM Managing Accounts
+                                                Receivable</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMPY661"></a><a id="BRMPY661"></a><div class="sect3"><a id="GUID-45661B2E-C6BA-41D9-86DF-5A6261D5B635" name="GUID-45661B2E-C6BA-41D9-86DF-5A6261D5B635"></a><h4 id="BRMPY-GUID-45661B2E-C6BA-41D9-86DF-5A6261D5B635" class="sect4">Generating SEPA Request XML Files</h4>
+                  <div>
+                     <p>You run the <span class="bold">pin_sepa</span> utility to generate the SEPA request XML files (see <span class="q">"<a href="payment-utilities1.html#GUID-927DE256-D63E-4468-9B57-6BF789AC8893">pin_sepa</a>"</span> for more information about the utility syntax).
+                     </p>
+                     <p>Before running <span class="bold">pin_sepa</span>, configure the utility to provide the information it requires for generating the SEPA request XML files (see <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7">Configuring the pin_sepa Utility for Generating and Processing SEPA XML Files</a>"</span>).
+                     </p>
+                     <p>The <span class="bold">pin_sepa</span> utility extracts payment details from the SEPA Direct Debit and SEPA Credit Transfer payment requests (created by the <span class="bold">pin_collect</span> and <span class="bold">pin_refund</span> utilities), which are in Pending status, from the BRM database into SEPA request XML files. All the payment transactions belonging to the same creditor are grouped in one file. The number of payment transactions in a file is configurable by using the <span class="bold">infranet.threadpool.fetchsize</span> entry in the <span class="bold">Infranet.properties</span> file for <span class="bold">pin_sepa</span>.
+                     </p>
+                     <p>You must manually send the SEPA request XML files to your bank for collection of the payments (see <span class="q">"<a href="implementing-sepa-payment-processing1.html#GUID-5EA52706-3183-4238-9FA3-A1042C391CBC">Sending the SEPA Request XML Files to Your Bank to Collect Payment</a>"</span>).
+                     </p>
+                     <p>After the SEPA request XML files are generated, BRM considers the payment as successful and changes the status of the payment requests to Requested. The payment requests remain in Requested status unless the payment is reversed for any reason.</p>
+                     <div class="infoboxnote" id="GUID-45661B2E-C6BA-41D9-86DF-5A6261D5B635__GUID-C6C629C2-9371-4A7E-B7F0-D68005E0901D">
+                        <p class="notep1">Note:</p>
+                        <p></p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>The SEPA request XML files cannot be regenerated. You must ensure the files are protected from accidental loss or corruption.</p>
+                           </li>
+                           <li>
+                              <p>The SEPA request XML files contain sensitive customer data. You must ensure the files are protected from unauthorized access.</p>
+                           </li>
+                        </ul>
+                        <p>For more information on security, see <span class="italic">BRM Security Guide.</span></p>
+                     </div>
+                     <p>By default, the <span class="bold">pin_sepa</span> utility is not included in the <span class="bold">pin_bill_day</span> billing script. You can either add it to the daily billing script or run it separately; however, Oracle recommends to run <span class="bold">pin_sepa</span> daily for SEPA payment collection. You can run the <span class="bold">pin_sepa</span> utility manually or as a <span class="bold">cron</span> job that runs at specified times.
+                     </p>
+                  </div>
+               </div><a id="BRMPY662"></a><a id="BRMPY662"></a><div class="sect3"><a id="GUID-5EA52706-3183-4238-9FA3-A1042C391CBC" name="GUID-5EA52706-3183-4238-9FA3-A1042C391CBC"></a><h4 id="BRMPY-GUID-5EA52706-3183-4238-9FA3-A1042C391CBC" class="sect4">Sending the SEPA Request XML Files to Your Bank to Collect Payment</h4>
+                  <div>
+                     <p>The SEPA request XML files are stored in the directory that you specify in the <span class="bold">Infranet.properties</span> file until they are delivered to your bank for collection of payment. You must manually send the files to your bank or payment processing center: BRM does not send the files.
+                     </p>
+                     <p>After sending the files, ensure the files were successfully delivered to your bank. Potential revenue loss can occur if the SEPA request XML files that are generated in BRM are not received by your bank for processing.</p>
+                  </div>
+               </div><a id="BRMPY663"></a><a id="BRMPY663"></a><div class="sect3"><a id="GUID-1CD5BC62-DCF3-40C7-961C-BD1BF21B1EED" name="GUID-1CD5BC62-DCF3-40C7-961C-BD1BF21B1EED"></a><h4 id="BRMPY-GUID-1CD5BC62-DCF3-40C7-961C-BD1BF21B1EED" class="sect4">Processing SEPA Response XML Files to Handle Failed Payment Transactions</h4>
+                  <div>
+                     <p>Your bank sends back the SEPA response XML files with the payment transactions that are rejected. Your bank may reject a SEPA payment or refund request for reasons such as the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The payment or refund request contains an invalid IBAN or BIC.</p>
+                        </li>
+                        <li>
+                           <p>The payment request contains an invalid or incorrect mandate.</p>
+                        </li>
+                        <li>
+                           <p>The customer's bank account has insufficient funds to process the payment.</p>
+                        </li>
+                     </ul>
+                     <p>SEPA Direct Debit payments and SEPA Credit Transfer refunds are applied to the accounts in BRM at the time payment requests are created. Therefore, any payment transactions that are rejected by the bank needs to be reversed in BRM.</p>
+                     <p>The SEPA response XML file indicates a status at the group level, payment-information level, and transaction level.</p>
+                     <p>If the group-level status is Reject, all the payment transactions in the response file are rejected.</p>
+                     <p>If the payment-information-level status is Reject, all the payment transactions in the payment information are rejected. </p>
+                     <p>If the transaction-level status is Reject, only the payment for this transaction is rejected.</p>
+                     <p>You run <span class="bold">pin_sepa</span> utility to process the rejected payments in the SEPA response file (see <span class="q">"<a href="payment-utilities1.html#GUID-927DE256-D63E-4468-9B57-6BF789AC8893">pin_sepa</a>"</span> for more information about the utility syntax). The utility automatically initiates the payment reversal in BRM. Using the payment transaction ID, BRM locates the corresponding SEPA payment request in the database and changes the status of the payment request to Reject.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPY664"></a><a id="BRMPY664"></a><div class="sect2"><a id="GUID-F59B20E0-6915-4FEB-8F7A-39D08656A659" name="GUID-F59B20E0-6915-4FEB-8F7A-39D08656A659"></a><h3 id="BRMPY-GUID-F59B20E0-6915-4FEB-8F7A-39D08656A659" class="sect3">Reversing an Erroneous Payment Collection</h3>
+               <div>
+                  <p>An erroneous or duplicate payment occurs when your customer is billed twice for the same charge. The payment is recorded in BRM, and the payment transaction is successfully completed by the bank. </p>
+                  <p>Unlike a payment reversal that occurs when a payment is rejected by the bank, duplicate payment reversals are not initiated by BRM.</p>
+                  <p>After the payment reversal requests are created, you run the <span class="bold">pin_sepa</span> utility to generate the SEPA reversal request XML files (see <span class="q">"<a href="payment-utilities1.html#GUID-927DE256-D63E-4468-9B57-6BF789AC8893">pin_sepa</a>"</span> for more information about the utility syntax). The <span class="bold">pin_sepa</span> utility extracts the payment details from the payment reversal requests, which are in Pending status, from the BRM database into SEPA reversal request XML files.
+                  </p>
+                  <p>After the SEPA reversal request XML files are generated, BRM considers the payment reversal as successful and changes the status of the payment reversal requests to Requested. </p>
+                  <p>You must manually send the SEPA reversal request files to your bank to reverse the charges from the customer's bank account.</p>
+               </div>
+            </div><a id="BRMPY665"></a><a id="BRMPY665"></a><div class="sect2"><a id="GUID-46B0DDA7-5F35-42A4-9F18-2AE04ACD607C" name="GUID-46B0DDA7-5F35-42A4-9F18-2AE04ACD607C"></a><h3 id="BRMPY-GUID-46B0DDA7-5F35-42A4-9F18-2AE04ACD607C" class="sect3">Using SEPA XML Messages to Exchange Customer's Payment Information</h3>
+               <div>
+                  <p>For SEPA compliance, banks are required to use SEPA ISO20022 XML messages to exchange customer's payment information.</p>
+                  <p>BRM supports the following ISO20022 XML messages:</p>
+                  <p><span class="bold">For SEPA Credit Transfer</span>:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Customer Credit Transfer Initiation (pain.001.001.03): This message transports the customer-to-bank credit transfer information sent by the customer (originator) to the customer's bank.</p>
+                     </li>
+                     <li>
+                        <p>Customer Payment Status Report (pain.002.001.03): This message transports the credit transfer reject instruction between the bank and its remitting customer.</p>
+                     </li>
+                  </ul>
+                  <p><span class="bold">For SEPA Direct Debit</span>:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Customer Direct Debit Initiation (pain.008.001.02): This message transports the direct debit collection instruction from the creditor to the creditor's bank.</p>
+                     </li>
+                     <li>
+                        <p>Customer to Bank Payment Reversal (pain.007.001.02): This message transports the customer-to-bank reversal instruction for a collection sent by the creditor to the creditor's bank.</p>
+                     </li>
+                     <li>
+                        <p>Bank to Customer Payment Status Report (pain.002.001.03): This message transports the direct debit reject instruction between the bank and its remitting customer.</p>
+                     </li>
+                  </ul>
+                  <p>You and your bank must use this version of ISO20022 XML message to ensure the messages sent and received are interpreted correctly.</p>
+                  <p>The SEPA request and response XML files must comply with the XML schema definitions (XSD) that are provided in BRM. </p>
+                  <p>Before processing a SEPA response file, BRM validates the contents using the XSD. BRM cannot process a response file that uses a different XSD.</p>
+               </div>
+            </div><a id="BRMPY667"></a><a id="BRMPY666"></a><a id="BRMPY667"></a><a id="BRMPY666"></a><div class="sect2"><a id="GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7" name="GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7"></a><h3 id="BRMPY-GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7" class="sect3">Configuring the pin_sepa Utility for Generating and Processing SEPA XML Files</h3>
+               <div>
+                  <p>You use the <span class="bold">pin_sepa</span> utility to generate the SEPA request XML files and to process SEPA response XML files. 
+                  </p>
+                  <p>Before running the <span class="bold">pin_sepa</span> utility, you must edit the utility's <span class="bold">Infranet.properties</span> file to include the information that it requires to generate and process SEPA request and response XML files.
+                  </p>
+                  <p>To configure the <span class="bold">Infranet.properties</span> file:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>Open the <span class="italic">BRM_home</span><span class="bold">/apps/pin_sepa/Infranet.properties</span> file in a text editor.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Provide the values listed in <a href="implementing-sepa-payment-processing1.html#GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7__CEGDFEBB" title="pin_sepa Infranet.properties entries">Table 16-2</a>. 
+                        </p>
+                        <p>The <span class="bold">Infranet.properties</span> file for the <span class="bold">pin_sepa</span> utility includes standard configuration entries. See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMSA281" target="_blank">"Using Configuration Files to Connect and Configure Components"</a> in <span class="italic">BRM System Administrator's Guide</span> for more information.
+                        </p>
+                        <div class="tblformal" id="GUID-E5812F32-0BA0-4CBE-805D-663F61AD47C7__CEGDFEBB">
+                           <p class="titleintable">Table 16-2 pin_sepa Infranet.properties Configuration Entries</p>
+                           <table cellpadding="4" cellspacing="0" class="Formal" title="pin_sepa Infranet.properties Configuration Entries" summary="pin_sepa Infranet.properties entries" width="90%" frame="hsides" border="1" rules="rows">
+                              <thead>
+                                 <tr align="left" valign="top">
+                                    <th align="left" valign="bottom" width="36%" id="d15173e995">Entry</th>
+                                    <th align="left" valign="bottom" width="64%" id="d15173e998">Description</th>
+                                 </tr>
+                              </thead>
+                              <tbody>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1003" headers="d15173e995 ">
+                                       <p>infranet.connection</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1003 d15173e998 ">
+                                       <p>Specifies the connection information to connect to the BRM database.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1010" headers="d15173e995 ">
+                                       <p>infranet.login.type</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1010 d15173e998 ">
+                                       <p>Specifies if a login name and password is required to connect to the BRM database. The default is <span class="bold">1</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1020" headers="d15173e995 ">
+                                       <p>infranet.log.level</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1020 d15173e998 ">
+                                       <p>Specifies the error reporting level. The default is <span class="bold">1</span>.
+                                       </p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p><span class="bold">0</span>: no logging
+                                             </p>
+                                          </li>
+                                          <li>
+                                             <p><span class="bold">1</span>: log error messages only
+                                             </p>
+                                          </li>
+                                          <li>
+                                             <p><span class="bold">2</span>: log error messages and warnings
+                                             </p>
+                                          </li>
+                                          <li>
+                                             <p><span class="bold">3</span>: log error, warning, and debugging messages.
+                                             </p>
+                                          </li>
+                                       </ul>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1051" headers="d15173e995 ">
+                                       <p>infranet.log.file</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1051 d15173e998 ">
+                                       <p>Specifies the file name used to log errors. The default is <span class="bold">pin_sepa.pinlog</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1061" headers="d15173e995 ">
+                                       <p>infranet.threadpool.size</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1061 d15173e998 ">
+                                       <p>Specifies the number of threads. The default is <span class="bold">3</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1071" headers="d15173e995 ">
+                                       <p>infranet.threadpool.maxsize</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1071 d15173e998 ">
+                                       <p>Specifies the maximum number of threads. The default is <span class="bold">5</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1081" headers="d15173e995 ">
+                                       <p>infranet.threadpool.fetchsize</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1081 d15173e998 ">
+                                       <p>Specifies the number of records fetched from the BRM database and assigned to a thread at one point of time. </p>
+                                       <p>This entry also controls the maximum number of payment transactions that can be in a SEPA request XML file. The default is <span class="bold">100</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1093" headers="d15173e995 ">
+                                       <p>infranet.sepa_dd_req_dir.path</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1093 d15173e998 ">
+                                       <p>Specifies the directory path to the SEPA Direct Debit request XML files. The default directory is <span class="italic">BRM_home</span><span class="bold">/apps/pin_sepa/sepa_dd.</span></p>
+                                       <p>If you change the default directory path, you must create the new directory where you want to store the files before running <span class="bold">pin_sepa</span>. 
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1109" headers="d15173e995 ">
+                                       <p>infranet.sepa_ct_req_dir.path </p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1109 d15173e998 ">
+                                       <p>Specifies the directory path to the SEPA Credit Transfer request XML files. The default directory is <span class="italic">BRM_home</span><span class="bold">/apps/pin_sepa/sepa_ct.</span></p>
+                                       <p>If you change the default directory path, you must create the new directory where you want to store the files before running <span class="bold">pin_sepa</span>. 
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1125" headers="d15173e995 ">
+                                       <p>infranet.sepa_rev_req_dir.path</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1125 d15173e998 ">
+                                       <p>Specifies the directory path to the SEPA Direct Debit reversal request XML files. The default directory is <span class="italic">BRM_home</span><span class="bold">/apps/pin_sepa/sepa_rev.</span></p>
+                                       <p>If you change the default directory path, you must create the new directory where you want to store the files before running <span class="bold">pin_sepa</span>. 
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1141" headers="d15173e995 ">
+                                       <p>infranet.sepa_resp_dir.path</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1141 d15173e998 ">
+                                       <p>Specifies the directory path to the SEPA Direct Debit, Credit Transfer, and Direct Debit reversal response XML files. The default directory is <span class="italic">BRM_home</span><span class="bold">/apps/pin_sepa/sepa_resp/input.</span></p>
+                                       <p>If you change the default directory path, you must create the new directory where you want to store the files before running <span class="bold">pin_sepa</span>.
+                                       </p>
+                                       <p>The utility reads all the files in the directory for processing. Hence, it recommended to store only response XML files in this directory. </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1160" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.ReqdColltnDt.pattern</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1160 d15173e998 ">
+                                       <p>Specifies the date pattern for the SEPA Direct Debit request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1167" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.ReqdColltnDt.value</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1167 d15173e998 ">
+                                       <p>Specifies the date on which to collect the money from the customer.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1174" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.InitgPty.Nm</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1174 d15173e998 ">
+                                       <p>Specifies the name of the party initiating the SEPA Direct Debit request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1181" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.InitgPty.OrgId</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1181 d15173e998 ">
+                                       <p>Specifies the ID of the party initiating the SEPA Direct Debit request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1188" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.PmtInf.PmtMtd</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1188 d15173e998 ">
+                                       <p>Specifies the SEPA Direct Debit payment method.</p>
+                                       <p>This entry must be set to <span class="bold">DD</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1200" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.InstrPrty</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1200 d15173e998 ">
+                                       <p>Specifies the instruction priority for the SEPA Direct Debit request. The default is <span class="bold">NORM</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1210" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.ChrgBr</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1210 d15173e998 ">
+                                       <p>Specifies the party who will pay for the charges. The default is <span class="bold">SLEV</span>.
+                                       </p>
+                                       <p>According to the SEPA Rulebook, the only value allowed for this entry is <span class="bold">SLEV</span>. 
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1225" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.PmtTpInf.LclInstrm</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1225 d15173e998 ">
+                                       <p>Specifies the Local instrument code for SEPA Direct Debit request. The default is <span class="bold">CORE</span>.
+                                       </p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p><span class="bold">CORE</span>: Core Scheme
+                                             </p>
+                                          </li>
+                                          <li>
+                                             <p><span class="bold">B2B</span>: Business to Business Scheme
+                                             </p>
+                                          </li>
+                                       </ul>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1246" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddrequest.PmtTpInf.SvcLvl</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1246 d15173e998 ">
+                                       <p>Specifies the service level for the SEPA Direct Debit request. The default is <span class="bold">SEPA</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1256" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.PmtInf.PmtMtd</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1256 d15173e998 ">
+                                       <p>Specifies the SEPA Credit Transfer payment method.</p>
+                                       <p>This entry must be set to <span class="bold">TRF</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1268" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.ReqdExctnDt.pattern</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1268 d15173e998 ">
+                                       <p>Specifies the date pattern for the SEPA Credit Transfer request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1276" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.ReqdExctnDt.value</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1276 d15173e998 ">
+                                       <p>Specifies the date on which to credit the money to customer account.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1283" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.InstrPrty</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1283 d15173e998 ">
+                                       <p>Specifies the instruction priority for SEPA Credit Transfer request. The default is <span class="bold">NORM</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1293" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.ChrgBr</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1293 d15173e998 ">
+                                       <p>Specifies the party who will pay for the charges. The default is <span class="bold">SLEV</span>.According to the SEPA Rulebook, the only value allowed for this entry is <span class="bold">SLEV</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1306" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.InitgPty.Nm</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1306 d15173e998 ">
+                                       <p>Specifies the name of the party initiating the SEPA Credit Transfer request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1313" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.InitgPty.OrgId</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1313 d15173e998 ">
+                                       <p>Specifies the ID of the party initiating the SEPA Credit Transfer request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1320" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.PmtTpInf.LclInstrm</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1320 d15173e998 ">
+                                       <p>Specifies the Local instrument code for SEPA Credit Transfer request. The default is <span class="bold">CORE</span>.
+                                       </p>
+                                       <ul style="list-style-type: disc;">
+                                          <li>
+                                             <p><span class="bold">CORE</span>: Core Scheme
+                                             </p>
+                                          </li>
+                                          <li>
+                                             <p><span class="bold">B2B</span>: Business to Business Scheme
+                                             </p>
+                                          </li>
+                                       </ul>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1341" headers="d15173e995 ">
+                                       <p>infranet.sepa.sctrequest.PmtTpInf.SvcLvl</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1341 d15173e998 ">
+                                       <p>Specifies the service level for the SEPA Credit Transfer request. The default is <span class="bold">SEPA</span>.
+                                       </p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1351" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddreversal.InitgPty.Nm</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1351 d15173e998 ">
+                                       <p>Specifies the name of the party initiating the SEPA Direct Debit Reversal request.</p>
+                                    </td>
+                                 </tr>
+                                 <tr align="left" valign="top">
+                                    <td align="left" valign="top" width="36%" id="d15173e1358" headers="d15173e995 ">
+                                       <p>infranet.sepa.sddreversal.InitgPty.OrgId</p>
+                                    </td>
+                                    <td align="left" valign="top" width="64%" headers="d15173e1358 d15173e998 ">
+                                       <p>Specifies the ID of the party initiating the SEPA Direct Debit Reversal request.</p>
+                                    </td>
+                                 </tr>
+                              </tbody>
+                           </table>
+                        </div>
+                        <!-- class="inftblhruleinformal" -->
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

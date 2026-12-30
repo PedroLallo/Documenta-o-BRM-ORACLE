@@ -1,0 +1,1413 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Monitoring ECE Components">
+      <meta name="abstract" content="Learn how to monitor system processes, such as memory and thread usage, of your Oracle Communications Elastic Charging Engine (ECE) components.">
+      <meta name="description" content="Learn how to monitor system processes, such as memory and thread usage, of your Oracle Communications Elastic Charging Engine (ECE) components.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-21477001-D015-4093-81EA-5CAA839D7100">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor system processes, such as memory and thread usage, of your Oracle Communications Elastic Charging Engine (ECE) components.">
+      <meta name="description" content="Learn how to monitor system processes, such as memory and thread usage, of your Oracle Communications Elastic Charging Engine (ECE) components.">
+      <title>Monitoring ECE Components</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to monitor system processes, such as memory and thread usage, of your Oracle Communications Elastic Charging Engine (ECE) components.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-ece-using-monitoring-agent1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-subscriber-based-tracing-logging.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring ECE Components","description":"Learn how to monitor system processes, such as memory and thread usage, of your Oracle Communications Elastic Charging Engine (ECE) components.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-ece-using-monitoring-agent1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-subscriber-based-tracing-logging.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-21477001-D015-4093-81EA-5CAA839D7100" name="GUID-21477001-D015-4093-81EA-5CAA839D7100"></a>
+         
+         <h2 id="BRMSA-GUID-21477001-D015-4093-81EA-5CAA839D7100" class="sect2"><span class="enumeration_chapter">75 </span>Monitoring ECE Components
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor system processes, such as memory and thread usage,
+        of your Oracle Communications Elastic Charging Engine (ECE) components.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-21477001-D015-4093-81EA-5CAA839D7100__UL_MFG_QLC_3QB">
+                  <li>
+                     
+                     <p><a href="monitoring-ece-components.html#GUID-E8938338-3EDF-495C-A0C8-46CD31F74005">About Monitoring ECE Components</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-ece-components.html#GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C">Scraping and Exposing Metrics for ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-ece-components.html#GUID-6CF93E48-4CAC-4B85-9820-A51161BE4272">ECE Metrics</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-E8938338-3EDF-495C-A0C8-46CD31F74005" name="GUID-E8938338-3EDF-495C-A0C8-46CD31F74005"></a><h3 id="BRMSA-GUID-E8938338-3EDF-495C-A0C8-46CD31F74005" class="sect3">About Monitoring ECE
+        Components</h3>
+               <div>
+                  <p>You can set up your system to monitor ECE on-premises components. When
+            configured to do so, each ECE component exposes a REST endpoint that exposes Java
+            Virtual Machine (JVM), Coherence, and application metrics from a single endpoint in an
+            OpenMetrics exposition format. You can then use an external centralized metric service,
+            such as Prometheus, to scrape the ECE metrics and store them for analysis and
+            monitoring.</p>
+                  <p>Setting up monitoring of these ECE components involves the following
+            high-level tasks:</p>
+                  <ol id="GUID-E8938338-3EDF-495C-A0C8-46CD31F74005__OL_C2J_DNP_HQB">
+                     <li>
+                        
+                        <p>Configuring ECE to scrape JVM, Coherence, and application metrics and
+                    expose them through a Micrometer Prometheus endpoint. See <span class="q">"<a href="monitoring-ece-components.html#GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C">Scraping and Exposing Metrics for ECE</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Setting up a centralized metrics service, such as Prometheus, to
+                    scrape metrics from the Micrometer Prometheus endpoint.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Setting up a visualization tool, such as Grafana, to display your
+                    ECE metric data in a graphical format.</p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C" name="GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C"></a><h3 id="BRMSA-GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C" class="sect3">Scraping and Exposing Metrics for
+        ECE</h3>
+               <div>
+                  <p>To configure ECE to scrape and expose JVM, Coherence, and application metrics
+            for each ECE node in your system:</p>
+                  <ol id="GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C__OL_YDN_5SH_HQB">
+                     <li>
+                        
+                        <p>Open the <span class="italic">ECE_home</span><span class="bold">/config/eceTopology.conf</span> file in a text
+                    editor.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Add the following information for each ECE node in your system:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C__UL_YR4_TSH_HQB">
+                           <li>
+                              
+                              <p><span class="bold">metricsPort</span>: Set this to a non-null port where the
+                            metrics will be exposed. The port number must be unique for each ECE JVM
+                            on a given host.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">isMetricsEnabled</span>: Set this to <span class="bold">true</span> to enable monitoring of
+                            this node.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Save and close the file.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Perform a rolling upgrade of the ECE components.</p>
+                        
+                     </li>
+                  </ol>
+                  <div class="example" id="GUID-DBDAE2E7-69D6-4231-8572-686B26A28D6C__GUID-C6533675-02C8-4C73-8C14-F16D0A532FF7">
+                     <p class="titleinexample">Example 75-1 Exposing Metrics for All ECE Components</p>
+                     
+                     
+                     <p>This shows sample <span class="bold">eceTopology.conf</span> entries for exposing the
+                metrics of ECE nodes:
+                     </p>
+                     <pre class="pre codeblock"><code>#node-name              |role                    |host name (no spaces!)  |host ip|JMX port  |start CohMgt  |JVM Tuning File       |metricsPort  |isMetricsEnabled
+ecs1                    |server                  |localhost               |       |9999      |true          |defaultTuningProfile  |22000        |true            
+customerUpdater1        |customerUpdater         |localhost               |       |9996      |false         |defaultTuningProfile  |22004        |true
+pricingUpdater          |pricingUpdater          |localhost               |       |9995      |false         |defaultTuningProfile  |22005        |true
+brmGateway              |brmGateway              |localhost               |       |9994      |false         |defaultTuningProfile  |22006        |true
+emGateway1              |emGateway               |localhost               |       |9993      |false         |defaultTuningProfile  |22007        |true
+ratedEventFormatter1    |ratedEventFormatter     |localhost               |       |9992      |false         |defaultTuningProfile  |22008        |true
+diameterGateway1        |diameterGateway         |localhost               |       |9991      |false         |defaultTuningProfile  |22009        |true
+radiusGateway1          |radiusGateway           |localhost               |       |9990      |false         |defaultTuningProfile  |22010        |true</code></pre>
+                     </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-6CF93E48-4CAC-4B85-9820-A51161BE4272" name="GUID-6CF93E48-4CAC-4B85-9820-A51161BE4272"></a><h3 id="BRMSA-GUID-6CF93E48-4CAC-4B85-9820-A51161BE4272" class="sect3">ECE Metrics</h3>
+               <div>
+                  <p>ECE collects metrics in the following groups to produce data for monitoring
+            your ECE components:</p>
+                  <ul style="list-style-type: disc;" id="GUID-6CF93E48-4CAC-4B85-9820-A51161BE4272__UL_AVB_VX3_HQB">
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-F806C34A-93D5-475A-B49D-8021CDA82990">JVM Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-6C25791D-AF61-4312-9653-63E516082B43">BRS Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-277C8585-946D-46C4-B708-432EC8EC9FF4">Coherence Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-1D91B144-2C8A-4FBF-B338-1368031057C4">Coherence Federated Service Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-73FA4F6A-7C50-45BF-AC36-0280FD519E3B">Coherence Service Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-ED099F36-92A7-4BBE-9223-AF3090A4BC04">Kafka JMX Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-2D58CE6F-A3A3-404F-9CBA-C4D12733972D">Session Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-704D7F7A-2284-49FB-8EFD-C8ECE5CBD495">Rated Events Metrics</a></p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><a href="monitoring-ece-components.html#GUID-5F98D3EE-736A-4139-BBDD-9645E6B9D972">CDR Formatter Metrics</a></p>
+                        
+                     </li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-F806C34A-93D5-475A-B49D-8021CDA82990" name="GUID-F806C34A-93D5-475A-B49D-8021CDA82990"></a><h4 id="BRMSA-GUID-F806C34A-93D5-475A-B49D-8021CDA82990" class="sect4">JVM Metrics</h4>
+                  <div>
+                     <p>The JVM Metrics group contains standard metrics about the central processing unit
+            (CPU) and memory utilization of JVMs, which are members of the ECE grid. <a href="monitoring-ece-components.html#GUID-F806C34A-93D5-475A-B49D-8021CDA82990__TABLE_V4X_2Y3_HQB" title="This table lists the JVM metrics.">Table 75-1</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-F806C34A-93D5-475A-B49D-8021CDA82990__TABLE_V4X_2Y3_HQB">
+                        <p class="titleintable">Table 75-1 JVM Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="JVM Metrics" summary="This table lists the JVM metrics." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e257" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e259" align="left" valign="bottom" width="15%">Type</th>
+                                 <th id="d174601e261" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e265" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_bytes_init</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e265 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e265 d174601e261 ">
+                                    
+                                    <p>Contains the initial size, in bytes, for the Java heap and non-heap
+                                memory.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e281" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_bytes_committed</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e281 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e281 d174601e261 ">
+                                    
+                                    <p>Contains the committed size, in bytes, for the Java heap and non-heap
+                                memory.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e297" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_bytes_used</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e297 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e297 d174601e261 ">
+                                    
+                                    <p>Contains the amount of Java heap and non-heap memory, in bytes, that
+                                are in use.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e313" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_bytes_max</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e313 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e313 d174601e261 ">
+                                    
+                                    <p>Contains the maximum size, in bytes, for the Java heap and non-heap
+                                memory.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e329" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_pool_bytes_init</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e329 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e329 d174601e261 ">
+                                    
+                                    <p>Contains the initial size, in bytes, of the following JVM memory
+                                pools: <span class="bold">G1 Survivor Space</span>, <span class="bold">G1 Old Gen</span>, and <span class="bold">G1
+                                    Survivor Space</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e354" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_pool_bytes_committed</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e354 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e354 d174601e261 ">
+                                    
+                                    <p>Contains the committed size, in bytes, of the following JVM memory
+                                pools: <span class="bold">G1 Survivor Space</span>, <span class="bold">G1 Old Gen</span>, and <span class="bold">G1
+                                    Survivor Space</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e379" headers="d174601e257 ">
+                                    
+                                    <p>jvm_memory_pool_bytes_used</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e379 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e379 d174601e261 ">
+                                    
+                                    <p>Contains the amount of Java memory space, in bytes, in
+                                use by the following JVM memory pools: <span class="bold">G1 Survivor Space</span>,
+                                    <span class="bold">G1 Old Gen</span>, and <span class="bold">G1 Survivor Space</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e404" headers="d174601e257 ">
+                                    
+                                    <p>jvm_buffer_count_buffers</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e404 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e404 d174601e261 ">
+                                    
+                                    <p>Contains the estimated number of mapped and direct buffers in the JVM
+                                memory pool.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e420" headers="d174601e257 ">
+                                    
+                                    <p>jvm_buffer_total_capacity_bytes</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e420 d174601e259 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e420 d174601e261 ">
+                                    
+                                    <p>Contains the estimated total capacity, in bytes, of the mapped and
+                                direct buffers in the JVM memory pool.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e436" headers="d174601e257 ">
+                                    
+                                    <p>process_cpu_usage</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e436 d174601e259 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e436 d174601e261 ">
+                                    
+                                    <p>Contains the CPU usage information (in percentage) for each ECE
+                                component on the server. This data is collected from the
+                                corresponding MBean attributes by JVMs.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e449" headers="d174601e257 ">
+                                    
+                                    <p>process_files_open_files</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e449 d174601e259 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e449 d174601e261 ">
+                                    
+                                    <p>Contains the total number of file descriptors currently
+                                available for an ECE component and the descriptors in use for that
+                                ECE component.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e463" headers="d174601e257 ">
+                                    
+                                    <p>coherence_os_system_cpu_load</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e463 d174601e259 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e463 d174601e261 ">
+                                    
+                                    <p>Contains the CPU load information (in percentage) for each system in
+                                the cluster. </p>
+                                    
+                                    <p>These statistics are based on the average data collected
+                                from all the ECE grid members running on a server.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e479" headers="d174601e257 ">
+                                    
+                                    <p>system_load_average_1m</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e479 d174601e259 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e479 d174601e261 ">
+                                    
+                                    <p>Contains the system load average (the number of items
+                                waiting in the CPU run queue) information for each machine in the
+                                cluster.</p>
+                                    
+                                    <p>These statistics are based on the average data collected
+                                from all the ECE grid members running on a server.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e495" headers="d174601e257 ">
+                                    
+                                    <p>coherence_os_free_swap_space_size</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e495 d174601e259 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e495 d174601e261 ">
+                                    
+                                    <p>Contains system swap usage information (by default in megabytes) for
+                                each system in the cluster.</p>
+                                    
+                                    <p>These statistics are based on the average data collected
+                                from all the ECE grid members running on a server.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-6C25791D-AF61-4312-9653-63E516082B43" name="GUID-6C25791D-AF61-4312-9653-63E516082B43"></a><h4 id="BRMSA-GUID-6C25791D-AF61-4312-9653-63E516082B43" class="sect4">BRS Metrics</h4>
+                  <div>
+                     <p>The BRS Metrics group contains the metrics for tracking the throughput and latency
+      of the charging clients that use batch request service (BRS). <a href="monitoring-ece-components.html#GUID-6C25791D-AF61-4312-9653-63E516082B43__TABLE_LKJ_YBJ_HQB" title="This table lists the BRS metrics.">Table 75-2</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-6C25791D-AF61-4312-9653-63E516082B43__TABLE_LKJ_YBJ_HQB">
+                        <p class="titleintable">Table 75-2 ECE BRS Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="ECE BRS Metrics" summary="This table lists the BRS metrics." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e543" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e545" align="left" valign="bottom" width="15%">Metric Type</th>
+                                 <th id="d174601e547" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e551" headers="d174601e543 ">
+                                    
+                                    <p>ece_brs_task_processed</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e551 d174601e545 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e551 d174601e547 ">
+                                    
+                                    <p>Tracks the total number of requests accepted, processed, timed out, or
+                rejected by the ECE component.</p>
+                                    
+                                    <p>You can use this to track the approximate processing rate over time,
+                aggregated across all client applications, and so on.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e570" headers="d174601e543 ">ece_brs_task_pending_count</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e570 d174601e545 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e570 d174601e547 ">
+                                    
+                                    <p>Contains the number of requests that are pending by the ECE component.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e580" headers="d174601e543 ">ece_brs_current_latency_by_type</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e580 d174601e545 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e580 d174601e547 ">
+                                    
+                                    <p>Tracks the latency of a charging client per service type in the
+                current query interval. These metrics are segregated and exposed from the BRS layer
+                per service type and include <span class="bold">event_type</span>, <span class="bold">product_type</span>, and
+                  <span class="bold">op_type</span> tags.
+                                    </p>
+                                    
+                                    <p>This metric provides the latency information for the following
+                operation types: <span class="bold">Initiate</span>, <span class="bold">Update</span>,<span class="bold"> Terminate</span>, <span class="bold">Cancel</span>,
+                  <span class="bold">Price_Enquiry</span>, <span class="bold">Balance_Query</span>, <span class="bold">Debit_Amount</span>,
+                <span class="bold">Debit_Unit</span>, <span class="bold">Refund_Amount</span>, and <span class="bold">Refund_Unit</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e633" headers="d174601e543 ">ece_brs_current_latency</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e633 d174601e545 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e633 d174601e547 ">
+                                    
+                                    <p>Tracks the current operation latency for a charging client in the current scrape
+                interval.</p>
+                                    
+                                    <p>This metric contains the BRS statistics tracked using the<span class="bold">
+                  charging.brsConfigurations</span> MBean attributes. This configuration tracks the
+                maximum and average latency for an operation type since the last query. The maximum
+                window size for collecting this data is 30 seconds, so the query has to be run every
+                30 seconds. 
+                                    </p>
+                                    
+                                    <p>This metric provides the latency information for the following
+                operation types: <span class="bold">Initiate</span>, <span class="bold">Update</span>,<span class="bold"> Terminate</span>, <span class="bold">Cancel</span>,
+                  <span class="bold">Price_Enquiry</span>, <span class="bold">Balance_Query</span>, <span class="bold">Debit_Amount</span>,
+                <span class="bold">Debit_Unit</span>, <span class="bold">Refund_Amount</span>, <span class="bold">Refund_Unit</span>, and
+                  <span class="bold">Spending_Limit_Report</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-277C8585-946D-46C4-B708-432EC8EC9FF4" name="GUID-277C8585-946D-46C4-B708-432EC8EC9FF4"></a><h4 id="BRMSA-GUID-277C8585-946D-46C4-B708-432EC8EC9FF4" class="sect4">Coherence Metrics</h4>
+                  <div>
+                     <p>All Coherence metrics that are available through the Coherence metrics endpoint are
+      also accessible through the ECE metrics endpoint. For more information about the Coherence
+      metrics, see <span class="q">"<a href="https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.0/manage/oracle-coherence-mbeans-reference.html#GUID-5E57FA4D-9CF8-4069-A8FD-B50E4FAB2687" target="_blank">Oracle Coherence MBeans Reference</a>"</span> in <span class="italic">Oracle
+        Fusion Middleware Managing Oracle Coherence</span>.
+                     </p>
+                     <p>For information about querying for Coherence metrics, see <span class="q">"<a href="https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.0/manage/using-coherence-metrics.html#GUID-A163B2EC-C30E-4069-BEF4-F07D56765051" target="_blank">Querying for Coherence Metrics</a>"</span> in <span class="italic">Oracle
+        Fusion Middleware Managing Oracle Coherence</span>.
+                     </p>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-1D91B144-2C8A-4FBF-B338-1368031057C4" name="GUID-1D91B144-2C8A-4FBF-B338-1368031057C4"></a><h4 id="BRMSA-GUID-1D91B144-2C8A-4FBF-B338-1368031057C4" class="sect4">Coherence Federated Service
+        Metrics</h4>
+                  <div>
+                     <p>The Coherence Federated Service Metrics group contains metrics for ECE federated
+            caches when ECE persistence is disabled. The metrics in this group provide information
+            regarding the volume of data transferred, the number of objects transferred, and so on.
+            You can use this metric to monitor the data transferred from the primary production
+            system to the remote or backup systems. This data is typically used for disaster
+            recovery where the Oracle NoSQL database is used for storing rated events. For more
+            information about the Coherence federated metrics, see <span class="q">"<a href="https://docs.oracle.com/en/middleware/fusion-middleware/coherence/12.2.1.4/manage/oracle-coherence-mbeans-reference.html" target="_blank">Oracle Coherence MBeans
+                    Reference</a>"</span> in <span class="italic">Oracle Fusion Middleware Managing Oracle
+                Coherence</span>.
+                     </p>
+                     <p><a href="monitoring-ece-components.html#GUID-1D91B144-2C8A-4FBF-B338-1368031057C4__TABLE_WFL_F2J_HQB" title="This table lists the Coherence Federated Service metrics for ECE.">Table 75-3</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-1D91B144-2C8A-4FBF-B338-1368031057C4__TABLE_WFL_F2J_HQB">
+                        <p class="titleintable">Table 75-3 Coherence Federated Service
+                Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Coherence Federated Service&#xA;                Metrics" summary="This table lists the Coherence Federated Service metrics for&#xA;                ECE." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e763" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e765" align="left" valign="bottom" width="15%">Type</th>
+                                 <th id="d174601e767" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e771" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_bandwidth</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e771 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e771 d174601e767 ">
+                                    
+                                    <p>Tracks the current or maximum bandwidth used to transfer data from
+                                ECE charging nodes to a secondary ECE cluster.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e784" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_rate</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e784 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e784 d174601e767 ">
+                                    
+                                    <p>Tracks the approximate rate of data transfer in bytes and number of
+                                messages sent. This metric uses the <span class="bold">Coherence</span> MBean
+                                attributes for tracking data.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e800" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_replicate_millis</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e800 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e800 d174601e767 ">
+                                    
+                                    <p>Contains the cache replication latency, in milliseconds, for initial
+                                data replication.</p>
+                                    
+                                    <p>The type can be: <span class="bold">total</span> (total time taken for
+                                replication) or <span class="bold">estimate_ttc</span> (estimated time to
+                                complete).
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e822" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_replicate_seconds</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e822 d174601e765 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e822 d174601e767 ">
+                                    
+                                    <p>Contains the cache replication latency, in seconds, for initial data
+                                replication.</p>
+                                    
+                                    <p>The type can be: <span class="bold">total</span> (total time taken for
+                                replication) or <span class="bold">estimate_ttc</span> (estimated time to
+                                complete).
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e847" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_replicate_percent </p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e847 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e847 d174601e767 ">
+                                    
+                                    <p>Contains the percentage of cache replication completed for a
+                                service.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e860" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_status</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e860 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e860 d174601e767 ">
+                                    
+                                    <p>Contains the state or status of the service that is on
+                                federation.</p>
+                                    
+                                    <p>The state of a service can be: <span class="bold">1</span> (Initial),
+                                    <span class="bold">2</span> (Idle), <span class="bold">3</span> Ready, <span class="bold">4</span> (Sending), <span class="bold">5</span>
+                                (Connecting), <span class="bold">6</span> (Connect_Wait), <span class="bold">7</span> (Stopped), <span class="bold">8</span>
+                                (Paused), <span class="bold">9</span> (Error), <span class="bold">10</span> (Yielding), <span class="bold">11</span>
+                                (Backlog_Excessive), <span class="bold">12</span> (Backlog_Normal), and <span class="bold">13</span>
+                                (Disconnected).
+                                    </p>
+                                    
+                                    <p>The status of a service can be: <span class="bold">1</span> (OK), <span class="bold">2</span>
+                                (Warning), and <span class="bold">3</span> (Error).
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e929" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_time_millis</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e929 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e929 d174601e767 ">
+                                    
+                                    <p>Contains the cache replication latency, in milliseconds, for data
+                                replicated to the remote cache.</p>
+                                    
+                                    <p>The type can be: <span class="bold">apply</span>, <span class="bold">backlog_delay</span>, and
+                                    <span class="bold">round_trip</span>. These are the 90th percentile latency
+                                times.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e954" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_time_seconds</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e954 d174601e765 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e954 d174601e767 ">
+                                    
+                                    <p>Contains the cache replication latency, in seconds, for data
+                                replicated to the remote cache.</p>
+                                    
+                                    <p>The type can be: <span class="bold">apply</span> and <span class="bold">backlog_delay</span>.
+                                These are the 90th percentile latency times.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e979" headers="d174601e763 ">
+                                    
+                                    <p>coherence_federated_service_total </p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e979 d174601e765 ">Gauge</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e979 d174601e767 ">
+                                    
+                                    <p>Contains the total number of bytes, cache entries, and messages that
+                                are replicated to the remote cache.</p>
+                                    
+                                    <p>The entity type can be: <span class="bold">records</span> (total number of
+                                journal records), <span class="bold">bytes</span> (total number of bytes sent),
+                                    <span class="bold">entries</span> (total number of cache entries sent),
+                                    <span class="bold">message</span> (total number of messages sent), <span class="bold">response</span>
+                                (total number of message responses received).
+                                    </p>
+                                    
+                                    <p>The status can be: <span class="bold">sent</span> (entity shipped to remote
+                                cluster), <span class="bold">unacked</span> (messages sent without acknowledgment), and
+                                    <span class="bold">error</span> (messages failed).
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-73FA4F6A-7C50-45BF-AC36-0280FD519E3B" name="GUID-73FA4F6A-7C50-45BF-AC36-0280FD519E3B"></a><h4 id="BRMSA-GUID-73FA4F6A-7C50-45BF-AC36-0280FD519E3B" class="sect4">Coherence Service Metrics</h4>
+                  <div>
+                     <p>The Coherence Service Metrics group contains metrics for the Oracle Coherence cache
+            services. You can use this data to monitor the server latency and load (per node) and
+            the backlogs which may accumulate on the ECE nodes. For more information about the
+            Coherence service metrics, see <span class="q">"<a href="https://docs.oracle.com/en/middleware/fusion-middleware/coherence/12.2.1.4/manage/oracle-coherence-mbeans-reference.html" target="_blank">Oracle Coherence MBeans
+                    Reference</a>"</span> in <span class="italic">Oracle Fusion Middleware Managing Oracle
+                Coherence</span>.
+                     </p>
+                     <p><a href="monitoring-ece-components.html#GUID-73FA4F6A-7C50-45BF-AC36-0280FD519E3B__TABLE_JBC_YFJ_HQB" title="This table lists metrics that ECE Metrics Collector retrieves for the ECE Coherence cache services.">Table 75-4</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-73FA4F6A-7C50-45BF-AC36-0280FD519E3B__TABLE_JBC_YFJ_HQB">
+                        <p class="titleintable">Table 75-4 Coherence Cache Service
+                Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Coherence Cache Service&#xA;                Metrics" summary="This table lists metrics that ECE Metrics Collector retrieves for the&#xA;                ECE Coherence cache services." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e1063" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e1065" align="left" valign="bottom" width="15%">Type</th>
+                                 <th id="d174601e1067" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1071" headers="d174601e1063 ">coherence_service_avg_thread_count</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1071 d174601e1065 ">Float</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1071 d174601e1067 ">
+                                    
+                                    <p>Contains the average active thread count as in the service thread
+                                pool.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1081" headers="d174601e1063 ">coherence_service_endangered_partitions</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1081 d174601e1065 ">Integer</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1081 d174601e1067 ">
+                                    
+                                    <p>Contains the total number of partitions that are currently not backed
+                                up.</p>
+                                    
+                                    <p>The metric value is 0 if the partition is not
+                                endangered, and a number greater than zero if any node has
+                                failed.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1094" headers="d174601e1063 ">coherence_service_ha_status</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1094 d174601e1065 ">String</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1094 d174601e1067 ">
+                                    
+                                    <p>Contains the high-availability status for this service.</p>
+                                    
+                                    <p>The values are ENDANGERED, NODE-SAFE,MACHINE-SAFE, and
+                                N/A.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1107" headers="d174601e1063 ">coherence_service_request_avg_duration</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1107 d174601e1065 ">Float</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1107 d174601e1067 ">
+                                    
+                                    <p>Contains the average duration, in milliseconds, of an individual
+                                request that was issued by the service since the last time the
+                                statistics were reset.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1117" headers="d174601e1063 ">coherence_service_request_count</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1117 d174601e1065 ">Long</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1117 d174601e1067 ">
+                                    
+                                    <p>Contains the total number of synchronous requests run by the service
+                                since the last reset.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1127" headers="d174601e1063 ">coherence_service_request_max_duration</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1127 d174601e1065 ">Long</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1127 d174601e1067 ">
+                                    
+                                    <p>Contains the maximum duration, in milliseconds, of a server-side
+                                request since the last reset.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1137" headers="d174601e1063 ">coherence_service_request_pending_count</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1137 d174601e1065 ">Long</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1137 d174601e1067 ">
+                                    
+                                    <p>Contains the total number of requests currently pending for a
+                                service. A large number of pending tasks may indicate a performance
+                                or capacity problem.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1147" headers="d174601e1063 ">coherence_service_request_pending_duration</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1147 d174601e1065 ">Long</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1147 d174601e1067 ">
+                                    
+                                    <p>Contains the duration of the request, in milliseconds, pending in a
+                                service.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1157" headers="d174601e1063 ">coherence_service_task_avg_duration</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1157 d174601e1065 ">Float</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1157 d174601e1067 ">
+                                    
+                                    <p>Contains the average server-side task latency in milliseconds since
+                                the last reset.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1167" headers="d174601e1063 ">coherence_service_task_backlog</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1167 d174601e1065 ">Integer</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1167 d174601e1067 ">
+                                    
+                                    <p>Contains the current server-side task backlog for each service. A
+                                large backlog is indicative of a performance or capacity
+                                problem.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1177" headers="d174601e1063 ">coherence_service_task_count</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1177 d174601e1065 ">Long</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1177 d174601e1067 ">
+                                    
+                                    <p>Contains the total number of tasks processed by a service since the
+                                last reset.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1188" headers="d174601e1063 ">coherence_service_task_max_backlog</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1188 d174601e1065 ">Integer</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1188 d174601e1067 ">
+                                    
+                                    <p>Contains the maximum size of the backlog queue that holds tasks
+                                scheduled to be executed by a service thread.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1198" headers="d174601e1063 ">coherence_service_unbalanced_partitions</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1198 d174601e1065 ">Integer</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1198 d174601e1067 ">
+                                    
+                                    <p>Contains the total number of primary and backup partitions that
+                                remain to be transferred until the partition distribution across the
+                                storage enabled service members is fully balanced.</p>
+                                    
+                                    <p>Typically, unbalanced partitions can occur temporarily
+                                during rebalancing operations when the nodes are added or
+                                removed.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-ED099F36-92A7-4BBE-9223-AF3090A4BC04" name="GUID-ED099F36-92A7-4BBE-9223-AF3090A4BC04"></a><h4 id="BRMSA-GUID-ED099F36-92A7-4BBE-9223-AF3090A4BC04" class="sect4">Kafka JMX Metrics</h4>
+                  <div>
+                     <p>The Kafka JMX Metrics group contains metrics for tracking the throughput and latency
+            of the Kafka server and topics. <a href="monitoring-ece-components.html#GUID-ED099F36-92A7-4BBE-9223-AF3090A4BC04__TABLE_HBL_T2B_QZB" title="This table lists the JVM metrics.">Table 75-5</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-ED099F36-92A7-4BBE-9223-AF3090A4BC04__TABLE_HBL_T2B_QZB">
+                        <p class="titleintable">Table 75-5 Kafka JMX Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Kafka JMX Metrics" summary="This table lists the JVM metrics." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e1244" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e1246" align="left" valign="bottom" width="15%">Type</th>
+                                 <th id="d174601e1248" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1252" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_app_info_start_time_ms</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1252 d174601e1246 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1252 d174601e1248 ">
+                                    
+                                    <p>Indicates the start time in milliseconds.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1268" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_metadata_wait_time_ns_total</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1268 d174601e1246 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1268 d174601e1248 ">
+                                    
+                                    <p>Contains the total time the producer has spent waiting on
+                                topic metadata in nanoseconds.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1284" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_connection_close_rate</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1284 d174601e1246 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1284 d174601e1248 ">
+                                    
+                                    <p>Contains the number of connections closed per second.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1300" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_iotime_total</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1300 d174601e1246 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1300 d174601e1248 ">
+                                    
+                                    <p>Contains the total time the I/O thread spent doing
+                                I/O.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1316" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_node_request_latency_max</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1316 d174601e1246 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1316 d174601e1248 ">
+                                    
+                                    <p>Contains the maximum latency of producer node requests in
+                                milliseconds.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1332" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_txn_commit_time_ns_total</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1332 d174601e1246 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1332 d174601e1248 ">
+                                    
+                                    <p>Contains the total time the producer has spent in
+                                commitTransaction in nanoseconds.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1348" headers="d174601e1244 ">
+                                    
+                                    <p>afka_producer_record_error_total</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1348 d174601e1246 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1348 d174601e1248 ">
+                                    
+                                    <p>Contains the total number of record sends that resulted
+                                in errors.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1364" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_io_wait_time_ns_total</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1364 d174601e1246 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1364 d174601e1248 ">
+                                    
+                                    <p>Contains the total time the I/O thread spent
+                                waiting.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1380" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_io_ratio</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1380 d174601e1246 ">
+                                    
+                                    <p>Gauge</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1380 d174601e1248 ">
+                                    
+                                    <p>Contains the fraction of time the I/O thread spent doing
+                                I/O.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1396" headers="d174601e1244 ">
+                                    
+                                    <p>kafka_producer_txn_begin_time_ns_total</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1396 d174601e1246 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1396 d174601e1248 ">
+                                    
+                                    <p>Contains the total time the producer has spent in
+                                beginTransaction in nanoseconds.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-2D58CE6F-A3A3-404F-9CBA-C4D12733972D" name="GUID-2D58CE6F-A3A3-404F-9CBA-C4D12733972D"></a><h4 id="BRMSA-GUID-2D58CE6F-A3A3-404F-9CBA-C4D12733972D" class="sect4">Session Metrics</h4>
+                  <div>
+                     <p>The Session Metrics group contains metrics on ECE server sessions. <a href="monitoring-ece-components.html#GUID-2D58CE6F-A3A3-404F-9CBA-C4D12733972D__TABLE_XD4_NHJ_HQB" title="This table lists the session metrics for ECE.">Table 75-6</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-2D58CE6F-A3A3-404F-9CBA-C4D12733972D__TABLE_XD4_NHJ_HQB">
+                        <p class="titleintable">Table 75-6 Session Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Session Metrics" summary="This table lists the session metrics for ECE." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e1444" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e1446" align="left" valign="bottom" width="15%">Type</th>
+                                 <th id="d174601e1448" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1452" headers="d174601e1444 ">ece_session_metrics</td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1452 d174601e1446 ">Counter</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1452 d174601e1448 ">Contains the total number of sessions opened or closed by rating
+              group, node, or cluster. </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-704D7F7A-2284-49FB-8EFD-C8ECE5CBD495" name="GUID-704D7F7A-2284-49FB-8EFD-C8ECE5CBD495"></a><h4 id="BRMSA-GUID-704D7F7A-2284-49FB-8EFD-C8ECE5CBD495" class="sect4">Rated Events Metrics</h4>
+                  <div>
+                     <p>The Rated Events Metrics group contains metrics on rated events processed by ECE
+      server sessions. <a href="monitoring-ece-components.html#GUID-704D7F7A-2284-49FB-8EFD-C8ECE5CBD495__TABLE_A2X_L3J_HQB" title="This table lists the rated events metrics for ECE.">Table 75-7</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-704D7F7A-2284-49FB-8EFD-C8ECE5CBD495__TABLE_A2X_L3J_HQB">
+                        <p class="titleintable">Table 75-7 Rated Events Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Rated Events Metrics" summary="This table lists the rated events metrics for ECE." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e1491" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e1493" align="left" valign="bottom" width="15%">Type</th>
+                                 <th id="d174601e1495" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1499" headers="d174601e1491 ">
+                                    
+                                    <p>ece_rated_events_formatted</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1499 d174601e1493 ">Counter</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1499 d174601e1495 ">
+                                    
+                                    <p>Contains the number of successful or failed formatted rated events per
+                RatedEventFormatter worker thread upon each formatting job operation from NoSQL or
+                the Oracle database.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1512" headers="d174601e1491 ">
+                                    
+                                    <p>ece_rated_events_cached</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1512 d174601e1493 ">Counter</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1512 d174601e1495 ">Contains the total number of rated events cached by each ECE
+              node.</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1522" headers="d174601e1491 ">
+                                    
+                                    <p>ece_rated_events_inserted</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1522 d174601e1493 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1522 d174601e1495 ">
+                                    
+                                    <p>Contains the total number of rated events that were successfully inserted into the
+                cache.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1538" headers="d174601e1491 ">
+                                    
+                                    <p>ece_rated_events_insert_failed</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1538 d174601e1493 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1538 d174601e1495 ">
+                                    
+                                    <p>Contains the total number of rated events that failed to be inserted into the
+                cache.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1554" headers="d174601e1491 ">
+                                    
+                                    <p>ece_rated_events_purged</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1554 d174601e1493 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1554 d174601e1495 ">
+                                    
+                                    <p>Contains the total number of rated events that were purged from the
+                Oracle NoSQL Database.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1570" headers="d174601e1491 ">
+                                    
+                                    <p>ece_requests_by_result_code</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1570 d174601e1493 ">
+                                    
+                                    <p>Counter</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1570 d174601e1495 ">
+                                    
+                                    <p>Tracks the total requests processed by using the result code.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-5F98D3EE-736A-4139-BBDD-9645E6B9D972" name="GUID-5F98D3EE-736A-4139-BBDD-9645E6B9D972"></a><h4 id="BRMSA-GUID-5F98D3EE-736A-4139-BBDD-9645E6B9D972" class="sect4">CDR Formatter Metrics</h4>
+                  <div>
+                     <p>The CDR Formatter Metrics group contains the metrics for tracking Charging Function
+            (CHF) records. <a href="monitoring-ece-components.html#GUID-5F98D3EE-736A-4139-BBDD-9645E6B9D972__TABLE_PYV_D2D_3QB" title="This table lists the CDR formatter metrics for ECE.">Table 75-8</a> lists the metrics in this group.
+                     </p>
+                     <div class="tblformal" id="GUID-5F98D3EE-736A-4139-BBDD-9645E6B9D972__TABLE_PYV_D2D_3QB">
+                        <p class="titleintable">Table 75-8 CDR Formatter Metrics</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="CDR Formatter Metrics" summary="This table lists the CDR formatter metrics for ECE." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th id="d174601e1619" align="left" valign="bottom" width="40%">Metric Name</th>
+                                 <th id="d174601e1621" align="left" valign="bottom" width="15%">Metric Type</th>
+                                 <th id="d174601e1623" align="left" valign="bottom" width="45%">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td id="d174601e1627" align="left" valign="top" width="40%" headers="d174601e1619 ">
+                                    
+                                    <p>ece_chf_records_processed</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1627 d174601e1621 ">Counter</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1627 d174601e1623 ">
+                                    
+                                    <p>Tracks the total number of CHF records the CDR formatter
+                                has processed. </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1640" headers="d174601e1619 ">
+                                    
+                                    <p>ece_chf_records_purged</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1640 d174601e1621 ">Counter</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1640 d174601e1623 ">
+                                    
+                                    <p>Tracks the total number of CHF records the CDR formatter
+                                purged.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="40%" id="d174601e1653" headers="d174601e1619 ">
+                                    
+                                    <p>ece_chf_records_loaded</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="15%" headers="d174601e1653 d174601e1621 ">Counter</td>
+                                 <td align="left" valign="top" width="45%" headers="d174601e1653 d174601e1623 ">
+                                    
+                                    <p>Tracks the total number of CHF records the CDR formatter
+                                has loaded.</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

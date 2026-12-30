@@ -1,0 +1,350 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Running Payment Collection Utilities">
+      <meta name="abstract" content="Learn how to use the pin_collect and pin_deposit utilities to collect and deposit your customers' payments in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to use the pin_collect and pin_deposit utilities to collect and deposit your customers' payments in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-B041E705-3624-4F11-8684-63A2A506FE42">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use the pin_collect and pin_deposit utilities to collect and deposit your customers' payments in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to use the pin_collect and pin_deposit utilities to collect and deposit your customers' payments in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Running Payment Collection Utilities</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Configuring and Collecting Payments ">
+      <meta property="og:description" content="Learn how to use the pin_collect and pin_deposit utilities to collect and deposit your customers' payments in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring and Collecting Payments">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-and-collecting-payments.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T14:12:07-07:00">
+      <meta name="dcterms.title" content="Configuring and Collecting Payments ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86229-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="processing-credit-card-and-debit-card-payments-paymentech.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PAYMENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Running Payment Collection Utilities","description":"Learn how to use the pin_collect and pin_deposit utilities to collect and deposit your customers' payments in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2024-02-09 06:02:16 GMT","dateModified":"2024-09-11 21:15:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="processing-credit-card-and-debit-card-payments-paymentech.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Configuring and Collecting Payments </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Running Payment Collection Utilities</li>
+            </ol>
+            <a id="GUID-B041E705-3624-4F11-8684-63A2A506FE42" name="GUID-B041E705-3624-4F11-8684-63A2A506FE42"></a><a id="BRMPY753"></a><a id="BRMPY753"></a>
+            
+            <h2 id="BRMPY-GUID-B041E705-3624-4F11-8684-63A2A506FE42" class="sect2"><span class="enumeration_chapter">1 </span>Running Payment Collection Utilities
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to use the <span class="bold">pin_collect</span> and <span class="bold">pin_deposit</span> utilities
+        to collect and deposit your customers' payments in Oracle Communications Billing and Revenue
+        Management (BRM). 
+               </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="running-payment-collection-utilities1.html#GUID-4A04579B-4E7A-4383-B308-7A9DA3137E56">About the Payment Collection Utilities</a></p>
+                  </li>
+                  <li>
+                     <p><a href="running-payment-collection-utilities1.html#GUID-5C7726E0-D49A-48A5-81CB-F5BA4A9345DA">Running the pin_collect Utility to Collect BRM-Initiated Payments</a></p>
+                  </li>
+                  <li>
+                     <p><a href="running-payment-collection-utilities1.html#GUID-D6613E75-11E3-40CE-95A3-D487037CEE47">Running the pin_deposit Utility to Deposit BRM-Initiated Payments</a></p>
+                  </li>
+                  <li>
+                     <p><a href="running-payment-collection-utilities1.html#GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873">Using More Than One Payment Processor</a></p>
+                  </li>
+               </ul>
+               <p>See also <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMCN-GUID-3C3C9C25-CE7D-4B08-97E5-DDAB331A688A" target="_blank">Overview of Payments</a>"</span> in <span class="italic">BRM
+                Concepts</span>.
+               </p>
+            </div><a id="BRMPY754"></a><a id="BRMPY754"></a><div class="props_rev_3"><a id="GUID-4A04579B-4E7A-4383-B308-7A9DA3137E56" name="GUID-4A04579B-4E7A-4383-B308-7A9DA3137E56"></a><h3 id="BRMPY-GUID-4A04579B-4E7A-4383-B308-7A9DA3137E56" class="sect3">About the Payment Collection Utilities</h3>
+               <div>
+                  <p>You use the following utilities to collect payments from your customers:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">pin_collect</span> collects the balance due for bills that are paid by credit card or
+                                                  direct debit.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">pin_deposit</span> deposits pre-authorized credit card payments and PINless debit
+                                                  payments into your account.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>The <span class="bold">pin_collect</span> utility performs credit card authorizations and payment
+                                          deposits at the same time. The <span class="bold">pin_deposit</span> utility
+                                          only deposits credit card payments that have been
+                                          pre-authorized.
+                  </p>
+                  <p>You typically run the <span class="bold">pin_collect</span> and <span class="bold">pin_depost</span> utilities in the same
+                                    scripts that run other billing utilities. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMBL-GUID-661B062F-5545-4DEF-AFD1-911D27BE29E5" target="_blank">Running Billing
+                                                  Scripts</a>"</span> in <span class="italic">BRM Configuring and
+                                                Running Billing</span>.
+                  </p>
+                  <p>If a payment fails, you can use the <span class="bold">pin_clean</span> utility and the <span class="bold">pin_recover</span> utility to resolve the failure. See <span class="q">"<a href="resolving-failed-brm-initiated-payment-transactions1.html#GUID-0180BAFB-9797-4D81-8BD5-13B8B416BB79" title="Learn how to resolve failed credit card and direct debit transactions in Oracle Communications Billing and Revenue Management (BRM).">Resolving Failed BRM-Initiated Payment Transactions</a>"</span> for information.
+                  </p>
+               </div>
+            </div><a id="BRMPY182"></a><a id="BRMPY182"></a><div class="sect2"><a id="GUID-5C7726E0-D49A-48A5-81CB-F5BA4A9345DA" name="GUID-5C7726E0-D49A-48A5-81CB-F5BA4A9345DA"></a><h3 id="BRMPY-GUID-5C7726E0-D49A-48A5-81CB-F5BA4A9345DA" class="sect3">Running the pin_collect Utility to Collect BRM-Initiated Payments</h3>
+               <div>
+                  <p>The <span class="bold">pin_collect</span> utility collects payments for bills whose payment collection
+                        date is on the day the utility is run or on the day before the utility is
+                        run. For example, if you run <span class="bold">pin_collect</span> on 01/01/23, payments are
+                        collected from 00:00:00 a.m. on 12/31/22 to 00:00:00 a.m. on 01/02/23. 
+                  </p>
+                  <p>Use the -<span class="bold">start</span> and -<span class="bold">end</span> parameters to collect payments on a range of
+                        dates.
+                  </p>
+                  <p>Use the <span class="bold">-rebill</span> parameter to collect on any outstanding bills. Run this
+                        option in the weekly and monthly billing scripts.
+                  </p>
+                  <p>Use the <span class="bold">-pay_type</span> parameter to collect payments for only one payment
+                        method, such as credit card or SEPA.
+                  </p>
+                  <p>You can configure payment collection:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        
+                        <p>To increase billing performance, you run multiple threads of the
+                        <span class="bold">pin_collect</span> utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMSA-GUID-E1977F42-146B-4323-9E98-79C2612555B6" target="_blank">Tuning the Number of Children for Billing
+                            Utilities</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>By default, <span class="bold">pin_collect</span> does not collect amounts less than two dollars. To
+                    change the minimum amount, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMBL-GUID-97967CAA-2A2B-4A48-9CB7-0C59E2FF387F" target="_blank">Specifying the Minimum Payment to
+                            Collect</a>"</span> in <span class="italic">BRM Configuring and Running Billing</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For information about collecting payments for corrective bills, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMBL-GUID-B4B8998A-24F8-4F43-B83D-B6A6062991D6" target="_blank">Billing Accounts By Using the pin_make_corrective_bill
+                    Utility</a>"</span> in <span class="italic">BRM Configuring and Running Billing</span>.
+                  </p>
+                  <p>For information about the <span class="bold">pin_collect</span> utility syntax, see <span class="q">"<a href="payment-utilities1.html#GUID-2462DFE0-CA28-416B-8B54-250AC256F2A9">pin_collect</a>"</span>.
+                  </p>
+               </div><a id="BRMPY183"></a><a id="BRMPY183"></a><div class="sect3"><a id="GUID-64EA6B78-7428-4B3D-A2E9-CB058578FB81" name="GUID-64EA6B78-7428-4B3D-A2E9-CB058578FB81"></a><h4 id="BRMPY-GUID-64EA6B78-7428-4B3D-A2E9-CB058578FB81" class="sect4">When to Run the pin_collect Utility</h4>
+                  <div>
+                     <p>Run the <span class="bold">pin_collect</span> utility at the following times:
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>In the <span class="bold">pin_bill_day</span> script for all accounts. Run the <span class="bold">pin_bill_accts</span> utility before running the <span class="bold">pin_collect</span> utility.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">pin_bill_week</span> script with the <span class="bold">-rebill</span> option on all active accounts. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">pin_bill_month</span> script with the <span class="bold">-rebill</span> option on all closed/inactive accounts.
+                           </p>
+                           <div class="infoboxnote" id="GUID-64EA6B78-7428-4B3D-A2E9-CB058578FB81__GUID-3AF707A3-6907-435A-B05A-FF9798C5C98A">
+                              <p class="notep1">Note:</p>
+                              <p>When you use multiple payment processors, you run this utility for each payment processor. See <span class="q">"<a href="running-payment-collection-utilities1.html#GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873">Using More Than One Payment Processor</a>"</span>.
+                              </p>
+                           </div>
+                        </li>
+                     </ul>
+                     <p>You can also run the <span class="bold">pin_collect</span> utility manually to rebill accounts from a specific date.
+                     </p>
+                  </div>
+               </div><a id="BRMPY801"></a><a id="BRMPY801"></a><div class="sect3"><a id="GUID-F0B7E019-DE70-4AE0-9FD4-252510E59747" name="GUID-F0B7E019-DE70-4AE0-9FD4-252510E59747"></a><h4 id="BRMPY-GUID-F0B7E019-DE70-4AE0-9FD4-252510E59747" class="sect4">Setting Start and End Dates for pin_collect</h4>
+                  <div>
+                     <p>When any of the following conditions are met, the <span class="bold">pin_collect</span> utility collects payments for 2 days: the day before the utility is run and the day on which the utility is run:
+                     </p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The <span class="bold">-start</span> and <span class="bold">-end</span> parameters are not set (this is the default).
+                           </p>
+                        </li>
+                        <li>
+                           <p>The <span class="bold">-start</span> and -<span class="bold">end </span>parameters are set to the same value.
+                           </p>
+                        </li>
+                        <li>
+                           <p>The <span class="bold">-start</span> parameter is set to the current date, and the <span class="bold">-end</span>
+                    parameter is not set.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>To collect payments <span class="italic">only</span> on the day you run <span class="bold">pin_collect</span>, set the
+                -<span class="bold">start</span> parameter to <span class="bold">0</span>. For example:
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_collect -start 0</span></pre><p>You can also specify exact start and end dates, and you can specify the number of
+                                                  days before the current date for the start and end
+                                                  time calculation. The <span class="bold">pin_collect</span> utility
+                                                  only processes bills with a collection date within
+                                                  the start and end date range.
+                     </p>
+                     <div class="infoboxnote" id="GUID-F0B7E019-DE70-4AE0-9FD4-252510E59747__GUID-43A55931-B9B7-4770-BECF-9491D1ECE98D">
+                        <p class="notep1">Note:</p>
+                        <p>For open item accounting, the end date of the bill is not used to determine whether the bill falls within the specified range and qualifies for collection: only the start date is used.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPY186"></a><a id="BRMPY186"></a><div class="sect2"><a id="GUID-D6613E75-11E3-40CE-95A3-D487037CEE47" name="GUID-D6613E75-11E3-40CE-95A3-D487037CEE47"></a><h3 id="BRMPY-GUID-D6613E75-11E3-40CE-95A3-D487037CEE47" class="sect3">Running the pin_deposit Utility to Deposit BRM-Initiated Payments</h3>
+               <div>
+                  <p>The <span class="bold">pin_deposit</span> utility deposits pre-authorized credit card payments and
+            PINless debit payments into your account. 
+                  </p>
+                  <p>Pre-authorization occurs in two cases:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>When a customer specifies a credit card payment method. </p>
+                     </li>
+                     <li>
+                        <p>When a CSR issues a charge in Billing Care or Customer Center.</p>
+                     </li>
+                  </ul>
+                  <p>For credit cards, the <span class="bold">pin_deposit</span> utility searches for all pre-authorized but
+            unpaid credit card transactions made within the past 30 days (from yesterday), and then
+            sends the credit card authorization codes and the transaction dates to the credit card
+            processor for depositing. 
+                  </p>
+                  <p>For direct debit, the <span class="bold">pin_deposit</span> utility searches for all unpaid
+            PINless debit transactions, and then sends the authorization codes, transaction dates,
+            trace number, and method of payment (MOP) to the debit network for depositing.
+                  </p>
+                  <p>To increase billing performance, run multiple threads of the <span class="bold">pin_deposit</span>
+            utility. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMSA682" target="_blank">Tuning Billing Performance</a>"</span> in <span class="italic">BRM System Administrator's
+                Guide</span>.
+                  </p>
+                  <p>For information about the <span class="bold">pin_deposit</span> utility's syntax, see <span class="q">"<a href="payment-utilities1.html#GUID-C25921B6-DA91-4616-9107-F6AC52E7ECCE">pin_deposit</a>"</span>.
+                  </p>
+               </div><a id="BRMPY187"></a><a id="BRMPY187"></a><div class="sect3"><a id="GUID-E7802F93-D2E8-40A3-A332-A89991094B76" name="GUID-E7802F93-D2E8-40A3-A332-A89991094B76"></a><h4 id="BRMPY-GUID-E7802F93-D2E8-40A3-A332-A89991094B76" class="sect4">When to Run pin_deposit</h4>
+                  <div>
+                     <p>Run the <span class="bold">pin_deposit</span> utility daily as part of the <span class="bold">pin_bill_day</span>
+            script.
+                     </p>
+                     <p>You should run the <span class="bold">pin_deposit</span> utility daily because credit-card authorizations can expire. You can deposit pre-authorized payments after the authorization has expired, but the transactions cost more to process.
+                     </p>
+                     <div class="infoboxnote" id="GUID-E7802F93-D2E8-40A3-A332-A89991094B76__GUID-F09EE14C-2476-420D-9EE3-532331579732">
+                        <p class="notep1">Note:</p>
+                        <p>When you use multiple payment processors, you run this utility for each payment processor. See <span class="q">"<a href="running-payment-collection-utilities1.html#GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873">Using More Than One Payment Processor</a>"</span>.
+                        </p>
+                     </div>
+                     <p>To adjust performance, you can modify the scope of the search by using the
+                <span class="bold">-start</span> and <span class="bold">-end</span> parameters to change the starting and ending dates of
+            the search. 
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMPY678"></a><a id="BRMPY678"></a><div class="sect2"><a id="GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873" name="GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873"></a><h3 id="BRMPY-GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873" class="sect3">Using More Than One Payment Processor</h3>
+               <div>
+                  <p>You can use more than one payment processing Data Manager (DM) simultaneously to collect and validate payments. To use multiple payment processors, you must run the following utilities for each payment processor you use:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">pin_collect</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">pin_deposit</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">pin_refund</span></p>
+                     </li>
+                  </ul>
+                  <p>These utilities are typically run by the following billing scripts:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">pin_bill_day</span> 
+                        </p>
+                        <p>By default, this script is scheduled to run <span class="bold">pin_collect</span>, <span class="bold">pin_deposit</span>, and <span class="bold">pin_refund</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">pin_bill_week</span> 
+                        </p>
+                        <p>By default, this script runs <span class="bold">pin_collect</span>. 
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">pin_bill_week</span> 
+                        </p>
+                        <p>By default, this script runs <span class="bold">pin_collect</span>. 
+                        </p>
+                     </li>
+                  </ul>
+                  <p>To modify the <span class="bold">pin_bill</span>* scripts to run the collect, deposit, and refund scripts for every payment processor:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>Go to the <span class="italic">BRM_home</span><span class="bold">/bin</span> directory and open the <span class="bold">pin_bill</span>* utility in a text editor.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Find the entries for the billing utility and add new entries that specify the additional payment processors. </p>
+                        <p>For example, if you use <span class="bold">dm_fusa</span> and another payment processor, find these existing entries:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_refund</span> -active -pay_type 10003 -vendor fusa
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+...
+<span class="bold">pin_collect</span> -inactive -pay_type 10003 -vendor fusa
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+...
+<span class="bold">pin_deposit</span> -pay_type 10003 -vendor fusa
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+...
+</pre><p>And add entries to run the utility for each payment processor:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_refund</span> -active -pay_type 10003 -vendor fusa
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+<span class="bold">pin_refund</span> -active -pay_type 10003 -vendor new_vendor
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+...
+<span class="bold">pin_collect</span> -inactive -pay_type 10003 -vendor fusa
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+<span class="bold">pin_collect</span> -inactive -pay_type 10003 -vendor new_vendor
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+...
+<span class="bold">pin_deposit</span> -pay_type 10003 -vendor fusa
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+<span class="bold">pin_deposit</span> -pay_type 10003 -vendor new_vendor
+IF %ERR% EQU 0 IF %ERRORLEVEL% NEQ 0 SET ERR=%ERRORLEVEL%
+...
+</pre><div class="infoboxnote" id="GUID-3FF3C6E3-29B1-4589-B451-B99D46B31873__GUID-C1B39B97-59FB-45B0-BF9B-340B59D19AC3">
+                           <p class="notep1">Note:</p>
+                           <p>There might be several sets of entries for each payment processor. Be sure to add new entries for each set of existing entries.</p>
+                        </div>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

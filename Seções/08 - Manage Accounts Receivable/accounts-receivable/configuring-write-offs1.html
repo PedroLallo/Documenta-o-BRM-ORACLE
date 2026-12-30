@@ -1,0 +1,155 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Configuring Write-Offs">
+      <meta name="abstract" content="Learn how to perform write-offs in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to perform write-offs in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-873E29AC-EEE2-4D86-801F-F61FE0D9A634">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to perform write-offs in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn how to perform write-offs in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>Configuring Write-Offs</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Managing Accounts Receivable">
+      <meta property="og:description" content="Learn how to perform write-offs in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Managing Accounts Receivable">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="managing-accounts-receivable.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:29-07:00">
+      <meta name="dcterms.title" content="Managing Accounts Receivable">
+      <meta name="dcterms.dateCopyrighted" content="2023, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86249-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="giving-refunds-customers1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-write-reversals1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="ACCOUNTS-RECEIVABLE">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Configuring Write-Offs","description":"Learn how to perform write-offs in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2023-12-20 07:16:01 GMT","dateModified":"2024-09-12 14:41:08 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="giving-refunds-customers1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-write-reversals1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Managing Accounts Receivable</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Configuring Write-Offs</li>
+            </ol>
+            <a id="GUID-873E29AC-EEE2-4D86-801F-F61FE0D9A634" name="GUID-873E29AC-EEE2-4D86-801F-F61FE0D9A634"></a><a id="BRMAR401"></a><a id="BRMAR401"></a>
+            
+            <h2 id="BRMAR-GUID-873E29AC-EEE2-4D86-801F-F61FE0D9A634" class="sect2"><span class="enumeration_chapter">6 </span>Configuring Write-Offs
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to perform write-offs in Oracle Communications Billing and
+        Revenue Management (BRM). </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="configuring-write-offs1.html#GUID-0D8E84E3-6C6B-4328-94C1-5425232D8A96">About Write-Offs</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMAR402"></a><a id="BRMAR402"></a><div class="sect2"><a id="GUID-0D8E84E3-6C6B-4328-94C1-5425232D8A96" name="GUID-0D8E84E3-6C6B-4328-94C1-5425232D8A96"></a><h3 id="BRMAR-GUID-0D8E84E3-6C6B-4328-94C1-5425232D8A96" class="sect3">About Write-Offs</h3>
+               <div>
+                  <div class="infoboxnote" id="GUID-0D8E84E3-6C6B-4328-94C1-5425232D8A96__GUID-93E862F4-9FAD-48D1-8076-767336782926">
+                     <p class="notep1">Note:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Before you write off an account or bill unit (<span class="bold">/billinfo</span> object), ensure that all items have been billed and that no pending or unbilled items for the account or bill unit remain.
+                           </p>
+                        </li>
+                        <li>
+                           <p>To ensure that you can reverse a write-off on an account, the account status must be <span class="bold">inactive</span> before you write off the account.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+                  <p>A write-off removes from your company's assets an A/R amount that your company has determined the customer will never pay. A write-off can also remove an A/R amount that your company has decided it will not refund to the customer; for example, if the amount is very small or if you sent the customer a check that was returned because the customer moved without leaving a new address. </p>
+                  <p>For write-offs, you <span class="italic">always</span> write off the entire account, bill, or bill item. 
+                  </p>
+                  <p>You can write off the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Accounts: </span>Write-offs are not available for an account that owns a top-level paying bill unit if its Due is zero. The account should be inactivated before it is written off.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Bills:</span> Write-offs are not available for a bill if it is pending or its Due is zero.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Bill items:</span> Item-level write-offs are allowed for pending and open items.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>The following types of events are created for a write-off:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>A write-off event holding the total net amount of the write-off with a G/L ID for the net amount</p>
+                     </li>
+                     <li>
+                        <p>A tax write-off event holding the VAT amount of the write-off with a G/L ID for tax amount</p>
+                     </li>
+                  </ul>
+                  <p>To perform a write off:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The items to write off must be open.</p>
+                     </li>
+                     <li>
+                        <p>The write-off amount must be less than or equal to the amount due.</p>
+                     </li>
+                  </ul>
+                  <p>BRM creates a write-off item for the amount to be written off. It transfers the Due from the write-off item to the bill items being written off and closes the bill items.</p>
+                  <p>Writing off uncollectable debt or an unpayable credit lets you control how it is treated in your accounting and G/L reporting system. Depending on how your company has set up its G/L system, the amount written off is transferred from A/R to a bad debt account or, for unpayable credit, to a miscellaneous revenue account. </p>
+                  <p>A write-off always includes taxes, but you can specify whether the net and tax
+                        amounts are written off in one or two events. If you write off in one event,
+                        the net and tax amounts are stored separately within the event and can be
+                        mapped to different sets of G/L accounts. If you write off in two events,
+                        one event stores the net amount of the write-off while another event stores
+                        the tax amount. The net and tax amounts stored in these two events can also
+                        be mapped to separate sets of G/L accounts. However, the way you specify
+                        mapping information for G/L accounts is different for the one-event and the
+                        two-event write-off.</p>
+                  <p>You can use the PCM_OP_BILL_POL_VALID_WRITEOFF to customize how items are validated
+            for a write-off. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/accounts-receivable&amp;id=BRMOP-GUID-2F11A258-4855-44D4-BEA8-73B95725F9D4" target="_blank">Customizing Write-Off Validation</a>"</span> in <span class="italic">BRM Opcode
+                Guide</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

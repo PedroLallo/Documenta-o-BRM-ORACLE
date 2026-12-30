@@ -1,0 +1,1244 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Managing Promise-to-Pay Agreements">
+      <meta name="abstract" content="Learn how to manage promise-to-pay agreements in Oracle Communications Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter into promise-to-pay agreements, so they have more time to pay off their debt while deferring collections actions.">
+      <meta name="description" content="Learn how to manage promise-to-pay agreements in Oracle Communications Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter into promise-to-pay agreements, so they have more time to pay off their debt while deferring collections actions.">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-76D9B973-1490-4FD2-B94A-EEE87DDD28FB">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to manage promise-to-pay agreements in Oracle Communications Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter into promise-to-pay agreements, so they have more time to pay off their debt while deferring collections actions.">
+      <meta name="description" content="Learn how to manage promise-to-pay agreements in Oracle Communications Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter into promise-to-pay agreements, so they have more time to pay off their debt while deferring collections actions.">
+      <title>Managing Promise-to-Pay Agreements</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Collections Manager ">
+      <meta property="og:description" content="Learn how to manage promise-to-pay agreements in Oracle Communications Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter into promise-to-pay agreements, so they have more time to pay off their debt while deferring collections actions.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Collections Manager">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="collections-manager.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-12T07:37:17-07:00">
+      <meta name="dcterms.title" content=" Collections Manager ">
+      <meta name="dcterms.dateCopyrighted" content="2023, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86244-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="setting-collections-profiles1.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-how-collections-manager-determines-dates1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="COLLECTIONS-MANAGER">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Managing Promise-to-Pay Agreements","description":"Learn how to manage promise-to-pay agreements in Oracle Communications Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter into promise-to-pay agreements, so they have more time to pay off their debt while deferring collections actions.","datePublished":"2024-02-09 05:58:16 GMT","dateModified":"2024-09-12 14:41:09 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="setting-collections-profiles1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-how-collections-manager-determines-dates1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Collections Manager </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Managing Promise-to-Pay
+        Agreements</li>
+            </ol>
+            <a id="GUID-76D9B973-1490-4FD2-B94A-EEE87DDD28FB" name="GUID-76D9B973-1490-4FD2-B94A-EEE87DDD28FB"></a>
+            
+            <h2 id="BRMCO-GUID-76D9B973-1490-4FD2-B94A-EEE87DDD28FB" class="sect2"><span class="enumeration_chapter">9 </span>Managing Promise-to-Pay
+        Agreements
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how to manage promise-to-pay agreements in Oracle Communications
+        Billing and Revenue Management (BRM) by using Collections Manager. Your customers can enter
+        into promise-to-pay agreements, so they have more time to pay off their debt while deferring
+        collections actions. </p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-76D9B973-1490-4FD2-B94A-EEE87DDD28FB__UL_PX4_SQ2_3VB">
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-486F5699-05FD-4C60-956E-A258C6B24ECF">About Promise-to-Pay Agreements</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040">About the Promise-to-Pay Status</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-B0A54086-1914-46D4-8DAD-D56352F20A97">About Paying Promise-to-Pay Agreements Early</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-11065429-55FB-466B-A969-28D647E67208">About a Missed Promise-to-Pay Installment</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-54632786-0A5B-445A-88C0-B72BC6CC5413">About Partial Promise-to-Pay Payments</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-C7FAEC2D-DC2C-408D-BFDE-D0FFA141BD4A">About Canceling a Promise-to-Pay Agreement</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-6C48E197-5638-48F3-86F5-FF7B0F47955D">Setting Up Collections Manager for Promise-to-Pay Agreements</a></p>
+                     
+                  </li>
+               </ul>
+               <div class="infoboxnote" id="GUID-76D9B973-1490-4FD2-B94A-EEE87DDD28FB__GUID-B7B555E8-4056-4B08-8E34-490EEF0A9314">
+                  <p class="notep1">Note:</p>
+                  
+                  <p>If a customer wants to pay for a bill in multiple installments when the bill is not
+                in collections, use installment payments instead. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMPY-GUID-34B07441-D270-4C83-9770-15B6C869CFE7" target="_blank">Setting Up Payment Installments</a>"</span> in <span class="italic">BRM
+                    Configuring and Collecting Payments</span>.
+                  </p>
+                  
+               </div>
+            </div><a id="BRMCO197"></a><a id="BRMCO197"></a><div class="props_rev_3"><a id="GUID-486F5699-05FD-4C60-956E-A258C6B24ECF" name="GUID-486F5699-05FD-4C60-956E-A258C6B24ECF"></a><h3 id="BRMCO-GUID-486F5699-05FD-4C60-956E-A258C6B24ECF" class="sect3">About Promise-to-Pay Agreements</h3>
+               <div>
+                  <p>When a bill unit is in collections, the customer can request a promise-to-pay
+                        agreement. This agreement defers all collections actions for a bill unit,
+                        allowing the customer to pay the due amount at a date beyond the original
+                        payment due date.</p>
+                  <p>Customers can pay off the agreed-upon amount in one payment or in
+                        multiple installments. The installment schedule and amount can be set up in
+                        the following ways:</p>
+                  <ul style="list-style-type: disc;" id="GUID-486F5699-05FD-4C60-956E-A258C6B24ECF__UL_RP3_N5D_KVB">
+                     <li>
+                        
+                        <p>Automatically by Collections Manager. See <span class="q">"<a href="managing-promise-pay-agreements1.html#GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406">About System-Configured Promise-to-Pay Installments</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Manually According to the Customer. See <span class="q">"<a href="managing-promise-pay-agreements1.html#GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47">About Manually Configured Promise-to-Pay Installments</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-486F5699-05FD-4C60-956E-A258C6B24ECF__GUID-2FC22F24-528E-42B6-AE4F-5708BF4B8DE4">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>You cannot change a promise-to-pay agreement after it is created.</p>
+                     
+                  </div>
+                  <p>When a customer enters into a promise-to-pay agreement, Collections
+                        Manager reschedules all outstanding collections actions in the bill unit to
+                        start one day after the last promise-to-pay installment due date. For
+                        example, if the last installment due date is 20 March, the outstanding
+                        collections actions are scheduled to start 21 March and onwards. </p>
+                  <p>If the customer pays off the total promise-to-pay amount on time,
+                        the outstanding collections actions are canceled, and the bill unit is
+                        removed from collections. If the customer cancels or breaks the
+                        promise-to-pay agreement, the outstanding collections actions are resumed
+                        the day after the agreement was canceled or broken.</p>
+               </div>
+               <div class="props_rev_3"><a id="GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406" name="GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406"></a><h4 id="BRMCO-GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406" class="sect4">About System-Configured Promise-to-Pay
+    Installments</h4>
+                  <div>
+                     <p>You use system-configured promise-to-pay installments to have
+      Collections Manager calculate the installment schedule and installment amount for you.
+      Collections Manager divides the total amount due into equal installments at equal intervals,
+      such as 4 installments of $50 due every 30 days. </p>
+                     <p>To create system-configured promise-to-pay installments, you provide the
+      following information:</p>
+                     <ul style="list-style-type: disc;" id="GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406__UL_Q4Q_TX2_3VB">
+                        <li>
+                           
+                           <p>The total amount the customer agrees to pay. The total amount cannot be less
+          than the minimum amount to exit collections.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The due date for the customer's first promise-to-pay
+          installment.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Either the amount due for each installment, or the
+                                        total number of installments.</p>
+                           
+                           <p>If the installment amount is provided, Collections
+          Manager calculates the number of installments as the total amount due divided by the
+          installment amount. For example, if a customer owes $200 and requests a $50 installment
+          amount, the total number of installments is 4. </p>
+                           
+                           <p>If the number of installments is provided, Collections Manager calculates
+          the installment amount as the total amount due divided by the number of installments. For
+          example, if a customer owes $300 and requests 3 installments, the installment amount is
+          $100.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Either the interval between each installment, or the
+          number of days until the total amount due will be paid off.</p>
+                           
+                           <p>If the interval is provided, Collections Manager
+          calculates the agreement's total number of days by multiplying the interval by the number
+          of installments. For example, if the interval is 15 days and number of installments is 4,
+          the agreement's total number of days is 60.</p>
+                           
+                           <p>If the agreement's total number of days is provided, Collections Manager
+          calculates the interval as the total number of days divided by the number of installments.
+          For example, if the total number of days is 30 and the number of installments is 2, the
+          interval is 15 days.</p>
+                           
+                           <div class="infoboxnote" id="GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406__GUID-253516FC-57C4-4515-837C-C6CAA95BF635">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>If the calculated interval includes a partial day, such as 12.5 days, the
+            extra days are added to the last installment interval: 12 days, 12 days, 12 days, 14
+            days.</p>
+                              
+                           </div>
+                           
+                        </li>
+                     </ul>
+                     <p>For example, a customer enters into a promise-to-pay agreement to
+      pay off $500 by making $100 installment payments every 14 days, starting 1 June. In this case,
+      Collections Manager creates the promise-to-pay installments shown in <a href="managing-promise-pay-agreements1.html#GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406__TABLE_ZBD_2BH_JVB" title="This table lists the installment details for Amy's promise-to-pay agreement.">Table 9-1</a>.
+                     </p>
+                     <div class="tblformal" id="GUID-6BD96BC0-48D4-418D-BA3E-56262BECA406__TABLE_ZBD_2BH_JVB">
+                        <p class="titleintable">Table 9-1 Sample
+        System-Configured Promise-to-Pay Installments</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Sample&#xA;        System-Configured Promise-to-Pay Installments" summary="This table lists the installment details for Amy's&#xA;                                promise-to-pay agreement." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="15%" id="d5434e199">Installment Number</th>
+                                 <th align="left" valign="bottom" width="25%" id="d5434e201">Amount Due</th>
+                                 <th align="left" valign="bottom" width="35%" id="d5434e203">Interval from Previous Installment</th>
+                                 <th align="left" valign="bottom" width="25%" id="d5434e205">Due Date</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e209" headers="d5434e199 ">
+                                    
+                                    <p>1</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e209 d5434e201 ">
+                                    
+                                    <p>$100</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e209 d5434e203 ">N/A</td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e209 d5434e205 ">
+                                    
+                                    <p>1 June</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e227" headers="d5434e199 ">
+                                    
+                                    <p>2</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e227 d5434e201 ">
+                                    
+                                    <p>$100</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e227 d5434e203 ">
+                                    
+                                    <p>14 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e227 d5434e205 ">15 June</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e245" headers="d5434e199 ">
+                                    
+                                    <p>3</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e245 d5434e201 ">
+                                    
+                                    <p>$100</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e245 d5434e203 ">
+                                    
+                                    <p>14 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e245 d5434e205 ">
+                                    
+                                    <p>29 June</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e266" headers="d5434e199 ">
+                                    
+                                    <p>4</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e266 d5434e201 ">
+                                    
+                                    <p>$100</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e266 d5434e203 ">
+                                    
+                                    <p>14 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e266 d5434e205 ">
+                                    
+                                    <p>13 July</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e287" headers="d5434e199 ">
+                                    
+                                    <p>5</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e287 d5434e201 ">
+                                    
+                                    <p>$100</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e287 d5434e203 ">
+                                    
+                                    <p>14 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e287 d5434e205 ">
+                                    
+                                    <p>27 July</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47" name="GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47"></a><h4 id="BRMCO-GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47" class="sect4">About Manually Configured
+        Promise-to-Pay Installments</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47__GUID-7C69C3E1-D323-4D40-B9BB-F81E90F11B86">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>BRM allows you to create manually configured promise-to-pay installments only if your
+                system contains promise-to-pay specifications
+                    (<span class="bold">/config/collections/promise_to_pay_spec</span> objects).
+                        </p>
+                        
+                     </div>
+                     <p>Manually configured promise-to-pay installments allow you to create
+            installments with varying amounts due and varying intervals between installments. For
+            example, a customer could request three installments with the first one for $200 due on
+            1 January, the second one for $100 due 15 days later, and the third one for $150 due 20
+            days later.</p>
+                     <p>You specify the limits for manually configured installments by creating
+            a promise-to-pay specification, which defines the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           
+                           <p>The minimum initial installment amount as a percentage of the total amount due,
+                    such as 25%.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The minimum amount for a promise-to-pay installment, such as 10%
+                    of the total amount due or $50.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The maximum number of installments allowed, such as 5.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The maximum number of days between promise-to-pay installments, such as 30
+                    days.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Whether to temporarily increase the customer's credit limit for the
+                    promise-to-pay agreement and then decrease the credit limit after each
+                    installment payment. </p>
+                           
+                           <p>For example, assume a customer has a $200 credit limit and enters
+                    into a $100 promise-to-pay agreement on 1 March, with a $30 installment due 10
+                    March and a $70 installment due 30 March. If you specify to temporarily increase
+                    credit limits, the customer's credit limit would increase on 1 March to $300
+                    ($200 + $100), decrease after the 10 March payment to $270 ($300 &#x2013; $30), and
+                    then decrease after the 30 March payment to $200 ($270 &#x2013; $70).</p>
+                           
+                        </li>
+                     </ul>
+                     <p>For information about creating promise-to-pay specifications, see <span class="q">"<a href="managing-promise-pay-agreements1.html#GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B">Creating Promise-to-Pay Specifications</a>"</span>.
+                     </p>
+                     <p>To create manually configured promise-to-pay installments, you provide the
+            following information:</p>
+                     <ul style="list-style-type: disc;" id="GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47__UL_VGC_R5D_KVB">
+                        <li>
+                           
+                           <p>The total amount the customer agrees to pay. The total amount cannot
+                    be less than the minimum amount to exit collections.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The due date for the customer's first promise-to-pay installment.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The promise-to-pay specification to apply for validation.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>For each installment, the absolute amount due or the percentage of
+                    the total amount due. The sum of all installments must equal 100% of the total
+                    amount due.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>For each installment, the interval, in days, from the previous
+                    installment.</p>
+                           
+                        </li>
+                     </ul>
+                     <p>For example, a customer could enter into a promise-to-pay agreement to pay
+            off $500 starting 1 June, with the installments shown in <a href="managing-promise-pay-agreements1.html#GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47__TABLE_CYD_PWD_KVB" title="This table lists the installment details for a sample promise-to-pay agreement.">Table 9-2</a>.
+                     </p>
+                     <div class="tblformal" id="GUID-30F7D3BA-5EF2-4D6A-8415-5EC31E43ED47__TABLE_CYD_PWD_KVB">
+                        <p class="titleintable">Table 9-2 Sample Manually Configured
+                Promise-to-Pay Installments</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Sample Manually Configured&#xA;                Promise-to-Pay Installments" summary="This table lists the installment details for a sample promise-to-pay&#xA;                agreement." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="15%" id="d5434e416">Installment Number</th>
+                                 <th align="left" valign="bottom" width="25%" id="d5434e418">Amount Due</th>
+                                 <th align="left" valign="bottom" width="35%" id="d5434e420">Interval from Previous Installment</th>
+                                 <th align="left" valign="bottom" width="25%" id="d5434e422">Due Date</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e426" headers="d5434e416 ">
+                                    
+                                    <p>1</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e426 d5434e418 ">
+                                    
+                                    <p>$250</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e426 d5434e420 ">N/A</td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e426 d5434e422 ">
+                                    
+                                    <p>1 June</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e444" headers="d5434e416 ">
+                                    
+                                    <p>2</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e444 d5434e418 ">
+                                    
+                                    <p>$50</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e444 d5434e420 ">
+                                    
+                                    <p>30 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e444 d5434e422 ">30 June</td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e462" headers="d5434e416 ">
+                                    
+                                    <p>3</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e462 d5434e418 ">
+                                    
+                                    <p>$100</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e462 d5434e420 ">
+                                    
+                                    <p>14 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e462 d5434e422 ">
+                                    
+                                    <p>14 July</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="15%" id="d5434e483" headers="d5434e416 ">
+                                    
+                                    <p>4</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e483 d5434e418 ">
+                                    
+                                    <p>$50</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="35%" headers="d5434e483 d5434e420 ">
+                                    
+                                    <p>7 Days</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="25%" headers="d5434e483 d5434e422 ">
+                                    
+                                    <p>21 July</p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040" name="GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040"></a><h3 id="BRMCO-GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040" class="sect3">About the Promise-to-Pay Status</h3>
+               <div>
+                  <p>When your customers enter into a promise-to-pay agreement, Collections
+            Manager begins tracking the status of the agreement and each installment. <a href="managing-promise-pay-agreements1.html#GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040__TABLE_QP3_N1Q_HVB" title="This table lists the possible status for the overall promise-to-pay agreement.">Table 9-3</a> describes the available statuses for an overall promise-to-pay
+            agreement.
+                  </p>
+                  <div class="tblformal" id="GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040__TABLE_QP3_N1Q_HVB">
+                     <p class="titleintable">Table 9-3 Overall Status of a Promise-to-Pay
+                Agreement</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Overall Status of a Promise-to-Pay&#xA;                Agreement" summary="This table lists the possible status for the overall promise-to-pay&#xA;                agreement." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="40%" id="d5434e536">Status</th>
+                              <th align="left" valign="bottom" width="60%" id="d5434e538">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e542" headers="d5434e536 ">
+                                 
+                                 <p><span class="bold">Pending</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e542 d5434e538 ">
+                                 
+                                 <p>The customer has entered into a promise-to-pay agreement,
+                                but an installment due date has not occurred yet.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e554" headers="d5434e536 ">
+                                 
+                                 <p><span class="bold">Canceled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e554 d5434e538 ">
+                                 
+                                 <p>The customer has canceled the promise-to-pay agreement.
+                                All outstanding collections actions are rescheduled to start from
+                                the next day.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e566" headers="d5434e536 ">
+                                 
+                                 <p><span class="bold">Completed</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e566 d5434e538 ">
+                                 
+                                 <p>The customer has paid off the full amount owed in the
+                                promise-to-pay agreement.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e578" headers="d5434e536 ">
+                                 
+                                 <p><span class="bold">Kept</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e578 d5434e538 ">
+                                 
+                                 <p>All installments to date have been paid by the customer.
+                                Other installments are due in the future.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e590" headers="d5434e536 ">
+                                 
+                                 <p><span class="bold">Broken</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e590 d5434e538 ">
+                                 
+                                 <p>The customer missed an installment, breaking the
+                                promise-to-pay agreement. All outstanding collections actions are
+                                rescheduled to start from the next day.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <p>Collections Manager stores the overall status of promise-to-pay agreements in the
+            PIN_FLD_PROMISE_TO_PAY field of <span class="bold">/collections_scenario</span> objects.
+                  </p>
+                  <p>
+                     <a href="managing-promise-pay-agreements1.html#GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040__TABLE_GWQ_CDQ_HVB" title="This table lists the possible statuses of a promise-to-pay installment.">Table 9-4</a> describes the available statuses for an individual promise-to-pay
+            installment.
+                  </p>
+                  <div class="tblformal" id="GUID-0BF763C2-36FB-44C6-A321-1AFC1FD06040__TABLE_GWQ_CDQ_HVB">
+                     <p class="titleintable">Table 9-4 Status of a Promise-to-Pay
+                Installment</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Status of a Promise-to-Pay&#xA;                Installment" summary="This table lists the possible statuses of a promise-to-pay&#xA;                installment." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="40%" id="d5434e623">Status</th>
+                              <th align="left" valign="bottom" width="60%" id="d5434e625">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e629" headers="d5434e623 ">
+                                 
+                                 <p><span class="bold">Pending</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e629 d5434e625 ">
+                                 
+                                 <p> The installment is due in the future.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e641" headers="d5434e623 ">
+                                 
+                                 <p><span class="bold">Canceled</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e641 d5434e625 ">
+                                 
+                                 <p> The installment has been canceled.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e653" headers="d5434e623 ">
+                                 
+                                 <p><span class="bold">Completed</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e653 d5434e625 ">
+                                 
+                                 <p> The installment was paid off in full on time.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e665" headers="d5434e623 ">
+                                 
+                                 <p><span class="bold">Error</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e665 d5434e625 ">
+                                 
+                                 <p> Collections Manager was not able to retrieve the
+                                installment's status.</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="40%" id="d5434e677" headers="d5434e623 ">
+                                 
+                                 <p><span class="bold">Broken</span></p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="60%" headers="d5434e677 d5434e625 ">
+                                 
+                                 <p> The customer did not pay off the installment by the due
+                                date.</p>
+                                 
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <p>You can view the status of a promise-to-pay installment by using Billing Care. See
+                    <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=CCOHL-GUID-E84155BF-78AB-4578-9D8F-7B9D2A2FE50E" target="_blank">Viewing a Bill Unit in Collections</a>"</span> in
+                <span class="italic">Billing Care Online Help</span>.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-B0A54086-1914-46D4-8DAD-D56352F20A97" name="GUID-B0A54086-1914-46D4-8DAD-D56352F20A97"></a><h3 id="BRMCO-GUID-B0A54086-1914-46D4-8DAD-D56352F20A97" class="sect3">About Paying Promise-to-Pay Agreements
+        Early</h3>
+               <div>
+                  <p>If your customers pay off their promise-to-pay agreement early, Collections
+            Manager changes the status of all promise-to-pay installments to <span class="bold">Completed</span>.
+            Likewise, the status of the overall promise-to-pay agreement is changed to
+                <span class="bold">Completed</span>. 
+                  </p>
+                  <p>Collections Manager also cancels all remaining collections actions and
+            removes the customer's bill from collections.</p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-11065429-55FB-466B-A969-28D647E67208" name="GUID-11065429-55FB-466B-A969-28D647E67208"></a><h3 id="BRMCO-GUID-11065429-55FB-466B-A969-28D647E67208" class="sect3">About a Missed Promise-to-Pay
+        Installment</h3>
+               <div>
+                  <p>When a customer does not pay off a promise-to-pay installment by its due
+            date, Collections Manager does the following: </p>
+                  <ul style="list-style-type: disc;" id="GUID-11065429-55FB-466B-A969-28D647E67208__UL_T2L_NRW_JVB">
+                     <li>
+                        
+                        <p>Changes the status of the missed promise-to-pay installment to
+                        <span class="bold">Broken</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Changes the status of all remaining promise-to-pay installments to
+                        <span class="bold">Canceled</span>. 
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Changes the status of the overall promise-to-pay agreement to
+                        <span class="bold">Broken</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Reschedules all remaining collections actions to start from the next
+                    day. </p>
+                        
+                     </li>
+                  </ul>
+                  <p>For example, <a href="managing-promise-pay-agreements1.html#GUID-11065429-55FB-466B-A969-28D647E67208__TABLE_ZT3_52X_JVB" title="This table shows how the status and schedule changes when a promise-to-pay installment is missed.">Table 9-5</a> shows how the status and schedule of collections actions change when
+            a customer misses a 15 May promise-to-pay installment.
+                  </p>
+                  <div class="tblformal" id="GUID-11065429-55FB-466B-A969-28D647E67208__TABLE_ZT3_52X_JVB">
+                     <p class="titleintable">Table 9-5 Sample Collections Action Status
+                and Schedule for a Missed Promise-to-Pay Installment</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Sample Collections Action Status&#xA;                and Schedule for a Missed Promise-to-Pay Installment" summary="This table shows how the status and schedule changes when a&#xA;                promise-to-pay installment is missed." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="25%" id="d5434e789">Collections Action</th>
+                              <th align="left" valign="bottom" width="25%" id="d5434e791">Collections Due Date</th>
+                              <th align="left" valign="bottom" width="25%" id="d5434e793">Status</th>
+                              <th align="left" valign="bottom" width="25%" id="d5434e795">Rescheduled Due Date</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d5434e799" headers="d5434e789 ">Promise-to-Pay Installment</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e799 d5434e791 ">
+                                 
+                                 <p>15 April</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e799 d5434e793 ">Completed</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e799 d5434e795 ">N/A</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d5434e811" headers="d5434e789 ">
+                                 
+                                 <p>Promise-to-Pay Installment</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e811 d5434e791 ">
+                                 
+                                 <p>15 May</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e811 d5434e793 ">
+                                 
+                                 <p>Broken</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e811 d5434e795 ">
+                                 
+                                 <p>N/A</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d5434e832" headers="d5434e789 ">Promise-to-Pay Installment</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e832 d5434e791 ">
+                                 
+                                 <p>15 June</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e832 d5434e793 ">
+                                 
+                                 <p>Canceled</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e832 d5434e795 ">N/A</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d5434e847" headers="d5434e789 ">Apply Late Fee</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e847 d5434e791 ">16 June</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e847 d5434e793 ">
+                                 
+                                 <p>Pending</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e847 d5434e795 ">
+                                 
+                                 <p>16 May</p>
+                                 
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d5434e862" headers="d5434e789 ">Apply Finance Charge</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e862 d5434e791 ">
+                                 
+                                 <p>20 June</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e862 d5434e793 ">
+                                 
+                                 <p>Pending</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e862 d5434e795 ">20 May</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d5434e877" headers="d5434e789 ">
+                                 
+                                 <p>Inactivate Services</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e877 d5434e791 ">25 June</td>
+                              <td align="left" valign="top" width="25%" headers="d5434e877 d5434e793 ">
+                                 
+                                 <p>Pending</p>
+                                 
+                              </td>
+                              <td align="left" valign="top" width="25%" headers="d5434e877 d5434e795 ">25 May</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-54632786-0A5B-445A-88C0-B72BC6CC5413" name="GUID-54632786-0A5B-445A-88C0-B72BC6CC5413"></a><h3 id="BRMCO-GUID-54632786-0A5B-445A-88C0-B72BC6CC5413" class="sect3">About Partial Promise-to-Pay
+        Payments</h3>
+               <div>
+                  <p>When customers pay only a partial amount of a promise-to-pay
+            installment, the installment remains in <span class="bold">Pending</span> status and the customer still
+            owes the remaining balance by the due date. If the installment is not paid in full by
+            the due date, the installment's status is changed to <span class="bold">Broken</span> and is treated as a
+            missed installment payment.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-C7FAEC2D-DC2C-408D-BFDE-D0FFA141BD4A" name="GUID-C7FAEC2D-DC2C-408D-BFDE-D0FFA141BD4A"></a><h3 id="BRMCO-GUID-C7FAEC2D-DC2C-408D-BFDE-D0FFA141BD4A" class="sect3">About Canceling a Promise-to-Pay
+        Agreement</h3>
+               <div>
+                  <p>Your customers can cancel an existing promise-to-pay agreement with your
+            company. Customers might do this, for example, if they realize that they will be unable
+            to pay their installments on time. When an agreement is canceled, Collections Manager
+            changes the status of all pending promise-to-pay installments to <span class="bold">Canceled</span>. It
+            also reschedules all remaining collections actions to start from the next day.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-6C48E197-5638-48F3-86F5-FF7B0F47955D" name="GUID-6C48E197-5638-48F3-86F5-FF7B0F47955D"></a><h3 id="BRMCO-GUID-6C48E197-5638-48F3-86F5-FF7B0F47955D" class="sect3">Setting Up Collections Manager for
+        Promise-to-Pay Agreements</h3>
+               <div>
+                  <p>To set up Collections Manager for promise-to-pay agreements, do the
+            following:</p>
+                  <ol id="GUID-6C48E197-5638-48F3-86F5-FF7B0F47955D__OL_LKT_DX3_HVB">
+                     <li>
+                        
+                        <p>Create promise-to-pay specifications for manually configured
+                    agreements. See <span class="q">"<a href="managing-promise-pay-agreements1.html#GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B">Creating Promise-to-Pay Specifications</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>(Optional) Perform customizations to the promise-to-pay process by
+                    using the Collections policy opcodes. See <span class="q">"<a href="managing-promise-pay-agreements1.html#GUID-B71D0136-98B6-4ED8-9039-99E3811D628F">Customizing the Promise-to-Pay Process</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>(Optional) Configure BRM to generate reminder messages for customers
+                    a specified amount of time before their promise-to-pay installment is due. You
+                    do so by:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-6C48E197-5638-48F3-86F5-FF7B0F47955D__UL_UGX_KSD_KVB">
+                           <li>
+                              
+                              <p>Setting up BRM to send notifications to customers through an
+                            external notification application. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMCU-GUID-30FF77A1-7281-49A8-AF70-211B761D3483" target="_blank">Sending Messages to
+                                    Customers through External Notification Applications</a>"</span>
+                            in <span class="italic">BRM Managing Customers</span>. 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Running this utility command on a regular basis:
+                                <span class="bold">pin_gen_notifications -collections_action promise_to_pay</span>. See
+                                <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMCU-GUID-96953C66-B07B-4171-AC71-BBB79A0D5007" target="_blank">pin_gen_notifications</a>"</span> in <span class="italic">BRM Managing
+                                Customers</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+                  <p>After Collections Manager is set up, you can start creating promise-to-pay
+            agreements for your customers in collections. See "<a href="managing-promise-pay-agreements1.html#GUID-21C9ADE3-B9C1-4F6F-886E-F9548CAFE9D5">Creating Promise-to-Pay Agreements</a>".
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B" name="GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B"></a><h4 id="BRMCO-GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B" class="sect4">Creating Promise-to-Pay
+        Specifications</h4>
+                  <div>
+                     <p>Promise-to-pay specifications define the limits for manually configured
+            promise-to-pay installments. For example, they specify the minimum installment amount,
+            the maximum interval between installments, and so on. </p>
+                     <p>You create promise-to-pay specifications by:</p>
+                     <ol id="GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B__OL_F51_YNC_KVB">
+                        <li>
+                           
+                           <p>Editing the
+                        <span class="italic">BRM_home</span><span class="bold">/sys/data/config/config_collections_promise_to_pay_spec.xml</span>
+                    file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Loading the XML file into the BRM database by using the <span class="bold">load_config</span>
+                    utility. 
+                           </p>
+                           
+                           <p>See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMDR-GUID-0D7FDA2B-366A-41A5-AC1C-3E655475C380" target="_blank">load_config</a>"</span> in
+                        <span class="italic">BRM Developer's Guide</span> for information about the utility's syntax and
+                    parameters.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <p><a href="managing-promise-pay-agreements1.html#GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B__TABLE_DV1_2S3_HVB" title="This table lists the elements in the config_collections_promise_to_pay_spec.xml file.">Table 9-6</a> describes the elements in the <span class="bold">config_collections_promise_to_pay_spec.xml</span> file
+            for defining a promise-to-pay specification.
+                     </p>
+                     <div class="tblformal" id="GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B__TABLE_DV1_2S3_HVB">
+                        <p class="titleintable">Table 9-6 Promise-to-Pay Specification
+                Elements</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Promise-to-Pay Specification&#xA;                Elements" summary="This table lists the elements in the&#xA;                    config_collections_promise_to_pay_spec.xml file." frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="30%" id="d5434e1086">Element</th>
+                                 <th align="left" valign="bottom" width="70%" id="d5434e1088">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1092" headers="d5434e1086 "><span class="bold">&lt;PROMISE_TO_PAY_SPEC&gt;</span></td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1092 d5434e1088 ">
+                                    
+                                    <p>An array that defines one promise-to-pay specification. Add an array
+                                for each specification that you want to create.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1101" headers="d5434e1086 ">
+                                    
+                                    <p><span class="bold">&lt;MINIMUM&gt;</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1101 d5434e1088 ">
+                                    
+                                    <p>The minimum installment amount.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1113" headers="d5434e1086 ">
+                                    
+                                    <p><span class="bold">&lt;TYPE&gt;</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1113 d5434e1088 ">
+                                    
+                                    <p>The type of the minimum promise-to-pay amount: absolute
+                                amount (<span class="bold">0</span>) or percentage of the total amount due (<span class="bold">1</span>).
+                                The default is <span class="bold">0</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1134" headers="d5434e1086 ">
+                                    
+                                    <p><span class="bold">&lt;MIN_PERCENTAGE_THRESHOLD&gt;</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1134 d5434e1088 ">
+                                    
+                                    <p>The minimum amount due for the initial installment as a
+                                percentage of the total amount due.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1146" headers="d5434e1086 ">
+                                    
+                                    <p><span class="bold">&lt;MAX_UNEQUAL_INSTALLMENTS&gt;</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1146 d5434e1088 ">
+                                    
+                                    <p>The maximum number of installments that are allowed.</p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1158" headers="d5434e1086 ">
+                                    
+                                    <p><span class="bold">&lt;MAX_UNEQUAL_INTERVALS&gt;</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1158 d5434e1088 ">
+                                    
+                                    <p>The maximum interval, in days, between each installment. </p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="30%" id="d5434e1170" headers="d5434e1086 ">
+                                    
+                                    <p><span class="bold">&lt;CREDIT_LIMIT_FLAG&gt;</span></p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="70%" headers="d5434e1170 d5434e1088 ">
+                                    
+                                    <p>Whether to temporarily increase a customer's credit
+                                limit during the promise-to-pay period (<span class="bold">1</span>) or to leave the
+                                customer's credit limit unchanged (<span class="bold">0</span>). The default is
+                                    <span class="bold">0</span>.
+                                    </p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                     <p>The following shows sample content for the
+                <span class="bold">config_collections_promise_to_pay_spec.xml</span> file that creates one
+            promise-to-pay specification with these limits: 
+                     </p>
+                     <ul style="list-style-type: disc;" id="GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B__UL_ARC_V53_HVB">
+                        <li>
+                           
+                           <p>Each installment must be at least $25.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The initial promise-to-pay installment must be at least 20% of the total amount
+                    due. For example, if the total amount due is $200, the initial installment
+                    amount must be $40 or higher.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The maximum number of installments is 10, and the maximum number of
+                    days between installments is 50.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>The customer's credit limit will not be adjusted during the
+                    promise-to-pay period. </p>
+                           
+                        </li>
+                     </ul><pre class="pre codeblock"><code>&lt;ObjectList    
+   xmlns="http://www.oracle.com/schemas/BusinessConfig"    
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"    
+   xsi:schemaLocation="http://www.oracle.com/schemas/BusinessConfig ../../../xsd/config_collections_promise_to_pay_spec.xsd"&gt;
+   &lt;ConfigObject&gt;        
+      &lt;DESCR&gt;Collections promise-to-pay specification&lt;/DESCR&gt;        
+      &lt;NAME&gt;Sample promise-to-pay specification&lt;/NAME&gt;                
+      &lt;PROGRAM_NAME&gt;load_config&lt;/PROGRAM_NAME&gt;	
+      <span class="bold">&lt;PROMISE_TO_PAY_SPEC elem="0"&gt;</span>		
+         <span class="bold">&lt;MINIMUM&gt;25&lt;/MINIMUM&gt;</span>		
+         <span class="bold">&lt;TYPE&gt;0&lt;/TYPE&gt;</span>
+         <span class="bold">&lt;MIN_PERCENTAGE_THRESHOLD&gt;10&lt;/MIN_PERCENTAGE_THRESHOLD&gt;</span>				
+         <span class="bold">&lt;MAX_UNEQUAL_INSTALLMENTS&gt;10&lt;/MAX_UNEQUAL_INSTALLMENTS&gt;</span>		
+         <span class="bold">&lt;MAX_UNEQUAL_INTERVALS&gt;50&lt;/MAX_UNEQUAL_INTERVALS&gt;</span>		
+         <span class="bold">&lt;CREDIT_LIMIT_FLAG&gt;0&lt;/CREDIT_LIMIT_FLAG&gt;</span>	
+      <span class="bold">&lt;/PROMISE_TO_PAY_SPEC&gt;</span>     
+   &lt;/ConfigObject&gt;
+&lt;/ObjectList&gt;</code></pre><p>To load the <span class="bold">config_collections_promise_to_pay_spec.xml</span> file into the
+            BRM database:
+                     </p>
+                     <ol id="GUID-DA77387A-8DBF-41B1-9C01-A62BAC159D5B__OL_MBK_YP3_HVB">
+                        <li>
+                           
+                           <p>Open the <span class="italic">BRM_home</span><span class="bold">/apps/load_config/pin.conf</span> file in a text
+                    editor.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Uncomment the following entry by removing the <span class="bold">#</span>:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">#</span>- load_config validation_module libLoadValidCollections  LoadValidCollections_init</pre>
+                           </li>
+                        <li>
+                           
+                           <p>Save and close the file.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Load the XML file by running the following command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">$PIN_HOME/apps/load_config/load_config -v $PIN_HOME/sys/data/config/config_collections_promise_to_pay_spec.xml</span></code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Stop and restart the CM.</p>
+                           
+                           <p>To verify that the specifications were loaded, you can display the
+                        <span class="bold">/config/collections/promise_to_pay_spec</span> object by using Object
+                    Browser or by using the <span class="bold">robj</span> command with the <span class="bold">testnap</span> utility.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-B71D0136-98B6-4ED8-9039-99E3811D628F" name="GUID-B71D0136-98B6-4ED8-9039-99E3811D628F"></a><h4 id="BRMCO-GUID-B71D0136-98B6-4ED8-9039-99E3811D628F" class="sect4">Customizing the Promise-to-Pay Process</h4>
+                  <div>
+                     <p>You can customize the promise-to-pay process in the following ways by using
+            Collections policy opcodes:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>How Collections Manager handles missed promise-to-pay installments by using the
+                    PCM_OP_COLLECTIONS_POL_HANDLE_BREACH_PROMISE_TO_PAY policy opcode.</p>
+                        </li>
+                        <li>
+                           <p>The conditions a payment must meet to set the status of a promise-to-pay installment
+                    to <span class="bold">Completed</span> by using the PCM_OP_PYMT_POL_EXEC_COLLECTIONS_ACTION policy
+                    opcode.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMOP-GUID-F37BB3F5-DFF0-4107-9557-C6CB03BA83FE" target="_blank">Managing Promise-to-Pay Agreements</a>"</span> in <span class="italic">BRM Opcode
+                Guide</span>.
+                     </p>
+                  </div>
+               </div>
+               <div class="props_rev_3"><a id="GUID-21C9ADE3-B9C1-4F6F-886E-F9548CAFE9D5" name="GUID-21C9ADE3-B9C1-4F6F-886E-F9548CAFE9D5"></a><h4 id="BRMCO-GUID-21C9ADE3-B9C1-4F6F-886E-F9548CAFE9D5" class="sect4">Creating Promise-to-Pay Agreements</h4>
+                  <div>
+                     <p>You can create a promise-to-pay agreement for a customer in
+                        collections by using the following:</p>
+                     <ul style="list-style-type: disc;" id="GUID-21C9ADE3-B9C1-4F6F-886E-F9548CAFE9D5__UL_YP5_X1M_3VB">
+                        <li>
+                           
+                           <p>Billing Care. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=CCOHL-GUID-9A46F18C-A18C-49FA-97EC-DB7F9225081B" target="_blank">Working with
+                                                  Promise-to-Pay Agreements</a>"</span> in <span class="italic">Billing
+                                                Care Online Help</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>A custom client application calling the
+                                        promise-to-pay collections opcodes. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/collections-manager&amp;id=BRMOP-GUID-F37BB3F5-DFF0-4107-9557-C6CB03BA83FE" target="_blank">Managing Promise-to-Pay Agreements</a>"</span> in
+                                                <span class="italic">BRM Opcode Guide</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>A custom client application calling the Billing Care REST API.
+                                        See <span class="q">"<a href="https://docs.oracle.com/en/industries/communications/billing-revenue/12.0/restapi/op-collections-promisetopay-invoke-id-put.html" target="_blank">Create a
+                                                  Promise-to-Pay Agreement for a Bill
+                                                Unit</a>"</span> in <span class="italic">REST API Reference for Billing
+                                                Care</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

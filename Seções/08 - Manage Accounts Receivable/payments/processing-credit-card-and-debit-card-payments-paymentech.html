@@ -1,0 +1,599 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Processing Credit Card and Debit Card Payments with Paymentech">
+      <meta name="abstract" content="Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process your customers' credit card and direct debit payments.">
+      <meta name="description" content="Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process your customers' credit card and direct debit payments.">
+      <meta name="DC.Publisher" content="September2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-4BACBD09-6EB3-4CC8-8727-1CC4F8774069">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process your customers' credit card and direct debit payments.">
+      <meta name="description" content="Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process your customers' credit card and direct debit payments.">
+      <title>Processing Credit Card and Debit Card Payments with Paymentech</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Configuring and Collecting Payments ">
+      <meta property="og:description" content="Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process your customers' credit card and direct debit payments.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring and Collecting Payments">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-and-collecting-payments.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-09-11T14:12:07-07:00">
+      <meta name="dcterms.title" content="Configuring and Collecting Payments ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86229-03">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="running-payment-collection-utilities1.html" title="Previous" type="text/html">
+      <link rel="next" href="paymentech-configuration-options1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PAYMENTS">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Processing Credit Card and Debit Card Payments with Paymentech","description":"Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process your customers' credit card and direct debit payments.","datePublished":"2024-02-09 06:02:16 GMT","dateModified":"2024-09-11 21:15:01 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="running-payment-collection-utilities1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="paymentech-configuration-options1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name">Configuring and Collecting Payments </span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Processing Credit Card and Debit Card Payments
+        with Paymentech</li>
+            </ol>
+            <a id="GUID-4BACBD09-6EB3-4CC8-8727-1CC4F8774069" name="GUID-4BACBD09-6EB3-4CC8-8727-1CC4F8774069"></a><a id="BRMPY204"></a><a id="BRMPY204"></a>
+            
+            <h2 id="BRMPY-GUID-4BACBD09-6EB3-4CC8-8727-1CC4F8774069" class="sect2"><span class="enumeration_chapter">2 </span>Processing Credit Card and Debit Card Payments
+        with Paymentech
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>Learn how Oracle Communications Billing and Revenue Management (BRM)
+        uses Paymentech to process your customers' credit card and direct debit
+        payments.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-FE303DD8-73F0-433D-A32A-5D7054694854">About Credit Card Validation and Authorization</a></p>
+                  </li>
+                  <li>
+                     <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-2C533B81-08E4-47D8-9D4F-DCA50A0A8BB6">About Setting Up Payment Processing with Paymentech</a></p>
+                  </li>
+                  <li>
+                     <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-BA6B7A64-77C3-49F7-ABF1-4FA548EE52C3">Exchanging Connection Information with Paymentech</a></p>
+                  </li>
+                  <li>
+                     <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-0215D9DB-EBA5-4A66-B550-8FB3264B95E8">Configuring Paymentech Processing Performance</a></p>
+                  </li>
+                  <li>
+                     <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE">Monitoring the Paymentech Connection</a></p>
+                  </li>
+               </ul>
+               <div class="infoboxnote" id="GUID-4BACBD09-6EB3-4CC8-8727-1CC4F8774069__GUID-F52F9B15-569A-4990-A3E5-CE8226B01348">
+                  <p class="notep1">Note:</p>
+                  
+                  <p>The initials FUSA are sometimes used to represent Paymentech in BRM file
+                names. For example, the Paymentech Data Manager (DM) is named <span class="bold">dm_fusa</span>.
+                  </p>
+                  
+               </div>
+            </div><a id="BRMPY763"></a><a id="BRMPY763"></a><div class="sect2"><a id="GUID-FE303DD8-73F0-433D-A32A-5D7054694854" name="GUID-FE303DD8-73F0-433D-A32A-5D7054694854"></a><h3 id="BRMPY-GUID-FE303DD8-73F0-433D-A32A-5D7054694854" class="sect3">About Credit Card Validation and Authorization</h3>
+               <div>
+                  <p><span class="italic">Credit card validation</span> validates a customer's address by checking the ZIP
+            code and street address. Credit card validation occurs during account creation, and when
+            customers change their credit card number. If you use the Address Verification System
+            (AVS), Paymentech gives you a discount for each credit card transaction charge. 
+                  </p>
+                  <div class="infoboxnote" id="GUID-FE303DD8-73F0-433D-A32A-5D7054694854__GUID-A24A8D15-E278-4CA0-A96F-02B6444C04CF">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>AVS supports addresses in the United States and Canada only. For
+                information about changing the AVS validation results, see <span class="q">"<a href="paymentech-configuration-options1.html#GUID-FD52C593-C73F-485B-9D1E-6066BC2BCF56">Changing How BRM Handles Paymentech Address Validation Return Codes</a>"</span>.
+                     </p>
+                     
+                  </div>
+                  <p><span class="italic">Credit card authorization</span> validates the customer's credit card by
+            checking the card number, expiration date, credit limit, and so forth. Authorization
+            occurs at the following times:
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>At account creation, or when customers change their payment method to a credit card
+                    payment.</p>
+                        <p>This type of authorization does not charge the customer's account balance. The payment is recorded in the BRM database, and the balance in the account is adjusted, but the deposit is made later by the <span class="q">"<a href="payment-utilities1.html#GUID-C25921B6-DA91-4616-9107-F6AC52E7ECCE">pin_deposit</a>"</span> utility.
+                        </p>
+                     </li>
+                     <li>
+                        <p>During billing, the <span class="bold">pin_collect</span> utility authorizes payments and deposits them. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>If there are charges during account creation, such as a purchase fee. </p>
+                     </li>
+                  </ul>
+                  <p>Credit card validation and authorization occur in the same transaction, but BRM
+            handles one at a time.</p>
+                  <ol>
+                     <li>
+                        <p>BRM sends a validation request with an authorization to charge $1.00.</p>
+                        <div class="infoboxnote" id="GUID-FE303DD8-73F0-433D-A32A-5D7054694854__GUID-E26A92CD-C035-42BA-A4F1-C4F30F948E56">
+                           <p class="notep1">Note:</p>
+                           <p>The validation process requires a monetary charge. BRM issues an authorization for $1.00 so that only $1.00 is reserved on the customer's credit card if the AVS request passes.</p>
+                        </div>
+                        <p>The credit card processor returns a validation code and an authorization code. BRM ignores the authorization code and uses the validation code to determine whether the address validation passed. For example, by default an address validation fails if the 5-digit ZIP code is wrong.</p>
+                        <div class="infoboxnote" id="GUID-FE303DD8-73F0-433D-A32A-5D7054694854__GUID-01D77A86-96C0-40AF-AADD-8D684476C789">
+                           <p class="notep1">Note:</p>
+                           <p>Because BRM ignores the authorization, the customer is not charged $1.00.</p>
+                        </div>
+                        <p>If the address validation fails, the next step, authorization, does not occur.</p>
+                        <div class="infoboxnote" id="GUID-FE303DD8-73F0-433D-A32A-5D7054694854__GUID-8919ADF0-DF3C-40B9-A416-83BA7FEC3BC7">
+                           <p class="notep1">Note:</p>
+                           <p>If the Paymentech DM detects non-ASCII data in the address fields during the validation step, the result of the validation request is ignored. This has the same effect as not performing the validation check. This can occur when characters from another language are sent.</p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>BRM sends another validation request with an authorization to charge for an actual amount, such as a purchase fee.</p>
+                        <p>The credit card processor returns a validation code and an authorization code. This time, BRM ignores the validation code and uses the authorization code to determine whether the authorization passed.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMPY206"></a><a id="BRMPY206"></a><div class="sect2"><a id="GUID-2C533B81-08E4-47D8-9D4F-DCA50A0A8BB6" name="GUID-2C533B81-08E4-47D8-9D4F-DCA50A0A8BB6"></a><h3 id="BRMPY-GUID-2C533B81-08E4-47D8-9D4F-DCA50A0A8BB6" class="sect3">About Setting Up Payment Processing with
+        Paymentech</h3>
+               <div>
+                  <p>To enable BRM-initiated payment processing for Paymentech:</p>
+                  <ol>
+                     <li>
+                        <p>Install the Paymentech Manager software. You typically install this at the same time
+                                                  as the rest of the BRM software. If you did not,
+                                                  see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMIG-GUID-A8E1A015-F0DC-4033-8DCC-CAFF23A31997" target="_blank">Installing Individual BRM Components</a>"</span>
+                                                  in <span class="italic">BRM Installation Guide</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Contact Paymentech to establish a link with Paymentech. See <span class="q">"<a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-BA6B7A64-77C3-49F7-ABF1-4FA548EE52C3">Exchanging Connection Information with Paymentech</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Edit the <span class="italic">BRM_home</span><span class="bold">/sys/dm_fusa/pin.conf</span> file to configure the
+                    Paymentech DM to connect to Paymentech. See <span class="italic">BRM System Administrator’s
+                        Guide</span> for information on configuring DMs.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure merchant accounts. See <span class="q">"<a href="setting-merchant-accounts1.html#GUID-9FC83C5F-D4B3-4D88-A98D-45408F87E63F" title="Learn how to set up merchant accounts for BRM-initiated payments in Oracle Communications Billing and Revenue Management (BRM). Payment processors, such as Paymentech, use merchant accounts to identify the companies who send them payments.">Setting Up Merchant Accounts</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        
+                        <p>Set up BRM to process PINless debit payments.
+                                                  See <span class="q">"<a href="configuring-pinless-direct-debit-payment-processing.html#GUID-A745BB2C-1016-4A32-8062-DDFAF7A4EB72" title="Learn how Oracle Communications Billing and Revenue Management (BRM) uses Paymentech to process PINless debit payment transactions.">Configuring PINless Debit Payment Processing</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        <p>Set up the Paymentech HeartBeat application. See <span class="q">"<a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE">Monitoring the Paymentech Connection</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Specify Paymentech configuration options; for example, enabling direct-debit
+                    processing and enabling fraud protection. See <span class="q">"<a href="paymentech-configuration-options1.html#GUID-25EDE68F-3E8E-4818-8189-04BB47CB6EE6" title="Learn how to configure how Paymentech processes credit card and direct debit data in Oracle Communications Billing and Revenue Management (BRM).">Paymentech Configuration Options</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure performance options. See <span class="q">"<a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-0215D9DB-EBA5-4A66-B550-8FB3264B95E8">Configuring Paymentech Processing Performance</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Test the installation. See <span class="q">"<a href="testing-paymentech-credit-card-processing1.html#GUID-A8E0A9F0-22AF-4ECF-AE0A-556750B13D42" title="Learn how to test Paymentech credit card processing in Oracle Communications Billing and Revenue Management (BRM).">Testing Paymentech Credit Card Processing</a>"</span>.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMPY766"></a><a id="BRMPY766"></a><div class="sect2"><a id="GUID-BA6B7A64-77C3-49F7-ABF1-4FA548EE52C3" name="GUID-BA6B7A64-77C3-49F7-ABF1-4FA548EE52C3"></a><h3 id="BRMPY-GUID-BA6B7A64-77C3-49F7-ABF1-4FA548EE52C3" class="sect3">Exchanging Connection Information with
+        Paymentech</h3>
+               <div>
+                  <p>Before you can connect BRM to Paymentech, you need to exchange connection information.</p>
+                  <div class="infoboxnote" id="GUID-BA6B7A64-77C3-49F7-ABF1-4FA548EE52C3__GUID-B3FFC912-0475-4E22-B75C-8E635A8E5C0B">
+                     <p class="notep1">Note:</p>
+                     <p>Even if you already use Paymentech for credit card processing, you must plan for a setup and testing period for Paymentech direct debit.</p>
+                  </div>
+               </div><a id="BRMPY207"></a><a id="BRMPY207"></a><div class="sect3"><a id="GUID-43A10559-F230-4902-8C5E-8A6185FAECA2" name="GUID-43A10559-F230-4902-8C5E-8A6185FAECA2"></a><h4 id="BRMPY-GUID-43A10559-F230-4902-8C5E-8A6185FAECA2" class="sect4">Information You Need from Paymentech</h4>
+                  <div>
+                     <p>You need the following information from Paymentech:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>The IP address and port for the Paymentech online server (the server used for creating accounts) and batch server (the server used for handling regular payments).</p>
+                        </li>
+                        <li>
+                           <p>The presenter ID and password, and the submitter ID and password.</p>
+                        </li>
+                        <li>
+                           <p>Merchant account numbers for each currency you support. The same sets of merchant account numbers can be used for both credit card and direct debit. See <span class="q">"<a href="setting-merchant-accounts1.html#GUID-9FC83C5F-D4B3-4D88-A98D-45408F87E63F" title="Learn how to set up merchant accounts for BRM-initiated payments in Oracle Communications Billing and Revenue Management (BRM). Payment processors, such as Paymentech, use merchant accounts to identify the companies who send them payments.">Setting Up Merchant Accounts</a>"</span>.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMPY558"></a><a id="BRMPY208"></a><a id="BRMPY558"></a><a id="BRMPY208"></a><div class="sect3"><a id="GUID-D385B4DB-C7B1-4260-B7BB-CAF9089D1C62" name="GUID-D385B4DB-C7B1-4260-B7BB-CAF9089D1C62"></a><h4 id="BRMPY-GUID-D385B4DB-C7B1-4260-B7BB-CAF9089D1C62" class="sect4">Information Paymentech Needs from You</h4>
+                  <div>
+                     <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-D385B4DB-C7B1-4260-B7BB-CAF9089D1C62__BIIBDJGD" title="This table lists the information you need to provide Paymentech about your BRM software.">Table 2-1</a> lists the information that Paymentech needs from you.
+                     </p>
+                     <div class="tblformal" id="GUID-D385B4DB-C7B1-4260-B7BB-CAF9089D1C62__BIIBDJGD">
+                        <p class="titleintable">Table 2-1 BRM Default Values for Paymentech</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="BRM Default Values for Paymentech" summary="This table lists the information you need to provide Paymentech about your BRM software." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="46%" id="d2319e324">Paymentech Information</th>
+                                 <th align="left" valign="bottom" width="54%" id="d2319e327">BRM Default</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e332" headers="d2319e324 ">
+                                    <p>The IP address and port number for the machine running the Paymentech Data Manager (<span class="bold">dm_fusa</span>). 
+                                    </p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e332 d2319e327 ">
+                                    <p>None. </p>
+                                    <p>This is required only to use the Paymentech HeartBeat application, which is integrated with the Paymentech Data Manager. For more information, see <span class="q">"<a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE">Monitoring the Paymentech Connection</a>"</span><span class="italic">.</span></p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e349" headers="d2319e324 ">
+                                    <p>Is this for an existing Presenter ID (PID)?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e349 d2319e327 ">
+                                    <p>No</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e356" headers="d2319e324 ">
+                                    <p>What is the application software that formats the file?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e356 d2319e327 ">
+                                    <p>Written by in-house programmers</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e363" headers="d2319e324 ">
+                                    <p>What is the communications software that sends the file?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e363 d2319e327 ">
+                                    <p>Customized by the software vendor</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e370" headers="d2319e324 ">
+                                    <p>What is the online data communications protocol used to send the online authorization transaction?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e370 d2319e327 ">
+                                    <p>TCP/IP Berkley Socket Interface</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e377" headers="d2319e324 ">
+                                    <p>What is the batch data communications protocol used to send the batch file?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e377 d2319e327 ">
+                                    <p>TCP/IP Berkeley Socket Interface </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e384" headers="d2319e324 ">
+                                    <p>What online format will you use to send online authorizations?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e384 d2319e327 ">
+                                    <p>For information about compatible Paymentech online processing format specifications,
+                                see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMCM-GUID-745C52E4-C503-4444-A5DE-DB9D051457F6" target="_blank">Additional BRM Software
+                                        Requirements</a>"</span> in <span class="italic">BRM Compatibility
+                                Matrix</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e399" headers="d2319e324 ">
+                                    <p>Will you load balance online authorizations between Paymentech's data centers, or will you use one data center as primary and one as backup?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e399 d2319e327 ">
+                                    <p>Primary and Backup</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e406" headers="d2319e324 ">
+                                    <p>What batch format will you use to send batch files?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e406 d2319e327 ">
+                                    
+                                    <p>For information about compatible Paymentech batch
+                                processing format specifications, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMCM-GUID-745C52E4-C503-4444-A5DE-DB9D051457F6" target="_blank">Additional BRM Software
+                                        Requirements</a>"</span> in <span class="italic">BRM Compatibility
+                                Matrix</span>.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e422" headers="d2319e324 ">
+                                    <p>Will you receive the batch reply file by sending an RFR (Request For Response) record or not?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e422 d2319e327 ">
+                                    <p>1 Call (IA) - No RFR record sent to pick up the reply file.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e429" headers="d2319e324 ">
+                                    <p>Will you send authorizations separately from deposits OR will you send conditional deposits that will result in a deposit upon authorization approval?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e429 d2319e327 ">
+                                    <p>Separate authorizations and deposits <span class="italic">and</span> conditional deposits.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e440" headers="d2319e324 ">
+                                    <p>What will the average size of your files be in production? </p>
+                                    <p>(How many records/transactions?) </p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e440 d2319e327 ">
+                                    <p>None.</p>
+                                    <p>This number should be based on your company's projected customer account creation growth and billing rate.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e451" headers="d2319e324 ">
+                                    <p>What is the projected submission schedule?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e451 d2319e327 ">
+                                    <p>Daily.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e458" headers="d2319e324 ">
+                                    <p>Number of times per day?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e458 d2319e327 ">
+                                    <p>Once.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="46%" id="d2319e465" headers="d2319e324 ">
+                                    <p>What Paymentech functionality do you intend to test?</p>
+                                 </td>
+                                 <td align="left" valign="top" width="54%" headers="d2319e465 d2319e327 ">
+                                    <p>This list reflects a typical prepaid services company.</p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>Online Credit Card Authorization</p>
+                                       </li>
+                                       <li>
+                                          <p>Online Electronic Check Processing (ECP) Verification </p>
+                                       </li>
+                                       <li>
+                                          
+                                          <p>PINless Direct Debit Purchase
+                                                  Authorizations</p>
+                                          
+                                       </li>
+                                       <li>
+                                          <p>Batch Electronic Check Processing (ECP) Validate &amp; Deposit</p>
+                                       </li>
+                                       <li>
+                                          <p>Batch Deposits </p>
+                                       </li>
+                                       <li>
+                                          <p>Batch Conditional Deposits (for authorization &amp; settlement)</p>
+                                       </li>
+                                       <li>
+                                          <p>Batch Refunds</p>
+                                       </li>
+                                       <li>
+                                          <p>Full AVS (Address Verification Service)</p>
+                                       </li>
+                                       <li>
+                                          <p>Zip only AVS</p>
+                                       </li>
+                                       <li>
+                                          <p>No AVS</p>
+                                       </li>
+                                       <li>
+                                          <p>Visa CVV2</p>
+                                       </li>
+                                       <li>
+                                          <p>Amex CID</p>
+                                       </li>
+                                       <li>
+                                          <p>MasterCard CVC2</p>
+                                       </li>
+                                       <li>
+                                          <p>Discover CID</p>
+                                       </li>
+                                       <li>
+                                          <p>ECI Indicator (also called Transaction Type)</p>
+                                       </li>
+                                       <li>
+                                          <p>International Currencies (specify) </p>
+                                       </li>
+                                       <li>
+                                          <p>Merchant Descriptor (requires Risk approval)</p>
+                                       </li>
+                                       <li>
+                                          <p>Switch/Solo Cards</p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                     <!-- class="inftblhruleinformal" -->
+                  </div>
+               </div>
+            </div><a id="BRMPY758"></a><a id="BRMPY758"></a><div class="props_rev_3"><a id="GUID-0215D9DB-EBA5-4A66-B550-8FB3264B95E8" name="GUID-0215D9DB-EBA5-4A66-B550-8FB3264B95E8"></a><h3 id="BRMPY-GUID-0215D9DB-EBA5-4A66-B550-8FB3264B95E8" class="sect3">Configuring Paymentech Processing Performance</h3>
+               <div>
+                  <p>Configure the following options:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-7E4F084E-E98A-462A-903C-5A357050C1ED">Handling Concurrent Online Paymentech Requests</a></p>
+                     </li>
+                     <li>
+                        <p><a href="processing-credit-card-and-debit-card-payments-paymentech.html#GUID-7B99621B-CA42-4FA7-8C2B-D9EA12397E2F">Setting the Connection Timeout Length and Retries</a></p>
+                     </li>
+                  </ul>
+                  <p>To improve performance during account creation, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/payments&amp;id=BRMCU-GUID-4A26E588-1B9D-43AE-A7D7-162EA48D3C8E" target="_blank">Increasing Account Creation Speed When Paymentech Is
+                    Offline</a>"</span> in <span class="italic">BRM Managing Customers</span>.
+                  </p>
+               </div><a id="BRMPY220"></a><a id="BRMPY220"></a><div class="sect3"><a id="GUID-7E4F084E-E98A-462A-903C-5A357050C1ED" name="GUID-7E4F084E-E98A-462A-903C-5A357050C1ED"></a><h4 id="BRMPY-GUID-7E4F084E-E98A-462A-903C-5A357050C1ED" class="sect4">Handling Concurrent Online Paymentech Requests </h4>
+                  <div>
+                     <p>You can increase billing performance by using the <span class="bold">fusamux</span> program. Because Paymentech allows only a single connection per customer, the <span class="bold">fusamux</span> program takes multiple DM backends and bundles them into a single connection. This enables BRM to process multiple transactions and send them to Paymentech in a single connection.
+                     </p>
+                     <p>Without <span class="bold">fusamux</span>, the Paymentech DM connects directly to Paymentech. When you use <span class="bold">fusamux</span>, the Paymentech DM connects to the <span class="bold">fusamux</span> application, which in turn connects to Paymentech. When you use <span class="bold">fusamux</span>, you must change entries in the Paymentech DM to point to <span class="bold">fusamux</span> instead of pointing to Paymentech.
+                     </p>
+                     <p>To configure the <span class="bold">fusamux</span> daemon:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Open the Paymentech DM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/dm_fusa/pin.conf</span>). 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the <span class="bold">fusamux</span> entries:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>Set the <span class="bold">fusamux online_port</span> and <span class="bold">fusamux online_srvr</span> entries to point to the Paymentech online server IP address and port number.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>Set the <span class="bold">fusamux_port</span> entry to the port on which the <span class="bold">fusamux</span> daemon listens.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>Set the <span class="bold">dm_fusa online_port</span> entry to the port on which <span class="bold">fusamux</span> listens.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>Set the <span class="bold">dm_fusa online_srvr</span> entry to point to the <span class="bold">fusamux</span> IP address.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>Set the <span class="bold">dm_fusa qm_n_be</span> entry to a number between 4 and 8.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>Save the file.</p>
+                        </li>
+                        <li>
+                           <p>Stop and restart the Paymentech DM. </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPY222"></a><a id="BRMPY222"></a><div class="sect3"><a id="GUID-7B99621B-CA42-4FA7-8C2B-D9EA12397E2F" name="GUID-7B99621B-CA42-4FA7-8C2B-D9EA12397E2F"></a><h4 id="BRMPY-GUID-7B99621B-CA42-4FA7-8C2B-D9EA12397E2F" class="sect4">Setting the Connection Timeout Length and Retries</h4>
+                  <div>
+                     <p>If you have problems connecting to Paymentech, increase the connection timeout length and number of retries:</p>
+                     <ol>
+                        <li>
+                           <p>Open the Paymentech DM configuration file
+                        (<span class="italic">BRM_home</span><span class="bold">/sys/dm_fusa/pin.conf</span>).
+                           </p>
+                        </li>
+                        <li>
+                           
+                           <p>Increase the number of times that <span class="bold">dm_fusa</span> retries a connection
+                    to Paymentech:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">- dm_fusa connect_retrys</span> <span class="italic">value</span></code></pre>
+                           <p>The default is <span class="bold">2</span>, but you can enter any number.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Change the amount of time, in seconds, that <span class="bold">dm_fusa</span> waits for a response from
+                    Paymentech for online authorizations:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">- dm_fusa fusa_timeout</span> <span class="italic">value</span></code></pre>
+                           <p>The default is <span class="bold">600</span>.
+                           </p>
+                        </li>
+                        <li>
+                           
+                           <p>Change the amount of time, in seconds, that <span class="bold">dm_fusa</span> waits for
+                    a response from Paymentech for batch scripts:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">- dm_fusa fusa_batch_timeout</span> <span class="italic">value</span></code></pre>
+                           <p>The default is <span class="bold">600</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Save the file.</p>
+                        </li>
+                        <li>
+                           <p>Stop and restart the Paymentech DM. </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMPY769"></a><a id="BRMPY769"></a><div class="sect2"><a id="GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE" name="GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE"></a><h3 id="BRMPY-GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE" class="sect3">Monitoring the Paymentech Connection</h3>
+               <div>
+                  <p>The Paymentech HeartBeat application is a background process that checks the connectivity between BRM and Paymentech. When the Paymentech DM successfully connects to Paymentech, Paymentech acknowledges the connection by sending a HeartBeat message. The Paymentech DM responds by sending back a HeartBeat message to Paymentech. </p>
+                  <p>If Paymentech does not receive a response message from BRM within 120 seconds of sending a request message, or if the response message is incorrect, Paymentech resets the connection to a listen state. BRM handles this as a socket disconnect and recovers accordingly. Errors are written to the <span class="italic">BRM_home</span><span class="bold">/sys/dm_fusa/dm_fusa.pinlog</span> file.
+                  </p>
+                  <div class="infoboxnote" id="GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE__GUID-F3772654-1491-4E3F-98DE-47EC83DA9294">
+                     <p class="notep1">Note:</p>
+                     <p>If BRM stops receiving HeartBeat messages and is in the middle of a transaction, the connection will not disconnect. </p>
+                  </div>
+                  <p>To initialize the HeartBeat application, provide Paymentech with the IP address and port number of the machine running the Paymentech Data Manager (<span class="bold">dm_fusa</span>). The HeartBeat application will run automatically each time you process BRM-initiated payments.
+                  </p>
+                  <p>The following entry is a typical HeartBeat request and response pair:</p><pre class="oac_no_warn" dir="ltr">Received (20) chars: Heartbeat request [HO19999999813123258^M]
+Sending Heartbeat response [HI19999999813123300^M]
+</pre><p>If these entries are missing or are not continuous for the duration of the connection with Paymentech, work with Paymentech to troubleshoot why the connection was lost or the HeartBeat application was not enabled from their end.</p>
+                  <div class="infoboxnote" id="GUID-6DE993AB-34BB-47D4-8875-61070AB2B5EE__GUID-06677998-A03A-4427-8697-946FE7975DA4">
+                     <p class="notep1">Note:</p>
+                     <p>If a connection is made between the DM and Paymentech, and Paymentech does not initiate the HeartBeat messages, BRM assumes there is no HeartBeat application support and continues with payment processing as normal.</p>
+                  </div>
+                  <p>If an error occurs with the HeartBeat application during payment simulation, an error message similar to the following is written to the <span class="italic">BRM_home</span><span class="bold">/apps/fusa_server/answer_s.pinlog</span> file:
+                  </p><pre class="oac_no_warn" dir="ltr">Received (20) chars: Heartbeat response Validation failed in process_it() : HI19999999813123300^M
+</pre><p>For this message to be logged, the payment processing simulator configuration file
+                (<span class="italic">BRM_home</span><span class="bold">/apps/fusa_server/pin.conf</span>) must contain the following
+            entries: 
+                  </p><pre class="oac_no_warn" dir="ltr">- answer_s loglevel 3
+- answer_s logfile answer_s.pinlog
+</pre><p>For more information, see <span class="q">"<a href="testing-paymentech-credit-card-processing1.html#GUID-A8E0A9F0-22AF-4ECF-AE0A-556750B13D42" title="Learn how to test Paymentech credit card processing in Oracle Communications Billing and Revenue Management (BRM).">Testing Paymentech Credit Card Processing</a>"</span>.
+                  </p>
+                  <p>If a socket disconnect occurs with the payment processing simulator and no online transactions are occurring, errors similar to the following are written to the <span class="bold">answer_s.pinlog</span> file:
+                  </p><pre class="oac_no_warn" dir="ltr">E Tue Aug 08 10:51:24 2006  elm  dm_fusa:2994  qbe_fusa.c(1.13):645 1:elm:dm_fusa:2991:1:0:1155059471:0
+Socket read error in dm_fusa_respond_heartbeat() recv() returned (0)
+E Tue Aug 08 10:51:24 2006  elm  dm_fusa:2994  qm_back.c(7):299 1:elm:dm_fusa:2991:1:0:1155059471:0
+Error(7) processing heartbeat monitor fd(5)</pre></div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

@@ -1,0 +1,549 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Creating Tax Suppliers">
+      <meta name="abstract" content="In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.">
+      <meta name="description" content="In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.">
+      <meta name="DC.Publisher" content="June2024">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-C0C5FD13-EC13-4AB1-888A-640415485AE3">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.">
+      <meta name="description" content="In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.">
+      <title>Creating Tax Suppliers</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Calculating Taxes">
+      <meta property="og:description" content="In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Calculating Taxes">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="calculating-taxes.pdf" title="PDF File" type="application/pdf">
+      <meta name="robots" content="all">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2024-06-10T02:35:27-07:00">
+      <meta name="dcterms.title" content=" Calculating Taxes">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2024">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86217-02">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="creating-tax-codes2.html" title="Previous" type="text/html">
+      <link rel="next" href="creating-tax-exemptions1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="TAXES">
+  <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebPage","name":"Creating Tax Suppliers","description":"In Oracle Communications Billing and Revenue Management (BRM), the tax supplier data defines the location of your business. Vertex uses this data to determine which tax rate to apply to a product offering.","datePublished":"2024-02-09 05:45:16 GMT","dateModified":"2024-06-10 09:39:16 GMT"} </script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="creating-tax-codes2.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="creating-tax-exemptions1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article>
+         <header>
+            <ol class="breadcrumb" vocab="http://schema.org/" typeof="BreadcrumbList">
+               <li property="itemListElement" typeof="ListItem"><a href="index.html" property="item" typeof="WebPage"><span property="name"> Calculating Taxes</span></a></li>
+               <li class="active" property="itemListElement" typeof="ListItem">Creating Tax Suppliers</li>
+            </ol>
+            <a id="GUID-C0C5FD13-EC13-4AB1-888A-640415485AE3" name="GUID-C0C5FD13-EC13-4AB1-888A-640415485AE3"></a><a id="BRMTX295"></a><a id="BRMTX295"></a>
+            
+            <h2 id="BRMTX-GUID-C0C5FD13-EC13-4AB1-888A-640415485AE3" class="sect2"><span class="enumeration_chapter">4 </span>Creating Tax Suppliers
+            </h2>
+         </header>
+         <div class="ind">
+            <div>
+               <p>In Oracle Communications Billing and Revenue Management (BRM), the tax
+        supplier data defines the location of your business. Vertex uses this data to determine
+        which tax rate to apply to a product offering.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="creating-tax-suppliers1.html#GUID-307D547B-EAA9-46DC-A919-546BB5B1E242">About Tax Suppliers</a></p>
+                  </li>
+                  <li>
+                     <p><a href="creating-tax-suppliers1.html#GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D">Providing the Tax Supplier Data with Each Transaction</a></p>
+                  </li>
+                  <li>
+                     <p><a href="creating-tax-suppliers1.html#GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46">Allowing Your Sales and Use Tax Software to Determine Tax Supplier Data</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-tax-suppliers1.html#GUID-95B74036-F97B-4A95-AF85-C5347CF46547">Defining a Default Ship-From Locale</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="creating-tax-suppliers1.html#GUID-1494061C-518F-4111-9293-C2CF65524DC1">Overriding Shipped-To with the Real-Time Location</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMTX121"></a><a id="BRMTX121"></a><div class="sect2"><a id="GUID-307D547B-EAA9-46DC-A919-546BB5B1E242" name="GUID-307D547B-EAA9-46DC-A919-546BB5B1E242"></a><h3 id="BRMTX-GUID-307D547B-EAA9-46DC-A919-546BB5B1E242" class="sect3">About Tax Suppliers</h3>
+               <div>
+                  <p>A tax supplier is a company or corporate division responsible for collecting taxes
+            for a transaction. Tax suppliers typically include your corporate headquarters and
+            branch offices. Vertex uses the tax supplier to calculate taxes.</p>
+                  <p>Tax supplier data can include the following information:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>The name of the tax supplier.</p>
+                     </li>
+                     <li>
+                        <p>The address to use as the ship-from locale. </p>
+                     </li>
+                     <li>
+                        <p>The tax nexus state. You can have a tax nexus in any state where your company has a substantial presence, as defined by federal tax laws.</p>
+                     </li>
+                     <li>
+                        <p>The VAT certificate number.</p>
+                     </li>
+                  </ul>
+                  <p>Tax software typically calculates taxes by using four locales:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Shipped-to</span>: The address of the customer who made the purchase. BRM obtains the shipped-to address from the customer's account. For telecommunications taxation, this is the termination number.
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-307D547B-EAA9-46DC-A919-546BB5B1E242__GUID-D97372D3-223D-4565-BA0F-E55B2E2A7D2B">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>You can configure BRM to use a customer's real-time location as
+                        the shipped-to address. This option applies to third-party client
+                        applications only. See <span class="q">"<a href="creating-tax-suppliers1.html#GUID-1494061C-518F-4111-9293-C2CF65524DC1">Overriding Shipped-To with the Real-Time Location</a>"</span>.
+                           </p>
+                           
+                        </div>
+                     </li>
+                     <li>
+                        <p><span class="bold">Shipped-from</span>: The address of the company supplying the product. For telecommunications taxation, this is the origination number.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Bill origin</span>: The location from which the product was shipped (also called<span class="italic"> point of origin</span>); for example, a warehouse. This is not used for telecommunications taxation.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Bill approval</span>: The location where the order for the product was taken (also called <span class="italic">point of acceptance</span>); for example, the location of a customer service representative who creates accounts. For telecommunications taxation, this is the charge-to number.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For sales and use taxes, BRM does not differentiate between ship from, bill origin, and bill approval. Therefore, when providing the tax software with data, BRM uses the same value for all three locales. This value is derived from the tax supplier's address. For telecommunications taxation, the numbers are derived from call details records (CDRs). </p>
+                  <div class="infoboxnote" id="GUID-307D547B-EAA9-46DC-A919-546BB5B1E242__GUID-9F78E09F-8BE1-456F-AF02-4DD41848CB1A">
+                     <p class="notep1">Note:</p>
+                     <p>For telecommunications taxation, the shipped-to, bill origin, and bill approval locales are not used and are therefore stored in BRM with a NULL value.</p>
+                  </div>
+                  <p>You specify how to supply tax supplier data to your tax software in one of the following ways:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Provide the tax supplier data with each transaction that you send to the tax software. For example, each transaction might include the ship-from locale based on the tax supplier address and the applicable VAT certificate. See <span class="q">"<a href="creating-tax-suppliers1.html#GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D">Providing the Tax Supplier Data with Each Transaction</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Allow the tax software to determine the correct tax supplier based on the transaction data plus the company and business locations you give the tax software. You provide information to the tax software by running the tax software's toolkits. The tax software then determines which ship-from locale to use, if there is a tax nexus presence, and which VAT certificate to use. See <span class="q">"<a href="creating-tax-suppliers1.html#GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46">Allowing Your Sales and Use Tax Software to Determine Tax Supplier Data</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>You can also configure a default ship-from address in case BRM cannot find any tax supplier. See <span class="q">"<a href="creating-tax-suppliers1.html#GUID-95B74036-F97B-4A95-AF85-C5347CF46547">Defining a Default Ship-From Locale</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMTX281"></a><a id="BRMTX311"></a><a id="BRMTX281"></a><a id="BRMTX311"></a><div class="sect2"><a id="GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D" name="GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D"></a><h3 id="BRMTX-GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D" class="sect3">Providing the Tax Supplier Data with Each Transaction</h3>
+               <div>
+                  <p>If your business uses only one tax supplier, you can define a default tax supplier to use for all charge offers. You do not need to enter any tax supplier information when creating charge offers. </p>
+                  <p>You can specify multiple tax suppliers. Use PDC or Pricing Center to assign each charge offer to a tax supplier. When an event is rated, the tax supplier defined in the charge offer is sent to the tax software.</p>
+                  <p>For example, if you have different charge offers for different states, you can
+         indicate the state where the offer was sold by selecting the tax supplier for that
+         state.</p>
+                  <p>To use this method of defining tax suppliers, you edit the <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/data/config/pin_tax_supplier.xml</span> file. You load tax suppliers into the database by running the <span class="bold">load_tax_supplier</span> utility.
+                  </p>
+                  <p>You cannot add or change tax suppliers individually. Each time you run
+            <span class="bold">load_tax_supplier</span>, you overwrite existing data with the entire contents of the
+            <span class="bold">pin_tax_supplier.xml</span> file. To modify or remove existing tax suppliers, edit or
+         remove their information in the file before loading it.
+                  </p>
+                  <p>By default, the <span class="bold">pin_tax_supplier.xml</span> file is located in <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/data/config</span>. 
+                  </p>
+                  <p>Add a <span class="bold">TaxSupplierElement</span> child element to the TaxSupplierConfiguration parent element for each tax supplier.
+                  </p>
+                  <p>A <span class="bold">TaxSupplierElement</span> looks like this:
+                  </p><pre class="oac_no_warn" dir="ltr"><span class="bold">  &lt;TaxSupplierElement&gt;</span>
+<span class="bold">     &lt;Name&gt;</span><span class="variable" translate="no">supplier_name</span><span class="bold">&lt;/Name&gt;</span>
+<span class="bold">     &lt;Description&gt;</span><span class="variable" translate="no">supplier_description</span><span class="bold">&lt;/Description&gt;</span>
+<span class="bold">     &lt;Address&gt;</span><span class="variable" translate="no">supplier_address</span><span class="bold">&lt;/Address&gt;</span>
+<span class="bold">     &lt;NexusInfo&gt;</span><span class="variable" translate="no">nexus_values</span><span class="bold">&lt;/NexusInfo&gt;</span>
+<span class="bold">     &lt;RegulatedFlag&gt;</span><span class="variable" translate="no">flag_value</span><span class="bold">&lt;/RegulatedFlag&gt;</span>
+<span class="bold">     &lt;DefaultFlag&gt;</span><span class="variable" translate="no">flag_value</span><span class="bold">&lt;/DefaultFlag&gt;</span>
+<span class="bold">     &lt;VATInfo&gt;</span>
+<span class="bold">        &lt;CanonCountry&gt;</span><span class="variable" translate="no">country_code</span><span class="bold">&lt;/CanonCountry&gt;</span>
+<span class="bold">        &lt;VATCertificate&gt;</span><span class="variable" translate="no">certificate_number</span><span class="bold">&lt;/VATCertificate&gt;</span>
+<span class="bold">     &lt;/VATInfo&gt;</span>
+<span class="bold">  &lt;/TaxSupplierElement&gt;</span></pre><p><a href="creating-tax-suppliers1.html#GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D__BABDFCDF" title="This table shows entries in the pin_tax_supplier.xml file.">Table 4-1</a> describes the <span class="bold">pin_tax_supplier.xml </span>file.
+                  </p>
+                  <div class="tblformal" id="GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D__BABDFCDF">
+                     <p class="titleintable">Table 4-1 pin_tax_supplier.xml File</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="pin_tax_supplier.xml File" summary="This table shows entries in the pin_tax_supplier.xml file." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="25%" id="d4221e299">Entry</th>
+                              <th align="left" valign="bottom" width="75%" id="d4221e302">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e307" headers="d4221e299 ">
+                                 <p><span class="bold">Name</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e307 d4221e302 ">
+                                 <p>Enter the tax supplier name. This name is the company ID in the <span class="bold">tax_supplier_map</span> file.
+                                 </p>
+                                 <p>For Vertex, this name is the company ID in the TDM or company file. If you use the TDM, the entry will be a four-character code. The name must match exactly.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e320" headers="d4221e299 ">
+                                 <p><span class="bold">Description</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e320 d4221e302 ">
+                                 <p>Enter a description for the tax supplier. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e328" headers="d4221e299 ">
+                                 <p><span class="bold">Address</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e328 d4221e302 ">
+                                 <p>Enter the address of the tax supplier. Use the following format:</p><pre class="oac_no_warn" dir="ltr"><span class="italic"><code class="codeph">city</code></span><span class="bold">;</span><span class="italic"><code class="codeph">state</code></span><span class="bold">;</span><span class="italic"><code class="codeph">zip_code</code></span><span class="bold">;</span><span class="italic"><code class="codeph">country</code></span></pre></td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e355" headers="d4221e299 ">
+                                 <p><span class="bold">NexusInfo</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e355 d4221e302 ">
+                                 <p>Enter a semicolon-delimited list of states where the tax supplier has a tax nexus. </p>
+                                 <p>If you use Vertex taxation software, enter an asterisk (<span class="bold">*</span>) to allow Vertex to determine the tax nexus. 
+                                 </p>
+                                 <p>See <span class="q">"<a href="configuring-vertex-manager1.html#GUID-902A2C3C-68C2-4285-8571-0730D7289B22" title="In Oracle Communications Billing and Revenue Management (BRM), you can configure Vertex Manager to calculate taxes.">Configuring Vertex Manager</a>"</span> for more information.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e377" headers="d4221e299 ">
+                                 <p><span class="bold">RegulatedFlag</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e377 d4221e302 ">
+                                 <p>For Communications Tax Q Series, enter whether the utility is regulated (<span class="bold">1</span>) or unregulated (<span class="bold">0</span>). 
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e391" headers="d4221e299 ">
+                                 <p><span class="bold">DefaultFlag</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e391 d4221e302 ">
+                                 <p>Enter<span class="bold"> 1</span> for the default tax supplier, and enter <span class="bold">0</span> for all other tax
+                        suppliers.
+                                 </p>
+                                 <p>If you have multiple tax suppliers, only one can be the default.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e407" headers="d4221e299 ">
+                                 <p><span class="bold">CanonCountry</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e407 d4221e302 ">
+                                 <p>Enter the country name.</p>
+                                 <p>See the Vertex documentation for a list of valid values.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d4221e417" headers="d4221e299 ">
+                                 <p><span class="bold">VATCertificate</span></p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d4221e417 d4221e302 ">
+                                 <p>Enter the VAT certificate number associated with the tax supplier. BRM currently does not use this entry. This entry can be used in a custom implementation of tax calculation.</p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <p>The following <span class="bold">pin_tax_supplier.xml</span> file contains two tax suppliers; the first is the default tax supplier.
+                  </p><pre class="oac_no_warn" dir="ltr">&lt;TaxSupplierConfiguration&gt; 
+  &lt;TaxSupplierElement&gt;
+     &lt;Name&gt;<span class="bold">TS_1</span>&lt;/Name&gt;
+     &lt;Description&gt;<span class="bold">Tax Supplier 1</span>&lt;/Description&gt;
+     &lt;Address&gt;<span class="bold">Cupertino;CA;95014;US</span>&lt;/Address&gt;
+     &lt;NexusInfo&gt;<span class="bold">*</span>&lt;/NexusInfo&gt;
+     &lt;RegulatedFlag&gt;<span class="bold">0</span>&lt;/RegulatedFlag&gt;
+     &lt;DefaultFlag&gt;<span class="bold">1</span>&lt;/DefaultFlag&gt;
+     &lt;VATInfo&gt;
+        &lt;CanonCountry&gt;<span class="bold">US</span>&lt;/CanonCountry&gt;
+        &lt;VATCertificate&gt;<span class="bold">vat_cert_US</span>&lt;/VATCertificate&gt;
+     &lt;/VATInfo&gt;
+     &lt;VATInfo&gt;
+        &lt;CanonCountry&gt;<span class="bold">UK</span>&lt;/CanonCountry&gt;
+        &lt;VATCertificate&gt;<span class="bold">vat_cert_UK</span>&lt;/VATCertificate&gt;
+     &lt;/VATInfo&gt;
+  &lt;/TaxSupplierElement&gt;
+  &lt;TaxSupplierElement&gt;
+     &lt;Name&gt;<span class="bold">TS_2</span>&lt;/Name&gt;
+     &lt;Description&gt;<span class="bold">Tax</span> <span class="bold">Supplier 2</span>&lt;/Description&gt;
+     &lt;Address&gt;<span class="bold">New York;NY;10013;US</span>&lt;/Address&gt;
+     &lt;NexusInfo&gt;<span class="bold">*</span>&lt;/NexusInfo&gt;
+     &lt;RegulatedFlag&gt;<span class="bold">0</span>&lt;/RegulatedFlag&gt;
+     &lt;DefaultFlag&gt;<span class="bold">0</span>&lt;/DefaultFlag&gt;
+     &lt;VATInfo&gt;
+        &lt;CanonCountry&gt;<span class="bold">US</span>&lt;/CanonCountry&gt;
+        &lt;VATCertificate&gt;<span class="bold">vat_cert_US</span>&lt;/VATCertificate&gt;
+     &lt;/VATInfo&gt;
+     &lt;VATInfo&gt;
+        &lt;CanonCountry&gt;<span class="bold">UK</span>&lt;/CanonCountry&gt;
+        &lt;VATCertificate&gt;<span class="bold">vat_cert_UK</span>&lt;/VATCertificate&gt;
+     &lt;/VATInfo&gt;
+  &lt;/TaxSupplierElement&gt;
+&lt;/TaxSupplierConfiguration&gt; </pre><p>To load tax suppliers:</p>
+                  <ol>
+                     <li>
+                        <p>Enter the following command to load the tax supplier data:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">load_tax_supplier pin_tax_supplier.xml </span></pre><div class="infoboxnote" id="GUID-0F8A1950-F402-4AF9-89C5-B5D1035F450D__GUID-C319E669-77D8-4DA6-A962-7A748FB6ABDF">
+                           <p class="notep1">Note:</p>
+                           <p>If you are not working in the same directory as the <span class="bold">pin_tax_supplier.xml
+                  </span>file, include the complete path to the file.
+                           </p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Stop and restart the CM. </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMTX296"></a><a id="BRMTX312"></a><a id="BRMTX296"></a><a id="BRMTX312"></a><div class="sect2"><a id="GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46" name="GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46"></a><h3 id="BRMTX-GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46" class="sect3">Allowing Your Sales and Use Tax Software to Determine Tax Supplier Data</h3>
+               <div>
+                  <p>If your business has customers in multiple countries or operates under other
+            conditions where complex tax laws are involved, you should allow your sales and use tax
+            software to choose the correct tax supplier. The disadvantage is that you need to
+            include every BRM charge offer in the <span class="bold">tax_supplier_map</span> file and update the file
+            when you add or delete charge offers.
+                  </p>
+                  <p>The <span class="bold">tax_supplier_map</span> file lets your tax package determine the correct tax
+            supplier company ID and business location, based on the charge offer and the ship-to
+            locale. 
+                  </p>
+                  <p>For Sales Tax Q Series, the <span class="bold">tax_supplier_map</span> file also maps BRM tax supplier
+            names to your company IDs stored in the company profile or Sales Tax Q Series TDM file.
+            BRM uses this information to maintain database integrity.
+                  </p>
+                  <p>The following example shows part of a <span class="bold">tax_supplier_map</span> file:
+                  </p><pre class="oac_no_warn" dir="ltr">Product    ShipTo     Company ID     Business loc  Ship From                Reg
+_______________________________________________________________________________
+Item_One : ;;CA;US : Tax supplier1 : loc_1       : Cupertino;CA;95014;US :  1
+Sub_One  : ;;;US   : Tax supplier1 : loc_1       : Cupertino;CA;95014;US :  1
+Sub_One  : ;;;FR   : Tax supplier2 : loc_2       : Paris;;;FR            :  0</pre><p><a href="creating-tax-suppliers1.html#GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46__BABGAAHC" title="This table lists the entries in the tax_supplier_map file for Vertex users.">Table 4-2</a> lists the entries in the
+                <span class="bold">tax_supplier_map</span> file.
+                  </p>
+                  <div class="tblformal" id="GUID-8751968E-298B-4AF1-8C0B-FEE7ECC05E46__BABGAAHC">
+                     <p class="titleintable">Table 4-2 Entries in tax_supplier_map File</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Entries in tax_supplier_map File" summary="This table lists the entries in the tax_supplier_map file for Vertex users." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="28%" id="d4221e576">Entry</th>
+                              <th align="left" valign="bottom" width="72%" id="d4221e579">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="28%" id="d4221e584" headers="d4221e576 ">
+                                 <p><span class="bold">Product</span></p>
+                              </td>
+                              <td align="left" valign="top" width="72%" headers="d4221e584 d4221e579 ">
+                                 <p>The name of the charge offer for which taxes are calculated. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=BRMPR269" target="_blank">Creating Pricing Setup Components</a>"</span> in
+                                    <span class="italic">PDC Creating Product Offerings</span>.
+                                 </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="28%" id="d4221e600" headers="d4221e576 ">
+                                 <p><span class="bold">ShipTo</span></p>
+                              </td>
+                              <td align="left" valign="top" width="72%" headers="d4221e600 d4221e579 ">
+                                 <p>The address the product is shipped to (your customer's location). Enter the address in this format:</p>
+                                 <p><span class="italic"><code class="codeph">city</code></span><span class="bold">;</span><span class="italic"><code class="codeph">state</code></span><span class="bold">;</span><span class="italic"><code class="codeph">ZIP</code></span><span class="bold">;</span><span class="italic"><code class="codeph">country</code></span></p>
+                                 <p>You can leave portions of this string blank, but you must include the semicolons for each address element.</p>
+                                 <p>Examples:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>;;;US</p>
+                                    </li>
+                                    <li>
+                                       <p>;CA;95003;US</p>
+                                    </li>
+                                 </ul>
+                                 <p>In most cases, you do not need to enter the city. See the Vertex documentation for correct state and country entries.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="28%" id="d4221e640" headers="d4221e576 ">
+                                 <p><span class="bold">Company ID</span></p>
+                              </td>
+                              <td align="left" valign="top" width="72%" headers="d4221e640 d4221e579 ">
+                                 <p>The company ID specified in the Vertex TDM (Tax Decision Maker) or company file. This name is also entered in the PIN_FLD_NAME field when you define tax suppliers.</p>
+                                 <p>This entry must match the name in the TDM or company file. If you use the TDM, the
+                                entry will be a four-character code.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="28%" id="d4221e650" headers="d4221e576 ">
+                                 <p><span class="bold">Business Loc</span></p>
+                              </td>
+                              <td align="left" valign="top" width="72%" headers="d4221e650 d4221e579 ">
+                                 <p>The business location specified in the Vertex TDM file or company file. This value indicates which location should be considered when taxes are calculated.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="28%" id="d4221e658" headers="d4221e576 ">
+                                 <p><span class="bold">ShipFrom</span></p>
+                              </td>
+                              <td align="left" valign="top" width="72%" headers="d4221e658 d4221e579 ">
+                                 <p>The address the product is shipped from. Enter the address in this format:</p>
+                                 <p><span class="italic"><code class="codeph">city</code></span><span class="bold">;</span><span class="italic"><code class="codeph">state</code></span><span class="bold">;</span><span class="italic"><code class="codeph">ZIP</code></span><span class="bold">;</span><span class="italic"><code class="codeph">country</code></span></p>
+                                 <p>You can leave portions of this string blank, but you must include the semicolons for each address element.</p>
+                                 <p>Examples:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p>;;;US</p>
+                                    </li>
+                                    <li>
+                                       <p>;CA;95003;US</p>
+                                    </li>
+                                 </ul>
+                                 <p>The ship-from address you define in the <span class="bold">tax_supplier_map</span> file can differ from
+                                the address used when you specified the default tax supplier. In
+                                this case, your tax package obtains the address from the
+                                    <span class="bold">tax_supplier_map</span> file. This enables you to create
+                                multiple ship-from addresses for a single tax supplier.
+                                 </p>
+                                 <p>See the Vertex documentation for correct state and country entries.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="28%" id="d4221e706" headers="d4221e576 ">
+                                 <p><span class="bold">Regulated</span></p>
+                              </td>
+                              <td align="left" valign="top" width="72%" headers="d4221e706 d4221e579 ">
+                                 <p>For telecommunications tax only, this flag identifies the utility or company that is
+                                billing as regulated (<span class="bold">0</span>) or unregulated (<span class="bold">1</span>). Some
+                                taxes apply to regulated or unregulated utilities only; this flag
+                                determines which types of taxes are used.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <!-- class="inftblhruleinformal" -->
+                  <p>To specify the location of the <span class="bold">tax_supplier_map</span> file:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>Open the CM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Add the <span class="bold">tax_supplier_map </span>entry. For example:
+                        </p><pre class="oac_no_warn" dir="ltr">-  fm_rate   tax_supplier_map  <span class="italic"><code class="codeph">BRM_home</code></span><span class="bold">/sys/cm/tax_supplier_map</span></pre></li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the CM. </p>
+                     </li>
+                  </ol>
+               </div><a id="BRMTX297"></a><a id="BRMTX297"></a><div class="sect3"><a id="GUID-A0539CDA-221F-425B-9706-6BFA22415F62" name="GUID-A0539CDA-221F-425B-9706-6BFA22415F62"></a><h4 id="BRMTX-GUID-A0539CDA-221F-425B-9706-6BFA22415F62" class="sect4">Specifying Divisions for Tax Suppliers</h4>
+                  <div>
+                     <p>Some companies operate divisions with locations that can impact the tax calculation. Use the <span class="bold">Business Loc</span> column in the <span class="bold">tax_supplier_map</span> file to add information about divisions for tax suppliers. The data in this column is mapped to the <span class="bold">Division</span> field in Sales Tax Q Series. This data should match what is stored in the Sales Tax Q Series TDM database. 
+                     </p>
+                     <p>For example, suppose the tax supplier Acme has two divisions, one in California and one in Illinois. You can configure the <span class="bold">tax_supplier_map</span> file to assign customers to the appropriate location. For example:
+                     </p><pre class="oac_no_warn" dir="ltr"># Product    ShipTo    Company Id  Business Loc   ShipFrom               Regulated
+# -------    ------    ----------  ------------   --------               ---------
+electrical : ;;CA;US : Acme      : West         : Cupertino;CA;95014;US : 1
+electrical : ;;TX;US : Acme      : Central      : Oak Brook;IL;60523;US : 1</pre><p>With this configuration, for customers in California, BRM sends <span class="bold">West</span> as the division to Sales Tax Q Series. The tax supplier's address will be Cupertino, CA. Similarly, customers in Texas will be assigned to the <span class="bold">Central</span> division with the Oak Brook, IL address.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMTX200"></a><a id="BRMTX200"></a><div class="sect2"><a id="GUID-95B74036-F97B-4A95-AF85-C5347CF46547" name="GUID-95B74036-F97B-4A95-AF85-C5347CF46547"></a><h3 id="BRMTX-GUID-95B74036-F97B-4A95-AF85-C5347CF46547" class="sect3">Defining a Default Ship-From Locale</h3>
+               <div>
+                  <p>This option provides a ship-from locale in case a tax supplier cannot be found. You need to define at least one tax supplier. </p>
+                  <p>To define a default ship-from locale:</p>
+                  <ol>
+                     <li>
+                        <p>Open the CM configuration file (<span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Edit the <span class="bold">provider_loc</span> entry. For example:
+                        </p><pre class="oac_no_warn" dir="ltr">- fm_rate_pol provider_loc <span class="bold">Middletown, CA 95222 USA</span></pre></li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                  </ol>
+                  <p>The new value becomes effective immediately, and all subsequent tax calculations use
+            the new address. You do not need to restart the CM. </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-1494061C-518F-4111-9293-C2CF65524DC1" name="GUID-1494061C-518F-4111-9293-C2CF65524DC1"></a><h3 id="BRMTX-GUID-1494061C-518F-4111-9293-C2CF65524DC1" class="sect3">Overriding Shipped-To with the Real-Time
+        Location</h3>
+               <div>
+                  <p>This option overrides the shipped-to locale with your customers' real-time location
+            when calculating taxes. Using a customer's real-time location is supported only for
+            bundle purchases, charge offer purchases, and prepaid top-ups through a third-party
+            client application.</p>
+                  <p>Configure your third-party client application to call the following opcodes with the
+            PIN_FLD_LOCALE input flist field set to
+                "<span class="italic">City</span>;<span class="italic">State</span>;<span class="italic">Zipcode</span>;<span class="italic">Country</span>":
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-1494061C-518F-4111-9293-C2CF65524DC1__UL_ATM_KDP_XWB">
+                     <li>
+                        
+                        <p>PCM_OP_SUBSCRIPTION_PURCHASE_DEAL</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>PCM_OP_SUBSCRIPTION_PURCHASE_PRODUCT</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>PCM_OP_PYMT_TOPUP</p>
+                        
+                     </li>
+                  </ul>
+                  <p>Alternatively, you can configure real-time locations through zone maps.</p>
+                  <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/taxes&amp;id=BRMOP-GUID-30E862AF-7A27-47B3-A51D-41B4B93F4A15" target="_blank">Overriding Customer Tax Locale for Bundle Purchases</a>"</span>
+            in <span class="italic">BRM Opcode Guide</span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

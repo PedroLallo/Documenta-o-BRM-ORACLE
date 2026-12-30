@@ -1,0 +1,682 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Using the XML Pricing Interface to Create a Price List">
+      <meta name="abstract" content="This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.">
+      <meta name="description" content="This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-CF479A7A-B277-4E78-A5A4-26D0FDFD0E03">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.">
+      <meta name="description" content="This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.">
+      <title>Using the XML Pricing Interface to Create a Price List</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Configuring Pipeline Rating and Discounting ">
+      <meta property="og:description" content="This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Configuring Pipeline Rating and Discounting">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="configuring-pipeline-rating-and-discounting.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T12:35:11-07:00">
+      <meta name="dcterms.title" content=" Configuring Pipeline Rating and Discounting ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86233-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="testing-your-price-list1.html" title="Previous" type="text/html">
+      <link rel="next" href="xml-examples-pricing-components.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="PIPELINE-RATING">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Using the XML Pricing Interface to Create a Price List","description":"This chapter describes how to create and edit an Oracle Communications Billing and Revenue Management (BRM) price list by using the XML Pricing Interface.","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="testing-your-price-list1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="xml-examples-pricing-components.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-CF479A7A-B277-4E78-A5A4-26D0FDFD0E03" name="GUID-CF479A7A-B277-4E78-A5A4-26D0FDFD0E03"></a><a id="BRMPI98132"></a><a id="BRMPI98132"></a>
+         
+         <h2 id="BRMPI-GUID-CF479A7A-B277-4E78-A5A4-26D0FDFD0E03" class="sect2"><span class="enumeration_chapter">25 </span>Using the XML Pricing Interface to Create a Price List 
+         </h2>
+         <div class="ind">
+            <div>
+               <p>This chapter describes how to create and edit an Oracle Communications Billing and
+        Revenue Management (BRM) price list by using the XML Pricing Interface.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-CF479A7A-B277-4E78-A5A4-26D0FDFD0E03__UL_HW3_MYV_JSB">
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-26F935D6-83B3-4F76-8FD2-A607C9EFCBB2">About Creating and Modifying Price List Files</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-22168DA1-2EEE-46BB-B043-1E8A0ECA7435">About the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-6F73C8DC-74A5-48B1-9913-B1745449E0FD">Starting the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-1F8DAA13-F650-4F29-8EF2-12AD1F5A301B">Creating Price Lists with the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-41FB123E-EF68-4D4F-B097-DF6B94DED650">Modifying Existing Price Lists with the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-9BD3F493-3A54-4C62-9142-F40C4D211FF2">Moving a Price List between Databases with the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-84A1B764-B692-4A78-A5A3-52204B927EE9">Downloading Price Lists from the Database with the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93">Loading a Price List into the Database with the XML Pricing Interface</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="using-xml-pricing-interface-create-price-list1.html#GUID-F6FE2BE4-BB2C-4457-B214-C33BC7C642CF">Purging Price Lists from the BRM Database</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMPI98133"></a><a id="BRMPI98133"></a><div class="sect2"><a id="GUID-26F935D6-83B3-4F76-8FD2-A607C9EFCBB2" name="GUID-26F935D6-83B3-4F76-8FD2-A607C9EFCBB2"></a><h3 id="BRMPI-GUID-26F935D6-83B3-4F76-8FD2-A607C9EFCBB2" class="sect3">About Creating and Modifying Price List Files</h3>
+               <div>
+                  <p>You create and modify price lists by using the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Pricing Center</span>: Pricing Center is a GUI application that provides on-screen wizards to help you create your price list. You create and modify the price list and retrieve and save it to the database all directly in Pricing Center. For more information, see Pricing Center Help.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">XML Pricing Interface</span>: The XML Pricing Interface consists of the <span class="q">"<a href="pricing-utilities1.html#GUID-03723A67-08A6-4D37-9790-E2091A623089">loadpricelist</a>"</span> utility. You create price lists directly in an XML editor or text editor and then use the utility to load, retrieve, and delete the price list from the BRM database. For information on creating price lists with the XML Pricing Interface, see <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-22168DA1-2EEE-46BB-B043-1E8A0ECA7435">About the XML Pricing Interface</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMPI98134"></a><a id="BRMPI98134"></a><div class="sect2"><a id="GUID-22168DA1-2EEE-46BB-B043-1E8A0ECA7435" name="GUID-22168DA1-2EEE-46BB-B043-1E8A0ECA7435"></a><h3 id="BRMPI-GUID-22168DA1-2EEE-46BB-B043-1E8A0ECA7435" class="sect3">About the XML Pricing Interface</h3>
+               <div>
+                  <p>The XML Pricing Interface is a command-line utility called <span class="bold">loadpricelist</span> that you can use to download, edit, and load price lists.
+                  </p>
+                  <div class="infoboxnote" id="GUID-22168DA1-2EEE-46BB-B043-1E8A0ECA7435__GUID-C97BA3EA-76D7-4E2C-A9A3-C45F5B0A6E0F">
+                     <p class="notep1">Note:</p>
+                     <p>The XML price list must follow the format detailed in the XML SchemaDefinition (XSD) file <span class="bold">price_list.xsd</span>. By default, the <span class="bold">price_list.xsd</span> file is installed in <span class="italic">BRM_Home</span><span class="bold">/PricingCenter</span> and/or <span class="italic">BRM_Home</span><span class="bold">/setup/scripts</span>.
+                     </p>
+                  </div>
+               </div><a id="BRMPI98135"></a><a id="BRMPI98135"></a><div class="sect3"><a id="GUID-64BBF3BF-4FDB-426F-8ACC-FF4FDD345677" name="GUID-64BBF3BF-4FDB-426F-8ACC-FF4FDD345677"></a><h4 id="BRMPI-GUID-64BBF3BF-4FDB-426F-8ACC-FF4FDD345677" class="sect4">About Downloading and Loading XML Price List Files</h4>
+                  <div>
+                     <p>You can use the <span class="bold">loadpricelist</span> utility to download and load an entire price list or a partial price list. When you download a price list from the database, the utility writes the price list information you specify into an XML file. If you specify to download to an existing price list file, the utility overwrites the entire XML file.
+                     </p>
+                     <p>When you load a price list from an XML file into the database, the utility modifies only those objects that have changed:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>If an object has changed, the utility updates the object's attributes in the database.</p>
+                        </li>
+                        <li>
+                           <p>If an object does not exist in the database, the utility creates the database object.</p>
+                        </li>
+                        <li>
+                           <p>If an object has not changed and is already in the database, the utility does not modify the database object.</p>
+                        </li>
+                     </ul>
+                  </div>
+               </div><a id="BRMPI98136"></a><a id="BRMPI98136"></a><div class="sect3"><a id="GUID-1626A819-93DE-423F-BEB0-58BA0C54AD76" name="GUID-1626A819-93DE-423F-BEB0-58BA0C54AD76"></a><h4 id="BRMPI-GUID-1626A819-93DE-423F-BEB0-58BA0C54AD76" class="sect4">Prerequisites for the XML Pricing Interface</h4>
+                  <div>
+                     <p>Before you use the XML Pricing Interface, you must configure the following:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Include the <span class="bold">loadpricelist.jar</span>, <span class="bold">xerces.jar</span>, <span class="bold">pcm.jar</span>, and <span class="bold">pcmext.jar</span> files in your CLASSPATH. The <span class="bold">xerces.jar</span>, <span class="bold">pcm.jar</span>, and <span class="bold">pcmext.jar </span>files<span class="bold"> </span>are located in the <span class="bold">C:\Program Files\Common Files\Portal Software</span> directory and subdirectories by default.
+                           </p>
+                           <div class="infoboxnote" id="GUID-1626A819-93DE-423F-BEB0-58BA0C54AD76__GUID-597B6FF4-9310-47E0-8573-63DA711F954A">
+                              <p class="notep1">Note:</p>
+                              <p>Instead of including the JAR files in your CLASSPATH, you can include them in the <span class="bold">loadpricelist</span> file.
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Include the location of the <span class="bold">Infranet.properties </span>file in your CLASSPATH.
+                           </p>
+                           <p>The default <span class="bold">Infranet.properties</span> file is in the <span class="bold">\common</span> directory. To put the <span class="bold">Infranet.properties</span> file in the local directory with the <span class="bold">loadpricelist</span> utility, add <span class="bold">./ </span>(period-slash)<span class="bold"> </span>to the beginning of the <span class="bold">Infranet.properties</span> CLASSPATH.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Ensures that the <span class="bold">Infranet.properties</span> file specifies the correct login information for the BRM database you want to connect to.
+                           </p>
+                           <div class="infoboxnote" id="GUID-1626A819-93DE-423F-BEB0-58BA0C54AD76__GUID-39EC6B81-4463-4F8B-B494-1900C1882D24">
+                              <p class="notep1">Note:</p>
+                              <p>You might need to change this information if, for example, you want to download a price list from one BRM database, modify it, and load it to a different BRM database.</p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Install Pricing Center or copy the <span class="bold">price_list.xsd </span>file to your system. You can find the <span class="bold">price_list.xsd</span> file on any BRM server in either the <span class="italic">BRM_Home</span><span class="bold">/PricingCenter </span>directory or the <span class="italic">BRM_Home</span><span class="bold">/setup/scripts</span> directory.
+                           </p>
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMPI98137"></a><a id="BRMPI98137"></a><div class="sect2"><a id="GUID-6F73C8DC-74A5-48B1-9913-B1745449E0FD" name="GUID-6F73C8DC-74A5-48B1-9913-B1745449E0FD"></a><h3 id="BRMPI-GUID-6F73C8DC-74A5-48B1-9913-B1745449E0FD" class="sect3">Starting the XML Pricing Interface</h3>
+               <div>
+                  <p>To start the XML Pricing Interface, at the command prompt, enter <span class="bold">loadpricelist</span> followed by an interactive or non-interactive command.
+                  </p>
+               </div><a id="BRMPI98138"></a><a id="BRMPI98138"></a><div class="sect3"><a id="GUID-771DC2CB-48B8-42DE-843A-1AFDC20BADD8" name="GUID-771DC2CB-48B8-42DE-843A-1AFDC20BADD8"></a><h4 id="BRMPI-GUID-771DC2CB-48B8-42DE-843A-1AFDC20BADD8" class="sect4">Getting Help for the XML Pricing Interface</h4>
+                  <div>
+                     <p>To get help for the XML Pricing Interface:</p>
+                     <ol>
+                        <li>
+                           <p>Start the XML Pricing Interface, if necessary.</p>
+                        </li>
+                        <li>
+                           <p>Enter <span class="bold">help</span> at the command prompt and press <span class="bold">Enter</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPI98139"></a><a id="BRMPI98139"></a><div class="sect3"><a id="GUID-B315D712-90C1-4420-9E6E-257ABDA0A7DA" name="GUID-B315D712-90C1-4420-9E6E-257ABDA0A7DA"></a><h4 id="BRMPI-GUID-B315D712-90C1-4420-9E6E-257ABDA0A7DA" class="sect4">Working in Interactive and Non-Interactive Mode</h4>
+                  <div>
+                     <p>You can work in interactive and non-interactive mode in the XML Pricing Interface.</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>In interactive mode, you issue a command for each action. For a list of commands that can be used in this mode, see <span class="q">"<a href="pricing-utilities1.html#GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__I484591">Syntax: Interactive Mode</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In non-interactive mode, you can use special commands that batch several related actions together so the system performs them automatically. For a list of parameters that can be used in this mode, see <span class="q">"<a href="pricing-utilities1.html#GUID-C5DCAFA9-C378-4990-81FD-933934D1C6E2__I484875">Syntax: Non-Interactive Mode</a>"</span>.
+                           </p>
+                        </li>
+                     </ul>
+                     <p>You receive a confirmation message when the XML Pricing Interface carries out a command successfully. If you do not receive a confirmation message, look in the utility log file (<span class="bold">javapcm.log</span>) to find any errors. The log file is either in the directory where the utility was started or in a directory specified in the <span class="bold">Infranet.properties</span> file.
+                     </p>
+                     <div class="infoboxnote" id="GUID-B315D712-90C1-4420-9E6E-257ABDA0A7DA__GUID-7668EBC8-FAF5-4D9F-938C-3E117478B0C1">
+                        <p class="notep1">Note:</p>
+                        <p>If an error occurs during a command, none of the command is carried out even if the error was only caused by part of the operation.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMPI98140"></a><a id="BRMPI98140"></a><div class="sect2"><a id="GUID-1F8DAA13-F650-4F29-8EF2-12AD1F5A301B" name="GUID-1F8DAA13-F650-4F29-8EF2-12AD1F5A301B"></a><h3 id="BRMPI-GUID-1F8DAA13-F650-4F29-8EF2-12AD1F5A301B" class="sect3">Creating Price Lists with the XML Pricing Interface</h3>
+               <div>
+                  <p>You create price lists in an XML editor or text editor and then load it into the BRM database by using the <span class="q">"<a href="pricing-utilities1.html#GUID-03723A67-08A6-4D37-9790-E2091A623089">loadpricelist</a>"</span> utility.
+                  </p>
+                  <p>To create a price list:</p>
+                  <ol>
+                     <li>Plan your price list. You should know in advance how you will set up your rates,
+                products, deals, and plans. Ensure that the following pricing objects and data have
+                been created in the BRM database:
+                        <ul style="list-style-type: disc;">
+                           <li>services </li>
+                           <li>events </li>
+                           <li>resources</li>
+                           <li>currency exchange rates </li>
+                           <li>G/L IDs </li>
+                           <li>tax codes and tax suppliers </li>
+                           <li>ratable usage metrics (RUMs) </li>
+                           <li>product-level provisioning categories </li>
+                           <li>zones </li>
+                        </ul>
+                        <p>For information on planning your price list, see <span class="q">"<a href="creating-price-list1.html#GUID-AD71DE27-4E70-438B-8A48-9437ACEC4F59" title="This chapter presents an overview of how you can create an Oracle Communications Billing and Revenue Management (BRM) price list in Pricing Center to specify how to charge for your services.">About Creating a Price List</a>"</span>.
+                        </p>
+                     </li>
+                     <li>Create an XML file, such as <span class="bold">price_list.xml</span>, in a text editor or XML
+                editor.
+                     </li>
+                     <li>Enter your price list information. Ensure that your price list follows the
+                structure defined in the <span class="bold">price_list.xsd</span> file.
+                        <div class="infoboxnote" id="GUID-1F8DAA13-F650-4F29-8EF2-12AD1F5A301B__GUID-06339E44-92C8-4E41-8554-0E7EAA2406EC">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>You can view sample XML price list files in the
+                            <span class="italic">BRM_Home</span><span class="bold">\PricingCenter\Sample_Price_Plans</span> directory.
+                           </p>
+                           
+                        </div>See <span class="q">"<a href="xml-examples-pricing-components.html#GUID-C347E15A-A596-4B35-AD5E-D56520AA79F5" title="This chapter describes how to configure pricing components in Oracle Communications Billing and Revenue Manager (BRM) by using an XML file and the loadpricelist utility.">XML Examples of Creating Pricing Components</a>"</span> for some pricing configuration examples using XML.
+                     </li>
+                     <li>Save and close the file.</li>
+                     <li>Ensure that any billable events in your price list are also included in the
+                    <span class="bold">pin_event_map</span> file. Otherwise, they will not be rated. See <span class="q">"<a href="setting-real-time-and-pipeline-pricing-and-rating1.html#GUID-E5B4E508-658E-4F55-8AEE-DAD2588218D4">Mapping Events and Services</a>"</span>.
+                     </li>
+                     <li>Load the price list into the BRM database. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93">Loading a Price List into the Database with the XML Pricing Interface</a>"</span>.
+                     </li>
+                  </ol>
+                  <p>BRM can begin using the price list after it is committed to the database.</p>
+               </div>
+            </div><a id="BRMPI98141"></a><a id="BRMPI98141"></a><div class="sect2"><a id="GUID-41FB123E-EF68-4D4F-B097-DF6B94DED650" name="GUID-41FB123E-EF68-4D4F-B097-DF6B94DED650"></a><h3 id="BRMPI-GUID-41FB123E-EF68-4D4F-B097-DF6B94DED650" class="sect3">Modifying Existing Price Lists with the XML Pricing Interface</h3>
+               <div>
+                  <p>To modify an existing price list file:</p>
+                  <ol>
+                     <li>
+                        <p>Retrieve the existing price list file. The method you use depends on the file's location:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">The XML Pricing Interface</span>: Your price list file is saved in XML format. You can open it directly in an XML editor or text editor.
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">The BRM database</span>: You must download the price list to your system and write the information to an XML file. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-84A1B764-B692-4A78-A5A3-52204B927EE9">Downloading Price Lists from the Database with the XML Pricing Interface</a>"</span>.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Open the XML price list file in a text editor or XML editor.</p>
+                     </li>
+                     <li>
+                        <p>Edit your price list file. Ensure that it follows the structure defined in the <span class="bold">price_list.xsd</span> file. By default, <span class="bold">price_list.xsd</span> is located in <span class="italic">BRM_Home</span><span class="bold">/PricingCenter</span>.
+                        </p>
+                        <div class="infoboxnote" id="GUID-41FB123E-EF68-4D4F-B097-DF6B94DED650__GUID-7C4270C0-196A-4D69-A4AC-55DEA7BC2EA5">
+                           <p class="notep1">Note:</p>
+                           <p>You can view sample XML price list files in the <span class="italic">BRM_Home</span><span class="bold">\PricingCenter\Sample_Price_Plans</span> directory.
+                           </p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Ensure that any billable events in your price list are also included in the <span class="bold">pin_event_map</span> file. Otherwise, they will not be rated. See <span class="q">"<a href="setting-real-time-and-pipeline-pricing-and-rating1.html#GUID-E5B4E508-658E-4F55-8AEE-DAD2588218D4">Mapping Events and Services</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Load the price list into the BRM database. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93">Loading a Price List into the Database with the XML Pricing Interface</a>"</span>.
+                        </p>
+                     </li>
+                  </ol>
+                  <p>BRM can begin using the price list after it is committed to the database.</p>
+               </div>
+            </div><a id="BRMPI98142"></a><a id="BRMPI98142"></a><div class="sect2"><a id="GUID-9BD3F493-3A54-4C62-9142-F40C4D211FF2" name="GUID-9BD3F493-3A54-4C62-9142-F40C4D211FF2"></a><h3 id="BRMPI-GUID-9BD3F493-3A54-4C62-9142-F40C4D211FF2" class="sect3">Moving a Price List between Databases with the XML Pricing Interface</h3>
+               <div>
+                  <p>You can use the <span class="bold">loadpricelist</span> utility to move a price list from one database to another (for example, from a test database to a production database). You move the price list by downloading it from a <span class="italic">source</span> BRM database and then loading it into a <span class="italic">destination</span> BRM database.
+                  </p>
+                  <p>To move a price list from one database to another:</p>
+                  <ol>
+                     <li>
+                        <p>Download the price list from the source database. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-84A1B764-B692-4A78-A5A3-52204B927EE9">Downloading Price Lists from the Database with the XML Pricing Interface</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>If necessary, edit the XML file in a text editor or XML editor.</p>
+                     </li>
+                     <li>
+                        <p>Load the price list into the destination BRM database. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93">Loading a Price List into the Database with the XML Pricing Interface</a>"</span>.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMPI98143"></a><a id="BRMPI98143"></a><div class="sect2"><a id="GUID-84A1B764-B692-4A78-A5A3-52204B927EE9" name="GUID-84A1B764-B692-4A78-A5A3-52204B927EE9"></a><h3 id="BRMPI-GUID-84A1B764-B692-4A78-A5A3-52204B927EE9" class="sect3">Downloading Price Lists from the Database with the XML Pricing Interface</h3>
+               <div>
+                  <p>You can download either the entire price list or just a subset of the price list from the BRM database into an XML file that can be edited.</p>
+                  <div class="infoboxnote" id="GUID-84A1B764-B692-4A78-A5A3-52204B927EE9__GUID-82674D48-C7FE-4485-A738-75FD677E23D2">
+                     <p class="notep1">Note:</p>
+                     <p>Price lists are stored in the database in flist format. The utility converts the file into XML format as part of the download process.</p>
+                  </div>
+               </div><a id="BRMPI98144"></a><a id="BRMPI98144"></a><div class="sect3"><a id="GUID-367390E1-31A8-408B-B0C1-C5EA19E62C3F" name="GUID-367390E1-31A8-408B-B0C1-C5EA19E62C3F"></a><h4 id="BRMPI-GUID-367390E1-31A8-408B-B0C1-C5EA19E62C3F" class="sect4">Downloading a Full Price List</h4>
+                  <div>
+                     <p>To download a full price list:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that the <span class="bold">Infranet.properties</span> file in your CLASSPATH has the correct login information for the BRM database you want to download price list information from. See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/pipeline-rating&amp;id=BRMDR783" target="_blank">"Setting global options"</a> in <span class="italic">BRM Developer's Guide</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Retrieve the price list from the BRM database and write it to an XML file.</p>
+                           <p><span class="bold">Interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>
+<span class="bold">retrieve</span>
+<span class="bold">write</span> [<span class="italic">PriceListFile</span>]
+</pre><p>where <span class="italic">PriceListFile</span> specifies the name and location of the file to which to extract the data.
+                           </p>
+                           <div class="infoboxnote" id="GUID-367390E1-31A8-408B-B0C1-C5EA19E62C3F__GUID-7BBCB910-4B55-495D-A44C-298120C7DB06">
+                              <p class="notep1">Note:</p>
+                              <p>You can retrieve only one price list at a time. If you retrieve another price list when one is already in internal memory, the existing internal flist is overwritten.</p>
+                           </div>
+                           <p><span class="bold">Non-interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span> [<span class="bold">-f</span>] <span class="bold">-r </span><span class="italic">PriceListFile</span>
+</pre><p>where <span class="italic">PriceListFile</span> specifies the name and location of the file to which to extract the data.
+                           </p>
+                        </li>
+                     </ol>
+                     <p>Your price list is written to the specified XML file. You can now edit it directly in an XML editor.</p>
+                  </div>
+               </div><a id="BRMPI476"></a><a id="BRMPI476"></a><div class="sect3"><a id="GUID-1064C94E-E43C-4093-9036-681181894ABA" name="GUID-1064C94E-E43C-4093-9036-681181894ABA"></a><h4 id="BRMPI-GUID-1064C94E-E43C-4093-9036-681181894ABA" class="sect4">Downloading a Subset of the Price List</h4>
+                  <div>
+                     <p>You can write specific pricing objects, such as <span class="bold">/product</span>, <span class="bold">/discount</span>, or <span class="bold">/sponsorship</span> objects, rather than the entire price list to the XML price list file.
+                     </p>
+                     <p>To download a subset of the price list:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that the <span class="bold">Infranet.properties</span> file in your CLASSPATH has the correct login information for the BRM database you want to connect to.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Specify the pricing objects to retrieve according to their service type, modification time, or object type, and write them to a specified XML file.</p>
+                           <p><span class="bold">Interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>
+<span class="bold">retrieve </span>[<span class="bold">-s</span> <span class="italic">ServiceType</span>][<span class="bold">-t</span> <span class="italic">ModifiedTime</span>][<span class="bold">product</span>][<span class="bold">discount</span>][<span class="bold">sponsorship</span>]
+<span class="bold">write</span> <span class="italic">PriceListFile</span> 
+</pre><p>where:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">-s</span> <span class="italic">ServiceType</span> specifies to retrieve the specified service type. You can list multiple service types by using a comma (<span class="bold">,</span>) as a delimiter.
+                                 </p>
+                                 <div class="infoboxnote" id="GUID-1064C94E-E43C-4093-9036-681181894ABA__GUID-F82D41B3-127A-4A7D-B79C-0E1892E18002">
+                                    <p class="notep1">Note:</p>
+                                    <p>Do not use this parameter with the <span class="bold">sponsorship</span> parameter.
+                                    </p>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-t</span> <span class="italic">ModifiedTime</span> retrieves objects that were modified after the specified timestamp. 
+                                 </p>
+                                 <p>The time is specified in the ISO-8601 format: <span class="italic">YYYY</span><span class="bold">-</span><span class="italic">MM</span><span class="bold">-</span><span class="italic">DD</span><span class="bold">T</span><span class="italic">hh</span><span class="bold">:</span><span class="italic">mm</span><span class="bold">:</span><span class="italic">ss</span>TZD, with the server's local time zone as the default. For example: 
+                                 </p><pre class="oac_no_warn" dir="ltr">-t 1997-07-16T19:20:30+01:00
+</pre></li>
+                              <li>
+                                 <p><span class="bold">product</span> specifies to retrieve only the <span class="bold">/product</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">discount</span> specifies to retrieve only the <span class="bold">/discount</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">sponsorship</span> specifies to retrieve only the <span class="bold">/sponsorship</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="italic">PriceListFile</span> specifies the name and location of the file to which to extract the data.
+                                 </p>
+                              </li>
+                           </ul>
+                           <p><span class="bold">Non-interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>[<span class="bold">-f</span>] <span class="bold">-r </span><span class="italic">PriceListFile</span> [<span class="bold">-P</span>][<span class="bold">-D</span>][<span class="bold">-S</span>][<span class="bold">-s</span> <span class="italic">ServiceType</span>][<span class="bold">-t</span> <span class="italic">ModifiedTime</span>]
+</pre><p>where:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">f</span> specifies to run the command without prompting for a confirmation.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="italic">PriceListFile</span> specifies the name and location of the file to which to extract the data.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-P</span> specifies to retrieve only the <span class="bold">/product</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-D</span> specifies to retrieve only the <span class="bold">/discount</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-S</span> specifies to retrieve only the <span class="bold">/sponsorship</span> objects from the database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-s</span> <span class="italic">ServiceType</span> retrieves objects based on the specified service type. You can list multiple service types by using a comma (<span class="bold">,</span>) as a delimiter.
+                                 </p>
+                                 <div class="infoboxnote" id="GUID-1064C94E-E43C-4093-9036-681181894ABA__GUID-B1DE258B-F40C-41E8-BF54-BE130666DBB1">
+                                    <p class="notep1">Note:</p>
+                                    <p>Do not use this parameter with the <span class="bold">-S</span> parameter.
+                                    </p>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p><span class="bold">-t</span> <span class="italic">ModifiedTime</span> retrieves objects that were modified after the specified timestamp. 
+                                 </p>
+                                 <p>The time is specified in the ISO-8601 format: <span class="italic">YYYY</span><span class="bold">-</span><span class="italic">MM</span><span class="bold">-</span><span class="italic">DD</span><span class="bold">T</span><span class="italic">hh</span><span class="bold">:</span><span class="italic">mm</span><span class="bold">:</span><span class="italic">ss</span>TZD, with the server's local time zone as the default. For example: 
+                                 </p><pre class="oac_no_warn" dir="ltr">-t 1997-07-16T19:20:30+01:00</pre></li>
+                           </ul>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPI477"></a><a id="BRMPI477"></a><div class="sect3"><a id="GUID-F5A2B989-20B4-4A74-8F22-76E02828139B" name="GUID-F5A2B989-20B4-4A74-8F22-76E02828139B"></a><h4 id="BRMPI-GUID-F5A2B989-20B4-4A74-8F22-76E02828139B" class="sect4">Downloading Price Lists in Batches</h4>
+                  <div>
+                     <p>If you have a large price list, downloading it by using <span class="bold">loadpricelist</span> can require more than the available system memory. In this situation, you should configure <span class="bold">loadpricelist</span> to retrieve and write pricelists in batches. When configured this way, <span class="bold">loadpricelist</span> performs a step search and writes the results into multiple XML files based on the batch size you specify.
+                     </p>
+                     <p>You use the <span class="bold">infranet.batchsize</span> entry in the <span class="bold">loadpricelist</span> <span class="bold">Infranet.properties</span> file to configure the batch size. The batch size is expressed as the number of pricing objects per batch. For example, the following entry configures <span class="bold">loadpricelist</span> to retrieve and write pricing objects in batches of 500.
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">infranet.batchsize=500</span>
+</pre><p>When a batch size is configured, <span class="bold">loadpricelist</span> creates files based on the file name you specify in the command and on the type of pricing object, incrementing the name appropriately for each file created. For example, if the batch size is set to 500 and there are 1900 pricing objects in the database, then <span class="bold">loadpricelist</span> creates four XML files, the first three with 500 pricing objects and one with the remaining 400 objects. 
+                     </p>
+                     <p>When retrieving pricing objects in batches, you cannot choose which type of pricing object to retrieve; for example, only products, or only discounts. The -P, -D, -S, -s, and -t parameters are ignored.</p>
+                     <p>In this scenario, this command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist -rf MyPriceList</span>
+</pre><p>results in the following four files being created (along with others for the other pricing objects in the database):</p>
+                     <p><span class="bold">MyPriceList_product_1.xml </span></p>
+                     <p><span class="bold">MyPriceList_product_2.xml </span></p>
+                     <p><span class="bold">MyPriceList_product_3.xml </span></p>
+                     <p><span class="bold">MyPriceList_product_4.xml </span></p>
+                     <p>File naming follows the same pattern for all object types. For example, file names for <span class="bold">/discount </span>objects would start with <span class="bold">MyPriceList_discount_1.xml</span> and increment from there. 
+                     </p>
+                     <p>The <span class="bold">batchsize</span> entry is not included in the <span class="bold">loadpricelist</span> file by default. To set the batch size:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Open the <span class="bold">Infranet.properties</span> file for <span class="bold">loadpricelist</span> in a text editor.
+                           </p>
+                           <p>The default <span class="bold">Infranet.properties</span> file is in the <span class="bold">\common </span>directory, but may be located in the local directory with the <span class="bold">loadpricelist </span>utility<span class="bold">.</span></p>
+                        </li>
+                        <li>
+                           <p>Add the <span class="bold">batchsize</span> entry to the file using the following syntax:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">infranet.batchsize=</span><span class="italic">batch_size</span>
+</pre><p>where <span class="italic">batch_size</span> represents the number of pricing objects to include in each batch.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMPI478"></a><a id="BRMPI478"></a><div class="sect2"><a id="GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93" name="GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93"></a><h3 id="BRMPI-GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93" class="sect3">Loading a Price List into the Database with the XML Pricing Interface</h3>
+               <div>
+                  <p>After your price list is complete, you load it into the BRM database. The XML Pricing Interface automatically converts the XML price list into flist format when it is loaded into the database.</p>
+                  <div class="infoboxnote" id="GUID-5A86AA31-2FD9-4432-BE9A-5AB40C283A93__GUID-EDA54655-778B-4E51-BB5C-E7B9926B21E1">
+                     <p class="notep1">Note:</p>
+                     <p>The price list file must be in the same directory as the <span class="bold">price_list.xsd</span> file. If they are not in the same directory, edit the <span class="bold">noNamespaceSchemaLocation</span> entry in the price list file to include the full path to <span class="bold">price_list.xsd</span>. By default, <span class="bold">price_list.xsd</span> is in the <span class="italic">BRM_Home</span><span class="bold">\PricingCenter</span> directory. For example, if the XSD file is located in <span class="bold">C:\pricelists</span>, change the entry to: <span class="bold">xsi:noNamespaceSchemaLocation="C:\pricelists\price_list.xsd"</span></p>
+                  </div>
+                  <p>To load a price list:</p>
+                  <ol>
+                     <li>
+                        <p>Ensure that the XML price list file is complete and follows the guidelines specified in the XSD file. </p>
+                     </li>
+                     <li>
+                        <p>Ensure that the <span class="bold">Infranet.properties</span> file in your CLASSPATH has the correct login information for the BRM database you want to connect to.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Commit the price list XML file to the BRM database.</p>
+                        <p><span class="bold">Interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>
+<span class="bold">read</span> <span class="italic">PriceListFile</span>
+<span class="bold">commit</span>
+</pre><p>where <span class="italic">PriceListFile</span> specifies the name and location of the file to load into the database.
+                        </p>
+                        <p><span class="bold">Non-interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>[-<span class="bold">f</span>] <span class="bold">-c</span> <span class="italic">PriceListFile</span>
+</pre><p>where:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">f</span> specifies to run the command without prompting for a confirmation.
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="italic">PriceListFile</span> specifies the name and location of the file to load into the database.
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMPI479"></a><a id="BRMPI479"></a><div class="sect2"><a id="GUID-F6FE2BE4-BB2C-4457-B214-C33BC7C642CF" name="GUID-F6FE2BE4-BB2C-4457-B214-C33BC7C642CF"></a><h3 id="BRMPI-GUID-F6FE2BE4-BB2C-4457-B214-C33BC7C642CF" class="sect3">Purging Price Lists from the BRM Database</h3>
+               <div>
+                  <p>You can purge the following from the BRM database: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>All price list objects. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-1641FF92-8090-405B-8485-85D450D23F6F">Purging the Entire Price List from the BRM Database</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>A subset of the price list, based on the object type. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-781F8CA6-6089-4C8F-9FC6-FA4038F5CF75">Deleting a Subset of the Price List from the BRM Database</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>A specific price list object. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-C8D03654-FF2D-451D-9264-8C895DC09A16">Deleting Pricing Objects from the BRM Database</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>All dependency or transition objects. See <span class="q">"<a href="using-xml-pricing-interface-create-price-list1.html#GUID-59F66348-8F51-44E5-808F-F8FACA04D45A">Purging Dependency or Transition Objects from the BRM Database</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMPI480"></a><a id="BRMPI480"></a><div class="sect3"><a id="GUID-1641FF92-8090-405B-8485-85D450D23F6F" name="GUID-1641FF92-8090-405B-8485-85D450D23F6F"></a><h4 id="BRMPI-GUID-1641FF92-8090-405B-8485-85D450D23F6F" class="sect4">Purging the Entire Price List from the BRM Database</h4>
+                  <div>
+                     <p>To purge the entire price list from the database:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that the <span class="bold">Infranet.properties</span> file has the correct login information for the BRM database.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Purge the price list from the BRM database:</p>
+                           <p><span class="bold">Interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>
+<span class="bold">purge</span>
+</pre><p><span class="bold">Non-interactive mode</span></p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span> [<span class="bold">-f</span>] <span class="bold">-p</span>
+</pre><p>where <span class="bold">f</span> specifies to run the command without prompting for a
+                    confirmation.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPI481"></a><a id="BRMPI481"></a><div class="sect3"><a id="GUID-781F8CA6-6089-4C8F-9FC6-FA4038F5CF75" name="GUID-781F8CA6-6089-4C8F-9FC6-FA4038F5CF75"></a><h4 id="BRMPI-GUID-781F8CA6-6089-4C8F-9FC6-FA4038F5CF75" class="sect4">Deleting a Subset of the Price List from the BRM Database</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-781F8CA6-6089-4C8F-9FC6-FA4038F5CF75__GUID-2B6B2C5C-A4AE-4366-A18E-AE00E14E67B6">
+                        <p class="notep1">Note:</p>
+                        <p>To delete a subset of price list data from the BRM database, you must use interactive mode.</p>
+                     </div>
+                     <p>To delete a subset of the price list:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that the <span class="bold">Infranet.properties</span> file has the correct login information for the BRM database.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start <span class="bold">loadpricelist</span> in interactive mode and read <span class="italic">PriceListFile</span> into internal memory. 
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>
+<span class="bold">read</span> <span class="italic">PriceListFile</span>
+</pre></li>
+                        <li>
+                           <p>Specify the pricing data to delete:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">delete</span>&nbsp;[<span class="bold">planlist</span>[<span class="bold">new|addon</span>] <span class="bold">|</span> <span class="bold">plan</span> <span class="bold">|</span> <span class="bold">bestpricing</span> <span class="bold">|</span> <span class="bold">deal</span> <span class="bold">| product | discount | sponsorship</span>]
+</pre><p>where:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p><span class="bold">planlist</span> [<span class="bold">new|addon</span>] specifies to delete the plan list information from the BRM database. You can optionally specify to delete only the <span class="bold">new</span> plan lists or the <span class="bold">addon</span> plan lists.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">plan</span> specifies to delete only the <span class="bold">/bestpricing</span> objects from the BRM database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">deal</span> specifies to delete only the <span class="bold">/deal</span> objects from the BRM database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">product</span> specifies to delete only the <span class="bold">/product</span> objects from the BRM database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">discount</span> specifies to delete only the <span class="bold">/discount</span> objects from the BRM database.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p><span class="bold">sponsorship</span> specifies to delete only the <span class="bold">/sponsorship</span> objects from the BRM database.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPI482"></a><a id="BRMPI482"></a><div class="sect3"><a id="GUID-C8D03654-FF2D-451D-9264-8C895DC09A16" name="GUID-C8D03654-FF2D-451D-9264-8C895DC09A16"></a><h4 id="BRMPI-GUID-C8D03654-FF2D-451D-9264-8C895DC09A16" class="sect4">Deleting Pricing Objects from the BRM Database</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-C8D03654-FF2D-451D-9264-8C895DC09A16__GUID-8B8B1E02-15B9-4AE3-BC8C-DAAA8E62A377">
+                        <p class="notep1">Note:</p>
+                        <p>To delete individual pricing objects from the BRM database, you must use interactive mode.</p>
+                     </div>
+                     <p>To delete pricing objects:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that the <span class="bold">Infranet.properties</span> file has the correct login information for the BRM database.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Start <span class="bold">loadpricelist</span> in interactive mode and read <span class="italic">PriceListFile</span> into internal memory. 
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist </span>
+<span class="bold">read</span> <span class="italic">PriceListFile</span>
+</pre></li>
+                        <li>
+                           <p>Specify the pricing object to delete.</p><pre class="oac_no_warn" dir="ltr"><span class="bold">delete </span><span class="italic">PriceObject</span>
+</pre><p>where <span class="italic">PriceObject</span> specifies the pricing object to delete.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMPI483"></a><a id="BRMPI483"></a><div class="sect3"><a id="GUID-59F66348-8F51-44E5-808F-F8FACA04D45A" name="GUID-59F66348-8F51-44E5-808F-F8FACA04D45A"></a><h4 id="BRMPI-GUID-59F66348-8F51-44E5-808F-F8FACA04D45A" class="sect4">Purging Dependency or Transition Objects from the BRM Database</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-59F66348-8F51-44E5-808F-F8FACA04D45A__GUID-E9987878-7CA9-45FA-8C1C-C13B9895879E">
+                        <p class="notep1">Note:</p>
+                        <p>To delete only dependency or transition objects from the BRM database, you must use interactive mode.</p>
+                     </div>
+                     <p>To delete dependency or transition objects:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that the <span class="bold">Infranet.properties</span> file has the correct login information for the BRM database.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Specify the objects to delete.</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>To delete only the dependency objects, enter:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span>
+<span class="bold">delete dependency</span>
+</pre></li>
+                              <li>
+                                 <p>To delete only the transition objects, enter:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">loadpricelist</span>
+<span class="bold">delete transition</span></pre></li>
+                           </ul>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

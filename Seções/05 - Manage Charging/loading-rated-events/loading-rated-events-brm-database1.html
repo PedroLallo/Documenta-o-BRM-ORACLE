@@ -1,0 +1,440 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="About Loading Rated Events into the BRM Database">
+      <meta name="abstract" content="Learn about loading rated events into the Oracle Communications Billing and Revenue Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE Loader).">
+      <meta name="description" content="Learn about loading rated events into the Oracle Communications Billing and Revenue Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE Loader).">
+      <meta name="DC.Publisher" content="May2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-E4FBC31E-297E-456E-9100-2C7FDB1535C1">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about loading rated events into the Oracle Communications Billing and Revenue Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE Loader).">
+      <meta name="description" content="Learn about loading rated events into the Oracle Communications Billing and Revenue Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE Loader).">
+      <title>About Loading Rated Events into the BRM Database</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Loading Rated Events ">
+      <meta property="og:description" content="Learn about loading rated events into the Oracle Communications Billing and Revenue Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE Loader).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Loading Rated Events">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="loading-rated-events.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-05-27T08:47:43-07:00">
+      <meta name="dcterms.title" content=" Loading Rated Events ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86206-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-rated-event-loader1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="LOADING-RATED-EVENTS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"About Loading Rated Events into the BRM Database","description":"Learn about loading rated events into the Oracle Communications Billing and Revenue Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE Loader).","datePublished":"2025-05-28 CST","dateModified":"2025-05-28 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-rated-event-loader1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-E4FBC31E-297E-456E-9100-2C7FDB1535C1" name="GUID-E4FBC31E-297E-456E-9100-2C7FDB1535C1"></a><a id="BRMRV392"></a><a id="BRMRV392"></a>
+         
+         <h2 id="BRMRV-GUID-E4FBC31E-297E-456E-9100-2C7FDB1535C1" class="sect2"><span class="enumeration_chapter">1 </span>About Loading Rated Events into the BRM Database
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn about loading rated events into the Oracle Communications Billing and Revenue
+        Management (BRM) database from Elastic Charging Engine (ECE) using Rated Event Loader (RE
+        Loader).</p>
+               <p>Topics in this chapter:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="loading-rated-events-brm-database1.html#GUID-08BD1E85-076D-4801-87FA-E3EC77443C5C">How Rated Events are Loaded Into the BRM Database</a></li>
+                  <li><a href="loading-rated-events-brm-database1.html#GUID-246E15AB-2AE8-45EA-928B-266DCE431A94">About Backing Up RE Loader Files</a></li>
+                  <li><a href="loading-rated-events-brm-database1.html#GUID-EE5C63A5-3CB6-432F-94A6-38674CC96C85">About Using RE Loader in a Multischema System</a></li>
+                  <li><a href="loading-rated-events-brm-database1.html#GUID-B131E23D-FDAB-4E6A-9A49-7AB9CC2FAAC8">About Configuring Rated Event Loading</a></li>
+               </ul>
+               <p>See also:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                  <li><a href="configuring-rated-event-loader-infranet-properties-file1.html#GUID-E6EF5245-00DA-4C9D-9F4A-C2E5F104BF12" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) Infranet.properties file.">Configuring the Rated Event Loader Infranet.properties File</a></li>
+               </ul>
+            </div><a id="BRMRV377"></a><a id="BRMRV668"></a><a id="BRMRV377"></a><a id="BRMRV668"></a><div class="props_rev_3"><a id="GUID-08BD1E85-076D-4801-87FA-E3EC77443C5C" name="GUID-08BD1E85-076D-4801-87FA-E3EC77443C5C"></a><h3 id="BRMRV-GUID-08BD1E85-076D-4801-87FA-E3EC77443C5C" class="sect3">How Rated Events are Loaded Into the BRM Database</h3>
+               <div>
+                  <p>The RE Loader can be used by both the Pipeline Manager and ECE to load rated
+            events into the BRM database. For information about using RE Loader with Pipeline
+            Manager, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/loading-rated-events&amp;id=BRMPI-GUID-0F3DE5D7-2C55-48C2-872E-68268ADF7A95" target="_blank">Loading Rated Events</a>"</span> in <span class="italic">Configuring
+                Pipeline Rating and Discounting</span>. There are different methods of loading the
+            records, depending on the event types, whether the records are coming from Pipeline
+            Manager or ECE, and your business needs.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-52C47433-0A62-407F-91CC-3ACB681EFF14" name="GUID-52C47433-0A62-407F-91CC-3ACB681EFF14"></a><h4 id="BRMRV-GUID-52C47433-0A62-407F-91CC-3ACB681EFF14" class="sect4">Methods of Transferring Rated
+        Events to BRM</h4>
+                  <div>
+                     <p>There are several methods of transferring rated events to BRM. The original
+            method is the most flexible, supporting all events from both ECE and Pipeline Manager.
+            There is also the Rated Event Manager (RE Manager), which has higher performance than
+            the original method and includes five different modes of operation, equating to five
+            different methods of transferring rated events to BRM. The RE Manager has a plug-in for
+            the Rated Event Formatter (RE Formatter) in ECE and a daemon in BRM. The RE Manager can
+            be used only for ECE (not for Pipeline Manager), and it can be used for all types of
+            events from ECE except for suspense management events.</p>
+                     <p>The following methods of transferring rated events are available:</p>
+                     <ul style="list-style-type: disc;" id="GUID-52C47433-0A62-407F-91CC-3ACB681EFF14__UL_QDB_K3H_CYB">
+                        <li><a href="loading-rated-events-brm-database1.html#GUID-9E2D740A-C45E-49CF-8ED5-8BDD0CE0ABE0">Original Method</a></li>
+                        <li><a href="loading-rated-events-brm-database1.html#GUID-14A3DFC0-BE76-4E1B-BA72-91D25671E249">DIRECT Mode</a></li>
+                        <li><a href="loading-rated-events-brm-database1.html#GUID-0D9EEE6B-6C54-4317-A5BA-D427381C5D3C">ZIP_DB Mode</a></li>
+                        <li><a href="loading-rated-events-brm-database1.html#GUID-3EA2950F-6520-430D-B1E8-C5794D967A02">ZIP_FILE Mode</a></li>
+                        <li><a href="loading-rated-events-brm-database1.html#GUID-46C70D32-161D-413E-8C78-5FE3B71ABC75">CDR Mode</a></li>
+                        <li><a href="loading-rated-events-brm-database1.html#GUID-1B8E92E2-D0D4-4868-BF50-322E91135ADC">Event Streaming Mode</a></li>
+                     </ul>
+                  </div>
+                  <div class="sect4"><a id="GUID-9E2D740A-C45E-49CF-8ED5-8BDD0CE0ABE0" name="GUID-9E2D740A-C45E-49CF-8ED5-8BDD0CE0ABE0"></a><h5 id="BRMRV-GUID-9E2D740A-C45E-49CF-8ED5-8BDD0CE0ABE0" class="sect5">Original Method</h5>
+                     <div>
+                        <p>The original method can be used for all types of rated events and files from
+            both ECE and Pipeline Manager. It transfers files to an intermediate file system where
+            BRM picks them up. For information about using RE Loader with Pipeline Manager, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/loading-rated-events&amp;id=BRMPI-GUID-0F3DE5D7-2C55-48C2-872E-68268ADF7A95" target="_blank">Loading Rated Events</a>"</span> in
+                <span class="italic">BRM Configuring Pipeline Rating and Discounting</span>. 
+                        </p>
+                        <p>The process when this method is used with ECE is: </p>
+                        <ol id="GUID-9E2D740A-C45E-49CF-8ED5-8BDD0CE0ABE0__OL_E2L_MGY_3TB">
+                           <li>In the ECE system, the Elastic Charging Server (ECS) publishes rated
+                events to an Oracle NoSQL database or Oracle Database. </li>
+                           <li>RE Formatter uses the BRM call detail record (CDR) plug-in to write the
+                rated events to a CDR file and send the file to a specified directory.</li>
+                           <li>Rated Event Loader (RE Loader) retrieves the CDR file from the
+                directory and loads the rated events into the BRM database. RE Formatter and RE
+                Loader can run on the same or different systems, as long as they can both access the
+                CDR file directory.</li>
+                        </ol>
+                        <p>The following chapters contain information that is relevant to using this
+            processing method:</p>
+                        <ul style="list-style-type: disc;" id="GUID-9E2D740A-C45E-49CF-8ED5-8BDD0CE0ABE0__UL_JYK_MM5_25B">
+                           <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                           <li><a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a></li>
+                           <li><a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a></li>
+                           <li><a href="configuring-rated-event-loader-infranet-properties-file1.html#GUID-E6EF5245-00DA-4C9D-9F4A-C2E5F104BF12" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) Infranet.properties file.">Configuring the Rated Event Loader Infranet.properties File</a></li>
+                           <li><a href="configuring-rated-event-loader-run-automatically.html#GUID-A466E706-1E2F-4619-AAB7-8AF843910B45" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) to run automatically using either Batch Controller or the RE Loader daemon.">Configuring Rated Event Loader to Run Automatically</a></li>
+                           <li><a href="customizing-rated-event-loader1.html#GUID-B00CC2BF-5AD4-47CB-A795-EBFD3C600836" title="Learn how to customize Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) to load events from the Pipeline Manager. This information applies only to the original processing method.">Customizing Rated Event Loader</a></li>
+                           <li><a href="troubleshooting-rated-event-loading1.html#GUID-107C4971-1659-4176-9C95-14CDCFD27A9A" title="Learn how to troubleshoot the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader).">Troubleshooting Rated Event Loading</a></li>
+                           <li><a href="improving-rated-event-loader-performance1.html#GUID-0BBD668E-C348-4803-A2FC-00279D919E98" title="Learn how to improve the performance of the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader).">Improving Rated Event Loader Performance</a></li>
+                           <li><a href="rated-event-loader-pin_rel-utility1.html#GUID-F4D3E4E0-ACAF-4E21-872E-E49FBB08AED6" title="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) pin_rel utility.">Rated Event Loader pin_rel Utility</a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-14A3DFC0-BE76-4E1B-BA72-91D25671E249" name="GUID-14A3DFC0-BE76-4E1B-BA72-91D25671E249"></a><h5 id="BRMRV-GUID-14A3DFC0-BE76-4E1B-BA72-91D25671E249" class="sect5">DIRECT Mode</h5>
+                     <div>
+                        <p>This mode loads the data directly from ECE into the regular tables in the BRM
+            database. This is the most direct method, but it uses more bandwidth than the ZIP_DB
+            option. The process when this mode is used is:</p>
+                        <ol id="GUID-14A3DFC0-BE76-4E1B-BA72-91D25671E249__OL_MGB_YV4_KTB">
+                           <li>In the ECE system, ECS publishes rated events to an Oracle NoSQL
+                database or Oracle Database. </li>
+                           <li>RE Formatter uses the ECE RE Manager Plug-in to write the rated events
+                to temporary CDR files. The RE Manager Loader inserts the CDRs directly into the BRM
+                database.</li>
+                           <li>The RE Manager Loader passes information to the RE Manager Updater,
+                which updates the balances in the BRM database.</li>
+                        </ol>
+                        <p>The following chapters contain information that is relevant to using this
+            processing method:</p>
+                        <ul style="list-style-type: disc;" id="GUID-14A3DFC0-BE76-4E1B-BA72-91D25671E249__UL_CZM_WN5_25B">
+                           <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                           <li><a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a></li>
+                           <li><a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a></li>
+                           <li><a href="configuring-rated-event-manager1.html#GUID-52451188-572B-404E-B178-54FE6E823A54" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Manager (RE Manager), including the Elastic Charging Engine (ECE) RE Manager plug-in for the Rated Event Formatter (RE Formatter) and the Rated Event Loader Manager (REL Manager) utility.">Configuring Rated Event Manager</a></li>
+                           <li><a href="rated-event-loader-manager-utility1.html#GUID-5611A579-7ABC-4279-8ABF-3D74D54727D7" title="Learn how to use the Rated Event Loader Manager (REL Manager) utility to control and get information about the rated events in the database.">Rated Event Loader Manager Utility</a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-0D9EEE6B-6C54-4317-A5BA-D427381C5D3C" name="GUID-0D9EEE6B-6C54-4317-A5BA-D427381C5D3C"></a><h5 id="BRMRV-GUID-0D9EEE6B-6C54-4317-A5BA-D427381C5D3C" class="sect5">ZIP_DB Mode</h5>
+                     <div>
+                        <p>This mode creates a ZIP file and stores it in the <span class="bold">/batch/rel</span> object
+            in the database, where a BRM process loads it into the regular tables. The process when
+            this mode is used is:
+                        </p>
+                        <ol id="GUID-0D9EEE6B-6C54-4317-A5BA-D427381C5D3C__OL_MSP_PX4_KTB">
+                           <li>In the ECE system, ECS publishes rated events to an Oracle NoSQL
+                database or Oracle Database. </li>
+                           <li>RE Formatter uses the ECE RE Manager Plug-in to write the rated events
+                to temporary CDR files. The RE Manager compresses the CDRs and inserts the ZIP file
+                directly into a new table in the BRM database.</li>
+                           <li>The RE Manager Zip Transfer Processor in BRM reads the ZIP file and
+                updates the RE Manager Loader and the RE Manager Updater.</li>
+                           <li>The RE Manager Loader inserts the records into the BRM Database, and
+                the RE Manager Updater updates the balances.</li>
+                        </ol>
+                        <p>The following chapters contain information that is relevant to using this
+            processing method:</p>
+                        <ul style="list-style-type: disc;" id="GUID-0D9EEE6B-6C54-4317-A5BA-D427381C5D3C__UL_OQM_FQ5_25B">
+                           <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                           <li><a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a></li>
+                           <li><a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a></li>
+                           <li><a href="configuring-rated-event-manager1.html#GUID-52451188-572B-404E-B178-54FE6E823A54" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Manager (RE Manager), including the Elastic Charging Engine (ECE) RE Manager plug-in for the Rated Event Formatter (RE Formatter) and the Rated Event Loader Manager (REL Manager) utility.">Configuring Rated Event Manager</a></li>
+                           <li><a href="troubleshooting-rated-event-loading1.html#GUID-107C4971-1659-4176-9C95-14CDCFD27A9A" title="Learn how to troubleshoot the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader).">Troubleshooting Rated Event Loading</a></li>
+                           <li><a href="rated-event-loader-manager-utility1.html#GUID-5611A579-7ABC-4279-8ABF-3D74D54727D7" title="Learn how to use the Rated Event Loader Manager (REL Manager) utility to control and get information about the rated events in the database.">Rated Event Loader Manager Utility</a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-3EA2950F-6520-430D-B1E8-C5794D967A02" name="GUID-3EA2950F-6520-430D-B1E8-C5794D967A02"></a><h5 id="BRMRV-GUID-3EA2950F-6520-430D-B1E8-C5794D967A02" class="sect5">ZIP_FILE Mode</h5>
+                     <div>
+                        <p>This mode compresses the CDRs in a transaction into a single file before
+            transferring it to an intermediate file system, where BRM picks it up. The process when
+            this mode is used is:</p>
+                        <ol id="GUID-3EA2950F-6520-430D-B1E8-C5794D967A02__OL_HDR_VY4_KTB">
+                           <li>In the ECE system, ECS publishes rated events to an Oracle NoSQL
+                database or Oracle Database. </li>
+                           <li>RE Formatter uses the ECE RE Manager Plug-in to write the rated events
+                to temporary CDR files. The RE Manager compresses the CDRs and creates the ZIP file
+                on the specified file system.</li>
+                           <li>The RE Manager Directory Processor in BRM reads the ZIP file and updates
+                the RE Manager Loader and the RE Manager Updater.</li>
+                           <li>The RE Manager Loader inserts the records into the BRM Database and the
+                RE Manager Updater updates the balances.</li>
+                        </ol>
+                        <p>The following chapters contain information that is relevant to using this
+            processing method:</p>
+                        <ul style="list-style-type: disc;" id="GUID-3EA2950F-6520-430D-B1E8-C5794D967A02__UL_EWX_FQ5_25B">
+                           <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                           <li><a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a></li>
+                           <li><a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a></li>
+                           <li><a href="configuring-rated-event-manager1.html#GUID-52451188-572B-404E-B178-54FE6E823A54" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Manager (RE Manager), including the Elastic Charging Engine (ECE) RE Manager plug-in for the Rated Event Formatter (RE Formatter) and the Rated Event Loader Manager (REL Manager) utility.">Configuring Rated Event Manager</a></li>
+                           <li><a href="troubleshooting-rated-event-loading1.html#GUID-107C4971-1659-4176-9C95-14CDCFD27A9A" title="Learn how to troubleshoot the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader).">Troubleshooting Rated Event Loading</a></li>
+                           <li><a href="rated-event-loader-manager-utility1.html#GUID-5611A579-7ABC-4279-8ABF-3D74D54727D7" title="Learn how to use the Rated Event Loader Manager (REL Manager) utility to control and get information about the rated events in the database.">Rated Event Loader Manager Utility</a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-46C70D32-161D-413E-8C78-5FE3B71ABC75" name="GUID-46C70D32-161D-413E-8C78-5FE3B71ABC75"></a><h5 id="BRMRV-GUID-46C70D32-161D-413E-8C78-5FE3B71ABC75" class="sect5">CDR Mode</h5>
+                     <div>
+                        <p>This mode is similar to the original method. It transfers individual files
+            to an intermediate file system, where they are picked up by BRM. You might choose this
+            method if you wanted to read or perform some action on the files before they were picked
+            up by BRM. The process when this mode is used is:</p>
+                        <ol id="GUID-46C70D32-161D-413E-8C78-5FE3B71ABC75__OL_DL5_11P_KTB">
+                           <li>In the ECE system, ECS publishes rated events to an Oracle NoSQL
+                database or Oracle Database. </li>
+                           <li>RE Formatter uses the ECE RE Manager Plug-in to write the rated events
+                to temporary CDR files. RE Manager in CDR Mode writes the rated events to CDR files
+                and creates the files in a specified directory.</li>
+                           <li>The RE Manager Directory Processor in BRM reads the CDR files and
+                updates the RE Manager Loader and the RE Manager Updater.</li>
+                           <li>The RE Manager Loader inserts the records into the BRM Database and the
+                RE Manager Updater updates the balances.</li>
+                        </ol>
+                        <p>The following chapters contain information that is relevant to using this
+            processing method:</p>
+                        <ul style="list-style-type: disc;" id="GUID-46C70D32-161D-413E-8C78-5FE3B71ABC75__UL_JK3_GQ5_25B">
+                           <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                           <li><a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a></li>
+                           <li><a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a></li>
+                           <li><a href="configuring-rated-event-manager1.html#GUID-52451188-572B-404E-B178-54FE6E823A54" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Manager (RE Manager), including the Elastic Charging Engine (ECE) RE Manager plug-in for the Rated Event Formatter (RE Formatter) and the Rated Event Loader Manager (REL Manager) utility.">Configuring Rated Event Manager</a></li>
+                           <li><a href="rated-event-loader-manager-utility1.html#GUID-5611A579-7ABC-4279-8ABF-3D74D54727D7" title="Learn how to use the Rated Event Loader Manager (REL Manager) utility to control and get information about the rated events in the database.">Rated Event Loader Manager Utility</a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-1B8E92E2-D0D4-4868-BF50-322E91135ADC" name="GUID-1B8E92E2-D0D4-4868-BF50-322E91135ADC"></a><h5 id="BRMRV-GUID-1B8E92E2-D0D4-4868-BF50-322E91135ADC" class="sect5">Event Streaming Mode</h5>
+                     <div>
+                        <p>This mode streams events to and from a Kafka topic. The process when this
+            mode is used is:</p>
+                        <ol id="GUID-1B8E92E2-D0D4-4868-BF50-322E91135ADC__OL_R3K_R23_JXB">
+                           <li>In the ECE system, RE Formatter publishes rated events to one or more
+                Kafka topics. These topics can be subscribed to from external systems, such as
+                analytics and reporting systems.</li>
+                           <li>The RE Manager Stream Processor in BRM reads the messages from the Kafka
+                stream and updates the RE Manager Loader and the RE Manager Updater.</li>
+                           <li>The RE Manager Loader inserts the records into the BRM Database and the
+                RE Manager Updater updates the balances.</li>
+                        </ol>
+                        <p>The following chapters contain information that is relevant to using this
+            processing method:</p>
+                        <ul style="list-style-type: disc;" id="GUID-1B8E92E2-D0D4-4868-BF50-322E91135ADC__UL_S3K_R23_JXB">
+                           <li><a href="installing-rated-event-loader1.html#GUID-84132FE7-C55F-4E8C-9F33-30152D55B210" title="Learn how to install the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) software, which includes the Rated Event Manager (RE Manager) software.">Installing Rated Event Loader</a></li>
+                           <li><a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a></li>
+                           <li><a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a></li>
+                           <li><a href="configuring-rated-event-manager1.html#GUID-52451188-572B-404E-B178-54FE6E823A54" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Manager (RE Manager), including the Elastic Charging Engine (ECE) RE Manager plug-in for the Rated Event Formatter (RE Formatter) and the Rated Event Loader Manager (REL Manager) utility.">Configuring Rated Event Manager</a></li>
+                           <li><a href="rated-event-loader-manager-utility1.html#GUID-5611A579-7ABC-4279-8ABF-3D74D54727D7" title="Learn how to use the Rated Event Loader Manager (REL Manager) utility to control and get information about the rated events in the database.">Rated Event Loader Manager Utility</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-2F04FBE0-EAC9-477F-92C6-BFDD31B18CBC" name="GUID-2F04FBE0-EAC9-477F-92C6-BFDD31B18CBC"></a><h4 id="BRMRV-GUID-2F04FBE0-EAC9-477F-92C6-BFDD31B18CBC" class="sect4">Rated Event Loading</h4>
+                  <div>
+                     <p>RE Manager Loader and RE Loader load rated events directly into the BRM
+            database, bypassing the Connection Manager (CM) and Data Manager (DM). RE Loader then
+            updates account balances, billing items, and journals in the BRM database. </p>
+                     <p>RE Loader uses a partitioned database and inserts pre-rated events into
+            separate partitions allocated for delayed events. The events are called "delayed"
+            because they are rated before they are loaded, and there is a delay between the two
+            actions. </p>
+                     <div class="infoboxnote" id="GUID-2F04FBE0-EAC9-477F-92C6-BFDD31B18CBC__GUID-735A332C-97E2-45BD-A397-99F2BD35BBA8">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>You <span class="italic">must</span> partition your database when loading pre-rated events.
+                See <a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/loading-rated-events&amp;id=BRMSA932" target="_blank">"Partitioning Database Tables"</a> in <span class="italic">BRM System Administrator's
+                    Guide</span>.
+                        </p>
+                        
+                     </div>
+                     <p>By default, RE Loader loads the events shown in <a href="loading-rated-events-brm-database1.html#GUID-2F04FBE0-EAC9-477F-92C6-BFDD31B18CBC__CIHIIDFB" title="Specifies the service and event types that RE Loader loads by default.">Table 1-1</a>. However, you can configure RE Loader to load custom events. See <span class="q">"<a href="customizing-rated-event-loader1.html#GUID-EF51BD96-1895-4DFB-8A37-733292B7D0A5">Adding New Types of Events for RE Loader to Load</a>"</span>.
+                     </p>
+                     <div class="tblformal" id="GUID-2F04FBE0-EAC9-477F-92C6-BFDD31B18CBC__CIHIIDFB">
+                        <p class="titleintable">Table 1-1 Services and Events Loaded by
+                Default</p>
+                        <table cellpadding="4" cellspacing="0" class="Formal" title="Services and Events Loaded by&#xA;                Default" summary="Specifies the service and event types that RE Loader loads by&#xA;                default." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="55%" id="d1085e574">
+                            Service
+                        </th>
+                                 <th align="left" valign="bottom" width="45%" id="d1085e579">
+                            Event
+                        </th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="55%" id="d1085e586" headers="d1085e574 ">
+                                    
+                                    <p>GPRS (General Packet Radio Service)</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d1085e586 d1085e579 ">
+                                    
+                                    <p><span class="bold">/event/delayed/session/gprs</span></p>
+                                    
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="55%" id="d1085e598" headers="d1085e574 ">
+                                    
+                                    <p>GSM (Global System for Mobile Communication)</p>
+                                    
+                                 </td>
+                                 <td align="left" valign="top" width="45%" headers="d1085e598 d1085e579 ">
+                                    
+                                    <p><span class="bold">/event/delayed/session/telco/gsm</span></p>
+                                    
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div><a id="BRMRV395"></a><a id="BRMRV395"></a><div class="sect3"><a id="GUID-307A5680-5C75-4B44-BE3A-B2044E6EB14A" name="GUID-307A5680-5C75-4B44-BE3A-B2044E6EB14A"></a><h4 id="BRMRV-GUID-307A5680-5C75-4B44-BE3A-B2044E6EB14A" class="sect4">About Running RE Loader</h4>
+                  <div>
+                     <p>You can run RE Loader in the following ways:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>By using Batch Controller (see <span class="q">"<a href="configuring-rated-event-loader-run-automatically.html#GUID-11FF3494-2B10-4F6E-9F7B-BA711FBEC1C9">Configuring RE Loader to Run Automatically by Using Batch Controller</a>"</span>). Batch Controller detects when a file is present in the RE Formatter
+                    output directory and starts the RE Loader batch handler. RE Loader batch handler
+                    starts the RE Loader utility (<span class="bold">pin_rel</span>) to load the events. RE Loader
+                    batch handler moves the original file to an archive directory if the records are
+                    successfully loaded or to a reject directory if the records are not successfully
+                    loaded.
+                           </p>
+                        </li>
+                        <li>
+                           <p>By using the RE Loader daemon (see <span class="q">"<a href="configuring-rated-event-loader-run-automatically.html#GUID-D7F25094-69E4-4367-8319-ED6BB3C7CB72">Configuring RE Loader to Run Automatically by Using the RE Loader Daemon</a>"</span>). The RE Loader daemon detects when CDR files arrive in the input
+                    directory, and then processes them. The RE Loader daemon moves the original file
+                    to an archive directory if the records are successfully loaded or to a reject
+                    directory if the records are not successfully loaded. 
+                           </p>
+                        </li>
+                     </ul>
+                     <p>If your CDR files are small, Oracle recommends loading events by using the RE Loader
+            daemon. You should compare the two methods by running them both in a test system.</p>
+                     <p>You can also run RE Loader manually, by running the <span class="bold">pin_rel</span> utility. See <span class="q">"<a href="rated-event-loader-pin_rel-utility1.html#GUID-F4D3E4E0-ACAF-4E21-872E-E49FBB08AED6" title="Learn how to use the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) pin_rel utility.">Rated Event Loader pin_rel Utility</a>"</span>.
+                     </p>
+                     <p>If any errors occur during event loading, all events loaded in that session are
+                                                  deleted from the database. After events are
+                                                  successfully loaded, if any errors occur during
+                                                  the update procedure, you can correct the errors
+                                                  and then update the relevant events by rerunning
+                                                  the RE Loader utility. The utility detects that
+                                                  the events are loaded correctly and performs only
+                                                  the update procedure. See <span class="q">"<a href="troubleshooting-rated-event-loading1.html#GUID-107C4971-1659-4176-9C95-14CDCFD27A9A" title="Learn how to troubleshoot the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader).">Troubleshooting Rated Event Loading</a>"</span>.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMRV400"></a><a id="BRMRV400"></a><div class="sect2"><a id="GUID-246E15AB-2AE8-45EA-928B-266DCE431A94" name="GUID-246E15AB-2AE8-45EA-928B-266DCE431A94"></a><h3 id="BRMRV-GUID-246E15AB-2AE8-45EA-928B-266DCE431A94" class="sect3">About Backing Up RE Loader Files</h3>
+               <div>
+                  <p>By default, RE Loader skips redo generation when loading files into the BRM database. This optimizes loading performance, but it can cause you to lose data if your system shuts down ungracefully.</p>
+                  <p>To prevent data loss when your system shuts down:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Make full backups of the BRM database on a regular basis.</p>
+                     </li>
+                     <li>
+                        <p>Archive all successfully loaded files until you make a full database backup.</p>
+                     </li>
+                  </ul>
+                  <p>You can re-enable redo generation, at the cost of loading performance, by modifying the RE Loader control files. See <span class="q">"<a href="configuring-brm-server-components-rated-event-loading1.html#GUID-3A325778-2E0E-42BF-B5AA-538F3436CE04">Configuring Whether to Perform Redo Generation</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMRV402"></a><a id="BRMRV402"></a><div class="props_rev_3"><a id="GUID-EE5C63A5-3CB6-432F-94A6-38674CC96C85" name="GUID-EE5C63A5-3CB6-432F-94A6-38674CC96C85"></a><h3 id="BRMRV-GUID-EE5C63A5-3CB6-432F-94A6-38674CC96C85" class="sect3">About Using RE Loader in a Multischema System</h3>
+               <div>
+                  <p>If you use a multischema system, you must set up the following for each BRM database schema in your system:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>RE Loader instance. Each instance of RE Loader must also have its own set of RE Loader processing directories.</p>
+                     </li>
+                     <li>
+                        <p>(Running RE Loader automatically only) An instance of Batch Controller and the RE Loader batch handler. </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMRV669"></a><a id="BRMRV669"></a><div class="props_rev_3"><a id="GUID-B131E23D-FDAB-4E6A-9A49-7AB9CC2FAAC8" name="GUID-B131E23D-FDAB-4E6A-9A49-7AB9CC2FAAC8"></a><h3 id="BRMRV-GUID-B131E23D-FDAB-4E6A-9A49-7AB9CC2FAAC8" class="sect3">About Configuring Rated Event Loading</h3>
+               <div>
+                  <p>To retrieve and load rated events:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Configure the ECE Rated Event Formatter component. See <span class="q">"<a href="configuring-rated-event-output-ece1.html#GUID-FBC399A9-CEE6-4D38-988B-9D57D137B226" title="Learn how to configure Oracle Communications Billing and Revenue Management (BRM) Elastic Charging Engine (ECE) for the Rated Event Loader (RE Loader) and Rated Event Formatter (RE Formatter) to process events.">Configuring Rated Event Output from ECE</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure BRM system components to enable proper loading of rated events. For example, to use RE Loader, you must disable invoice event caching. See <span class="q">"<a href="configuring-brm-server-components-rated-event-loading1.html#GUID-B9FCE61C-9FA0-4B6B-9EE6-B6585ED01F33" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) server components to use Rated Event Loader (RE Loader) to load events.">Configuring BRM Server Components for Rated Event Loading</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure the RE Formatter BRM CDR plug-in to transfer events from ECE to RE Loader. See <span class="q">"<a href="configuring-rated-event-output-ece1.html#GUID-BB76B858-5999-43C0-9D2E-96FB461DA54C">Configuring RE Formatter Output</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure the RE Loader <span class="bold">Infranet.properties</span> file. See <span class="q">"<a href="configuring-rated-event-loader-infranet-properties-file1.html#GUID-E6EF5245-00DA-4C9D-9F4A-C2E5F104BF12" title="Learn how to configure the Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) Infranet.properties file.">Configuring the Rated Event Loader Infranet.properties File</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Configure RE Loader to load events automatically. See <span class="q">"<a href="configuring-rated-event-loader-run-automatically.html#GUID-A466E706-1E2F-4619-AAB7-8AF843910B45" title="Learn how to set up Oracle Communications Billing and Revenue Management (BRM) Rated Event Loader (RE Loader) to run automatically using either Batch Controller or the RE Loader daemon.">Configuring Rated Event Loader to Run Automatically</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

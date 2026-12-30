@@ -1,0 +1,1499 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Installing BRM Thick Clients">
+      <meta name="abstract" content="Learn how to install applications that provide graphical user interfaces to the data in the Oracle Communications Billing and Revenue Management (BRM) database.">
+      <meta name="description" content="Learn how to install applications that provide graphical user interfaces to the data in the Oracle Communications Billing and Revenue Management (BRM) database.">
+      <meta name="DC.Publisher" content="September2025">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-35E10313-F281-4127-B215-447B5ACA7DFF">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to install applications that provide graphical user interfaces to the data in the Oracle Communications Billing and Revenue Management (BRM) database.">
+      <meta name="description" content="Learn how to install applications that provide graphical user interfaces to the data in the Oracle Communications Billing and Revenue Management (BRM) database.">
+      <title>Installing BRM Thick Clients</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Installation Guide">
+      <meta property="og:description" content="Learn how to install applications that provide graphical user interfaces to the data in the Oracle Communications Billing and Revenue Management (BRM) database.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Installation Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="installation-guide.pdf" title="PDF File" type="application/pdf">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2025-09-30T08:42:28-07:00">
+      <meta name="dcterms.title" content="Installation Guide">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2025">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86238-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="installing-multischema-system1.html" title="Previous" type="text/html">
+      <link rel="next" href="installing-pipeline-configuration-center1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMIG">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Installing BRM Thick Clients","description":"Learn how to install applications that provide graphical user interfaces to the data in the Oracle Communications Billing and Revenue Management (BRM) database.","datePublished":"2025-09-30 CST","dateModified":"2025-09-30 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="installing-multischema-system1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="installing-pipeline-configuration-center1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-35E10313-F281-4127-B215-447B5ACA7DFF" name="GUID-35E10313-F281-4127-B215-447B5ACA7DFF"></a><a id="BRMIG359"></a><a id="BRMIG359"></a>
+         
+         <h2 id="BRMIG-GUID-35E10313-F281-4127-B215-447B5ACA7DFF" class="sect2"><span class="enumeration_chapter">8 </span>Installing BRM Thick Clients
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to install applications that provide graphical user interfaces
+        to the data in the Oracle Communications Billing and Revenue Management (BRM)
+        database.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-35E10313-F281-4127-B215-447B5ACA7DFF__UL_U3B_2PZ_NNB">
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-204FA015-1545-445C-9DC9-BC5F65E3FE71">About Installing BRM Clients</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03">About BRM Client Package</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-B6F22616-63A7-4BDF-9945-113AFC5B5E60">Installing Self-Care Manager</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA">Installing Customer Center</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-297378DE-1DF8-45B6-ACE7-FC767AEBE1EF">Installing Pricing Center</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-4129B882-1003-41D0-8B8D-C9648C692A76">Installing Suspense Management Center</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-7906DB52-F356-487F-9E39-876B827943FA">Downloading the BRM Client Software</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9">Installing BRM Clients in GUI Mode</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-4CE6FB3C-AE05-41B6-BE74-F95D1D67E9CA">Installing BRM Clients in Silent Mode</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-7846D28C-E89F-43EC-BED4-8CE54A7757B1">Configuring the Localization SDK on Windows</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-A08D9796-761F-406D-8D44-84E1D54436EE">Granting Administrative Privileges to Pricing Center Users</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-E34E267D-6CAB-4620-9C23-E42439F8C2F1">Starting a BRM Client Application on Linux</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-82E76A6F-FD4D-4AC9-A8CB-D9431BECFC96">Starting a BRM Client Application on Windows</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-59408CA6-5C56-441F-91D9-23B4FC6A1B4F">Starting a BRM Client Application from Java Web Start</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-A94870B0-E29F-45AC-BD2B-A32E0573B0CF">Problems Installing BRM Client Applications</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="installing-brm-thick-clients1.html#GUID-439102A9-56DE-4FFB-9A7A-CB9BB156D447">What's Next?</a></p>
+                     
+                  </li>
+               </ul>
+               <div class="infoboxnote" id="GUID-35E10313-F281-4127-B215-447B5ACA7DFF__GUID-F8844986-2C11-428D-80B1-922636883159">
+                  <p class="notep1">Note:</p>
+                  
+                  <ul style="list-style-type: disc;" id="GUID-35E10313-F281-4127-B215-447B5ACA7DFF__UL_EBW_3QZ_NNB">
+                     <li>
+                        
+                        <p>Before installing BRM thick clients, you must first install BRM.
+                        See <span class="q">"<a href="installing-brm2.html#GUID-C1490DB0-156A-4A0C-AB09-91D9B9F51143" title="Learn about installing the Oracle Communications Billing and Revenue Management (BRM) software on Linux.">Installing BRM</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Localized versions of BRM thick clients are supported by BRM.
+                        The following languages are supported: French, Italian, Spanish, Japanese,
+                        Korean, Chinese Simplified, Chinese Traditional, Russian, and Portuguese
+                        Brazilian.</p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMIG97495"></a><a id="BRMIG97495"></a><div class="props_rev_3"><a id="GUID-204FA015-1545-445C-9DC9-BC5F65E3FE71" name="GUID-204FA015-1545-445C-9DC9-BC5F65E3FE71"></a><h3 id="BRMIG-GUID-204FA015-1545-445C-9DC9-BC5F65E3FE71" class="sect3">About Installing BRM Clients</h3>
+               <div>
+                  <p>You can install the BRM clients in GUI mode or in silent mode. Installing the BRM
+            clients in silent mode lets you perform a noninteractive installation of BRM. You can
+            use silent mode to install the clients quickly.</p>
+                  <p>BRM clients installation must be performed by a user who has permissions to write to the <span class="bold">oraInventory</span> directory.
+                  </p>
+                  <p>For installation instructions, see the following sections:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><a href="installing-brm-thick-clients1.html#GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9">Installing BRM Clients in GUI Mode</a></p>
+                     </li>
+                     <li>
+                        <p><a href="installing-brm-thick-clients1.html#GUID-4CE6FB3C-AE05-41B6-BE74-F95D1D67E9CA">Installing BRM Clients in Silent Mode</a></p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMIG97496"></a><a id="BRMIG97496"></a><div class="props_rev_3"><a id="GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03" name="GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03"></a><h3 id="BRMIG-GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03" class="sect3">About BRM Client Package</h3>
+               <div>
+                  <p>The BRM Install Package includes the BRM server and BRM client packages. The BRM client package includes all the BRM client applications. You can use the Installer to install one or more of the following individual BRM client applications:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Revenue Assurance Center</p>
+                     </li>
+                     <li>
+                        <p>Developer Center</p>
+                     </li>
+                     <li>
+                        <p>Customer Center (including GSM Manager: Customer Center Extension)</p>
+                        <p>GSM Manager: Customer Center Extension enables support for assigning SIM cards and telephone numbers in Customer Center. See the discussion about setting up GSM services in Customer Center Help.</p>
+                        <div class="infoboxnote" id="GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03__GUID-9922402D-EB07-4831-AB57-BC5DB2688161">
+                           <p class="notep1">Note:</p>You must install the GSM Manager Customer Center Extension on a system on which Customer Center is installed.
+                        </div>
+                     </li>
+                     <li>
+                        <p>Customer Center SDK</p>
+                        <p>You can use JBuilder (for example, Borland JBuilder) for various tasks such as creating WAR files for Self-Care Manager and custom pages for Customer Center.</p>
+                     </li>
+                     <li>
+                        <p>Collection Center</p>
+                     </li>
+                     <li>
+                        <p>Collections Configuration Center</p>
+                     </li>
+                     <li>
+                        <p>IP Address Administration Center</p>
+                     </li>
+                     <li>
+                        <p>Number Administration Center</p>
+                     </li>
+                     <li>
+                        <p>Permissioning Center</p>
+                     </li>
+                     <li>
+                        <p>Payment Center</p>
+                     </li>
+                     <li>
+                        <p>Pricing Center</p>
+                        <div class="infoboxnote" id="GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03__GUID-D1A9B965-3F9E-4E42-BCDC-100397A4CE22">
+                           <p class="notep1">Note:</p>When you install Pricing Center, you automatically install the Resource Editor and the Zone Mapper.
+                        </div>
+                     </li>
+                     <li>
+                        <p>Self-Care Manager</p>
+                     </li>
+                     <li>
+                        <p>SIM Administration Center</p>
+                     </li>
+                     <li>
+                        <p>Voucher Administration Center</p>
+                     </li>
+                     <li>
+                        <p>Suspense Management Center</p>
+                     </li>
+                     <li>
+                        <p>Localization (L10N) SDK</p>
+                     </li>
+                  </ul>
+                  <p>For installing Customer Center, Pricing Center, Self-Care Manager, or Suspense Management Center, see: </p>
+                  <ul style="list-style-type: disc;" id="GUID-0B611AC9-9952-445B-A63C-FF76AB3D6A03__UL_SG4_PYV_X3B">
+                     <li><a href="installing-brm-thick-clients1.html#GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA">Installing Customer Center</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-297378DE-1DF8-45B6-ACE7-FC767AEBE1EF">Installing Pricing Center</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-B6F22616-63A7-4BDF-9945-113AFC5B5E60">Installing Self-Care Manager</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-4129B882-1003-41D0-8B8D-C9648C692A76">Installing Suspense Management Center</a></li>
+                  </ul>
+                  <p>For installing other BRM client applications, see <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9">Installing BRM Clients in GUI Mode</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMIG369"></a><a id="BRMIG369"></a><div class="sect2"><a id="GUID-B6F22616-63A7-4BDF-9945-113AFC5B5E60" name="GUID-B6F22616-63A7-4BDF-9945-113AFC5B5E60"></a><h3 id="BRMIG-GUID-B6F22616-63A7-4BDF-9945-113AFC5B5E60" class="sect3">Installing Self-Care Manager</h3>
+               <div>
+                  <p>To use Self-Care Manager, you must install a third-party application server before installing Self-Care Manager. Supported application servers include Tomcat and WebLogic. For more information, see the vendor installation instructions for the application server you are using.</p>
+                  <div class="infoboxnote" id="GUID-B6F22616-63A7-4BDF-9945-113AFC5B5E60__GUID-A1A0E194-63A4-4F74-9E16-4F14D7B0073C">
+                     <p class="notep1">Note:</p>
+                     <p>You must install the application server and Self-Care Manager on the same system. The Connection Manager (CM) can be on the same system as Self-Care Manager or on a different system. </p>
+                  </div>
+                  <p>For instructions on installing Self-Care Manager, see <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21">Installing Individual BRM Clients</a>"</span>. After installing Self-Care Manager, configure the application server to work with Self-Care Manager.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA" name="GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA"></a><h3 id="BRMIG-GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA" class="sect3">Installing Customer
+                Center</h3>
+               <div>
+                  <p>You must install Customer Center on a system that includes the
+                        following:</p>
+                  <ul style="list-style-type: disc;" id="GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA__UL_IX4_QL4_MNB">
+                     <li>A third-party Web server. BRM currently supports Apache
+                                Tomcat. For supported versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMCM-GUID-745C52E4-C503-4444-A5DE-DB9D051457F6" target="_blank">Additional BRM
+                                                Software Requirements</a>"</span> in <span class="italic">BRM
+                                        Compatibility Matrix</span>. 
+                     </li>
+                     <li>
+                        
+                        <p>Java Web Start technology with SSL enabled. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMSA-GUID-E67804A4-AA06-4E83-9A6A-4678133BA583" target="_blank">Enabling SSL for
+                                                  Web Start Deployment</a>"</span> in <span class="italic">BRM System
+                                                Administrator's Guide</span>.
+                        </p>
+                        
+                     </li>
+                  </ul>
+                  <p>You then use the Web server and Java Web Start technology to
+                        distribute Customer Center to your CSRs.</p>
+                  <p>To use Customer Center, CSRs download it from the Web server to their
+                        Windows client systems. When CSRs run Customer Center, they run their local
+                        versions that communicate directly with the BRM database.</p>
+                  <p>Each time a CSR runs Customer Center, the application uses Java Web
+                        Start to check the Web server for updates and automatically download new
+                        versions.</p>
+                  <div class="infoboxnote" id="GUID-E0972552-7C8C-424F-819D-EA6D8FBCE7DA__GUID-3548E04C-21C3-47C5-9447-4D41663ACC07">
+                     <p class="notep1">Note:</p>You can <span class="italic">install</span> Customer
+                        Center on either a Linux or Windows system, but Customer Center can be
+                                <span class="italic">run</span> only on a Windows system.
+                  </div>
+                  <p>Install Customer Center on the directory on which Apache Tomcat is installed; for example, <span class="italic">Tomcat_home</span><span class="bold">\webapps\ROOT</span>. For instructions on installing Customer Center, see <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21">Installing Individual BRM Clients</a>"</span>. After installing Customer Center, configure the application server to work with Customer Center.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-297378DE-1DF8-45B6-ACE7-FC767AEBE1EF" name="GUID-297378DE-1DF8-45B6-ACE7-FC767AEBE1EF"></a><h3 id="BRMIG-GUID-297378DE-1DF8-45B6-ACE7-FC767AEBE1EF" class="sect3">Installing Pricing
+        Center</h3>
+               <div>
+                  <p>Pricing Center can be installed as a standalone application or on a system
+            with a Web server.</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If you will use Pricing Center as a standalone
+                    application on a single system, install the standalone version.</p>
+                     </li>
+                     <li>
+                        <p>If you are installing with a Web server, you use the Web server and Java Web Start
+                    technology to distribute Pricing Center to your CSRs. You must install the
+                    third-party application server (Apache Tomcat) before installing Pricing Center.
+                    You must also enable SSL for Java Web Start. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMSA-GUID-E67804A4-AA06-4E83-9A6A-4678133BA583" target="_blank">Enabling SSL for Web Start
+                            Deployment</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>To use Pricing Center, CSRs download it from the Web server to their Windows
+            client systems. When CSRs run Pricing Center, they run their local versions that
+            communicate directly with the BRM database.</p>
+                  <p>Each time CSRs run Pricing Center, the application uses Java Web Start to
+            check the Web server for updates and to automatically download any new versions it
+            finds.</p>
+                  <p>Install Pricing Center on the directory on which Apache Tomcat is installed; for example, <span class="italic">Tomcat_home</span><span class="bold">\webapps\ROOT</span>. For instructions on installing Pricing Center, see <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21">Installing Individual BRM Clients</a>"</span>. After installing Pricing Center, configure the application server to work with Pricing Center.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-4129B882-1003-41D0-8B8D-C9648C692A76" name="GUID-4129B882-1003-41D0-8B8D-C9648C692A76"></a><h3 id="BRMIG-GUID-4129B882-1003-41D0-8B8D-C9648C692A76" class="sect3">Installing Suspense
+        Management Center</h3>
+               <div>
+                  <p>Suspense Management Center can be installed as a standalone application or on
+            a system with a Web server.</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>If you will use Suspense Management Center as a
+                    standalone application on a single system, install the standalone
+                version.</p>
+                     </li>
+                     <li>
+                        <p>If you are installing with a Web server, you use the Web server and Java Web Start
+                    technology to distribute Suspense Management Center to your CSRs. You must
+                    install the third-party application server (Apache Tomcat) before installing
+                    Suspense Management Center. You must also enable SSL for Java Web Start. See
+                            <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMSA-GUID-E67804A4-AA06-4E83-9A6A-4678133BA583" target="_blank">Enabling SSL for Web Start
+                            Deployment</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>To use Suspense Management Center, CSRs download it from the Web server to
+            their Windows client systems. When CSRs run Suspense Management Center, they run their
+            local versions that communicate directly with the BRM database.</p>
+                  <p>Each time a CSR runs Suspense Management Center, the application uses Java
+            Web Start to check the Web server for updates and automatically download new
+            versions.</p>
+                  <p>Install Suspense Management Center on the directory on which Apache Tomcat is installed; for example, <span class="italic">Tomcat_home</span><span class="bold">\webapps\ROOT</span>. For instructions on installing Suspense Management Center, see <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21">Installing Individual BRM Clients</a>"</span>. After installing Suspense Management Center, configure the application server to work with Suspense Management Center.
+                  </p>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-7906DB52-F356-487F-9E39-876B827943FA" name="GUID-7906DB52-F356-487F-9E39-876B827943FA"></a><h3 id="BRMIG-GUID-7906DB52-F356-487F-9E39-876B827943FA" class="sect3">Downloading the BRM Client Software</h3>
+               <div>
+                  <div class="p">You can download the BRM software from one of the following locations:
+                     <ul style="list-style-type: disc;" id="GUID-7906DB52-F356-487F-9E39-876B827943FA__UL_OC3_SQN_TPB">
+                        <li>
+                           
+                           <p>For BRM 15.0.0 or any 15.0.<span class="italic">x</span> maintenance release: From
+                        the Oracle software delivery website (<a href="https://edelivery.oracle.com/" target="_blank">https://edelivery.oracle.com</a>)
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>For any 15.0.<span class="italic">x</span>.<span class="italic">y</span> patch set release: From the Oracle
+                        support website (<a href="https://support.oracle.com/" target="_blank">https://support.oracle.com</a>)
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+                  <p>Search for and download the <span class="bold">Oracle Communications Billing and Revenue
+                Management 15.0.</span><span class="italic">x</span><span class="bold">.</span><span class="italic">y</span><span class="bold">.0</span> software, where <span class="italic">x</span>
+            refers to the maintenance release and <span class="italic">y</span> refers to the patch set release of BRM
+            that you are installing.
+                  </p>
+                  <p>The Zip archive includes one of these JAR files for installing BRM
+            clients:</p>
+                  <ul style="list-style-type: disc;" id="GUID-7906DB52-F356-487F-9E39-876B827943FA__UL_CHV_LSN_TPB">
+                     <li>
+                        
+                        <p><span class="bold">brmclients_15.0.</span><span class="italic">x</span><span class="bold">.</span><span class="italic">y</span><span class="bold">.0_generic.jar</span>
+                    contains the client software in English.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">brmclients_all_15.0.</span><span class="italic">x</span><span class="bold">.</span><span class="italic">y</span><span class="bold">.0_generic.jar</span>
+                    contains the localized version of the client software.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMIG361"></a><a id="BRMIG361"></a><div class="sect2"><a id="GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9" name="GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9"></a><h3 id="BRMIG-GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9" class="sect3">Installing BRM Clients in GUI Mode</h3>
+               <div>
+                  <p>The steps for installing BRM clients in GUI mode depend on the clients you choose to
+            install:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>To install <span class="italic">all</span> BRM clients, select the <span class="bold">Complete</span> installation
+                    option.
+                        </p>
+                        <p>See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C">Installing All BRM Clients</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p>To choose one or more BRM clients to install each time you run the installer, select the <span class="bold">Custom</span> installation option.
+                        </p>
+                        <p>This option installs only the clients that you select. This option is recommended
+                    for advanced users.</p>
+                        <p>See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21">Installing Individual BRM Clients</a>"</span> for more information.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMIG362"></a><a id="BRMIG362"></a><div class="sect3"><a id="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C" name="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C"></a><h4 id="BRMIG-GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C" class="sect4">Installing All BRM Clients</h4>
+                  <div>
+                     <p>You can install Developer Center and Self Care Manager on Linux, and the other BRM
+            clients on Windows.</p>
+                     <p>To install all BRM clients:</p>
+                     <ol>
+                        <li>
+                           <p>Obtain the BRM clients software. See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-7906DB52-F356-487F-9E39-876B827943FA">Downloading the BRM Client Software</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Go to the <span class="italic">temp_dir</span> directory, do one of the following:
+                           </p>
+                           <p>On Linux, run one of the following commands:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>To start the GUI installer:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span></pre>
+                                 <p>where: </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C__UL_Y11_KTS_Y1C">
+                                    <li>
+                                       
+                                       <p><span class="italic">Java_home</span> is the directory in which you
+                                    installed the latest compatible Java version.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">jarFile</span> is the BRM installer file. For
+                                    example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                 </ul>
+                              </li>
+                              <li>
+                                 <p>To start the GUI installer and install the application using the <span class="bold">oraInventory</span> directory in a different location:
+                                 </p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span> <span class="bold">-invPtrLoc</span> <span class="italic">FilePath</span><span class="bold">/oraInst.loc</span>
+</pre><p>where <span class="italic">FilePath</span> is the path to the directory in which the <span class="bold">oraInst.loc</span> file is located.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>To start the GUI installer and create a silent installer response file during the installation:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span><span class="bold"> -record -destinationFile</span> <span class="italic">path</span>
+</pre><p>where <span class="italic">path</span> is the response file location and name.
+                                 </p>
+                              </li>
+                           </ul>
+                           <p>On Windows, run one of the following commands:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 
+                                 <p>To start the GUI installer:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar</span> <span class="italic">jarFile</span></pre>
+                                 <p>where: </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C__UL_HR1_T1T_Y1C">
+                                    <li>
+                                       
+                                       <p><span class="italic">Java_home</span> is the directory in which you
+                                    installed the latest compatible Java version.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">jarFile</span> is the BRM installer file. For
+                                    example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To start the GUI installer and install the application using
+                            the <span class="bold">oraInventory</span> directory in a different location:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java </span><span class="italic">jarFile</span> <span class="italic">FilePath</span><span class="bold">/oraInst.loc</span></pre>
+                                 <p>where <span class="italic">FilePath</span> is the path to the directory in which
+                            the <span class="bold">oraInst.loc</span> file is located.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To start the GUI installer and create a silent installer
+                            response file during the installation:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span><span class="bold"> -record -destinationFile</span> <span class="italic">path</span></pre>
+                                 <p>where <span class="italic">path</span> is the absolute path to the response
+                            file.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           <p>The Welcome window appears.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>. 
+                           </p>
+                           <p>The Installation Location window appears.</p>
+                        </li>
+                        <li>
+                           <p>Enter the full path or browse to the directory in which to install BRM.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>.
+                           </p>
+                           <p>If the Language Selection window appears, ensure that the default language (English)
+                    is selected and click <span class="bold">Next</span>.
+                           </p>
+                           <div class="infoboxnote" id="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C__GUID-8F34D6DC-6B3C-491D-AAC6-4583B60D6F63">
+                              <p class="notep1">Note:</p> If the "Select at least one language" error appears, click <span class="bold">OK</span> and then proceed to next step.
+                           </div>
+                           <p>The Installation Type window appears.</p>
+                        </li>
+                        <li>
+                           <p>Select <span class="bold">Complete</span>, and click <span class="bold">Next</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In the Customer Center Installation Type window, select the standalone or Web server
+                    installation option and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Customer Center Web Server window appears.</p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Web Server URL</span> field, enter the complete URL of the Customer Center Web
+                    server and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Pricing Center Installation Type window appears.</p>
+                        </li>
+                        <li>
+                           <p>Select the standalone or Web server installation option and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Pricing Center Web Server window appears.</p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Web Server URL</span> field, enter the complete URL of the Pricing Center Web
+                    server and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Suspense Management Center Installation Type window appears.</p>
+                        </li>
+                        <li>
+                           <p>Select the standalone or Web server installation option and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Suspense Manager Web Server window appears.</p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Web Server URL</span> field, enter the complete URL of the Suspense
+                    Management Web server and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The SSL Authentication window appears.</p>
+                        </li>
+                        <li id="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C__BEHFHGJB">
+                           <p>Do one of the following:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If you do not want to enable secure communication for BRM clients, deselect the <span class="bold">Enable SSL</span> check box.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>To enable secure communication for BRM clients, leave the <span class="bold">Enable SSL</span> check box selected.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Oracle Client Wallet Password</span> field, enter a password for the Oracle client wallet.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Confirm Wallet Password</span> field, enter the Oracle client wallet password again.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Enter the client wallet password again.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Installation Summary window appears.</p>
+                        </li>
+                        <li>
+                           <p>Review your selections, and click <span class="bold">Install</span>.
+                           </p>
+                           <p>The Installation Progress window appears, and the installation begins.</p>
+                           <div class="infoboxnote" id="GUID-DCC8E8CE-6FF7-497C-AA66-87C88D815F0C__GUID-D74DD53D-B1FC-4BE9-A859-089B3F836837">
+                              <p class="notep1">Note:</p>
+                              <p>After the installation begins, you cannot stop or cancel the installation.</p>
+                           </div>
+                           <p>When the installation is done, click <span class="bold">Next</span>, the Installation Complete window
+                    appears.
+                           </p>
+                           <p>The installer checks for all required software and displays errors if it detects any missing or unavailable components or if any connectivity issues occur.</p>
+                           <p>See <span class="q">"<a href="troubleshooting-brm-installation1.html#GUID-7FC2C086-6A3D-4A0F-9484-FE1744C9B3D9" title="Learn how to solve problems that may occur in your Oracle Communications Billing and Revenue Management (BRM) system.">Troubleshooting the BRM Installation</a>"</span> for information about BRM
+                    installer logs.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMIG97497"></a><a id="BRMIG97497"></a><div class="sect3"><a id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21" name="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21"></a><h4 id="BRMIG-GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21" class="sect4">Installing Individual BRM Clients</h4>
+                  <div>
+                     <p>You can install a subset of BRM client applications (for example, Developer Center
+            and Revenue Assurance Center) on Linux or Windows.</p>
+                     <div class="infoboxnote" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__GUID-6093D639-D536-4BD7-BAA1-EC8210875100">
+                        <p class="notep1">Note:</p>
+                        <p>If you already have a client application installed, you must uninstall it before installing the new version.</p>
+                     </div>
+                     <p>To install individual BRM clients:</p>
+                     <ol>
+                        <li>
+                           <p>Obtain the BRM clients software. See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-7906DB52-F356-487F-9E39-876B827943FA">Downloading the BRM Client Software</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           
+                           <p>Go to the <span class="italic">temp_dir</span> directory, do one of the following:
+                           </p>
+                           
+                           <p>On Linux, run one of the following commands:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__UL_U1L_1BT_Y1C">
+                              <li>
+                                 
+                                 <p>To start the GUI installer:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span></pre>
+                                 <p>where: </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__UL_Y11_KTS_Y1C">
+                                    <li>
+                                       
+                                       <p><span class="italic">Java_home</span> is the directory in which you installed the latest
+                  compatible Java version.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">jarFile</span> is the BRM installer file. For example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To start the GUI installer and install the application using the
+                <span class="bold">oraInventory</span> directory in a different location:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span> <span class="bold">-invPtrLoc</span> <span class="italic">FilePath</span><span class="bold">/oraInst.loc</span>
+</pre>
+                                 <p>where <span class="italic">FilePath</span> is the path to the directory in which the
+                <span class="bold">oraInst.loc</span> file is located.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To start the GUI installer and create a silent installer response file
+              during the installation:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span><span class="bold"> -record -destinationFile</span> <span class="italic">path</span>
+</pre>
+                                 <p>where <span class="italic">path</span> is the response file location and name.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>On Windows, run one of the following commands:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__UL_V1L_1BT_Y1C">
+                              <li>
+                                 
+                                 <p>To start the GUI installer:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar</span> <span class="italic">jarFile</span></pre>
+                                 <p>where: </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__UL_HR1_T1T_Y1C">
+                                    <li>
+                                       
+                                       <p><span class="italic">Java_home</span> is the directory in which you installed the latest
+                  compatible Java version.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">jarFile</span> is the BRM installer file. For example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To start the GUI installer and install the application using the
+                <span class="bold">oraInventory</span> directory in a different location:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java </span><span class="italic">jarFile</span> <span class="italic">FilePath</span><span class="bold">/oraInst.loc</span></pre>
+                                 <p>where <span class="italic">FilePath</span> is the path to the directory in which the
+                <span class="bold">oraInst.loc</span> file is located.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>To start the GUI installer and create a silent installer response file
+              during the installation:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java</span> <span class="bold">-jar </span><span class="italic">jarFile</span><span class="bold"> -record -destinationFile</span> <span class="italic">path</span></pre>
+                                 <p>where <span class="italic">path</span> is the absolute path to the response file.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                           <p>The Welcome window appears.</p>
+                           
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>. 
+                           </p>
+                           <p>The Installation Location window appears.</p>
+                        </li>
+                        <li>
+                           <p>Enter the full path or browse to the directory in which to install the BRM clients.</p>
+                           <div class="infoboxnote" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__GUID-512A1DDF-05FF-4C87-A104-963BD35B3D07">
+                              <p class="notep1">Note:</p>
+                              <p>If you already have a client application installed and are installing a new client
+            application, enter the full path or browse to the directory in which the existing client
+            application is installed.</p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>.
+                           </p>
+                           <p>If the Language Selection window appears, ensure that the default language (English)
+                    is selected and click <span class="bold">Next</span>.
+                           </p>
+                           <div class="infoboxnote" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__GUID-8F9A4EEA-8C6E-4D2A-9843-C4B90F2E322E">
+                              <p class="notep1">Note:</p>
+                              <p>If the "Select at least one language" error appears, click <span class="bold">OK</span> and then proceed to next step.
+                              </p>
+                           </div>
+                           <p>The Installation Type window appears.</p>
+                        </li>
+                        <li>
+                           <p>Select <span class="bold">Custom</span>, and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Feature Sets Selection window appears.</p>
+                        </li>
+                        <li>
+                           <p>From the clients list, select the clients to install.</p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>.
+                           </p>
+                           <p>The corresponding Installation Type window appears. For example, if you selected to
+                                        install Customer Center, the Customer Center Installation
+                                        Type window appears.</p>
+                        </li>
+                        <li>
+                           <p>Select the standalone or Web Server installation option and click <span class="bold">Next</span>.
+                           </p>
+                           <p>The corresponding Web Server window appears.</p>
+                        </li>
+                        <li>
+                           <p>In the Web Server URL field, enter the complete URL of the client's Web server and
+                                        click <span class="bold">Next</span>.
+                           </p>
+                           <p>The SSL Authentication window appears.</p>
+                        </li>
+                        <li id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__BEHFJIHE">
+                           <p>Do one of the following:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>If you do not want to enable secure communication for BRM clients, deselect the <span class="bold">Enable SSL</span> check box.
+                                 </p>
+                              </li>
+                              <li>
+                                 <p>To enable secure communication for BRM clients, leave the <span class="bold">Enable SSL</span> check box selected.
+                                 </p>
+                              </li>
+                           </ul>
+                        </li>
+                        <li>
+                           <p>In the <span class="bold">Client Wallet Password</span> field, enter a password for the client Oracle wallet.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Click <span class="bold">Next</span>.
+                           </p>
+                           <p>The Installation Summary window appears.</p>
+                        </li>
+                        <li>
+                           <p>Review your selections, and click <span class="bold">Install</span>.
+                           </p>
+                           <p>The Installation Progress window appears, and the installation begins.</p>
+                           <div class="infoboxnote" id="GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21__GUID-F6F30498-A70C-4239-B2BD-6A841735AA86">
+                              <p class="notep1">Note:</p>
+                              <p>After the installation begins, you cannot stop or cancel the installation.</p>
+                           </div>
+                           <p>When the installation is done, click <span class="bold">Next</span>, the Installation Complete window
+                    appears.
+                           </p>
+                           <p>The installer checks for all required software and displays errors if it detects any missing or unavailable components or if any connectivity issues occur.</p>
+                           <p>See <span class="q">"<a href="troubleshooting-brm-installation1.html#GUID-7FC2C086-6A3D-4A0F-9484-FE1744C9B3D9" title="Learn how to solve problems that may occur in your Oracle Communications Billing and Revenue Management (BRM) system.">Troubleshooting the BRM Installation</a>"</span> for information about BRM installer
+          logs.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div><a id="BRMIG97498"></a><a id="BRMIG97498"></a><div class="props_rev_3"><a id="GUID-4CE6FB3C-AE05-41B6-BE74-F95D1D67E9CA" name="GUID-4CE6FB3C-AE05-41B6-BE74-F95D1D67E9CA"></a><h3 id="BRMIG-GUID-4CE6FB3C-AE05-41B6-BE74-F95D1D67E9CA" class="sect3">Installing BRM Clients in Silent Mode</h3>
+               <div>
+                  <p>The silent installation uses a response file in which you have set installation information. To obtain the response file, you run the GUI installer for the first install. The GUI installer generates a response file that contains the key-value pairs based on the values that you specify during the GUI installation. You can then copy and edit the response file to create additional response files for installing the BRM client applications on different machines.</p>
+               </div><a id="BRMIG97499"></a><a id="BRMIG97499"></a><div class="props_rev_3"><a id="GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6" name="GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6"></a><h4 id="BRMIG-GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6" class="sect4">Creating a Response File</h4>
+                  <div>
+                     <p>To create a response file:</p>
+                     <ol>
+                        <li>
+                           <p>Create the response file by doing one of the following:</p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>Create a copy of the response file that was generated during the GUI installation. See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-C7586911-BBF2-469F-A2C1-7B273363BEB9">Installing BRM Clients in GUI Mode</a>"</span> for more information.
+                                 </p>
+                                 <div class="infoboxnote" id="GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6__GUID-8E954742-BF9E-4C1C-A9A9-E00B7EBD31A6">
+                                    <p class="notep1">Note:</p>
+                                    <p>The GUI Installer does not save passwords provided during installation in the response file. You must manually add the passwords after creating a copy of the response file.</p>
+                                 </div>
+                              </li>
+                              <li>
+                                 <p>Go to the <span class="italic">temp_dir</span> directory in which you downloaded the BRM client software
+                            pack, and create a response file by doing one of the following:
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6__UL_WV5_RGN_2YB">
+                                    <li>
+                                       
+                                       <p>On Linux, run the following command:</p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar </span><span class="italic">jarFile</span> <span class="bold">-record</span> <span class="bold">-destinationFile</span> <span class="italic">path</span><span class="bold">/SilentInstall.rsp</span></pre>
+                                       <p>where:</p>
+                                       
+                                       <ul style="list-style-type: disc;" id="GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6__UL_XK5_RBT_Y1C">
+                                          <li>
+                                             
+                                             <p><span class="italic">Java_home</span> is the directory in which
+                                            you installed the latest compatible Java version.
+                                             </p>
+                                             
+                                          </li>
+                                          <li>
+                                             
+                                             <p><span class="italic">jarFile</span> is the BRM installer file.
+                                            For example:
+                                             </p>
+                                             <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                             </li>
+                                       </ul>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>On Windows, run the following command:</p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">java </span><span class="bold">-jar</span> <span class="italic">jarFile</span> <span class="bold">-getResponseFileTemplates</span> <span class="bold">-destinationFile</span> <span class="italic">path</span><span class="bold">/SilentInstall.rsp</span></pre>
+                                       <p>where <span class="italic">jarFile</span> is the BRM installer file. For
+                                    example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                 </ul>
+                              </li>
+                           </ul>
+                           <p>A response file is created with the default values. You can create as many response files as needed.</p>
+                        </li>
+                        <li>
+                           <p>Open the file in a text editor.</p>
+                        </li>
+                        <li>
+                           <p>Modify the response file you copied by specifying the key-value information for the
+                    parameters you want in your installation. In addition to any other parameters
+                    you wish to change, make sure you change/validate the following parameters:</p>
+                           <pre class="pre codeblock"><code>ORACLE_HOME
+CLIENT_WALLET_PASSWD
+CONFIRM_CLIENT_WALLET_PASSWD</code></pre></li>
+                        <li>
+                           <p>Save and close the response file.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMIG97500"></a><a id="BRMIG97500"></a><div class="props_rev_3"><a id="GUID-EF384F83-1287-4999-A877-E606FBF5A22C" name="GUID-EF384F83-1287-4999-A877-E606FBF5A22C"></a><h4 id="BRMIG-GUID-EF384F83-1287-4999-A877-E606FBF5A22C" class="sect4">Performing a Silent Installation</h4>
+                  <div>
+                     <p>To perform a silent installation:</p>
+                     <ol>
+                        <li>
+                           <p>Create a response file. See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-92BB37A4-DC70-4066-A39D-53A5953D84E6">Creating a Response File</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Copy the response file you created to the machine on which you will run the silent installation.</p>
+                        </li>
+                        <li>
+                           <p>On the machine on which you will run the silent installation, go to the <span class="italic">temp_dir</span> directory in which you downloaded the BRM client software pack, and do one of the following:
+                           </p>
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 <p>On Linux, run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span><span class="bold">/bin/java -jar</span> <span class="italic">jarFile</span> <span class="bold">-debug -invPtrLoc</span> <span class="italic">Inventory_home</span><span class="bold">/oraInventory/oraInst.loc</span> [<span class="italic">parameter</span><span class="bold">=</span><span class="italic">value</span>] <span class="bold">-responseFile</span> <span class="italic">path</span> <span class="bold">-silent</span></pre><p>where: </p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       
+                                       <p><span class="italic">Java_home</span> is the directory in which you
+                                    installed the latest supported Java version.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">jarFile</span> is the BRM installer file. For
+                                    example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">Inventory_home</span> is the location of the Oracle
+                                    inventory.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       <p><span class="italic">path</span> is the location and name of your response file. 
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="italic">parameter</span> is the name of an installation parameter. 
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="italic">value</span> is the value of the installation parameter.
+                                       </p>
+                                    </li>
+                                 </ul>
+                                 <p>For example: </p><pre class="oac_no_warn" dir="ltr"><span class="italic">Java_home</span>/bin/java -jar brmclients_15.0.0.0.0_generic.jar -debug -invPtrLoc Ora/oraInventory/oraInst.loc INSTALL_TYPE=Complete -responseFile /tmp/brm_complete.rsp <span class="bold">-responseFile</span> <span class="italic">path</span> -silent</pre><p>The installation runs silently in the background.</p>
+                              </li>
+                              <li>
+                                 <p>On Windows, run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">java -jar</span> <span class="italic">jarFile</span> <span class="bold">-debug -invPtrLoc </span><span class="italic">Inventory_home</span><span class="bold">/oraInventory/oraInst.loc</span> [<span class="italic">parameter</span><span class="bold">=</span><span class="italic">value</span>] <span class="bold">-responseFile</span> <span class="italic">path</span> <span class="bold">-silent</span></pre><p>where: </p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       
+                                       <p><span class="italic">jarFile</span> is the BRM installer file. For
+                                    example:
+                                       </p>
+                                       <pre class="oac_no_warn" dir="ltr"><span class="bold">brmclients_15.0.0.0.0_generic.jar</span></pre>
+                                       </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">Inventory_home</span> is the location of the Oracle
+                                    inventory.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       <p><span class="italic">parameter</span> is the name of an installation parameter. 
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="italic">value</span> is the value of the installation parameter.
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="italic">path</span> is the location and name of your response file. 
+                                       </p>
+                                    </li>
+                                 </ul>
+                                 <p>For example: </p><pre class="oac_no_warn" dir="ltr">java -jar brmclients_15.0.0.0.0_generic.jar -debug -invPtrLoc Ora/oraInventory/oraInst.loc INSTALL_TYPE=Complete -responseFile /BRM_clients/SilentInstall.rsp  -silent</pre><p>The installation runs silently in the background.</p>
+                              </li>
+                           </ul>
+                        </li>
+                     </ol>
+                     <p>The Installer checks for all required software and writes errors to a log file if it detects any missing or unavailable components or if any connectivity issues occur.</p>
+                     <p>For information about BRM installer logs, see <span class="q">"<a href="troubleshooting-brm-installation1.html#GUID-7FC2C086-6A3D-4A0F-9484-FE1744C9B3D9" title="Learn how to solve problems that may occur in your Oracle Communications Billing and Revenue Management (BRM) system.">Troubleshooting the BRM Installation</a>"</span>.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-7846D28C-E89F-43EC-BED4-8CE54A7757B1" name="GUID-7846D28C-E89F-43EC-BED4-8CE54A7757B1"></a><h3 id="BRMIG-GUID-7846D28C-E89F-43EC-BED4-8CE54A7757B1" class="sect3">Configuring the Localization SDK on Windows</h3>
+               <div>
+                  <p>After installing the localization (L10N) SDK, you must configure the SDK on Windows. See <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-62C96185-AB5B-4F0C-B848-58DACDECAA21">Installing Individual BRM Clients</a>"</span> for installing the Localization SDK.
+                  </p>
+                  <p>To configure the localization SDK on Windows, in a command window, use the <span class="bold">subst</span> command to substitute the drive letter for the build tree directory of the SDK.
+                  </p>
+                  <p> If you installed the SDK in the default location, enter the command as follows: </p><pre class="oac_no_warn" dir="ltr"><span class="bold">subst W: "C:\Oracle_Home\LocalizationSDK"</span> </pre></div>
+            </div>
+            <div class="sect2"><a id="GUID-A08D9796-761F-406D-8D44-84E1D54436EE" name="GUID-A08D9796-761F-406D-8D44-84E1D54436EE"></a><h3 id="BRMIG-GUID-A08D9796-761F-406D-8D44-84E1D54436EE" class="sect3">Granting Administrative Privileges to Pricing Center Users</h3>
+               <div>
+                  <p>You use the <span class="bold">pricing_admin.pl</span> script to grant administrative privileges to Pricing Center users. Users with administrative privileges are called pricing admins.
+                  </p>
+                  <p>To grant administrative privileges to Pricing Center users, perform the procedures in the following sections:</p>
+                  <ol>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-34083F2F-1541-4337-89A3-6784AF90F6AC">Modifying the Database Configuration File</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-EC9D02DF-777D-4402-865A-A3D19312801D">Modifying the pricing_admin.pl Script Configuration File</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-1B24AC23-3368-428E-AAE4-1E9B80F88250">Setting Up the Database Server for the Pipeline Manager Administrator</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-4AA26AF4-9FEA-473C-B939-F7E25AD8FEA7">Initializing the Pricing Admin Configuration Object</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-8932854D-4643-4E91-AF80-8C7E3660C46A">Specifying Administrative Privileges for Pipeline Manager Users</a></li>
+                     <li><a href="installing-brm-thick-clients1.html#GUID-BF54C6B6-6607-46F2-AC11-92810B504E2F">Removing Pricing Admins</a></li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-34083F2F-1541-4337-89A3-6784AF90F6AC" name="GUID-34083F2F-1541-4337-89A3-6784AF90F6AC"></a><h4 id="BRMIG-GUID-34083F2F-1541-4337-89A3-6784AF90F6AC" class="sect4">Modifying the Database Configuration File</h4>
+                  <div>
+                     <ol>
+                        <li>
+                           <p>Go to the DM directory:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">cd</span> <span class="italic">BRM_home</span><span class="bold">/sys/dm_oracle</span></pre></li>
+                        <li>
+                           <p>Back up the database configuration file (<span class="bold">pin.conf</span>).
+                           </p>
+                           <div class="infoboxnote" id="GUID-34083F2F-1541-4337-89A3-6784AF90F6AC__GUID-D82FAB80-BFA7-48BB-BE46-97D6D63A6495">
+                              <p class="notep1">Note:</p>You will be restoring the <span class="bold">pin.conf</span> file later in the procedure.
+                           </div>
+                        </li>
+                        <li>
+                           <p>Open the <span class="bold">pin.conf</span> file with a text editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If the <span class="bold">dd_write_enable_objects</span> entry is set to <span class="bold">0</span>, set the entry to <span class="bold">1</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>If the <span class="bold">crypt</span> entry is commented out, uncomment it and configure it according to the notes that precede this entry:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">- crypt </span><span class="italic">Encrypt_method</span><span class="bold">|</span> <span class="italic">BRM_home</span><span class="bold">/lib/</span><span class="italic">Encryption_library</span> "<span class="italic">Secret_key</span>"</pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-34083F2F-1541-4337-89A3-6784AF90F6AC__UL_JJ1_LVX_NKB">
+                              <li>
+                                 
+                                 <p><span class="italic">Encrypt_method</span> is the type of encryption method, which is either
+                                <span class="bold">aes</span> or <span class="bold">ozt</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">Encryption_library</span> is the path and filename of the
+                            encryption library. The prefix for the library is <span class="bold">lib</span> for Linux,
+                            or <span class="bold">null </span><span class="bold">""</span> for Windows. The extension for the library is
+                                <span class="bold">.so</span> for Linux, and <span class="bold">.dll</span> for Windows.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">Secret_key</span> is your encrypted AES or OZT key.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMDR-GUID-1B52F36F-A8D2-40E0-9E38-A2EF286380C4" target="_blank">Configuring the Data Manager for AES
+                            Encryption</a>"</span> or <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMDR-GUID-D4C13D1E-07DE-4A0A-B0ED-85EC53852797" target="_blank">Configuring the Data Manager for Oracle
+                            ZT PKI Encryption</a>"</span> in <span class="italic">BRM Developer's Guide</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Stop and restart the DM and CM. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMSA-GUID-A8834635-76CB-4AB3-9E34-A76AA0063F21" target="_blank">Starting and Stopping the BRM
+                            System</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-EC9D02DF-777D-4402-865A-A3D19312801D" name="GUID-EC9D02DF-777D-4402-865A-A3D19312801D"></a><h4 id="BRMIG-GUID-EC9D02DF-777D-4402-865A-A3D19312801D" class="sect4">Modifying the pricing_admin.pl Script Configuration File</h4>
+                  <div>
+                     <ol>
+                        <li>
+                           <p>Go to the <span class="italic">BRM_Home</span><span class="bold">\setup\scripts</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Open the setup configuration file (<span class="bold">pin.conf</span>) file with a text editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Check that the following entries are specified in the <span class="bold">pin.conf</span> file:
+                           </p><pre class="oac_no_warn" dir="ltr">- nap login_type <span class="bold">1</span>
+- - userid 0.0.0.1 /service/admin_client <span class="bold">1</span>
+</pre></li>
+                        <li>
+                           <p>Specify appropriate values for the login_name and parameters:</p><pre class="oac_no_warn" dir="ltr">- nap login_name <span class="italic">login_name</span>
+- nap login_pw <span class="italic">password</span>
+</pre><p>For example:</p><pre class="oac_no_warn" dir="ltr">- nap login_name <span class="bold">integrate</span>
+- nap login_pw <span class="bold">integrate</span>
+</pre></li>
+                        <li>
+                           <p>Enter the host name and port number of your server in the <span class="bold">cm_ptr</span> entry:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">- nap cm_ptr ip</span> <span class="italic">host_name port_number</span>
+</pre></li>
+                        <li>
+                           <p>If you are using Pipeline Manager, specify values for the entries described in <a href="installing-brm-thick-clients1.html#GUID-EC9D02DF-777D-4402-865A-A3D19312801D__TABLE_CDY_WT2_V3B" title="This table lists entries in the pricing_admin.pl script.">Table 8-1</a>. These entries specify Pipeline Manager configuration data used by the <span class="bold">pricing_admin.pl</span> script to set up and maintain pricing admins and the Pipeline Manager database for Pricing Center.
+                           </p>
+                           <div class="tblformal" id="GUID-EC9D02DF-777D-4402-865A-A3D19312801D__TABLE_CDY_WT2_V3B">
+                              <p class="titleintable">Table 8-1 Pipeline Manager Configuration Data</p>
+                              <table cellpadding="4" cellspacing="0" class="Formal" title="Pipeline Manager Configuration Data" summary="This table lists entries in the pricing_admin.pl script." frame="hsides" border="1" rules="rows">
+                                 <thead>
+                                    <tr align="left" valign="top">
+                                       <th id="d31439e2087" align="left" valign="bottom">Entry</th>
+                                       <th id="d31439e2089" align="left" valign="bottom">Description</th>
+                                    </tr>
+                                 </thead>
+                                 <tbody>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2093" align="left" valign="top" headers="d31439e2087 "><span class="bold">default_table_space_name</span></td>
+                                       <td align="left" valign="top" headers="d31439e2093 d31439e2089 ">
+                                          <p>The tablespace that newly created Oracle users are assigned to. The default is<span class="bold"> INTEGRATE_TS_1_DAT</span>.
+                                          </p>
+                                          <p>If the default tablespace is not available in the Pipeline Manager database, use an available existing tablespace or create a new one.</p>
+                                          <p><span class="bold">Important:</span> You must specify a value for <span class="bold">default_table_space_name</span> before you run the <span class="bold">pricing_admin.pl </span>script with the<span class="bold"> -set</span> parameter.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2118" align="left" valign="top" headers="d31439e2087 "><span class="bold">database_role_name</span></td>
+                                       <td align="left" valign="top" headers="d31439e2118 d31439e2089 ">
+                                          <p>The role that provides select, insert, delete, and update privileges on IFW_* and JSA_* tables. The default is <span class="bold">INTEGRATE_ROLE_ALL</span>.
+                                          </p>
+                                          <p>If the default role is not available in the Pipeline Manager database, use an existing role that provides these privileges or create a new role.</p>
+                                          <p>If you use the <span class="bold">-init</span> parameter, the entry is optional.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2135" align="left" valign="top" headers="d31439e2087 "><span class="bold">host</span></td>
+                                       <td align="left" valign="top" headers="d31439e2135 d31439e2089 ">The host name for the server where the Pipeline Manager database is located and running.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2141" align="left" valign="top" headers="d31439e2087 "><span class="bold">port</span></td>
+                                       <td align="left" valign="top" headers="d31439e2141 d31439e2089 ">The port number used by the Pipeline Manager database listener.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2147" align="left" valign="top" headers="d31439e2087 "><span class="bold">db</span></td>
+                                       <td align="left" valign="top" headers="d31439e2147 d31439e2089 ">
+                                          <p>The name of the Pipeline Manager database instance.</p>
+                                          <p><span class="bold">Note:</span> You must set the <span class="bold">db</span> value to the ORACLE_SID value. If you set the <span class="bold">db</span> value to the SERVICE_NAME value, BRM does not generate an error when creating the<span class="bold"> /config/pricing_admin</span> object; however, you cannot connect to the Pipeline Manager database from Pricing Center.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2167" align="left" valign="top" headers="d31439e2087 "><span class="bold">db_type</span></td>
+                                       <td align="left" valign="top" headers="d31439e2167 d31439e2089 ">The name of the database vendor. The value should be one of the system database driver groups of entries in the <span class="bold">jsaconf.properties</span> file, for example, <span class="bold">oracle</span>.
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2179" align="left" valign="top" headers="d31439e2087 "><span class="bold">login_name</span></td>
+                                       <td align="left" valign="top" headers="d31439e2179 d31439e2089 ">
+                                          <p>The default Pipeline Manager database user name.</p>
+                                          <p><span class="bold">Important:</span> You must specify a value for login_name before you run the <span class="bold">pricing_admin.pl </span>script with the<span class="bold"> -init</span> parameter.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2196" align="left" valign="top" headers="d31439e2087 "><span class="bold">login_pw</span></td>
+                                       <td align="left" valign="top" headers="d31439e2196 d31439e2089 ">
+                                          <p>The password of the default Pipeline Manager database user.</p>
+                                          <p><span class="bold">Important:</span> You must specify a value for login_pw before you run the <span class="bold">pricing_admin.pl </span>script with the<span class="bold"> -init</span> parameter.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2213" align="left" valign="top" headers="d31439e2087 "><span class="bold">admin</span></td>
+                                       <td align="left" valign="top" headers="d31439e2213 d31439e2089 ">The DBA on the Pipeline Manager database that has user creation privileges.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2219" align="left" valign="top" headers="d31439e2087 "><span class="bold">admin_pw</span></td>
+                                       <td align="left" valign="top" headers="d31439e2219 d31439e2089 ">The password of the DBA account.</td>
+                                    </tr>
+                                    <tr align="left" valign="top">
+                                       <td id="d31439e2225" align="left" valign="top" headers="d31439e2087 "><span class="bold">db_alias</span></td>
+                                       <td align="left" valign="top" headers="d31439e2225 d31439e2089 ">
+                                          <p>The alias used to log in to the Pipeline Manager database.</p>
+                                          <p><span class="bold">Important:</span> Ensure that the<span class="bold"> tnsnames.ora</span> file also contains an entry with this alias.
+                                          </p>
+                                       </td>
+                                    </tr>
+                                 </tbody>
+                              </table>
+                           </div>
+                           <p>Following is a sample <span class="bold">pin.conf </span>entry value:
+                           </p><pre class="pre codeblock" dir="ltr"><code>- pipeline default_table_space_name    <span class="bold">INTEGRATE_TS_1_DAT</span>
+- pipeline database_role_name          <span class="bold">INTEGRATE_ROLE_ALL</span>
+- pipeline host                        <span class="bold">ttal-013</span>
+- pipeline port                        <span class="bold">1521</span>
+- pipeline db                          <span class="bold">pindb</span>
+- pipeline db_type                     <span class="bold">oracle</span>
+- pipeline login_name                  <span class="bold">integrate</span>
+- pipeline login_pw                    <span class="bold">integrate</span>
+- pipeline admin                       <span class="bold">system</span>
+- pipeline admin_pw                    <span class="bold">manager</span>
+- pipeline db_alias                    <span class="bold">ttal</span></code></pre><div class="infoboxnote" id="GUID-EC9D02DF-777D-4402-865A-A3D19312801D__GUID-D2445823-28B8-4E08-AFE6-BF469699F11F">
+                              <p class="notep1">Note:</p>
+                              <p>To ensure that Pricing Center can connect to the server, add the name and IP address of the Pipeline Manager host system to the host file of each machine running Pricing Center.</p>
+                           </div>
+                        </li>
+                        <li>Save and close the file.</li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-1B24AC23-3368-428E-AAE4-1E9B80F88250" name="GUID-1B24AC23-3368-428E-AAE4-1E9B80F88250"></a><h4 id="BRMIG-GUID-1B24AC23-3368-428E-AAE4-1E9B80F88250" class="sect4">Setting Up the Database Server for the Pipeline Manager Administrator</h4>
+                  <div>
+                     <p>To set up an Oracle database server for the Pipeline Manager administrator:</p>
+                     <ol>
+                        <li>
+                           <p>Edit the <span class="bold">tnsnames.ora</span> file to specify HOST, PORT, and SERVICE_NAME values. Use
+     the same values that you used for the <span class="bold">host</span>, <span class="bold">port</span>, and <span class="bold">db</span> entries in the
+     setup configuration file (<span class="italic">BRM_home</span><span class="bold">\setup\scripts\pin.conf</span>).
+                           </p>
+                           <p>The following is the required name entry in the <span class="bold">tnsnames.ora</span> file that
+     corresponds to the sample<span class="bold"> pin.conf </span>file shown in <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-EC9D02DF-777D-4402-865A-A3D19312801D">Modifying the pricing_admin.pl Script Configuration File</a>"</span>.
+                           </p>
+                           <div class="infoboxnote" id="GUID-1B24AC23-3368-428E-AAE4-1E9B80F88250__GUID-327F6925-8221-4082-9CD1-4D526CE86510">
+                              <p class="notep1">Note:</p>The database alias in the following example is
+      <span class="bold">ttal-013</span>, the port name is <span class="bold">1521</span>, and the Pipeline Manager database name
+     (SERVICE_NAME) is <span class="bold">pindb</span>. Be sure to change these values to match your
+     environment.
+                           </div>
+                           <div class="p"><pre class="oac_no_warn" dir="ltr">TTAL-013 =
+ (DESCRIPTION =
+  (ADDRESS_LIST =
+   (ADDRESS = (PROTOCOL = TCP) (HOST = ttal_013) (PORT = 1521) )
+  )
+ (CONNECT_DATA =
+  (SERVICE_NAME = pindb)
+ )
+)</pre></div>
+                        </li>
+                        <li>
+                           <p>To ensure that the <span class="bold">pin.conf</span> entries for <span class="bold">admin</span>, <span class="bold">admin_pw</span>, <span class="bold">db_alias</span>, and <span class="bold">host</span> are correct, try connecting to the Pipeline Manager database using the following command:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">sqlplus admin/admin_pw@db_alias</span></pre></li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-4AA26AF4-9FEA-473C-B939-F7E25AD8FEA7" name="GUID-4AA26AF4-9FEA-473C-B939-F7E25AD8FEA7"></a><h4 id="BRMIG-GUID-4AA26AF4-9FEA-473C-B939-F7E25AD8FEA7" class="sect4">Initializing the Pricing Admin Configuration Object</h4>
+                  <div>
+                     <p>Initialize the pricing admin configuration object by running the <span class="bold">pricing_admin.pl</span> script:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Go to the <span class="italic">BRM_home</span><span class="bold">\setup\scripts</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the <span class="bold">pricing_admin.pl</span> script with the <span class="bold">-init</span> parameter:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">perl pricing_admin.pl -init</span></pre><p>If initialization is successful, the system returns this line:</p><pre class="oac_no_warn" dir="ltr">Initialized config object for pricing admin.</pre></li>
+                        <li>
+                           
+                           <p>Restore the original database configuration file (<span class="bold">pin.conf</span>)
+                    that you backed up in <span class="q">"<a href="installing-brm-thick-clients1.html#GUID-34083F2F-1541-4337-89A3-6784AF90F6AC">Modifying the Database Configuration File</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           <p>Stop and restart the DM to apply the new settings. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMSA-GUID-A8834635-76CB-4AB3-9E34-A76AA0063F21" target="_blank">Starting and Stopping the BRM System</a>"</span> in <span class="italic">BRM System Administrator's Guide</span>.
+                           </p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-8932854D-4643-4E91-AF80-8C7E3660C46A" name="GUID-8932854D-4643-4E91-AF80-8C7E3660C46A"></a><h4 id="BRMIG-GUID-8932854D-4643-4E91-AF80-8C7E3660C46A" class="sect4">Specifying Administrative Privileges for Pipeline Manager Users</h4>
+                  <div>
+                     <p>To specify administrative privileges for Pipeline Manager users:</p>
+                     <ol>
+                        <li>
+                           <p>Ensure that every Pipeline Manager user who will be a pricing admin has a CSR account in BRM (an account using the <span class="bold">admin_client</span> service). You create CSR accounts in Customer Center by using the CSR Plan. See information about the Account Creation wizard's Contact page in Customer Center Help.
+                           </p>
+                        </li>
+                        <li id="GUID-8932854D-4643-4E91-AF80-8C7E3660C46A__LI_Q13_WLX_FZB">
+                           
+                           <p>Create a text file that has the user name and password (in that
+                    order) of each pricing admin on a separate line. User names and passwords must
+                    be separated by a space. For example:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">john_jones </span><span class="italic">password</span><span class="bold">
+mary_allen </span><span class="italic">password</span></pre>
+                           <div class="infoboxnote" id="GUID-8932854D-4643-4E91-AF80-8C7E3660C46A__GUID-75C88959-2BFF-4C38-87A6-784BEBC46D4A">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>BRM user names (login names) are case sensitive, but Pipeline
+                        Manager user names are not. Therefore, type the names exactly as specified
+                        in Customer Center, but avoid using names that are too similar. For example,
+                        do not create two accounts with the user names ”Smith” and ”smith” because
+                        they will both be logged in to Pipeline Manager as ”SMITH.”</p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           <p>Go to the <span class="italic">BRM_home</span><span class="bold">\setup\scripts</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the <span class="bold">pricing_admin.pl</span> script with the <span class="bold">-set</span> parameter:
+                           </p><pre class="oac_no_warn" dir="ltr"><span class="bold">perl pricing_admin.pl -set</span> &lt; <span class="italic">text_file</span></pre><p>where <span class="italic">text_file</span> is the name of the file you created in Step <a href="installing-brm-thick-clients1.html#GUID-8932854D-4643-4E91-AF80-8C7E3660C46A__LI_Q13_WLX_FZB">2</a>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Delete the text file if security is a concern.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-BF54C6B6-6607-46F2-AC11-92810B504E2F" name="GUID-BF54C6B6-6607-46F2-AC11-92810B504E2F"></a><h4 id="BRMIG-GUID-BF54C6B6-6607-46F2-AC11-92810B504E2F" class="sect4">Removing Pricing Admins</h4>
+                  <div>
+                     <p>This section describes how to remove single and multiple users from the Pipeline Manager database.</p>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-BF54C6B6-6607-46F2-AC11-92810B504E2F__GUID-DF8AF0DD-290C-46A5-A80E-D9A37E9FF634">Removing One Pricing Admin</p>
+                        <p>To remove one pricing admin from the database:</p>
+                        <ol>
+                           <li>
+                              <p>Go to the <span class="italic">BRM_home</span><span class="bold">\setup\scripts</span> directory.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Run the <span class="bold">pricing_admin.pl</span> script with the <span class="bold">-remove</span> parameter:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">perl pricing_admin.pl -remove</span></pre></li>
+                           <li>
+                              <p>When prompted, enter the user name to be deleted.</p>
+                              <p>For each pricing admin removed, the system responds with this line:</p><pre class="oac_no_warn" dir="ltr">Removed pricing admin user_name</pre></li>
+                           <li>
+                              <p>Repeat Step 3 until all appropriate user names are removed.</p>
+                           </li>
+                        </ol>
+                     </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-BF54C6B6-6607-46F2-AC11-92810B504E2F__GUID-EB4293AD-C45A-4823-9F57-D66A048C66BB">Removing Multiple Pricing Admins</p>
+                        <p>To remove multiple pricing admins from the database:</p>
+                        <ol>
+                           <li>
+                              <p>Go to the <span class="italic">BRM_home</span><span class="bold">\setup\scripts</span> directory.
+                              </p>
+                           </li>
+                           <li>
+                              <p>Create a text file (<span class="italic">text_file</span>) containing only the user names that you want to remove. Put each user name on a separate line, as in this example:
+                              </p><pre class="oac_no_warn" dir="ltr">john_jones
+mary_allen</pre></li>
+                           <li>
+                              <p>Run the <span class="bold">pricing_admin.pl</span> script with the <span class="bold">-remove</span> and <span class="italic">text_file</span> parameters:
+                              </p><pre class="oac_no_warn" dir="ltr"><span class="bold">perl pricing_admin.pl -remove</span> &lt; <span class="italic">text_file</span></pre></li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMIG363"></a><a id="BRMIG363"></a><div class="sect2"><a id="GUID-E34E267D-6CAB-4620-9C23-E42439F8C2F1" name="GUID-E34E267D-6CAB-4620-9C23-E42439F8C2F1"></a><h3 id="BRMIG-GUID-E34E267D-6CAB-4620-9C23-E42439F8C2F1" class="sect3">Starting a BRM Client Application on
+                Linux</h3>
+               <div>
+                  <p>You can install Developer Center and Self Care Manager on Linux only.</p>
+                  <p>To start a BRM client application on Linux:</p>
+                  <ol>
+                     <li>
+                        <p>Go to the <span class="italic">install_dir</span> directory, where <span class="italic">install_dir</span> is the directory in which you installed the BRM clients.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Grant permissions for the BRM client application by running the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">chmod 755</span> <span class="italic">applicationName</span><span class="bold">.sh</span></pre><p>where <span class="variable" translate="no">applicationName</span> is the name of the BRM client
+                    application you want to start.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">./</span><span class="variable" translate="no">applicationName</span><span class="bold">.sh</span></pre></li>
+                  </ol>
+               </div>
+            </div><a id="BRMIG97501"></a><a id="BRMIG97501"></a><div class="sect2"><a id="GUID-82E76A6F-FD4D-4AC9-A8CB-D9431BECFC96" name="GUID-82E76A6F-FD4D-4AC9-A8CB-D9431BECFC96"></a><h3 id="BRMIG-GUID-82E76A6F-FD4D-4AC9-A8CB-D9431BECFC96" class="sect3">Starting a BRM Client Application on Windows</h3>
+               <div>
+                  <p>To start a BRM client application on Windows:</p>
+                  <ol>
+                     <li>
+                        <p>From the start options, choose <span class="italic">ProductName</span>, where <span class="italic">ProductName</span> is the name of the BRM client application you want to start. 
+                        </p>
+                        <p>The Login dialog box appears.</p>
+                     </li>
+                     <li>
+                        <p>Enter your login name and password. </p>
+                        <p>For information about login names and passwords for client applications, see
+                            <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMSA307" target="_blank">Implementing System Security</a>"</span> in <span class="italic">BRM System
+                        Administrator's Guide</span>. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>To connect to a database other than the one specified during installation, click <span class="bold">Connection Info</span> and enter the host name and port number.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Click <span class="bold">OK</span>.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-59408CA6-5C56-441F-91D9-23B4FC6A1B4F" name="GUID-59408CA6-5C56-441F-91D9-23B4FC6A1B4F"></a><h3 id="BRMIG-GUID-59408CA6-5C56-441F-91D9-23B4FC6A1B4F" class="sect3">Starting a BRM Client Application from Java Web Start</h3>
+               <div>
+                  <p>To start Customer Center, Pricing Center, or Suspense Management Center from the Java Web Start Application Manager:</p>
+                  <ol>
+                     <li>
+                        <p>Start Java Web Start from the start options.</p>
+                     </li>
+                     <li>
+                        <p>If you do not see Customer Center listed in the Application Manager, choose <span class="bold">View - Downloaded Applications</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Select Customer Center and click <span class="bold">Start</span>.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMIG97503"></a><a id="BRMIG97503"></a><div class="sect2"><a id="GUID-A94870B0-E29F-45AC-BD2B-A32E0573B0CF" name="GUID-A94870B0-E29F-45AC-BD2B-A32E0573B0CF"></a><h3 id="BRMIG-GUID-A94870B0-E29F-45AC-BD2B-A32E0573B0CF" class="sect3">Problems Installing BRM Client Applications</h3>
+               <div>
+                  <p>This section describes problems you might encounter when installing BRM client applications and their solutions.</p>
+               </div><a id="BRMIG97504"></a><a id="BRMIG97504"></a><div class="sect3"><a id="GUID-8BECDE04-5696-44DC-BDCB-31844487E076" name="GUID-8BECDE04-5696-44DC-BDCB-31844487E076"></a><h4 id="BRMIG-GUID-8BECDE04-5696-44DC-BDCB-31844487E076" class="sect4">Problem: Cannot Start a Client Application after Installation</h4>
+                  <div>
+                     <p>You cannot start one of the client applications, even though the installation appeared to be successful.</p>
+                  </div><a id="BRMIG97505"></a><a id="BRMIG97505"></a><div class="sect4"><a id="GUID-FE4A3377-78C6-4647-83E9-C0E0B0B68BCB" name="GUID-FE4A3377-78C6-4647-83E9-C0E0B0B68BCB"></a><h5 id="BRMIG-GUID-FE4A3377-78C6-4647-83E9-C0E0B0B68BCB" class="sect5">Possible Cause</h5>
+                     <div>
+                        <p>BRM could not add the client application to your Windows path because the path is too long. Therefore, Windows cannot find it.</p>
+                     </div>
+                  </div><a id="BRMIG97506"></a><a id="BRMIG97506"></a><div class="sect4"><a id="GUID-1040E880-4277-4AE7-8837-7A9B79D4927E" name="GUID-1040E880-4277-4AE7-8837-7A9B79D4927E"></a><h5 id="BRMIG-GUID-1040E880-4277-4AE7-8837-7A9B79D4927E" class="sect5">Solution</h5>
+                     <div>
+                        <p>Review your path statement and delete references to obsolete programs. For more information, see your Windows documentation. Reboot the system before you try restarting the client application.</p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMIG372"></a><a id="BRMIG372"></a><div class="sect2"><a id="GUID-439102A9-56DE-4FFB-9A7A-CB9BB156D447" name="GUID-439102A9-56DE-4FFB-9A7A-CB9BB156D447"></a><h3 id="BRMIG-GUID-439102A9-56DE-4FFB-9A7A-CB9BB156D447" class="sect3">What's Next?</h3>
+               <div>
+                  <p>After installing the BRM client applications, you can test BRM with your business models: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For an overview of setting up product offerings, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMPR-GUID-69F127D7-B83D-4CBD-A9F6-ABE3CE334B49" target="_blank">About Creating
+                                                  Product Offerings</a>"</span> in <span class="italic">BRM Creating
+                                                Product Offerings</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For an overview of setting up billing, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMBL-GUID-1F452660-4687-4A86-BE38-016F6ED374D4" target="_blank">Configuring
+                                                  Billing</a>"</span> in <span class="italic">BRM Configuring and
+                                                Running Billing</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For an overview of setting up customer account creation and managing customer
+                                        accounts, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/install-guide&amp;id=BRMCU-GUID-9F298A1D-2070-43C0-926E-EE5C44D39287" target="_blank">Customizing Account
+                                                  Creation</a>"</span> in <span class="italic">BRM Managing
+                                                Customers</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

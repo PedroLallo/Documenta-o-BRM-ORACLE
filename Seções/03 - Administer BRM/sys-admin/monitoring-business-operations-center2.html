@@ -1,0 +1,420 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Monitoring Business Operations Center">
+      <meta name="abstract" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor Oracle Communications Business Operations Center.">
+      <meta name="description" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor Oracle Communications Business Operations Center.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-AAFC36D7-8BB9-4D38-B954-0A43E85413BC">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor Oracle Communications Business Operations Center.">
+      <meta name="description" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor Oracle Communications Business Operations Center.">
+      <title>Monitoring Business Operations Center</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to use external applications, such as Prometheus and Grafana, to monitor Oracle Communications Business Operations Center.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-brm-components.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-billing-care-billing-care-rest-api2.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring Business Operations Center","description":"Learn how to use external applications, such as Prometheus and Grafana, to monitor Oracle Communications Business Operations Center.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-brm-components.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-billing-care-billing-care-rest-api2.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-AAFC36D7-8BB9-4D38-B954-0A43E85413BC" name="GUID-AAFC36D7-8BB9-4D38-B954-0A43E85413BC"></a>
+         
+         <h2 id="BRMSA-GUID-AAFC36D7-8BB9-4D38-B954-0A43E85413BC" class="sect2"><span class="enumeration_chapter">43 </span>Monitoring Business Operations
+        Center
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use external applications, such as Prometheus and Grafana, to
+        monitor Oracle Communications Business Operations Center.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-AAFC36D7-8BB9-4D38-B954-0A43E85413BC__UL_KYK_1XC_FQB">
+                  <li>
+                     
+                     <p><a href="monitoring-business-operations-center2.html#GUID-88FF3B21-73BB-4A2E-A31A-5743C4C3E783">About Monitoring Business Operations Center</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-business-operations-center2.html#GUID-325C2912-BFEB-4918-853B-AB2FB8D70E8F">Setting Up Monitoring in Business Operations Center</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-business-operations-center2.html#GUID-F094EF19-9015-45D8-9BF7-92E06C172E61">Sample Expressions for CPU and Memory Usage</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-88FF3B21-73BB-4A2E-A31A-5743C4C3E783" name="GUID-88FF3B21-73BB-4A2E-A31A-5743C4C3E783"></a><h3 id="BRMSA-GUID-88FF3B21-73BB-4A2E-A31A-5743C4C3E783" class="sect3">About Monitoring Business
+        Operations Center</h3>
+               <div>
+                  <p>You set up the monitoring of Business Operations Center by using the
+            following external applications:</p>
+                  <ul style="list-style-type: disc;" id="GUID-88FF3B21-73BB-4A2E-A31A-5743C4C3E783__UL_FTP_DNW_1QB">
+                     <li>
+                        
+                        <p><span class="bold">WebLogic Monitoring Exporter</span>: Use this Oracle web application
+                    to scrape runtime information from Business Operations Center and then export
+                    the metric data into a format that can be processed by Prometheus. It exposes
+                    different WebLogic Mbeans metrics, such as memory usage and sessions count, that
+                    are required for monitoring and maintaining the Business Operations Center
+                    application.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Prometheus</span>: Use this open-source toolkit to aggregate and
+                    store the Business Operations Center metric data from WebLogic Monitoring
+                    Exporter.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">Grafana</span>: Use this open-source tool to view on a graphical
+                    dashboard all Business Operations Center metric data stored in Prometheus.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-325C2912-BFEB-4918-853B-AB2FB8D70E8F" name="GUID-325C2912-BFEB-4918-853B-AB2FB8D70E8F"></a><h3 id="BRMSA-GUID-325C2912-BFEB-4918-853B-AB2FB8D70E8F" class="sect3">Setting Up Monitoring in Business
+        Operations Center</h3>
+               <div>
+                  <p>To set up monitoring in Business Operations Center:</p>
+                  <ol id="GUID-325C2912-BFEB-4918-853B-AB2FB8D70E8F__OL_MVK_P34_1QB">
+                     <li>
+                        
+                        <p>Deploy a standalone version of Prometheus. See <span class="q">"<a href="https://prometheus.io/docs/prometheus/latest/installation/" target="_blank">Installation</a>"</span> in
+                    the Prometheus documentation.
+                        </p>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMCM-GUID-AF5CF8AB-DFBF-446F-B4B2-7635B32688B2" target="_blank">Business Operations Center Software
+                            Compatibility</a>"</span> in <span class="italic">BRM Compatibility Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install Grafana. See <span class="q">"<a href="https://grafana.com/docs/grafana/latest/installation/" target="_blank">Install Grafana</a>"</span> in
+                    the Grafana documentation.
+                        </p>
+                        
+                        <p>For the list of compatible software versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMCM-GUID-AF5CF8AB-DFBF-446F-B4B2-7635B32688B2" target="_blank">Business Operations Center Software
+                            Compatibility</a>"</span> in <span class="italic">BRM Compatibility Matrix</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure WebLogic Monitoring Exporter to scrape metric data from
+                    Business Operations Center. See <span class="q">"<a href="monitoring-business-operations-center2.html#GUID-C5B49FFB-430C-44CA-A9CE-1366937D94B8">Configuring WebLogic Monitoring Exporter for Business Operations Center</a>"</span>. 
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure Prometheus to collect metric data. See <span class="q">"<a href="monitoring-business-operations-center2.html#GUID-A48AFF0F-6B27-4E32-892F-8B13844B2D44">Configuring Prometheus for Business Operations Center</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Configure Grafana for displaying Business Operations Center metric
+                    data. See <span class="q">"<a href="monitoring-business-operations-center2.html#GUID-B96CCCBE-6A65-42BB-BA5D-1F1716C45471">Creating Grafana Dashboards for Business Operations Center</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-C5B49FFB-430C-44CA-A9CE-1366937D94B8" name="GUID-C5B49FFB-430C-44CA-A9CE-1366937D94B8"></a><h4 id="BRMSA-GUID-C5B49FFB-430C-44CA-A9CE-1366937D94B8" class="sect4">Configuring WebLogic Monitoring
+        Exporter for Business Operations Center</h4>
+                  <div>
+                     <p>To configure WebLogic Monitoring Exporter to scrape metric data for Business
+            Operations Center:</p>
+                     <ol id="GUID-C5B49FFB-430C-44CA-A9CE-1366937D94B8__OL_N5D_FGB_DQB">
+                        <li>
+                           
+                           <p>Download the latest supported version of WebLogic Monitoring Exporter
+                        (<span class="bold">get</span><span class="italic">N</span><span class="bold">.</span><span class="italic">N</span><span class="bold">.sh</span>) from <a href="https://github.com/oracle/weblogic-monitoring-exporter/releases" target="_blank">https://github.com/oracle/weblogic-monitoring-exporter/releases</a>,
+                    where <span class="italic">N</span><span class="bold">.</span><span class="italic">N</span> is the version number.
+                           </p>
+                           
+                           <p>For the list of supported versions, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMCM-GUID-AF5CF8AB-DFBF-446F-B4B2-7635B32688B2" target="_blank">Business Operations Center Software
+                            Compatibility</a>"</span> in <span class="italic">BRM Compatibility Matrix</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Edit the <span class="bold">wls-exporter-config.yaml</span> file to include the Business
+                    Operations Center metrics that you want scraped. For the list of supported
+                    metrics, see <span class="q">"<a href="weblogic-server-based-application-metrics1.html#GUID-ECACAA6E-AAE0-4635-90DA-052BB2F3F928" title="This appendix describes how WebLogic Monitoring Exporter collects metrics in the following groups to produce data for monitoring PDC, Business Operations Center, Billing Care, and Billing Care REST API in Prometheus and Grafana:">WebLogic-Based Application Metrics</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the following command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">bash get</span><span class="italic">N</span><span class="bold">.</span><span class="italic">N</span><span class="bold">.sh</span> <span class="bold">wls-exporter-config.yaml</span></code></pre>
+                           <p>The <span class="bold">wls-exporter.war</span> is downloaded to your current
+                    directory.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Deploy the <span class="bold">wls-exporter.war</span> in the WebLogic Domain through
+                    the Admin Console, setting the target as all servers to be monitored.
+                           </p>
+                           
+                        </li>
+                     </ol>
+                     <p>WebLogic Monitoring Exporter is deployed on your servers and begins scraping metric data
+            for Business Operations Center.</p>
+                     <div class="example" id="GUID-C5B49FFB-430C-44CA-A9CE-1366937D94B8__GUID-2D9CFA3B-6817-4DD0-B26C-EECC1F18DEE9">
+                        <p class="titleinexample">Example 43-1 Scraping Metrics for Business
+                Operations Center</p>
+                        
+                        
+                        <p>The following shows sample <span class="bold">wls-exporter-config.yaml</span> entries for
+                setting up WebLogic Monitoring Exporter to scrape metrics from Business Operations
+                Center:
+                        </p>
+                        <pre class="pre codeblock"><code>metricsNameSnakeCase: true
+queries:
+- key: name
+  keyName: location
+  prefix: wls_server_
+  applicationRuntimes:
+    key: name
+    keyName: app
+    componentRuntimes:
+      prefix: wls_webapp_config_
+      type: WebAppComponentRuntime
+      key: name
+      values: [deploymentState, contextRoot, sourceInfo, sessionsOpenedTotalCount, openSessionsCurrentCount, openSessionsHighCount]
+      servlets:
+        prefix: wls_servlet_
+        key: servletName
+- JVMRuntime:
+    prefix: wls_jvm_
+    key: name
+- executeQueueRuntimes:
+    prefix: wls_socketmuxer_
+    key: name
+    values: [pendingRequestCurrentCount]
+- workManagerRuntimes:
+    prefix: wls_workmanager_
+    key: name
+    values: [stuckThreadCount, pendingRequests, completedRequests]
+- threadPoolRuntime:
+    prefix: wls_threadpool_
+    key: name
+    values: [executeThreadTotalCount, queueLength, stuckThreadCount, hoggingThreadCount]
+- JTARuntime:
+    prefix: wls_jta_
+    key: name</code></pre>
+                        </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-A48AFF0F-6B27-4E32-892F-8B13844B2D44" name="GUID-A48AFF0F-6B27-4E32-892F-8B13844B2D44"></a><h4 id="BRMSA-GUID-A48AFF0F-6B27-4E32-892F-8B13844B2D44" class="sect4">Configuring Prometheus for
+    Business Operations Center</h4>
+                  <div>
+                     <p>To configure a standalone version of Prometheus for Business Operations Center:</p>
+                     <ol id="GUID-A48AFF0F-6B27-4E32-892F-8B13844B2D44__OL_YPD_Y41_FQB">
+                        <li>
+                           
+                           <p>Configure Prometheus to collect your Business Operations Center
+                    metrics exposed by WebLogic Monitoring Exporter.</p>
+                           
+                           <p>To do so, add a scraping configuration to your
+                        <span class="bold">prometheus.yaml</span> file that is similar to the one shown below for each
+                    managed server and admin server in your cluster. In the following example, the
+                    Business Operations Center application is deployed in the <span class="bold">boc-domain</span>
+                    WebLogic domain and the server topology is:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-A48AFF0F-6B27-4E32-892F-8B13844B2D44__UL_YQC_K45_GQB">
+                              <li>
+                                 
+                                 <p>The admin-server is on port 7001</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>A cluster named <span class="bold">cluster-1</span> with two managed
+                            servers
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>managed-server1 is on port 7003</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>managed-server2 is on port 7005</p>
+                                 
+                              </li>
+                           </ul>
+                           <pre class="pre codeblock"><code>scrape_configs:  
+  - job_name: 'wls-metric-boc'    
+    scrape_interval: 1s    
+    metrics_path: /wls-exporter/metrics    
+    scheme: http    
+    static_configs:    
+    - targets: ['localhost:7001']      
+      labels:        
+        weblogic_domainName: boc_domain        
+        weblogic_domainUID: boc_domain        
+        weblogic_serverName: admin-server    
+    - targets: ['localhost:7003']      
+      labels:        
+        weblogic_clusterName: cluster-1        
+        weblogic_domainName: boc_domain        
+        weblogic_domainUID: boc_domain        
+        weblogic_serverName: managed-server1    
+    - targets: ['localhost:7005']      
+      labels:        
+        weblogic_clusterName: cluster-1        
+        weblogic_domainName: boc_domain        
+        weblogic_domainUID: boc_domain        
+        weblogic_serverName: managed-server2    
+    basic_auth:      
+      username: <span class="italic">username</span>      
+      password: <span class="italic">password</span></code></pre>
+                           <p>where <span class="italic">username</span> and <span class="italic">password</span> is your WebLogic Server user name and
+                    password.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Configure the alert rules in Prometheus. </p>
+                           
+                           <p>To do so, add alert rules that are similar to the ones shown below
+                    to your <span class="bold">prometheus-rules.yaml</span> file. For examples of expressions that you
+                    can use for memory and CPU usage, see <span class="q">"<a href="monitoring-business-operations-center2.html#GUID-F094EF19-9015-45D8-9BF7-92E06C172E61">Sample Expressions for CPU and Memory Usage</a>"</span>.
+                           </p>
+                           <pre class="pre codeblock"><code>groups:  
+  - name: alertmanager.rules    
+    rules:      
+      - alert: ClusterWarning        
+        annotations:          
+          message: WLS cluster has less than 2 managed servers running for more than 1 minute.        
+        expr: sum by(weblogic_domainUID, weblogic_clusterName, weblogic_serverName) (up{weblogic_domainUID=~'.+'}) &lt; 2        
+        for: 1m        
+        labels:          
+          severity: critical</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Configure Prometheus Alertmanager to raise alerts.</p>
+                           
+                           <p>To do so, add alert configurations that are similar to the ones
+                    shown below to your <span class="bold">prometheus.yaml</span> file.
+                           </p>
+                           <pre class="pre codeblock"><code># Alertmanager configuration
+alerting:
+  alertmanagers:
+  - static_configs:
+    - targets:
+       - localhost:9093
+# Load rules once and periodically evaluate them according to the global 'evaluation_interval'.
+rule_files:
+  - "prometheus-rules.yaml"</code></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Stop and restart Prometheus.</p>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-B96CCCBE-6A65-42BB-BA5D-1F1716C45471" name="GUID-B96CCCBE-6A65-42BB-BA5D-1F1716C45471"></a><h4 id="BRMSA-GUID-B96CCCBE-6A65-42BB-BA5D-1F1716C45471" class="sect4">Creating Grafana Dashboards for
+        Business Operations Center</h4>
+                  <div>
+                     <p>Create a dashboard in Grafana for displaying your Business Operations Center metric
+            data. You can alternatively use the sample dashboard JSON model that is included with
+            the Business Operations Center package. </p>
+                     <div class="infoboxnote" id="GUID-B96CCCBE-6A65-42BB-BA5D-1F1716C45471__GUID-7A010E47-2F96-4240-881A-533089E90FD2">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>For the sample dashboard to work properly, the datasource name for the WebLogic
+                Domain must be <span class="bold">Prometheus</span>.
+                        </p>
+                        
+                     </div>
+                     <p>To use the sample dashboard, import the
+                <span class="italic">Domain_home</span><span class="bold">/samples/monitoring/boc-dashboard.json</span> dashboard file into
+            Grafana, where <span class="italic">Domain_home</span> is the WebLogic Server domain home directory in which
+            Business Operations Center is deployed. For information about importing dashboards into
+            Grafana, see <span class="q">"<a href="https://grafana.com/docs/grafana/latest/dashboards/export-import/" target="_blank">Export and Import</a>"</span> in the
+                <span class="italic">Grafana Dashboards</span> documentation.
+                     </p>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-F094EF19-9015-45D8-9BF7-92E06C172E61" name="GUID-F094EF19-9015-45D8-9BF7-92E06C172E61"></a><h3 id="BRMSA-GUID-F094EF19-9015-45D8-9BF7-92E06C172E61" class="sect3">Sample Expressions for CPU and
+        Memory Usage</h3>
+               <div>
+                  <p>You can use the following sample expressions in your Prometheus alert rules that are
+            based on current CPU and memory usage.</p>
+                  <p>To raise an alert when the average CPU usage across all managed servers is greater
+            than 70% for more that two minutes:</p><pre class="pre codeblock"><code>avg(avg_over_time(wls_jvm_process_cpu_load{weblogic_domainUID="boc-domain",weblogic_serverName=~"managed-server.*"}[2m]))*100 &gt; 70</code></pre><p>To raise an alert when the average memory usage across all managed servers is greater
+            than 70% for more than two minutes:</p><pre class="pre codeblock"><code>100 - avg(avg_over_time(wls_jvm_heap_free_percent{weblogic_domainUID="app-domain",weblogic_serverName=~"managed-server.*"}[2m])) &gt; 70</code></pre></div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

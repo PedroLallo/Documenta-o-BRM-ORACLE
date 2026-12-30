@@ -1,0 +1,904 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Monitoring PDC REST Services Manager">
+      <meta name="abstract" content="Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST Services Manager in a cloud native environment using logging, tracing, metrics, and system health data.">
+      <meta name="description" content="Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST Services Manager in a cloud native environment using logging, tracing, metrics, and system health data.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-480772A9-749D-4175-B732-E77CA0F839DE">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST Services Manager in a cloud native environment using logging, tracing, metrics, and system health data.">
+      <meta name="description" content="Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST Services Manager in a cloud native environment using logging, tracing, metrics, and system health data.">
+      <title>Monitoring PDC REST Services Manager</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST Services Manager in a cloud native environment using logging, tracing, metrics, and system health data.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-pdc-cloud-native-environment1.html" title="Previous" type="text/html">
+      <link rel="next" href="rotating-pdc-log-files1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring PDC REST Services Manager","description":"Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST Services Manager in a cloud native environment using logging, tracing, metrics, and system health data.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-pdc-cloud-native-environment1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="rotating-pdc-log-files1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-480772A9-749D-4175-B732-E77CA0F839DE" name="GUID-480772A9-749D-4175-B732-E77CA0F839DE"></a>
+         
+         <h2 id="BRMNS-GUID-480772A9-749D-4175-B732-E77CA0F839DE" class="sect2"><span class="enumeration_chapter">21 </span>Monitoring PDC REST Services Manager
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor Oracle Communication Pricing Design Center (PDC) REST
+        Services Manager in a cloud native environment using logging, tracing, metrics, and system
+        health data.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-480772A9-749D-4175-B732-E77CA0F839DE__UL_PR2_DKX_NNB">
+                  <li>
+                     
+                     <p><a href="monitoring-pdc-rest-services-manager1.html#GUID-E3498BD6-9582-4FF2-85FD-612C85545872" title="You can review the PDC REST Services Manager logs to troubleshoot errors and monitor system activity.">About PDC REST Services Manager Logs</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-pdc-rest-services-manager1.html#GUID-3F5331A2-26E7-48D1-A019-CD49AC9220DB">About PDC REST Services Manager Tracing</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-pdc-rest-services-manager1.html#GUID-5A0D348E-774F-4946-A08A-E0FDE92E7A90" title="You can monitor the PDC REST Services Manager metrics by using the Metrics REST endpoint. The metrics count successful and failed messages passing through the PDC REST Services Manager integration points.">About PDC REST Services Manager Metrics</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-pdc-rest-services-manager1.html#GUID-31308565-562E-4337-95DD-3A0DE7831729" title="You can assess the health of the PDC REST Services Manager system by monitoring the pod status and using the Health REST endpoint.">About Monitoring PDC REST Services Manager System Health</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-E3498BD6-9582-4FF2-85FD-612C85545872" name="GUID-E3498BD6-9582-4FF2-85FD-612C85545872"></a><h3 id="BRMNS-GUID-E3498BD6-9582-4FF2-85FD-612C85545872" class="sect3">About PDC REST Services Manager
+        Logs</h3>
+               <div>
+                  <p>You can review the PDC REST Services Manager logs to troubleshoot errors and
+        monitor system activity.</p>
+                  <div class="p">PDC REST Services Manager uses the Apache Log4j Java logging utility to log
+            information and errors about the following:
+                     <ul style="list-style-type: disc;" id="GUID-E3498BD6-9582-4FF2-85FD-612C85545872__UL_KDB_5NR_JNB">
+                        <li>Start up and shut down activity</li>
+                        <li>Interaction with other applications at integration points while
+                    processing publication events. This includes interactions with PDC, Oracle
+                    Identity Cloud Service, and your master product catalog.</li>
+                        <li>Authorization requests</li>
+                        <li>Authentication requests</li>
+                        <li>Zipkin tracing (see <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-3F5331A2-26E7-48D1-A019-CD49AC9220DB">About PDC REST Services Manager Tracing</a>"</span>)
+                        </li>
+                     </ul>
+                  </div>
+                  <p>You access the logs in the Cloud Native BRM environment using the
+                <span class="bold">kubectl</span> command in the BRM namespace. See <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-1BDF1440-1C23-4A8F-B98D-1587BC096235" title="You access the PDC REST Services Manager logs to monitor and troubleshoot your system.">Accessing the PDC REST Services Manager Logs</a>"</span>.
+                  </p>
+                  <p>The logs support the standard Java logging levels. By default, the log levels
+            are set to <span class="bold">INFO</span>. You can change the levels after installation. For example,
+            setting the log levels to <span class="bold">ALL</span> allows you to log detailed authentication or
+            authorization errors for Helidon security providers.  See <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-B599F65C-3608-4D08-BD0E-A7F10C8B5AE4" title="You can change the root log level and the level for PDC REST Services Manager application-specific log entries either by changing Helm values or by editing the PDC REST Services Manager Kubernetes deployment resource.">Changing the Log Levels</a>"</span>. 
+                  </p>
+                  <p>By default, PDC REST Services Manager routes Java logging to the Log4j log
+            manager. After setting up PDC REST Services Manager, you can change the log manager. See
+                <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-55F6E9EA-367C-45A4-B8CE-138649359A9E" title="By default, PDC REST Services Manager uses the Log4J Log Manager. You can change this after configuring PDC REST Services Manager.">Changing the Default Log Manager Using Helm</a>"</span>.
+                  </p>
+                  <p>For general information about Java logging, see <span class="italic">Java Platform, Standard
+                Edition Core Libraries</span>. For information about Log4j, see: <a href="https://logging.apache.org/log4j/2.x/manual/index.html" target="_blank">https://logging.apache.org/log4j/2.x/manual/index.html</a></p>
+                  <p>Oracle recommends using automated log file rotation for PDC REST Services
+            Manager logs. For information about configuring log file rotation, see My Oracle Support
+            article 2087525.1 at: <a href="https://support.oracle.com/knowledge/Oracle%20Linux%20and%20Virtualization/2087525_1.html" target="_blank">https://support.oracle.com/knowledge/Oracle%20Linux%20and%20Virtualization/2087525_1.html</a></p>
+               </div>
+               <div class="sect3"><a id="GUID-1BDF1440-1C23-4A8F-B98D-1587BC096235" name="GUID-1BDF1440-1C23-4A8F-B98D-1587BC096235"></a><h4 id="BRMNS-GUID-1BDF1440-1C23-4A8F-B98D-1587BC096235" class="sect4">Accessing the PDC REST Services
+        Manager Logs</h4>
+                  <div>
+                     <p>You access the PDC REST Services Manager logs to monitor and troubleshoot
+        your system.</p>
+                     <p>To access the logs:</p>
+                     <ol id="GUID-1BDF1440-1C23-4A8F-B98D-1587BC096235__OL_M5K_BTX_NNB">
+                        <li>
+                           
+                           <p>To get the names of the PDC REST Services Manager
+                                        pods, enter this command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl -n</span> <span class="italic">BRMNameSpace</span> <span class="bold">get pods | grep pdcrsm</span></code></pre>
+                           <div class="p">The following is an example of the command's output,
+                                        with the pod names in
+                                        bold:<pre class="pre codeblock"><code><span class="bold">pdcrsm-7f48565595-bndp8</span>                  1/1     Running   0          6h35m
+<span class="bold">pdcrsm-7f48565595-hqfwb </span>                 1/1     Running   0          6h35m</code></pre></div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To access the logs, enter this command:</p>
+                           <pre class="pre codeblock"><code><span class="bold">kubectl -n</span> <span class="italic">BRMNameSpace</span> <span class="bold">logs</span> <span class="italic">PDCRSMPodName</span></code></pre>
+                           <p>where <span class="italic">PDCRSMPodname</span> is the name of the PDC
+                                        REST Services Manager pod you want the log for.
+                           </p>
+                           
+                           <p>The following is an example of the logs for updating
+                                        the <span class="bold">500FreeMinutes</span> product offering: 
+                           </p>
+                           <pre class="pre codeblock"><code>pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:06.702Z | INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | ctPublishEventServiceImpl | Processing Publish Event 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40-&gt;500FreeMinutes
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:07.303Z | INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | ductOfferingServiceLaunch | Retrieving ProductOffering for ID 500FreeMinutes
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:09.088Z | INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | .c.b.i.d.PdcRmiConnection | Attempting to connect to PDC using t3s://pdc-service:8002 ...
+pdcrsm-6f88869785-vtbw2 pdcrsm Handshake failed: TLSv1.3, error = No appropriate protocol (protocol is disabled or cipher suites are inappropriate)
+pdcrsm-6f88869785-vtbw2 pdcrsm Handshake succeeded: TLSv1.2
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:12.437Z | INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | c.b.i.d.PdcDatasourceImpl | Checking if PDC object with the name "500FreeMinutes" exists
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:12.479Z | INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | o.c.b.i.s.PdcServiceImpl  | Updating the PDC object "500FreeMinutes"
+pdcrsm-6f88869785-vtbw2 pdcrsm 2020-11-13T15:58:16.134Z | INFO | 9fcdb109-8682-4368-b4d5-b5b720a1af77 | 548aee87-5ef0-4c1a-b8c8-d2b8a8c6fb40 | 500FreeMinutes | 4ca071fde65d2a61 | pool-3-thread-1      | o.c.b.i.s.PdcServiceImpl  | PDC object successfully updated for "500FreeMinutes"</code></pre>
+                           </li>
+                     </ol>
+                     <div class="infoboxnote" id="GUID-1BDF1440-1C23-4A8F-B98D-1587BC096235__GUID-D61C1C25-E6B5-4463-90F1-DCF12F23244D">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>This task shows how to access a single log at a time. To
+                                tail logs from multiple pods, Oracle recommends using the Kubernetes
+                                Stern tool. See the Stern repository for more information: <a href="https://github.com/stern/stern" target="_blank">https://github.com/stern/stern</a></p>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-B599F65C-3608-4D08-BD0E-A7F10C8B5AE4" name="GUID-B599F65C-3608-4D08-BD0E-A7F10C8B5AE4"></a><h4 id="BRMNS-GUID-B599F65C-3608-4D08-BD0E-A7F10C8B5AE4" class="sect4">Changing the Log Levels</h4>
+                  <div>
+                     <p>You can change the root log level and the level for PDC REST Services
+        Manager application-specific log entries either by changing Helm values or by editing the
+        PDC REST Services Manager Kubernetes deployment resource.</p>
+                     <p>For a more permanent solution, use Helm, which requires upgrading the Helm
+            deployment. See <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-741CB20C-F1C4-46CD-8F44-C2D6567A11FB" title="Change the log levels using Helm for longer-term logging.">Changing the Log Levels Using Helm</a>"</span>.
+                     </p>
+                     <p>For quicker troubleshooting, use Kubernetes. See <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-236AE51E-1572-4679-82B4-84507A3A39D5" title="Change the log levels using Kubernetes for short-term troubleshooting logging.">Changing the Log Levels Using Kubernetes</a>"</span>.
+                     </p>
+                  </div>
+                  <div class="sect4"><a id="GUID-741CB20C-F1C4-46CD-8F44-C2D6567A11FB" name="GUID-741CB20C-F1C4-46CD-8F44-C2D6567A11FB"></a><h5 id="BRMNS-GUID-741CB20C-F1C4-46CD-8F44-C2D6567A11FB" class="sect5">Changing the Log Levels Using
+        Helm</h5>
+                     <div>
+                        <p>Change the log levels using Helm for longer-term logging.</p>
+                        <div class="section">To change the log levels using Helm:</div>
+                        <ol>
+                           <li class="stepexpand"><span>In the <span class="bold">override-values.yaml</span> file, under the entry for <span class="bold">ocpdcrsm</span>,
+                    edit the values for <span class="bold">rootLoglevel</span> and <span class="bold">appLogLevel</span> as needed.</span><div>
+                                 
+                                 <div class="p">The following is an example of the <span class="bold">ocpdcrsm</span> entry, with
+                        the default values of <span class="bold">INFO</span> in
+                        bold:<pre class="pre codeblock"><code>ocpdcrsm:
+    isEnabled: true
+    labels:
+        name: "pdcrsm"
+        version: "15.0.<span class="italic">x</span>.0.0"
+    deployment:
+        deadlineSeconds: 60
+        revisionHistLimit: 10
+        imageName:
+          pdcrsm: "oracle/pdcrsm"
+        # For non-empty tag, ":" MUST be prepended
+        imageTag: ":15.0.<span class="italic">x</span>.0.0"
+        imagePullPolicy: IfNotPresent
+        rootLoglevel: <span class="bold">INFO</span>
+        appLogLevel: <span class="bold">INFO</span></code></pre></div>
+                                 
+                              </div>
+                           </li>
+                           <li class="stepexpand"><span>Update your Helm release. See <span class="q">"<a href="managing-helm-release.html#GUID-F5D29564-7219-49C1-8DDF-98D59CDF71C7">Updating a Helm Release</a>"</span>.</span></li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-236AE51E-1572-4679-82B4-84507A3A39D5" name="GUID-236AE51E-1572-4679-82B4-84507A3A39D5"></a><h5 id="BRMNS-GUID-236AE51E-1572-4679-82B4-84507A3A39D5" class="sect5">Changing the Log Levels Using
+        Kubernetes</h5>
+                     <div>
+                        <p>Change the log levels using Kubernetes for short-term troubleshooting
+        logging.</p>
+                        <div class="section">To change the log levels using Kubernetes:</div>
+                        <ol>
+                           <li class="stepexpand"><span>Enter this command:</span><div>
+                                 <pre class="pre codeblock"><code><span class="bold">kubectl -n</span> <span class="italic">BRMNameSpace</span> <span class="bold">set env deployment/pdcrsm ROOT_LOG_LEVEL=</span><span class="italic">level</span> <span class="bold">PDC_RSM_LOG_LEVEL=</span><span class="italic">level</span></code></pre>
+                                 <p>where <span class="italic">level</span> is the log level you want to set.
+                                 </p>
+                                 
+                              </div>
+                              <div>
+                                 
+                                 <div class="p">The following is an example of the <span class="bold">ocpdcrsm</span> entry, with
+                        the default values of <span class="bold">INFO</span> in
+                        bold:<pre class="pre codeblock"><code>ocpdcrsm:
+    isEnabled: true
+    labels:
+        name: "pdcrsm"
+        version: "15.0.<span class="italic">x</span>.0.0"
+    deployment:
+        deadlineSeconds: 60
+        revisionHistLimit: 10
+        imageName:
+          pdcrsm: "oracle/pdcrsm"
+        # For non-empty tag, ":" MUST be prepended
+        imageTag: ":15.0.<span class="italic">x</span>.0.0"
+        imagePullPolicy: IfNotPresent
+        rootLoglevel: <span class="bold">INFO</span>
+        appLogLevel: <span class="bold">INFO</span></code></pre></div>
+                                 
+                              </div>
+                           </li>
+                           <li class="stepexpand"><span>Update your Helm release. See <span class="q">"<a href="managing-helm-release.html#GUID-F5D29564-7219-49C1-8DDF-98D59CDF71C7">Updating a Helm Release</a>"</span>.</span></li>
+                        </ol>
+                        <div class="section">
+                           
+                           <div class="infoboxnote" id="GUID-236AE51E-1572-4679-82B4-84507A3A39D5__GUID-69C91C3D-9A5B-4B67-9286-3B0C99DCE64E">
+                              <p class="notep1">Note:</p>Next time a Helm update is performed, changes made using Kubernetes will be
+                overwritten. If you want to make the change permanent, update the Helm
+                    <span class="bold">override-values.yaml</span> file as described in <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-741CB20C-F1C4-46CD-8F44-C2D6567A11FB" title="Change the log levels using Helm for longer-term logging.">Changing the Log Levels Using Helm</a>"</span>.
+                           </div>
+                           
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-55F6E9EA-367C-45A4-B8CE-138649359A9E" name="GUID-55F6E9EA-367C-45A4-B8CE-138649359A9E"></a><h4 id="BRMNS-GUID-55F6E9EA-367C-45A4-B8CE-138649359A9E" class="sect4">Changing the Default Log Manager
+        Using Helm</h4>
+                  <div>
+                     <p>By default, PDC REST Services Manager uses the Log4J Log Manager. You  can
+        change this after configuring PDC REST Services Manager.</p>
+                     <p>To change the log manager using Helm: </p>
+                     <ol id="GUID-55F6E9EA-367C-45A4-B8CE-138649359A9E__OL_X5V_T2B_RTB">
+                        <li>In the <span class="bold">override-values.yaml</span> file, under the entry for
+                    <span class="bold">ocpdcrsm</span>, edit the value for <span class="bold">-Djava.util.logging.manager=</span> in
+                    <span class="bold">JAVA_OPTS</span>. 
+                           <p>By default, this is set to
+                        <span class="bold">org.apache.logging.log4j.jul.LogManager</span> when you install PDC REST
+                    Services Manager. To use your system default, leave
+                        <span class="bold">-Djava.util.logging.manager= </span>empty, as in the following
+                example.
+                           </p><pre class="pre codeblock"><code>ocpdcrsm:
+    isEnabled: true
+    labels:
+        name: "pdcrsm"
+        version: "15.0.<span class="italic">x</span>.0.0"
+    deployment:
+        deadlineSeconds: 60
+        revisionHistLimit: 10
+        imageName:
+          pdcrsm: "oracle/pdcrsm"
+        # For non-empty tag, ":" MUST be prepended
+        imageTag: ":15.0.<span class="italic">x</span>.0.0"
+        imagePullPolicy: IfNotPresent
+        rootLoglevel: ALL
+        appLogLevel: ALL
+        <span class="bold">JAVA_OPTS: -Djava.util.logging.manager=</span></code></pre></li>
+                        <li>Update your Helm release. See <span class="q">"<a href="managing-helm-release.html#GUID-F5D29564-7219-49C1-8DDF-98D59CDF71C7">Updating a Helm Release</a>"</span>.
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-3F5331A2-26E7-48D1-A019-CD49AC9220DB" name="GUID-3F5331A2-26E7-48D1-A019-CD49AC9220DB"></a><h3 id="BRMNS-GUID-3F5331A2-26E7-48D1-A019-CD49AC9220DB" class="sect3">About PDC REST Services Manager
+        Tracing</h3>
+               <div>
+                  <p>You can trace the flow of REST API calls made to PDC REST Services Manager
+            using Zipkin, an open-source tracing system. For more information, see the Zipkin
+            website: <a href="https://zipkin.io/" target="_blank">https://zipkin.io/</a>.
+                  </p>
+                  <p>To set up tracing in PDC REST Services Manager cloud native:</p>
+                  <ol id="GUID-3F5331A2-26E7-48D1-A019-CD49AC9220DB__OL_AHK_WYN_CVB">
+                     <li>
+                        
+                        <p>Install Zipkin. See the Zipkin Quickstart documentation: <a href="https://zipkin.io/pages/quickstart.html" target="_blank">https://zipkin.io/pages/quickstart.html</a>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable Zipkin tracing in PDC REST Services Manager cloud native. See
+                        <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-36467969-9FC9-4275-9292-D9E969DA0E47">Enabling Tracing in PDC REST Services Manager</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Optionally, add trace tags to help troubleshoot and trace messages
+                    and objects through the system. See <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120">Using Trace Tags to Troubleshoot Issues</a>"</span>.
+                        </p>
+                        
+                     </li>
+                  </ol>
+                  <p>Afterward, you can start tracing the flow of REST API calls made to PDC REST
+            Services Manager using the Zipkin UI or Zipkin API.</p>
+               </div>
+               <div class="sect3"><a id="GUID-36467969-9FC9-4275-9292-D9E969DA0E47" name="GUID-36467969-9FC9-4275-9292-D9E969DA0E47"></a><h4 id="BRMNS-GUID-36467969-9FC9-4275-9292-D9E969DA0E47" class="sect4">Enabling Tracing in PDC REST
+        Services Manager</h4>
+                  <div>
+                     <div class="section">
+                        
+                        <p>By default, tracing is disabled in PDC REST Services Manager cloud
+                native, but you can enable it at any time. </p>
+                        
+                        <p>To enable tracing with Zipkin:</p>
+                        
+                     </div>
+                     <ol>
+                        <li class="stepexpand"><span>In the <span class="bold">override-values.yaml</span> file for <span class="bold">oc-cn-helm-chart</span>, set
+                        <span class="bold">ocpdcrsm.configEnv.isTracingEnabled</span> to <span class="bold">true</span>.</span></li>
+                        <li class="stepexpand"><span>Run the <span class="bold">helm upgrade</span> command to update your Helm release:</span><div>
+                              <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></code></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-36467969-9FC9-4275-9292-D9E969DA0E47__UL_I4H_HKK_ZPB">
+                                 <li>
+                                    
+                                    <p><span class="italic">BrmReleaseName</span> is the release name for <span class="bold">oc-cn-helm-chart</span>
+                                and is used to track this installation instance.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">OverrideValuesFile</span> is the file name and path to your
+                                    <span class="bold">override-values.yaml</span> file.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">BrmNameSpace</span> is the namespace in which to create
+                                BRM Kubernetes objects for the BRM Helm chart.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </div>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120" name="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120"></a><h4 id="BRMNS-GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120" class="sect4">Using Trace Tags to Troubleshoot
+        Issues</h4>
+                  <div>
+                     <p>Instead of reading through logs to identify and troubleshoot issues, you can use
+      trace tags in PDC REST Services Manager to correlate logs and traces.</p>
+                     <p>PDC REST Services Manager tags events with the following trace tags:</p>
+                     <ul style="list-style-type: disc;" id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__UL_JJH_LRR_SNB">
+                        <li><span class="bold">publishId</span>: A general tag for the event. In the example below,
+                this is the first <span class="bold">id</span>.
+                        </li>
+                        <li><span class="bold">eventId</span>: A tag for the event that is specific to PDC REST
+                Services Manager. In the example below, this is the <span class="bold">eventId</span>.
+                        </li>
+                        <li><span class="bold">projectId</span>: A tag for the project in the enterprise product
+        catalog. In the example below, this is the ID under <span class="bold">project</span>.
+                        </li>
+                        <li><span class="bold">productOfferId</span>: A tag for a product offering. The example below
+        shows the ID under each entry in the <span class="bold">projectItems</span> array.
+                        </li>
+                        <li><span class="bold">productSpecificationId</span>: A tag for product specifications. This
+        does not appear in the example below but would appear in log messages. You use the
+        productOfferId tag to filter logs and locate related productSpecificationId tags as
+        needed.
+                        </li>
+                     </ul>
+                     <p>The following shows an example event for publishing updates to two product
+      offerings from an enterprise product catalog to PDC. To illustrate an error scenario, a URL in
+      the payload for the <span class="bold">testInit4Offer</span> product offering has become corrupt. The IDs
+      corresponding to trace tags are shown in bold. 
+                     </p><pre class="pre codeblock"><code>{
+  <span class="bold">"id": "d64066bd-2954-4f43-b8f2-69603c88c683"</span>,
+  <span class="bold">"eventId": "<span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span>"</span>,
+  "eventTime": "2030-11-18T09:31:50.001Z",
+  "eventType": "projectPublishEvent",
+  "correlationId": "UC4Fcfc6a70f-60f5-456c-93d5-d8e038215201",
+  "domain": "productCatalogManagement",
+  "timeOcurred": "2030-11-18T09:31:50.001Z",
+  "event": {
+    "project": {
+      <span class="bold">"id": "demopackage11"</span>,
+      "lifecycleStatus": "IN_DESIGN",
+      "name": "Project01",
+      "acknowledgementUrl": "http://<span class="italic">host</span>:<span class="italic">port</span>/mobile/custom/PublishingAPI",
+      "projectItems": [
+        {
+         <span class="bold"> "id": "55c8362b32d36b49"</span>,
+          "href": "http://<span class="italic">host</span>:<span class="italic">port</span>/mobile/custom/catalogManagement/productOffering/testSuccess",
+          "name": "testSuccess",
+          "version": "1.0",
+          "@referredType": "ProductOfferingOracle"
+        },
+        {
+          <span class="bold">"id": "55c8362b32d36b55"</span>,
+          "href": "http://<span class="italic">host</span>:<span class="italic">port</span>/mobile/custom/CORRUPTDATA/productOffering/testInit4Offer",
+          "name": "100Minutes",
+          "version": "1.0",
+          "@referredType": "ProductOfferingOracle"
+        }
+      ]
+    }
+  }
+}</code></pre><div class="section">
+                        <p class="subhead3" id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__GUID-11DF7EDE-ECE6-496B-8F8F-3C267341797C">Trace Tags in Tracer Tools</p>
+                        
+                        
+                        <p>After submitting the event, you can follow its progress and look for the
+        trace tags in a tracer tool like Zipkin.</p>
+                        
+                        <p><a href="monitoring-pdc-rest-services-manager1.html#GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__FIG_HVM_YCV_TNB">Figure 21-1</a> shows excerpts from a tracer. You can immediately see that the error occurred in
+                the GET request of the getProductOfferingDetails operation. You can expand the trace
+                spans to get the IDs for the event and the object in question, then search in the
+                logs for those tags, as well as the span and trace IDs, to troubleshoot the
+                issue.
+                        </p>
+                        
+                        <div class="figure" id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__FIG_HVM_YCV_TNB">
+                           <p class="titleinfigure">Figure 21-1 Sample Tracer Excerpts</p><br><div class="imageleft"><img class="imageleft" id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__IMAGE_EKP_NYR_DVB" height="626" width="786" src="img/pdc-rsm-arch-jaeger.gif" alt="Description of Figure 21-1 follows" title="Description of Figure 21-1 follows" longdesc="img_text/pdc-rsm-arch-jaeger.html"><br><a href="img_text/pdc-rsm-arch-jaeger.html">Description of "Figure 21-1 Sample Tracer Excerpts"</a></div><br></div>
+                        
+                        <p>The following is the same data for listenToProjectPublishEvent and
+        getProductOfferingDetails in JSON format, with the relevant IDs in the tags arrays in
+        bold:</p>
+                        <pre class="pre codeblock"><code>{
+  "traceID": "55c8362b32d36b49",
+  "spanID": "bad2ef5f3ff26084",
+  "flags": 1,
+  "operationName": "listenToProjectPublishEvent",
+  "references": [
+    {
+      "refType": "CHILD_OF",
+      "traceID": "f2f902949ee8e661",
+      "spanID": "8ce5e8f8cda38d3b"
+    }
+  ],
+  "startTime": 1605709909244000,
+  "duration": 18160,
+  "tags": [
+    {
+      "key": "eventId",
+      "type": "string",
+      "value": "<span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span>"
+    },
+    {
+      "key": "http.status_code",
+      "type": "int64",
+      "value": 201
+    },
+    {
+      "key": "component",
+      "type": "string",
+      "value": "jaxrs"
+    },
+    {
+      "key": "span.kind",
+      "type": "string",
+      "value": "server"
+    },
+    {
+      "key": "http.url",
+      "type": "string",
+      "value": "http://<span class="italic">host:port</span>/productCatalogManagement/v1/projectPublishEvent"
+    },
+    {
+      "key": "http.method",
+      "type": "string",
+      "value": "POST"
+    },
+    {
+      "key": "projectId",
+      "type": "string",
+      "value": "<span class="bold">demopackage11</span>"
+    },
+    {
+      "key": "publishId",
+      "type": "string",
+      "value": "<span class="bold">d64066bd-2954-4f43-b8f2-69603c88c683</span>"
+    },
+    {
+      "key": "internal.span.format",
+      "type": "string",
+      "value": "Zipkin"
+    }
+  ],
+  "logs": [],
+  "processID": "p1",
+  "warnings": null
+},
+...
+{
+  "traceID": "f2f902949ee8e661",
+  "spans": [
+    {
+      "traceID": "f2f902949ee8e661",
+      "spanID": "03031b1c18e679f2",
+      "flags": 1,
+      "operationName": "getProductOfferingDetails",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f2f902949ee8e661",
+          "spanID": "528a32ac350706e2"
+        }
+      ],
+      "startTime": 1605709909256000,
+      "duration": 688729,
+      "tags": [
+        {
+          "key": "productOfferId",
+          "type": "string",
+          "value": "<span class="bold">testInit4Offer</span>"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "Zipkin"
+        }
+      ],
+      "logs": [],
+      "processID": "p1",
+      "warnings": null
+    },
+    {
+      "traceID": "f2f902949ee8e661",
+      "spanID": "303707dcd9c9d1ef",
+      "flags": 1,
+      "operationName": "getProductOfferingDetails",
+      "references": [
+        {
+          "refType": "CHILD_OF",
+          "traceID": "f2f902949ee8e661",
+          "spanID": "d1d2c068248a5542"
+        }
+      ],
+      "startTime": 1605709909277000,
+      "duration": 529234,
+      "tags": [
+        {
+          "key": "error",
+          "type": "bool",
+          "value": true
+        },
+        {
+          "key": "productOfferId",
+          "type": "string",
+          "value": "<span class="bold">testInit4Offer</span>"
+        },
+        {
+          "key": "internal.span.format",
+          "type": "string",
+          "value": "Zipkin"
+        }
+      ],
+      "logs": [
+        {
+          "timestamp": 1605709909807000,
+          "fields": [
+            {
+              "key": "event",
+              "type": "string",
+              "value": "error"
+            },
+            {
+              "key": "error.object",
+              "type": "string",
+              "value": "oracle.communications.brm.integration.exceptions.EccServiceException"
+            }
+          ]
+        }
+      ],
+      "processID": "p1",
+      "warnings": null
+    }
+  ]
+}</code></pre>
+                        </div>
+                     <div class="section">
+                        <p class="subhead3" id="GUID-DA2B10BF-07CD-4DFF-B7E5-6C9472D66120__GUID-C0F508C2-79DC-41F0-AD3C-345B74933F37">Trace Tags in Logs</p>
+                        
+                        
+                        <p>After finding the trace tags in the tracer tool, you can search the logs
+        for them. You can do simple searches in the raw log data or search and filter by the tags
+        using a logging tool, such as Grafana Loki.</p>
+                        
+                        <p>The trace tags appear in the following format in PDC REST Service
+        Manager logs:</p>
+                        <pre class="pre codeblock"><code><span class="italic">yyyy-MM-dd'T'HH:mm:ss.SSSXXX, UTC | level | <span class="bold">eventId</span> | <span class="bold">projectId</span> | <span class="bold">productOfferId</span> | <span class="bold">traceId</span> | thread | logging service | message</span></code></pre>
+                        <p>The following shows the success message in the logs for updating the
+          <span class="bold">testInit4Offer</span> product, with the relevant trace tags from the event in bold:
+                        </p>
+                        <pre class="pre codeblock"><code>2030-10-11T11:34:36,231+05:30 | INFO | <span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span> | <span class="bold">demopackage11</span> | <span class="bold">testInit4Offer</span> | <span class="bold">55c8362b32d36b49</span> | pool-4-thread-1 | ctPublishEventServiceImpl | Processing Publish Event ea09ae5a-8098-4fb2-b634-ee8048b9cc1d-&gt;testInit4Offer</code></pre>
+                        <p>For the <span class="bold">testInit4Offer</span> product, the following error log appears:
+                        </p>
+                        <pre class="pre codeblock"><code>2020-11-18T14:31:49.814Z | ERROR | <span class="bold">ea09ae5a-8098-4fb2-b634-ee8048b9cc1d</span> | <span class="bold">demopackage11</span> | <span class="bold">testInit4Offer</span> | <span class="bold">f2f902949ee8e661</span> | pool-3-thread-4 | .s.LaunchPdcItemPublisher | Error calling API service 'Product Offering Service' for 'testInit4Offer'. Status Code: 404 Error: '</code></pre>
+                        <p>Based on this message and what you saw in the tracer, you would know
+        that PDC REST Services Manager couldn't call the enterprise product catalog to request
+        information about the <span class="bold">testInit4Offer</span> product offering. Expanding and inspecting the
+        GET span in the tracer would reveal the corrupt URL. You could then review the message from
+        your enterprise product catalog to confirm and make appropriate changes to resolve the
+        issue.
+                        </p>
+                        
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-5A0D348E-774F-4946-A08A-E0FDE92E7A90" name="GUID-5A0D348E-774F-4946-A08A-E0FDE92E7A90"></a><h3 id="BRMNS-GUID-5A0D348E-774F-4946-A08A-E0FDE92E7A90" class="sect3">About PDC REST Services Manager
+        Metrics</h3>
+               <div>
+                  <p>You can monitor the PDC REST Services Manager metrics by using the Metrics
+        REST endpoint. The metrics count successful and failed messages passing through the PDC REST
+        Services Manager integration points.</p>
+                  <p>Use a monitoring tool that scrapes metrics data, such as Prometheus, to
+            monitor the metrics available from the PDC REST Services Manager Metrics endpoint. You
+            can get the metrics in plain text format, which is compatible with Prometheus, or JSON
+            format. See <span class="q">"<a href="monitoring-pdc-rest-services-manager1.html#GUID-E95EB27F-BA13-4E80-B525-78F864AE0AAA" title="You can access the PDC REST Services Manager metrics from any tool that can access REST API endpoints using an OAuth token generated by Oracle Identity Cloud Service for PDC REST Services Manager. You can check whether you have access by using cURL commands.">Checking Access to PDC REST Services Manager Metrics</a>"</span> for information about accessing the metrics endpoint and requesting different
+            formats. For more information about Prometheus, see: <a href="https://prometheus.io/" target="_blank">https://prometheus.io/</a>.
+                  </p>
+                  <p><a href="monitoring-pdc-rest-services-manager1.html#GUID-5A0D348E-774F-4946-A08A-E0FDE92E7A90__TABLE_VNL_5XN_KNB" title="Lists the PDC REST Services Manager metrics available from the Metrics endpoint.">Table 21-1</a> shows the available PDC REST Services Manager metrics.
+                  </p>
+                  <div class="tblformal" id="GUID-5A0D348E-774F-4946-A08A-E0FDE92E7A90__TABLE_VNL_5XN_KNB">
+                     <p class="titleintable">Table 21-1 PDC REST Services Manager Metrics</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="PDC REST Services Manager Metrics" summary="Lists the PDC REST Services Manager metrics available from the Metrics&#xA;                endpoint." frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="20%" id="d31720e887">Integration Point</th>
+                              <th align="left" valign="bottom" width="30%" id="d31720e889">Metric</th>
+                              <th align="left" valign="bottom" width="50%" id="d31720e891">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e895" headers="d31720e887 ">PDC interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e895 d31720e889 ">pdc-create-object-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e895 d31720e891 ">The number of Create events that returned a success from
+                            PDC.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e902" headers="d31720e887 ">PDC interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e902 d31720e889 ">pdc-create-object-error-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e902 d31720e891 ">The number of Create events that returned an error from
+                            PDC.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e909" headers="d31720e887 ">PDC interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e909 d31720e889 ">pdc-update-object-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e909 d31720e891 ">The number of update events that returned a success from
+                            PDC.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e916" headers="d31720e887 ">PDC interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e916 d31720e889 ">pdc-update-object-error-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e916 d31720e891 ">The number of update events that returned an error from
+                            PDC.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e923" headers="d31720e887 ">Product Offer Price Project life cycle event
+                            listener</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e923 d31720e889 ">notification-listener-change-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e923 d31720e891 ">The number of well-formed publish events received by PDC
+                            REST Services Manager.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e930" headers="d31720e887 ">Product Offer Price Project life cycle event
+                            listener</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e930 d31720e889 ">notification-listener-change-error-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e930 d31720e891 ">The number of publish events accepted by PDC REST
+                            Services Manager that could not be processed due to invalid or
+                            incomplete event payloads.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e937" headers="d31720e887 ">Product Offering interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e937 d31720e889 ">product-offering-get-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e937 d31720e891 ">The number of Product Offering GET API requests that
+                            returned a success from the master product catalog.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e944" headers="d31720e887 ">Product Offering interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e944 d31720e889 ">product-offering-get-error-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e944 d31720e891 ">The number of Product Offering GET API requests that
+                            returned an error from the master product catalog.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e951" headers="d31720e887 ">Product Specification interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e951 d31720e889 ">product-specification-get-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e951 d31720e891 ">The number of Product Specification GET API requests
+                            that returned a success from the master product catalog.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e958" headers="d31720e887 ">Product Specification interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e958 d31720e889 ">product-specification-get-error-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e958 d31720e891 ">The number of Product Specification GET API requests
+                            that returned an error from the master product catalog.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e965" headers="d31720e887 ">Publish Notification interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e965 d31720e889 ">publish-job-status-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e965 d31720e891 ">The number of Publish Notification Acknowledgments that
+                            returned a success from the master product catalog.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e973" headers="d31720e887 ">Publish Notification interface</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e973 d31720e889 ">publish-job-status-fail-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e973 d31720e891 ">The number of Publish Notification POST Acknowledgments
+                            that returned an error from the master product catalog.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e980" headers="d31720e887 ">Publish Product Offering service</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e980 d31720e889 ">publish-product-offering-success-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e980 d31720e891 ">The number of successful Product Offering Publish
+                            actions.</td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="20%" id="d31720e987" headers="d31720e887 ">Publish Product Offering service</td>
+                              <td align="left" valign="top" width="30%" headers="d31720e987 d31720e889 ">publish-product-offering-fail-total</td>
+                              <td align="left" valign="top" width="50%" headers="d31720e987 d31720e891 ">The number of Failed Product Offering Publish
+                            actions.</td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>You can also use Helidon framework metrics. See the Helidon documentation
+            for more information: <a href="https://helidon.io/docs/v1/#/metrics/01_metrics" target="_blank">https://helidon.io/docs/v1/#/metrics/01_metrics</a>.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-E95EB27F-BA13-4E80-B525-78F864AE0AAA" name="GUID-E95EB27F-BA13-4E80-B525-78F864AE0AAA"></a><h4 id="BRMNS-GUID-E95EB27F-BA13-4E80-B525-78F864AE0AAA" class="sect4">Checking Access to PDC REST
+        Services Manager Metrics</h4>
+                  <div>
+                     <p>You can access the PDC REST Services Manager metrics from any tool that can
+        access REST API endpoints using an OAuth token generated by Oracle Identity Cloud Service
+        for PDC REST Services Manager. You can check whether you have access by using cURL
+        commands.</p>
+                     <div class="section">To check whether you have access to the PDC REST Services Manager
+            metrics:</div>
+                     <ol>
+                        <li class="stepexpand"><span>In the command line on the system where cURL and your scraping tool are
+                    installed, export your OAuth access token with the following command: </span><div>
+                              <pre class="pre codeblock"><code><span class="bold">export TOKEN=</span><span class="italic">OAuth_metrics_token</span></code></pre>
+                              <p>where <span class="italic">OAuth_metrics_token</span> is the client secret you stored
+                        for the Metrics scope in <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMNV-GUID-6687842D-52F8-446B-A00D-D2BF4AED60A2" target="_blank">Configuring OAuth Authentication in
+                                PDC REST Services Manager</a>"</span> in <span class="italic">BRM Cloud Native
+                            Deployment Guide</span>.
+                              </p>
+                              
+                           </div>
+                        </li>
+                        <li class="stepexpand"><span>Enter one of the following commands:</span><ul id="GUID-E95EB27F-BA13-4E80-B525-78F864AE0AAA__CHOICES_B1K_LD4_KNB">
+                              <li>To get the metrics in plain text
+                        format:<pre class="pre codeblock"><code><span class="bold">curl --insecure -H "Authorization: Bearer $TOKEN" https://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span><span class="bold">/metrics</span></code></pre>
+                            where:<ul style="list-style-type: disc;" id="GUID-E95EB27F-BA13-4E80-B525-78F864AE0AAA__UL_M42_WD4_KNB">
+                                    <li><span class="italic">hostname</span> is the URL for the PDC REST Services
+                                Manager server.
+                                    </li>
+                                    <li><span class="italic">port</span> is the TLS port for the PDC REST Services
+                                Manager server.
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>To get the metrics in JSON format:
+                        <pre class="pre codeblock"><code><span class="bold">curl --insecure -H "Authorization: Bearer $TOKEN" -H "Accept: application/json" https://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span><span class="bold">/metrics</span></code></pre></li>
+                           </ul>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-31308565-562E-4337-95DD-3A0DE7831729" name="GUID-31308565-562E-4337-95DD-3A0DE7831729"></a><h3 id="BRMNS-GUID-31308565-562E-4337-95DD-3A0DE7831729" class="sect3">About Monitoring PDC REST Services
+        Manager System Health</h3>
+               <div>
+                  <p>You can assess the health of the PDC REST Services Manager system by
+                monitoring the pod status and using the Health REST endpoint.</p>
+                  <p>See:</p>
+                  <ul style="list-style-type: disc;" id="GUID-31308565-562E-4337-95DD-3A0DE7831729__UL_HTX_1YK_XNB">
+                     <li><a href="monitoring-pdc-rest-services-manager1.html#GUID-219DCAAC-76D9-48E5-864D-D6C45E12B311">Verifying the PDC REST Services Manager Pod Status</a></li>
+                     <li><a href="monitoring-pdc-rest-services-manager1.html#GUID-C45ECFB1-F8C7-4BEB-820C-5A31D20C4625">Using the PDC REST Services Manager Health Endpoint</a></li>
+                  </ul>
+               </div>
+               <div class="sect3"><a id="GUID-219DCAAC-76D9-48E5-864D-D6C45E12B311" name="GUID-219DCAAC-76D9-48E5-864D-D6C45E12B311"></a><h4 id="BRMNS-GUID-219DCAAC-76D9-48E5-864D-D6C45E12B311" class="sect4">Verifying the PDC REST Services
+                Manager Pod Status</h4>
+                  <div>
+                     <p>To verify the pod status, run this command:</p><pre class="pre codeblock"><code><span class="bold">kubectl -n</span> <span class="italic">BRMNameSpace</span> <span class="bold">get pods --selector=app.kubernetes.io/name=pdcrsm</span></code></pre><div class="p">The following is an example of the command
+                        output:<pre class="pre codeblock"><code>NAME                             READY     STATUS      RESTARTS       AGE
+pdcrsm-b9d7bb7d6-j2xsl7          1/1       Running     0              105m
+pdcrsm-b9d7bb7d6-lfxcl           1/1       Running     0              105m</code></pre></div>
+                     <div class="infoboxnote" id="GUID-219DCAAC-76D9-48E5-864D-D6C45E12B311__GUID-6F1DE76B-531C-4550-AA3D-7E043FCF1CAB">
+                        <p class="notep1">Note:</p>Kubernetes provides automatic
+                        health monitoring and will attempt to restart applications when they
+                        fail.
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-C45ECFB1-F8C7-4BEB-820C-5A31D20C4625" name="GUID-C45ECFB1-F8C7-4BEB-820C-5A31D20C4625"></a><h4 id="BRMNS-GUID-C45ECFB1-F8C7-4BEB-820C-5A31D20C4625" class="sect4">Using the PDC REST Services
+                Manager Health Endpoint</h4>
+                  <div>
+                     <p>You can monitor overall system health by submitting a GET request to
+                        the following endpoint:</p><pre class="pre codeblock"><code><span class="bold">https://</span><span class="italic">hostname</span><span class="bold">:</span><span class="italic">port</span><span class="bold">/health</span></code></pre><p>where:</p>
+                     <ul style="list-style-type: disc;" id="GUID-C45ECFB1-F8C7-4BEB-820C-5A31D20C4625__UL_SPP_MVK_XNB">
+                        <li><span class="italic">hostname</span> is the URL for the PDC REST Services Manager
+                                server
+                        </li>
+                        <li><span class="italic">port</span> is the TLS port for the PDC REST Services
+                                Manager server
+                        </li>
+                     </ul>
+                     <p>The response contains information about:</p>
+                     <ul style="list-style-type: disc;" id="GUID-C45ECFB1-F8C7-4BEB-820C-5A31D20C4625__UL_ALV_TVK_XNB">
+                        <li>Deadlocked threads</li>
+                        <li>Disk space used</li>
+                        <li>Memory heap used</li>
+                     </ul>
+                     <p>The following is an example of the response:</p><pre class="pre codeblock"><code>{
+    "outcome": "UP",
+    "status": "UP",
+    "checks": [
+        {
+            "name": "deadlock",
+            "state": "UP",
+            "status": "UP"
+        },
+        {
+            "name": "diskSpace",
+            "state": "UP",
+            "status": "UP",
+            "data": {
+                "free": "101.80 GB",
+                "freeBytes": 109306679296,
+                "percentFree": "69.01%",
+                "total": "147.52 GB",
+                "totalBytes": 158399414272
+            }
+        },
+        {
+            "name": "heapMemory",
+            "state": "UP",
+            "status": "UP",
+            "data": {
+                "free": "399.05 MB",
+                "freeBytes": 418431544,
+                "max": "6.89 GB",
+                "maxBytes": 7393378304,
+                "percentFree": "99.41%",
+                "total": "440.88 MB",
+                "totalBytes": 462290944
+            }
+        }
+    ]
+}</code></pre></div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>
