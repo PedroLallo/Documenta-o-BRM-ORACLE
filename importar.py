@@ -34,6 +34,8 @@ def files(html):
 
 def main():
     html = get(catalog)
+    Path("BRM").mkdir(exist_ok=True)
+    Path("BRM/catalogo.txt").write_bytes(html)
     items = list(files(html))
     print(len(items), 'arquivos encontrados')
     if not items:
@@ -51,6 +53,9 @@ def main():
         name = Path(urlsplit(url).path).name
         dest = root / sections[section] / f'{i:03} - {name}'
         print(i, section, url)
+        if dest.exists():
+            index.append(f"- [{name}]({quote(dest.relative_to(root).as_posix())}) · [Oracle]({url})")
+            continue
         try:
             data = get(url)
             if name.lower().endswith('.pdf'):
