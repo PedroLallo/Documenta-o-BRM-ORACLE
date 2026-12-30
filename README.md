@@ -2,6 +2,12 @@
 [Catálogo original](https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/books.html) · 66 títulos
 Para consultar um guia HTML, extraia o ZIP e abra `index.html`. Recursos externos e funções de pesquisa podem exigir conexão.
 
+## Cobertura da coleta
+
+Os 66 títulos estão organizados em 14 categorias, com 51 PDFs e 15 pacotes HTML. Os pacotes contêm 10.314 arquivos. A coleta segue os links internos de cada guia sem PDF.
+
+A Oracle retornou [17 erros HTTP 404](BRM/resultado.txt) em links internos e recursos auxiliares. Em PCM Java API Reference, o arquivo solicitado como `FldSubtotal.html` está disponível como `FldSubTotal.html`. Os outros 16 endereços correspondem a 11 páginas HTML, quatro folhas de estilo e uma imagem. A automação sinaliza falha quando há pendências e publica os arquivos recuperados.
+
 ## Overview
 
 - [Concepts](BRM/01%20-%20Overview/01%20-%20Concepts.pdf) · PDF · [Oracle](https://docs.oracle.com/en/industries/communications/billing-revenue/15.0/concepts/concepts.pdf)
