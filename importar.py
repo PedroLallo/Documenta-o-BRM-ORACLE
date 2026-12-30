@@ -15,64 +15,64 @@ def get(url):
     r.raise_for_status()
     return r.content
 
-def files(html):
-    soup = BeautifulSoup(html,'html.parser')
-    section = 'Overview'
-    seen = set()
-    for tag in soup.select('h2,h3,a[href]'):
-        if tag.name != 'a':
-            section = ' '.join(tag.stripped_strings) or section
-            continue
-        url = urldefrag(urljoin(catalog, tag['href']))[0]
-        parts = urlsplit(url)
-        if parts.hostname != 'docs.oracle.com' or parts.scheme != 'https' or url in seen:
-            continue
-        if not re.search(r'\.(pdf|zip|epub|mobi|xlsx?|docx?|pptx?|gz|csv)$',parts.path,re.I):
-            continue
-        seen.add(url)
-        yield section, url
+import json, zipfile, os
+from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
+from urllib.parse import unquote
 
-def main():
-    html = get(catalog)
-    Path("BRM").mkdir(exist_ok=True)
-    Path("BRM/catalogo.txt").write_bytes(html)
-    items = list(files(html))
-    print(len(items), 'arquivos encontrados')
-    if not items:
-        print(str(BeautifulSoup(html,'html.parser').select('a[href]'))[:3500])
-        raise SystemExit('Catálogo sem arquivos identificáveis')
-    root = Path('BRM')
-    root.mkdir(exist_ok=True)
-    index = ['# Oracle BRM 15.0',f'[Catálogo da Oracle]({catalog})']
-    sections = {}
-    errors = 0
-    for i,(section,url) in enumerate(items,1):
-        if section not in sections:
-            sections[section] = f'{len(sections)+1:02} - '+re.sub(r'[^\w .()-]','_',section)[:85]
-            index.append('## '+section)
-        name = Path(urlsplit(url).path).name
-        dest = root / sections[section] / f'{i:03} - {name}'
-        print(i, section, url)
-        if dest.exists():
-            index.append(f"- [{name}]({quote(dest.relative_to(root).as_posix())}) · [Oracle]({url})")
-            continue
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.refs = []
+    def handle_starttag(self, tag, attrs):
+        for k,v in attrs:
+            if k in ('href','src','data-src') and v:
+                self.refs.append(v)
+
+def archive(url, dest):
+    base = urljoin(url,'.')
+    pending, seen, errors = {url}, set(), []
+    def fetch(u):
         try:
-            data = get(url)
-            if name.lower().endswith('.pdf'):
-                if not data.startswith(b'%PDF-') or b'%%EOF' not in data[-4096:]:
-                    raise ValueError('PDF inválido')
-            if not data or len(data)>=100*1024**2 or data.lstrip().startswith(b'<'):
-                raise ValueError('Conteúdo inválido ou excede limite do GitHub')
-            dest.parent.mkdir(exist_ok=True)
-            dest.write_bytes(data)
-            index.append(f'- [{name}]({quote(dest.relative_to(root).as_posix())}) · [Oracle]({url})')
-        except Exception as exc:
-            errors += 1
-            print(exc)
-            index.append(f'- Pendente · [{name}]({url})')
-    (root/'README.md').write_text('\n\n'.join(index)+'\n',encoding='utf8')
-    if errors:
-        raise SystemExit(f'{errors} downloads pendentes')
+            return get(u)
+        except Exception as e:
+            errors.append(str(e))
+    with zipfile.ZipFile(dest,'w',8) as z, ThreadPoolExecutor(6) as pool:
+        while pending:
+            batch = sorted(pending)
+            pending.clear()
+            seen.update(batch)
+            for u,data in zip(batch,pool.map(fetch,batch)):
+                if not data: continue
+                path = unquote(u[len(base):])
+                if '..' in path.split('/') or path.startswith('/') or '\\' in path: continue
+                z.writestr(path,data)
+                refs = []
+                if path.lower().endswith(('.html','.htm','.xml','.xhtml')):
+                    parser = Links()
+                    parser.feed(data.decode('utf8','replace'))
+                    refs = parser.refs
+                elif path.endswith('.css'):
+                    refs = re.findall(r'url\(["\x27]?([^"\x27)]+)',data.decode('utf8','replace'))
+                for ref in refs:
+                    link = urljoin(u,ref).split('#')[0].split('?')[0]
+                    if link.startswith(base) and link not in seen and re.search(r'\.(x?html?|xml|js|css|png|gif|jpg|jpeg|svg|json|pdf|woff2?|zip|txt)$',link,re.I):
+                        pending.add(link)
+    return errors
 
+def books(html):
+    start = html.index('[{"title"')
+    return json.JSONDecoder().raw_decode(html[start:])[0]
+
+root = Path('BRM')
 if __name__ == '__main__':
-    main()
+    html = get(catalog).decode()
+    (root/'catalogo.txt').write_text(html)
+    errors = []
+    for i,b in enumerate(books(html),1):
+        if b.get('pdf'): continue
+        dest = root/f"{i:02} - {b['title']}.zip"
+        print(dest)
+        errors.extend(archive(urljoin(catalog,b['html']),dest))
+    (root/'resultado.txt').write_text('\n'.join(errors) or 'OK')
+    if errors: raise SystemExit(1)
