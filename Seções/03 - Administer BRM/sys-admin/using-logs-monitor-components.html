@@ -1,0 +1,304 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Using Logs to Monitor Components">
+      <meta name="abstract" content="Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <meta name="description" content="Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-406ED870-D103-423D-BCE7-3664A4F51291">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <meta name="description" content="Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <title>Using Logs to Monitor Components</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="backing-restoring-your-brm-system1.html" title="Previous" type="text/html">
+      <link rel="next" href="fine-grained-opcode-tracing.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Using Logs to Monitor Components","description":"Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="backing-restoring-your-brm-system1.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="fine-grained-opcode-tracing.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-406ED870-D103-423D-BCE7-3664A4F51291" name="GUID-406ED870-D103-423D-BCE7-3664A4F51291"></a><a id="BRMSA96761"></a><a id="BRMSA96761"></a><a id="BRMSA96761"></a><a id="BRMSA96761"></a>
+         
+         <h2 id="BRMSA-GUID-406ED870-D103-423D-BCE7-3664A4F51291" class="sect2"><span class="enumeration_chapter">5 </span>Using Logs to Monitor Components
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to use log files to monitor your Oracle Communications Billing and Revenue
+        Management (BRM) system.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li><a href="using-logs-monitor-components.html#GUID-94D30061-BE6F-4E1C-B82E-8463CB200547">Using Logs to Monitor Components</a></li>
+                  <li><a href="using-logs-monitor-components.html#GUID-309D43A0-076A-47C3-A66B-1459C1D3C3E1">Changing the Name or Location of a Log File</a></li>
+                  <li><a href="using-logs-monitor-components.html#GUID-C47E7374-CFBB-4D97-8BD6-6E7073BD91A7">Setting the Reporting Level for Logging Messages</a></li>
+                  <li><a href="using-logs-monitor-components.html#GUID-FCF18A0D-1E98-42ED-A6E8-28FAA5CEDCCD">Setting the Log Level for a Specific Opcode</a></li>
+                  <li><a href="using-logs-monitor-components.html#GUID-FA1BB98C-0C6E-4A65-813E-2B79319BAB23">Recording Opcode Calls in the CM Log File</a></li>
+                  <li><a href="using-logs-monitor-components.html#GUID-45F2D364-5F12-42BD-AF00-F280D8C97FD1">About Formatting Log Files</a></li>
+               </ul>
+            </div><a id="BRMSA187"></a><a id="BRMSA187"></a><a id="BRMSA187"></a><a id="BRMSA187"></a><div class="sect2"><a id="GUID-94D30061-BE6F-4E1C-B82E-8463CB200547" name="GUID-94D30061-BE6F-4E1C-B82E-8463CB200547"></a><h3 id="BRMSA-GUID-94D30061-BE6F-4E1C-B82E-8463CB200547" class="sect3">Using Logs to Monitor Components</h3>
+               <div>
+                  <p>BRM records system activity in log files. One log file is generated for each
+            component or application. Review these files daily to monitor your system and detect and
+            diagnose system problems. You can also:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Write scripts to look for certain conditions, such as types or numbers of errors, and to notify you when these conditions occur.</p>
+                     </li>
+                     <li>
+                        <p>Record opcode calls in the CM log file. See <span class="q">"<a href="using-logs-monitor-components.html#GUID-FA1BB98C-0C6E-4A65-813E-2B79319BAB23">Recording Opcode Calls in the CM Log File</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+                  <p>BRM generates log files for system components, applications, and client applications. </p>
+                  <p>For system processes (or threads) such as CMs and DMs, BRM uses two types of log files:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Those that record normal startup activity are named <span class="variable" translate="no">program</span>.<span class="bold">log</span> (for example, <span class="bold">cm.log</span>, <span class="bold">js.log</span>,
+                    and <span class="bold">dm.log</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Those that record activity, such as error conditions, while the system is running. These pinlogs are named <span class="italic">program</span><span class="bold">.pinlog</span> (for example, <span class="bold">cm.pinlog</span>, <span class="bold">js.pinlog</span>, and <span class="bold">dm_oracle.pinlog</span>).
+                        </p>
+                     </li>
+                  </ul>
+                  <p>For BRM applications, log files are named <span class="italic">program</span><span class="bold">.pinlog</span> (for example, <span class="bold">pin_billd.pinlog</span>). If an application is missing a configuration file (<span class="bold">pin.conf</span>) or if the application fails before it can read the configuration file, it records errors in the <span class="bold">default.pinlog </span>log file. 
+                  </p>
+                  <div class="infoboxnote" id="GUID-94D30061-BE6F-4E1C-B82E-8463CB200547__GUID-6CEB25F7-5398-4158-8B2A-C4333EBFA224">
+                     <p class="notep1">Note:</p>
+                     <p>Calls made by opcodes to get data from objects are not recorded in log files. </p>
+                  </div>
+                  <p>BRM Java-based applications, such as Customer Center and Configuration Center, by
+            default do not use log files. However, you can enable error logging by adding entries to
+            the <span class="bold">Infranet.properties</span> file that provide configuration information when the
+            application starts. 
+                  </p>
+                  <p>Log files for system components are stored in <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/</span><span class="variable" translate="no">component</span>. For example, the CM log file is in <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm</span>. 
+                  </p>
+                  <p>If there is no log file in <span class="italic">BRM_home</span><span class="bold">/var/</span><span class="italic">component</span>, the
+                <span class="bold">default.pinlog</span> file is used instead. It is stored in
+                <span class="italic">BRM_home</span><span class="bold">/sys/</span><span class="italic">component</span>. For example, the CM <span class="bold">pinlog</span> file
+            is <span class="italic">BRM_home</span><span class="bold">/sys/cm/default.pinlog</span>.
+                  </p>
+                  <p>For an application or client application log file, the default location is the directory from which the program was started.</p>
+                  <p>You can leave log files in their default locations or move them.</p>
+                  <p>Large log files degrade system performance. Check the sizes of log files periodically and delete or archive large files. When you delete or rename a log file, a new empty file is created as soon as a new log entry is created <span class="italic">and</span> either a maximum of four hours have elapsed or the application is stopped and restarted. Be especially vigilant when using new custom applications, which commonly makes log files grow quickly.
+                  </p>
+                  <p>Log files should be archived weekly to a safe storage area. </p>
+               </div>
+            </div><a id="BRMSA96762"></a><a id="BRMSA96762"></a><a id="BRMSA96762"></a><a id="BRMSA96762"></a><div class="sect2"><a id="GUID-309D43A0-076A-47C3-A66B-1459C1D3C3E1" name="GUID-309D43A0-076A-47C3-A66B-1459C1D3C3E1"></a><h3 id="BRMSA-GUID-309D43A0-076A-47C3-A66B-1459C1D3C3E1" class="sect3">Changing the Name or Location of a Log File</h3>
+               <div>
+                  <p>To change the name or location of the <span class="bold">pinlog</span> file for a component or application:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>Open the configuration file (<span class="bold">pin.conf</span> or <span class="bold">Infranet.properties</span>) for the component or application. 
+                        </p>
+                     </li>
+                     <li>
+                        <p>Change the relevant entry:</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">logfile</span>: Applications
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">cm_logfile</span>: CM
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">dm_logfile</span>: DM
+                              </p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p>Enter the desired name and directory for the log file.</p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the component or application.</p>
+                        <div class="infoboxnote" id="GUID-309D43A0-076A-47C3-A66B-1459C1D3C3E1__GUID-EF054B88-7F12-4F34-9FD3-6845453C9F48">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>You can change the name of the default application's log file by
+                        using the PIN_ERR_SET_LOGFILE function. See <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMRF1327" target="_blank">PIN_ERR_SET_LOGFILE</a>"</span> in <span class="italic">BRM Developer's
+                        Reference</span>.
+                           </p>
+                           
+                        </div>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96763"></a><a id="BRMSA96763"></a><a id="BRMSA96763"></a><a id="BRMSA96763"></a><div class="sect2"><a id="GUID-C47E7374-CFBB-4D97-8BD6-6E7073BD91A7" name="GUID-C47E7374-CFBB-4D97-8BD6-6E7073BD91A7"></a><h3 id="BRMSA-GUID-C47E7374-CFBB-4D97-8BD6-6E7073BD91A7" class="sect3">Setting the Reporting Level for Logging Messages</h3>
+               <div>
+                  <p>By default, BRM components report error messages, and BRM applications report both
+            error and warning messages. You can set BRM to report debugging messages or not to
+            report errors. The four levels of error reporting are:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">0</span> = No logging
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">1</span> = (Default) Log error messages only
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">2</span> = Log error messages and warnings
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">3</span> = Log error, warning, and debugging messages
+                        </p>
+                        <div class="infoboxnote" id="GUID-C47E7374-CFBB-4D97-8BD6-6E7073BD91A7__GUID-84452AB4-CA26-4D4D-9B83-4E5854CC6434">
+                           <p class="notep1">Note:</p>
+                           <p>To avoid performance degradation, use only level 3 logging for debugging.</p>
+                        </div>
+                     </li>
+                  </ul>
+                  <p>A common implementation is to set the error-level reporting to 2 and use a script to
+            detect and act on warning messages.</p>
+                  <p>To change the severity level for logging:</p>
+                  <ol>
+                     <li>
+                        <p>Open the component's or application's configuration file (<span class="bold">pin.conf</span> or
+                        <span class="bold">.properties</span>).
+                        </p>
+                     </li>
+                     <li>
+                        <p>Edit the <span class="bold">loglevel</span> entry. The notes in the configuration file define the options.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the component or application. </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96764"></a><a id="BRMSA96764"></a><a id="BRMSA96764"></a><a id="BRMSA96764"></a><div class="sect2"><a id="GUID-FCF18A0D-1E98-42ED-A6E8-28FAA5CEDCCD" name="GUID-FCF18A0D-1E98-42ED-A6E8-28FAA5CEDCCD"></a><h3 id="BRMSA-GUID-FCF18A0D-1E98-42ED-A6E8-28FAA5CEDCCD" class="sect3">Setting the Log Level for a Specific Opcode</h3>
+               <div>
+                  <p>You can record debug-level information for a specified opcode without having to reset the default system log level. This enables you to monitor the activity of a specific opcode (and any opcode it calls) without impacting system performance. </p>
+                  <p>When you enable opcode logging, the logging level is increased to debug level 3 for
+            the specified opcode only; all other opcodes are logged at the level specified in the CM
+                <span class="bold">pin.conf</span> file.
+                  </p>
+                  <p>You can define how many times during a CM session the debug-level reporting occurs for the specified opcode before the default reporting level is restored. This enables you to increase the logging level without having to stop and restart the CM to reset it to the default level.</p>
+                  <ol>
+                     <li>
+                        <p>Open the CM <span class="bold">pin.conf</span> file in <span class="variable" translate="no">BRM_home</span><span class="bold">/sys/cm</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Set the <span class="bold">pinlog_debug_opcode</span> entry:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">cm pinlog_debug_opcode </span><span class="variable" translate="no">opcode</span></pre><p>where <span class="variable" translate="no">opcode</span> is the opcode name or opcode number.
+                        </p>
+                        <div class="infoboxnote" id="GUID-FCF18A0D-1E98-42ED-A6E8-28FAA5CEDCCD__GUID-C32737AB-107E-42B4-B524-0850C99A314E">
+                           <p class="notep1">Note:</p>
+                           <p>If this entry is not set, BRM uses the <span class="bold">loglevel </span>entry in the CM <span class="bold">pin.conf</span> file to determine the log level.
+                           </p>
+                        </div>
+                     </li>
+                     <li>
+                        <p>Set the <span class="bold">pinlog_debug_op_count</span> entry:
+                        </p><pre class="oac_no_warn" dir="ltr"><span class="bold">cm pinlog_debug_op_count </span><span class="variable" translate="no">number</span></pre><p>where <span class="italic">number</span> is the number of times the opcode is recorded at the debug level before the default log level is restored.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Restart the CM. </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96765"></a><a id="BRMSA96765"></a><a id="BRMSA96765"></a><a id="BRMSA96765"></a><div class="sect2"><a id="GUID-FA1BB98C-0C6E-4A65-813E-2B79319BAB23" name="GUID-FA1BB98C-0C6E-4A65-813E-2B79319BAB23"></a><h3 id="BRMSA-GUID-FA1BB98C-0C6E-4A65-813E-2B79319BAB23" class="sect3">Recording Opcode Calls in the CM Log File</h3>
+               <div>
+                  <p>You use the <span class="bold">enable_pcm_op_call_stack</span> and <span class="bold">max_pcm_op_call_stack_entries</span> CM <span class="bold">pin.conf</span> entries to record opcodes in the CM log file. 
+                  </p>
+                  <p>When <span class="bold">enable_pcm_op_call_stack</span> is enabled, the opcodes that are called by BRM clients are recorded in the CM log file.
+                  </p>
+                  <p>See <span class="q">"<a href="system-administration-pin-conf-reference1.html#GUID-8C1B7C4C-BBA2-425B-8A52-F05119AE68D5">Connection Manager (CM) pin.conf Entries</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMSA96766"></a><a id="BRMSA96766"></a><a id="BRMSA96766"></a><a id="BRMSA96766"></a><div class="sect2"><a id="GUID-45F2D364-5F12-42BD-AF00-F280D8C97FD1" name="GUID-45F2D364-5F12-42BD-AF00-F280D8C97FD1"></a><h3 id="BRMSA-GUID-45F2D364-5F12-42BD-AF00-F280D8C97FD1" class="sect3">About Formatting Log Files</h3>
+               <div>
+                  <p>You can format a log file to improve readability and traceability of errors by using
+            the <span class="bold">splitPinlog</span> script. This script splits a log file into multiple files, one
+            for each combination of process ID (PID) and thread ID (TID) based on the information in
+            the header of the <span class="bold">pinlog</span> entries.
+                  </p>
+                  <p>To format a log file:</p>
+                  <ol>
+                     <li>
+                        <p>Go to the <span class="italic">BRM_home</span><span class="bold">/bin </span>directory.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Run the following Perl script:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">splitPinlog</span> <span class="variable" translate="no">original_pinlog_file</span></pre></li>
+                  </ol>
+                  <p>The Perl script creates a file with the name <span class="variable" translate="no">original_pinlog_file</span><span class="bold">.</span><span class="variable" translate="no">pid</span><span class="bold">.</span><span class="variable" translate="no">tid</span><span class="bold">.pinlog</span>.
+                  </p>
+                  <p>For example, running the command:</p><pre class="oac_no_warn" dir="ltr">splitPinlog cm.pinlog</pre><p>results in these file names:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">cm.pinlog.342353.12.pinlog</span></p>
+                     </li>
+                     <li>
+                        <p><span class="bold">cm.pinlog.342353.13.pinlog</span></p>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

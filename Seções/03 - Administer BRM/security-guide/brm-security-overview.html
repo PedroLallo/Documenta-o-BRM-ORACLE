@@ -1,0 +1,241 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="BRM Security Overview">
+      <meta name="abstract" content="Learn about security in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn about security in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-122E60EC-EA3B-4ACE-AC96-956411ABCF8C">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about security in Oracle Communications Billing and Revenue Management (BRM).">
+      <meta name="description" content="Learn about security in Oracle Communications Billing and Revenue Management (BRM).">
+      <title>BRM Security Overview</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" Security Guide ">
+      <meta property="og:description" content="Learn about security in Oracle Communications Billing and Revenue Management (BRM).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Security Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="security-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:16:18-07:00">
+      <meta name="dcterms.title" content=" Security Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2018, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86222-04">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="preface.html" title="Previous" type="text/html">
+      <link rel="next" href="performing-secure-brm-installation.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSG">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"BRM Security Overview","description":"Learn about security in Oracle Communications Billing and Revenue Management (BRM).","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="preface.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="performing-secure-brm-installation.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-122E60EC-EA3B-4ACE-AC96-956411ABCF8C" name="GUID-122E60EC-EA3B-4ACE-AC96-956411ABCF8C"></a><a id="BRMSG121"></a><a id="BRMSG121"></a><a id="BRMSG121"></a><a id="BRMSG121"></a>
+         
+         <h2 id="BRMSG-GUID-122E60EC-EA3B-4ACE-AC96-956411ABCF8C" class="sect2"><span class="enumeration_chapter">1 </span>BRM Security Overview 
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn about security in Oracle Communications Billing and Revenue Management
+        (BRM).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-122E60EC-EA3B-4ACE-AC96-956411ABCF8C__UL_E4D_MCK_BPB">
+                  <li>
+                     
+                     <p><a href="brm-security-overview.html#GUID-B34C9B41-2DBC-4F09-BFD9-37660FFDAA7D">Basic Security Considerations</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="brm-security-overview.html#GUID-1DBF93EB-071B-40B2-9597-A893BCD58BE5">About Protecting Data</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="brm-security-overview.html#GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB">Recommended Deployment Configurations</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="performing-secure-pricing-design-center-installation.html#GUID-D52AA9BF-8724-42D0-A466-E94202F91CD1">Operating System Security</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="brm-security-overview.html#GUID-EC35637E-16D8-44C7-8DE6-1D4F0E7E77E2">Oracle Database Security</a></p>
+                     
+                  </li>
+               </ul>
+            </div><a id="BRMSG122"></a><a id="BRMSG122"></a><a id="BRMSG122"></a><a id="BRMSG122"></a><div class="props_rev_3"><a id="GUID-B34C9B41-2DBC-4F09-BFD9-37660FFDAA7D" name="GUID-B34C9B41-2DBC-4F09-BFD9-37660FFDAA7D"></a><h3 id="BRMSG-GUID-B34C9B41-2DBC-4F09-BFD9-37660FFDAA7D" class="sect3">Basic Security Considerations</h3>
+               <div>
+                  <p>The following principles are fundamental to using any application securely:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Keep software up to date.</span> This includes the latest product release and any
+                    patches that apply to it.
+                        </p>
+                        <p>The system administrator is responsible for ensuring that all the installed software
+                    dependencies are kept up to date wherever possible. Oracle supports software
+                    versions where the software vendor declares backward compatibility to the
+                    version certified with BRM, and the upgrade is a minor version increment (for
+                    example, A.B.C to A.B.D).</p>
+                        <p>System administrators need to adopt this policy for software dependencies for which
+                    upgrades are related to security rather than focusing on functionality.</p>
+                        <p>Review the latest product release documentation for any new guidelines to follow.</p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Restrict network access to critical services.</span> Keep the BRM Business Process,
+                    Data Management, and Data tiers behind a firewall. The firewall provides
+                    assurance that access to these systems is restricted to a known network route,
+                    which can be monitored and restricted if necessary. As an alternative, a
+                    firewall router substitutes for multiple independent firewalls.
+                        </p>
+                        <p>Oracle does not recommend placing a firewall between the Data Management and Data
+                    tiers because the connection between these two tiers is persistent. As such, it
+                    is vital that a firewall does not terminate the connection after a period of
+                    time.</p>
+                        <p>Configure the TNS Listener Valid Node Checking feature, which restricts access based
+                    on IP address. Restricting database access by IP address can cause application
+                    client/server programs to fail for DHCP clients. To resolve this, consider using
+                    static IP addresses, a software/hardware VPN, or Windows Terminal Services or
+                    equivalent.</p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Limit privileges as much as possible.</span> Give users only as much access as
+                    necessary to perform their work. Review user privileges regularly to determine
+                    relevance to current work requirements.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Monitor system activity.</span> Ensuring system security requires good security protocols, proper system configuration, and system monitoring. Establish who should access which system components, and how often, and monitor those components.
+                        </p>
+                        <p>See <span class="q">"<a href="managing-brm-security1.html#GUID-DCC151D5-A854-4359-8AB4-118F8BACC758">Configuring and Using Security Audit</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Install software securely.</span> For example, use firewalls, secure protocols such as Secure Sockets Layer (SSL), Transport Layer Security (TLS), and secure passwords. 
+                        </p>
+                        <p>See <span class="q">"<a href="performing-secure-brm-installation.html#GUID-F4214109-7619-4E6B-B3BE-9F22255BEC2E" title="Learn how to install Oracle Communications Billing and Revenue Management (BRM) securely.">Performing a Secure BRM Installation</a>"</span> for more information.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Learn and use the BRM security features.</span> See <span class="q">"<a href="managing-brm-security1.html#GUID-158ED360-A8C4-454A-8D90-E9811A45F800" title="Learn how to manage security in Oracle Communications Billing and Revenue Management (BRM).">Managing BRM Security</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p><span class="bold">Keep up to date on security information.</span> Oracle regularly issues security-related patch updates and security alerts. You must install all security patches as soon as possible. 
+                        </p>
+                        
+                        <p>See <span class="italic"><a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/security-guide&amp;id=security-alerts" target="_blank">Critical Patch Updates, Security Alerts
+                            and Bulletins</a></span> on the Oracle website.
+                        </p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMSG123"></a><a id="BRMSG123"></a><a id="BRMSG123"></a><a id="BRMSG123"></a><div class="sect2"><a id="GUID-1DBF93EB-071B-40B2-9597-A893BCD58BE5" name="GUID-1DBF93EB-071B-40B2-9597-A893BCD58BE5"></a><h3 id="BRMSG-GUID-1DBF93EB-071B-40B2-9597-A893BCD58BE5" class="sect3">About Protecting Data</h3>
+               <div>
+                  <p>When planning your BRM implementation, consider the following:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="bold">Which resources need to be protected?</span></p>
+                        <p>Many resources in the production environment can be protected, including information in databases accessed by BRM and the availability, performance, applications, and the integrity of the BRM architecture. Consider the resources you want to protect when deciding the level of security you must provide.</p>
+                        <ul style="list-style-type: disc;">
+                           <li>
+                              <p>You need to protect customer data, such as credit card numbers.</p>
+                           </li>
+                           <li>
+                              <p>You need to protect internal data, such as proprietary source code.</p>
+                           </li>
+                           <li>
+                              <p>You need to protect system components from being disabled by external attacks or intentional system overloads.</p>
+                           </li>
+                        </ul>
+                     </li>
+                     <li>
+                        <p><span class="bold">Who are you protecting data from?</span></p>
+                        <p>For all BRM implementations, resources must be protected from everyone on the Internet. But what data should also be protected from the employees on the intranet in your enterprise? What data should be accessible to a system administrator?</p>
+                        <p>For example, you need to protect your subscribers' data from other subscribers, but someone in your organization might need to access that data to manage it. You can analyze your workflow to determine who needs access to the data; for example, it is possible that a system administrator can manage your system components without needing to access the system data.</p>
+                     </li>
+                     <li>
+                        <p><span class="bold">What happens if protections on strategic resources fail?</span></p>
+                        <p>In some cases, a fault in your security scheme is nothing more than an inconvenience. In other cases, a fault might cause great damage to you or your customers. Understanding the security ramifications of each resource helps you protect it properly.</p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMSG125"></a><a id="BRMSG124"></a><a id="BRMSG125"></a><a id="BRMSG124"></a><a id="BRMSG125"></a><a id="BRMSG124"></a><a id="BRMSG125"></a><a id="BRMSG124"></a><div class="props_rev_3"><a id="GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB" name="GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB"></a><h3 id="BRMSG-GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB" class="sect3">Recommended Deployment Configurations</h3>
+               <div>
+                  <p>This section describes recommended deployment configurations for BRM.</p>
+                  <p><a href="brm-security-overview.html#GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB__BABDCFJH">Figure 1-1</a> shows the general architectural recommendation using the well-known and generally accepted trusted network.
+                  </p>
+                  <div class="figure" id="GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB__BABDCFJH">
+                     <p class="titleinfigure">Figure 1-1 Traditional Trusted Network View</p><img height="159" width="286" src="img/network-archtr.jpg" alt="Description of Figure 1-1 follows" title="Description of Figure 1-1 follows" longdesc="img_text/network-archtr.html"><br><a href="img_text/network-archtr.html">Description of "Figure 1-1 Traditional Trusted Network View"</a></div>
+                  <p>Firewalls separating the protecting trusted networks provide two essential functions:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Blocking any traffic types that are known to be illegal</p>
+                     </li>
+                     <li>
+                        <p>Providing intrusion containment, should successful intrusions take over processes or processors.</p>
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-4B2211B6-42E6-470B-B549-F9F45C185BCB__GUID-C57A6322-3647-4DF9-A4FA-A8C7E07DA5F8">
+                     <p class="notep1">Note:</p>
+                     <p>Oracle recommends not having a second firewall between the BRM server and the database server.</p>
+                  </div>
+               </div>
+            </div><a id="BRMSG129"></a><a id="BRMSG129"></a><a id="BRMSG129"></a><a id="BRMSG129"></a><div class="props_rev_3"><a id="GUID-7F43D5A0-55CC-43E4-ADD9-4B5E4A636F6D" name="GUID-7F43D5A0-55CC-43E4-ADD9-4B5E4A636F6D"></a><h3 id="BRMSG-GUID-7F43D5A0-55CC-43E4-ADD9-4B5E4A636F6D" class="sect3">Operating System Security</h3>
+               <div>
+                  <p>To secure your operating system, see the following documents:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><span class="italic"><a href="https://static.open-scap.org/ssg-guides/ssg-rhel8-guide-index.html" target="_blank">Guide to the Secure Configuration of Red
+                            Hat Enterprise Linux 8</a></span></p>
+                     </li>
+                     <li>
+                        <p><span class="italic"><a href="https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html/security_hardening/index" target="_blank">Security Hardening Red Hat Enterprise
+                            Linux 8</a></span></p>
+                     </li>
+                  </ul>
+               </div>
+            </div><a id="BRMSG130"></a><a id="BRMSG130"></a><a id="BRMSG130"></a><a id="BRMSG130"></a><div class="props_rev_3"><a id="GUID-EC35637E-16D8-44C7-8DE6-1D4F0E7E77E2" name="GUID-EC35637E-16D8-44C7-8DE6-1D4F0E7E77E2"></a><h3 id="BRMSG-GUID-EC35637E-16D8-44C7-8DE6-1D4F0E7E77E2" class="sect3">Oracle Database Security</h3>
+               <div>
+                  <p>To secure your database, see <span class="italic"><a href="https://docs.oracle.com/en/database/oracle/oracle-database/19/dbseg/" target="_blank">Oracle Database Security Guide</a></span>.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

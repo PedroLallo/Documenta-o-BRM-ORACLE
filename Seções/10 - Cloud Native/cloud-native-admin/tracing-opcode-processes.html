@@ -1,0 +1,147 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Tracing Opcode Processes">
+      <meta name="abstract" content="Learn how to enable selective opcode tracing in a cloud native Oracle Communications Billing and Revenue Management (BRM) environment, as part of the initiative to provide more granularity in error-code, class, and location reporting by Perflib.">
+      <meta name="description" content="Learn how to enable selective opcode tracing in a cloud native Oracle Communications Billing and Revenue Management (BRM) environment, as part of the initiative to provide more granularity in error-code, class, and location reporting by Perflib.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-E94A926A-495E-4E87-B20E-C1746BDD1C9D">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to enable selective opcode tracing in a cloud native Oracle Communications Billing and Revenue Management (BRM) environment, as part of the initiative to provide more granularity in error-code, class, and location reporting by Perflib.">
+      <meta name="description" content="Learn how to enable selective opcode tracing in a cloud native Oracle Communications Billing and Revenue Management (BRM) environment, as part of the initiative to provide more granularity in error-code, class, and location reporting by Perflib.">
+      <title>Tracing Opcode Processes</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn how to enable selective opcode tracing in a cloud native Oracle Communications Billing and Revenue Management (BRM) environment, as part of the initiative to provide more granularity in error-code, class, and location reporting by Perflib.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="tracing-brm-rest-services-manager-cloud-native.html" title="Previous" type="text/html">
+      <link rel="next" href="integrating-brm-cloud-native.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Tracing Opcode Processes","description":"Learn how to enable selective opcode tracing in a cloud native Oracle Communications Billing and Revenue Management (BRM) environment, as part of the initiative to provide more granularity in error-code, class, and location reporting by Perflib.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="tracing-brm-rest-services-manager-cloud-native.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="integrating-brm-cloud-native.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-E94A926A-495E-4E87-B20E-C1746BDD1C9D" name="GUID-E94A926A-495E-4E87-B20E-C1746BDD1C9D"></a>
+         
+         <h2 id="BRMNS-GUID-E94A926A-495E-4E87-B20E-C1746BDD1C9D" class="sect2"><span class="enumeration_chapter">16 </span>Tracing Opcode Processes
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to enable selective opcode tracing in a cloud native Oracle
+                Communications Billing and Revenue Management (BRM) environment, as part of the
+                initiative to provide more granularity in error-code, class, and location reporting
+                by Perflib.</p>
+               <p>Topics in this document:</p>
+               <div class="p">
+                  
+                  <ul style="list-style-type: disc;" id="GUID-E94A926A-495E-4E87-B20E-C1746BDD1C9D__UL_PRX_R35_VZB">
+                     <li><a href="tracing-opcode-processes.html#GUID-F0B0C897-B8AA-478E-A144-702E5FCB54AC">Enabling Selective Opcode Tracing</a></li>
+                  </ul>
+                  
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-F0B0C897-B8AA-478E-A144-702E5FCB54AC" name="GUID-F0B0C897-B8AA-478E-A144-702E5FCB54AC"></a><h3 id="BRMNS-GUID-F0B0C897-B8AA-478E-A144-702E5FCB54AC" class="sect3">Enabling Selective Opcode Tracing</h3>
+               <div>
+                  <p>Use the selective opcode tracing feature to control which opcodes are traced for
+            flist and summary tracing. By default, all opcodes are traced. You can enable selective
+            opcode tracing in a cloud native environment using a configuration file or during
+            runtime using the <span class="bold">pstatus</span> application.
+                  </p>
+                  <p>To enable selective opcode tracing in a cloud native environment:</p>
+                  <ol id="GUID-F0B0C897-B8AA-478E-A144-702E5FCB54AC__OL_WKQ_PJ5_VZB">
+                     <li>
+                        
+                        <p>Open the CM and Oracle DM Perflib environment files in a text editor:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-F0B0C897-B8AA-478E-A144-702E5FCB54AC__UL_VH1_LJ3_11C">
+                           <li>
+                              
+                              <p>CM: <span class="bold">configmap_env_perf.yaml</span></p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Oracle DM: <span class="bold">configmap_env_perf_dm.yaml</span></p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Set the <span class="bold">PERFLIB_VAR_TRACE_OPCODES</span> parameter to a comma-separated list of
+                    opcodes to trace when using Perflib’s full or summary flist tracing mode:
+                        </p>
+                        <pre class="pre codeblock"><code><span class="bold">PERFLIB_VAR_TRACE_OPCODES: "</span><span class="italic">opcodeNameOrNumber</span><span class="bold">"</span></code></pre>
+                        <p>where <span class="italic">opcodeNameOrNumber</span> is either the name or number of a
+                    BRM opcode. If you list multiple opcodes, use a comma as a delimiter. If the
+                    parameter is empty or missing, Perflib traces all opcodes by default.
+                        </p>
+                        
+                        <p>For example, this entry specifies to use flist tracing for only the
+                    PCM_OP_CUST_COMMIT_CUSTOMER and PCM_OP_SUBSCRIPTION_PURCHASE_DEAL (108)
+                    opcodes:</p>
+                        <pre class="pre codeblock"><code>PERFLIB_VAR_TRACE_OPCODES: "PCM_OP_CUST_COMMIT_CUSTOMER,108"</code></pre>
+                        </li>
+                     <li>
+                        
+                        <p>Run the <span class="bold">helm upgrade</span> command to update the release.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Restart the CM and Oracle DM services to initialize the new configuration.</p>
+                        
+                     </li>
+                  </ol>
+                  <p>To enable selective opcode tracing at runtime, enter the CM or Oracle DM pod directly
+            using a shell and run the <span class="bold">pstatus</span> application.
+                  </p>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

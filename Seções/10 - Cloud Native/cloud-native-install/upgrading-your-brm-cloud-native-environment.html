@@ -1,0 +1,2911 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Upgrading Your BRM Cloud Native Environment">
+      <meta name="abstract" content="Learn how to upgrade your Oracle Communications Billing and Revenue Management (BRM) cloud native environment to the latest release.">
+      <meta name="description" content="Learn how to upgrade your Oracle Communications Billing and Revenue Management (BRM) cloud native environment to the latest release.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-530D0621-C3DB-4B33-93F7-9C3C49C6788E">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to upgrade your Oracle Communications Billing and Revenue Management (BRM) cloud native environment to the latest release.">
+      <meta name="description" content="Learn how to upgrade your Oracle Communications Billing and Revenue Management (BRM) cloud native environment to the latest release.">
+      <title>Upgrading Your BRM Cloud Native Environment</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native Deployment Guide">
+      <meta property="og:description" content="Learn how to upgrade your Oracle Communications Billing and Revenue Management (BRM) cloud native environment to the latest release.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native Deployment Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-deployment-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:31-07:00">
+      <meta name="dcterms.title" content="Cloud Native Deployment Guide">
+      <meta name="dcterms.dateCopyrighted" content="2019, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86189-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="upgrading-brm-cloud-native.html" title="Previous" type="text/html">
+      <link rel="next" href="performing-zero-downtime-upgrades.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNV">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Upgrading Your BRM Cloud Native Environment","description":"Learn how to upgrade your Oracle Communications Billing and Revenue Management (BRM) cloud native environment to the latest release.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="upgrading-brm-cloud-native.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="performing-zero-downtime-upgrades.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-530D0621-C3DB-4B33-93F7-9C3C49C6788E" name="GUID-530D0621-C3DB-4B33-93F7-9C3C49C6788E"></a>
+         
+         <h2 id="BRMNV-GUID-530D0621-C3DB-4B33-93F7-9C3C49C6788E" class="sect2"><span class="enumeration_chapter">16 </span>Upgrading Your BRM Cloud Native
+        Environment
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to upgrade your Oracle Communications Billing and Revenue
+        Management (BRM) cloud native environment to the latest release.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-530D0621-C3DB-4B33-93F7-9C3C49C6788E__UL_QHT_SJK_X3B">
+                  <li>
+                     
+                     <p><a href="upgrading-your-brm-cloud-native-environment.html#GUID-46FFA1B1-C1BA-403F-A2E9-F1D974449544">Tasks for the BRM Cloud Native Upgrade</a></p>
+                     
+                  </li>
+               </ul>
+               <p>In this document, the BRM release currently running on your production
+            system is called the <span class="italic">old</span> release. The release you are upgrading to is called the
+                <span class="italic">new</span> release. For example, if you upgrade from BRM 12.0.0.<span class="italic">x</span>.0 to BRM
+                15.0.<span class="italic">x</span>.0.0, 12.0.0.<span class="italic">x</span>.0 is the old release and 15.0.<span class="italic">x</span>.0.0 is the
+            new one.
+               </p>
+            </div>
+            <div class="sect2"><a id="GUID-46FFA1B1-C1BA-403F-A2E9-F1D974449544" name="GUID-46FFA1B1-C1BA-403F-A2E9-F1D974449544"></a><h3 id="BRMNV-GUID-46FFA1B1-C1BA-403F-A2E9-F1D974449544" class="sect3">Tasks for the BRM Cloud Native
+        Upgrade</h3>
+               <div>
+                  <p>This section provides a list of tasks required to upgrade your BRM cloud
+            native deployment to the latest release, patch set, or interim patch release. All patch
+            sets and interim patches are cumulative, so they include the fixes from previous patch
+            sets and interim patches. You can perform a direct upgrade from one patch set to
+            another. For example, you can perform a direct upgrade of BRM cloud native from
+                12.0.0.<span class="italic">x</span>.0 to 15.0.<span class="italic">x</span>.0.0.
+                  </p>
+                  <p>To upgrade your BRM cloud native deployment, complete these tasks in the
+            specified order:</p>
+                  <ol id="GUID-46FFA1B1-C1BA-403F-A2E9-F1D974449544__OL_GGT_CFW_DPB">
+                     <li>
+                        
+                        <p>If you are upgrading from 12.0.0.2.0 to 12.0.0.3.0 or later, migrate
+                    your BRM cloud native Helm charts to the v3.<span class="italic">x</span> format by using the
+                        <span class="bold">helm2to3</span> utility. The Helm charts in BRM cloud native 12.0.0.2.0 use
+                    Helm v2.<span class="italic">x</span>,<span class="italic"> </span>and later patch set releases use Helm v3.<span class="italic">x</span>. Helm
+                        v3.<span class="italic">x</span> doesn't readily understand the releases created by Helm
+                        v2.<span class="italic">x</span>. 
+                        </p>
+                        
+                        <p>For more information, see <span class="q">"<a href="https://helm.sh/docs/topics/v2_v3_migration/" target="_blank">Migrating Helm v2 to v3</a>"</span> in the
+                    Helm documentation. The documentation contains references to the migration
+                    plugin and to a blog with a comprehensive walk-through of steps using a sample
+                    chart.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Upgrade your BRM cloud native database schema. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D">Upgrading Your Database Schema</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Upgrade your BRM cloud native services. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-F183D77B-376C-4477-9ED8-745ECA75CB25">Upgrading Your BRM Cloud Native Services</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Upgrade your Elastic Charging Engine (ECE) cloud native services. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770">Upgrading Your ECE Cloud Native Services</a>"</span>.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Upgrade your client application services in any order:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-46FFA1B1-C1BA-403F-A2E9-F1D974449544__UL_HHP_4HS_2PB">
+                           <li>
+                              
+                              <p>Upgrade your Pricing Design Center (PDC) service and database
+                            schema. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780">Upgrading Your PDC Cloud Native Services</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Upgrade your BRM REST Services Manager service. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710">Upgrading BRM REST Services Manager</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Upgrade your Business Operations Center service and database
+                            schema. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-0890C8E2-270C-40E8-9A28-2EDA117049C1">Upgrading Your Business Operations Center Cloud Native Services</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Upgrade your Pipeline Configuration Center (PCC) service. See
+                                <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-F5DA5435-ADB7-4E7F-A463-A71C1681F4B9">Upgrading Your PCC Cloud Native Services</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Upgrade your Billing Care and Billing Care REST API
+                            services. See <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-0AE7339A-8786-4A44-9078-B9578DF3C475">Upgrading Your Billing Care and Billing Care REST API Cloud Native Services</a>"</span>.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                  </ol>
+               </div>
+               <div class="sect3"><a id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D" name="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D"></a><h4 id="BRMNV-GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D" class="sect4">Upgrading Your Database
+        Schema</h4>
+                  <div>
+                     <p>To upgrade your BRM cloud native database schema to the 15.0.<span class="italic">x</span>.0.0
+            release:
+                     </p>
+                     <ol id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__OL_HW3_DT3_5KB">
+                        <li>
+                           
+                           <p>Download Oracle Communications Cloud Native Database Initializer Helm
+                    Chart 15.0.<span class="italic">x</span>.0.0 from the Oracle Software Delivery Cloud website. See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Download and load the BRM 15.0.<span class="italic">x</span>.0.0  cloud native component
+                    images in one of these ways:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__UL_Q3V_DBF_3ZB">
+                              <li>
+                                 
+                                 <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Extract the BRM database initializer Helm chart from the archive.
+                    For example:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">tar xvzf oc-cn-init-db-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span></pre>
+                           <p>where <span class="italic">x</span> is <span class="bold">0</span> for the 15.0.0.0.0 release, <span class="bold">1</span> for
+                    BRM 15.0.1.0.0 release, and so on. If you are extracting an interim patch, the
+                    file name will also have the interim patch number appended to it, such as
+                        <span class="bold">oc-cn-init-db-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0-12345678.tgz</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy the <span class="bold">/oms/wallet/client</span> files (<span class="bold">ewallet.p12</span> and
+                        <span class="bold">cwallet.sso</span>) from the BRM 12.0.0.<span class="italic">x</span>.0 version of the dm-oracle
+                    pod to the BRM 15.0.<span class="italic">x</span>.0.0
+                        <span class="bold">oc-cn-init-db-helm-chart/existing_wallet/</span> directory.
+                           </p>
+                           
+                           <div class="infoboxnote" id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__GUID-CA7709F6-F044-4603-A2F9-E68372D3EBC5">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>This step is only required if you are upgrading from
+                            12.0.0.<span class="italic">x</span>.0 to 15.0.<span class="italic">x</span>.0.0. Skip this step if you are
+                        upgrading from 15.0.0.0.0 to 15.0.<span class="italic">x</span>.0.0.
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Create an <span class="bold">override-init-db-15.yaml</span> file for the
+                    15.0.<span class="italic">x</span>.0.0 version of <span class="bold">oc-cn-init-db-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the <span class="bold">override-init-db-15.yaml</span> file, do the following:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__UL_ZPG_PMW_DPB">
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">ocbrm.is_upgrade</span> key to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">existing_rootkey_wallet</span> key to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the other keys in <a href="deploying-brm-database-schema1.html#GUID-74C37887-BAE0-4BC1-9590-21CD61DE42D6__TABLE_BZK_BN2_CLB" title="This table lists the oc-cn-init-db-helm-chart file keys that need to be added to the override-values.yaml file.">Table 6-1</a> as needed.
+                                 </p>
+                                 
+                                 <div class="infoboxnote" id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__GUID-90274D40-6715-44AE-BB3A-98F102F27BAF">
+                                    <p class="notep1">Note:</p>
+                                    
+                                    <p>The BRM root password, wallet passwords, and database
+                                details should be the same as in your old release.</p>
+                                    
+                                 </div>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Validate the <span class="bold">oc-cn-init-db-helm-chart</span> 15.0.<span class="italic">x</span>.0.0
+                    chart's content by using the <span class="bold">helm lint </span>command.
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__UL_PXF_ZZQ_5PB">
+                              <li>
+                                 
+                                 <p>For Helm 3.6.0 and later releases, enter this command from
+                            the <span class="bold">helmcharts</span> directory:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm lint --strict oc-cn-init-db-helm-chart</span> <span class="bold">--values oc-cn-init-db-helm-chart/values.yaml</span> <span class="bold">--values </span><span class="bold">override-init-db-15.yaml</span></pre>
+                                 </li>
+                              <li>
+                                 
+                                 <p>For previous Helm releases, enter this command from the
+                                <span class="bold">helmcharts</span> directory:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm lint --strict oc-cn-init-db-helm-chart</span></pre>
+                                 </li>
+                           </ul>
+                           
+                           <p>You'll see this if the command completes successfully:</p>
+                           <pre class="oac_no_warn" dir="ltr">1 chart(s) listed, no failures</pre>
+                           </li>
+                        <li>
+                           
+                           <p>Upgrade the database schema by entering this command from the
+                        <span class="bold">helmcharts</span> directory. Ensure that you run the Helm chart with a new
+                    release name and namespace.
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install </span><span class="italic">newRelease</span><span class="bold"> oc-cn-init-db-helm-chart --namespace</span> <span class="italic">newNameSpace</span> <span class="bold">--values</span> <span class="bold">override-init-db-15.yaml</span></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2B9A1ED8-EBE1-4F6A-B4EB-8610B207C52D__UL_ELN_4SJ_X3B">
+                              <li>
+                                 
+                                 <p><span class="italic"><span class="italic">new</span><span class="italic">Release</span></span> is the release name for your
+                            new 15.0.<span class="italic">x</span>.0.0 release. This release name must be different from
+                            that of your old release.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">newNameSpace</span> is the namespace in which to create BRM
+                            Kubernetes objects for the new 15.0.<span class="italic">x</span>.0.0 release. This namespace
+                            must be different from that of your old release. 
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                     </ol>
+                     <p>Your BRM cloud native database schema is upgraded to the new
+            15.0.<span class="italic">x</span>.0.0 release.
+                     </p>
+                     <p>To determine if the upgrade was successful, enter the following:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl --namespace</span> <span class="italic">newNameSpace</span> <span class="bold">get pods</span></pre><p>If successful, you will see something similar to this:</p><pre class="oac_no_warn" dir="ltr">NAME           READY  STATUS     RESTARTS  AGE
+upgrade-wc6sx  0/1    Completed  0         22h</pre></div>
+               </div>
+               <div class="sect3"><a id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25" name="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25"></a><h4 id="BRMNV-GUID-F183D77B-376C-4477-9ED8-745ECA75CB25" class="sect4">Upgrading Your BRM Cloud Native
+        Services</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__GUID-D2E73A9D-2992-4C0E-821C-6BE4391482E3">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>The steps for upgrading your BRM cloud native services are the same for
+                old and new schemas.</p>
+                        
+                     </div>
+                     <p>When you upgrade your BRM cloud native services, it upgrades all BRM core
+            services in your BRM cloud native environment.</p>
+                     <p>To upgrade your BRM cloud native services to the 15.0.<span class="italic">x</span>.0.0
+            release:
+                     </p>
+                     <ol id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__OL_FKK_4BJ_5KB">
+                        <li>
+                           
+                           <p>Download and install Oracle Communications Cloud Native Helm Chart
+                        15.0.<span class="italic">x</span>.0.0 from the Oracle Software Delivery Cloud website. See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Download and load the BRM 15.0.<span class="italic">x</span>.0.0 cloud native images in
+                    one of these ways:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__UL_F4C_QXK_WYB">
+                              <li>
+                                 
+                                 <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Extract the BRM 15.0.<span class="italic">x</span>.0.0 Helm chart from the archive:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">tar xvzf oc-cn-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span></pre>
+                           <p>where <span class="italic">x</span> is <span class="bold">0</span> for the 15.0.0.0.0 release, <span class="bold">1</span> for
+                    BRM 15.0.1.0.0 release, <span class="bold">2</span> for BRM 15.0.2.0.0 release, and so on. If you
+                    are extracting an interim patch, the file name will also have the interim patch
+                    number appended to it, such as
+                        <span class="bold">oc-cn-helm-chart-15.0.</span><span class="italic">x</span><span class="bold">.0.0-12345678.tgz</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Create an <span class="bold">upgrade-brm-15.yaml</span> file for the 15.0.<span class="italic">x</span>.0.0 version of
+                        <span class="bold">oc-cn-helm-chart</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In the <span class="bold">upgrade-brm-15.yaml</span> file, set the following keys:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__UL_L1S_SFW_DPB">
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">ocbrm.is_upgrade</span> key to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the <span class="bold">ocbrm.existing_rootkey_wallet</span> key to
+                                <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the other keys in <a href="configuring-brm-server-cloud-native.html#GUID-14CF2FEA-7F3F-4809-9720-E1F4D5B46DBB__TABLE_IV3_H2X_W3B" title="This table lists the BRM Server keys that need to be added to the override-values.yaml file.">Table 7-4</a> as needed.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command for the 15.0.<span class="italic">x</span>.0.0 version
+                    of <span class="bold">oc-cn-helm-chart</span> using the same release name and namespace that you
+                    used for your old release:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart</span> <span class="bold">--values </span><span class="italic">oldOverrideValues</span><span class="bold"> --values</span> <span class="bold">upgrade-brm-15.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNamespace</span> </pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__UL_CKB_KFX_53B">
+                              <li>
+                                 
+                                 <p><span class="italic">oldBrmReleaseName</span> is the release name assigned to your
+                            old <span class="bold">oc-cn-helm-chart</span> installation.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">oldOverrideValues</span> is the file name and path to the
+                                <span class="bold">override-values.yaml</span> file for your old BRM installation.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">oldBrmNamespace</span> is the same namespace as for your old
+                            BRM deployment.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>If you are upgrading a multischema system, do the following:</p>
+                           
+                           <ol type="a" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__OL_EKQ_VKQ_Q1C">
+                              <li>
+                                 
+                                 <p>Add the following lines to the 15.0.<span class="italic">x</span>.0.0 version of
+                            the <span class="bold">oc-cn-helm-chart/brmapps_scripts/loadme.sh</span> script:
+                                 </p>
+                                 <pre class="pre codeblock"><code><span class="bold">#!/bin/sh</span> 
+
+<span class="bold">cd /oms/setup/scripts; perl pin_multidb.pl -i</span>
+<span class="bold">cd /oms/setup/scripts;</span> <span class="bold">perl pin_multidb.pl -f</span>
+<span class="bold">cd /oms/setup/scripts;</span> <span class="bold">perl pin_amt_install.pl</span>
+<span class="bold">exit 0;</span></code></pre>
+                                 </li>
+                              <li>
+                                 
+                                 <p>Enable the brm-apps job by setting these keys in your
+                                <span class="bold">override-values.yaml</span> file for the 15.0.<span class="italic">x</span>.0.0 version
+                            of <span class="bold">oc-cn-helm-chart</span>:
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__UL_FKQ_VKQ_Q1C">
+                                    <li>
+                                       
+                                       <p><span class="bold">ocbrm.brm_apps.job.isEnabled</span>: Set this to
+                                        <span class="bold">true</span></p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="bold">ocbrm.brm_apps.job.isMultiSchema</span>: Set this to
+                                        <span class="bold">false</span></p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Run the <span class="bold">helm upgrade</span> command for
+                                <span class="bold">oc-cn-helm-chart</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">BrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span></pre>
+                                 </li>
+                           </ol>
+                           
+                        </li>
+                     </ol>
+                     <p>Your BRM core services have been upgraded to the latest 15.0.<span class="italic">x</span>.0.0
+            release.
+                     </p>
+                     <div class="infoboxnote" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__GUID-D7BF76FA-E851-44F5-A635-42691760359A">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>The first time you run <span class="bold">pin_virtual_time</span> after upgrading the BRM
+                core services to the 15.0.<span class="italic">x</span>.0.0 release, it generates a new 64-bit
+                    <span class="bold">pin_virtual_time_file</span> utility. You must restart the CM after the 64-bit
+                    <span class="bold">pin_virtual_time_file</span> is created. To do so:
+                        </p>
+                        
+                        <ol id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__OL_CVB_2PD_F1C">
+                           <li>
+                              
+                              <p>In the <span class="bold">override-values.yaml</span> for <span class="bold">oc-cn-helm-chart</span>,
+                        set the following keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-F183D77B-376C-4477-9ED8-745ECA75CB25__UL_DVB_2PD_F1C">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.restart_count</span>: Increment the
+                                value by 1.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbrm.config_jobs.run_apps</span>: Set this to
+                                    <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Run the <span class="bold">helm upgrade</span> command for <span class="bold">oc-cn-helm-chart</span>
+                        using the same release name and namespace that you used for your old
+                        release:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart</span> <span class="bold">--values </span><span class="italic">oldOverrideValues</span><span class="bold"> --values</span> <span class="bold">upgrade-brm.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                        
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770" name="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770"></a><h4 id="BRMNV-GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770" class="sect4">Upgrading Your ECE Cloud Native
+        Services</h4>
+                  <div>
+                     <p>To upgrade your ECE cloud native services to the 15.0.<span class="italic">x</span>.0.0
+            release:
+                     </p>
+                     <ol id="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770__OL_AYC_DGJ_PSB">
+                        <li>
+                           
+                           <p>Download the ECE cloud native Helm chart. See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Extract the ECE Helm chart from the archive into a separate staging area. For
+                    example:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">tar xvzf oc-cn-ece-helm-chart-</span><span class="bold">15.0.</span><span class="italic">x</span><span class="bold">.0.0.tgz</span> <span class="italic">StagingArea</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>In your staging area, create a diff between the new
+                        <span class="bold">values.yaml</span> file and your old <span class="bold">oc-cn-ece-helm-chart/values.yaml</span>
+                    file. For example, if you are upgrading from 12.0.0.5.0 to 15.0.<span class="italic">x</span>.0.0, do
+                    a diff between the 12.0.0.5.0 and 15.0.<span class="italic">x</span>.0.0 versions of the
+                        <span class="bold">values.yaml</span> file.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Using the diff, make a list of the keys that were added, changed,
+                    and removed in the new release.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Open your old release's <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>. This file contains all of the customizations
+                    that you made in previous releases.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Do the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770__UL_VLB_34K_PSB">
+                              <li>
+                                 
+                                 <p>Add and configure any new keys that you want to use.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Delete the keys that were removed.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>If a key's default value changed, determine whether you want to modify
+                            the key's value.</p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Ensure that you have at least three ecs and ecs1 pod replicas
+                    configured in the file: </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770__UL_MRF_44K_PSB">
+                              <li>
+                                 
+                                 <p><span class="bold">charging.ecs1.replicas</span>: Set this to a value of 3 or greater.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">charging.ecs.replicas</span>: Set this to a value of 3 or greater.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>If your current ECE cloud native deployment does not support
+                    cdrstore tablespaces and you are upgrading to a version that requires them, do
+                    one of the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770__UL_A2F_4LG_GYB">
+                              <li>
+                                 
+                                 <p>Continue without separate tablespaces for cdrstore. To do so,
+                            in your <span class="bold">override-values.yaml</span> file, set the
+                                <span class="bold">cdrstoretablespace</span> and <span class="bold">cdrstoreindexspace</span> keys to an
+                            empty value:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">cdrstoretablespace: ""</span>
+<span class="bold">cdrstoreindexspace: ""</span></pre>
+                                 </li>
+                              <li>
+                                 
+                                 <p>Use separate tablespaces for cdrstore. To do so, in
+                                <span class="bold">override-values.yaml</span> file, set the <span class="bold">cdrstoretablespace</span>
+                            and <span class="bold">cdrstoreindexspace</span> keys to the tablespace names. 
+                                 </p>
+                                 
+                                 <p>Also, grant quota on the new tablespaces to the ECE schema
+                            user. Connect to your database as the <span class="bold">system</span> user using SQL*Plus,
+                            and enter these commands:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr">SQL&gt; <span class="bold">ALTER USER</span> <span class="italic">EceSchemaUser</span> <span class="bold">quota unlimited on ECECDRTABLESPACE;</span>
+SQL&gt; <span class="bold">ALTER USER</span> <span class="italic">EceSchemaUser</span> <span class="bold">quota unlimited on ECECDRINDEXSPACE;</span></pre>
+                                 </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Save and close your <span class="bold">override-values.yaml</span> file to your staging
+                    area.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Delete all old ECE template files from your staging area's
+                        <span class="bold">oc-cn-ece-helm-chart/templates</span> directory.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy the new ECE template files to your staging area's
+                        <span class="bold">oc-cn-ece-helm-chart/templates</span> directory.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Upgrade your ECE cloud native services by running these commands:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">cd</span> <span class="italic">StagingArea</span><span class="bold">/oc-cn-ece-helm-chart/</span>
+<span class="bold">sh upgradeECE_15.0.</span><span class="italic">x</span><span class="bold">.0.0.sh -o</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span> <span class="bold">-r</span> <span class="italic">EceReleaseName</span> <span class="bold">-s y</span></pre>
+                           <p>where:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-2C156CEF-89B0-49B1-BF82-B16FE3137770__UL_A1X_FNJ_PSB">
+                              <li>
+                                 
+                                 <p><span class="italic">OverrideValuesFile</span> is the path to a YAML file that overrides the
+                            default configurations in the <span class="bold">oc-cn-ece-helm-chart/values.yaml</span>
+                            file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">BrmNameSpace</span> is the namespace in which BRM Kubernetes
+                            objects reside for the BRM Helm chart.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="italic">EceReleaseName</span> is the release name for <span class="bold">oc-cn-ece-helm-chart</span>
+                            and is used to track this installation instance. It must be different
+                            from the one used for the BRM Helm chart.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                     </ol>
+                  </div>
+                  <div class="sect4"><a id="GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983" name="GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983"></a><h5 id="BRMNV-GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983" class="sect5">Upgrading ECE Cloud Native to the
+        Latest Interim Patch</h5>
+                     <div>
+                        <p>To upgrade your ECE cloud native services from 15.0 to the latest 15.0
+            interim patch:</p>
+                        <ol id="GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983__OL_JD4_ZRK_PSB">
+                           <li>
+                              
+                              <p>Delete any existing ECE Kubernetes jobs:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl --namespace </span><span class="italic">BrmNameSpace</span><span class="bold"> get job</span>
+<span class="bold">kubectl --namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">delete job</span> <span class="italic">JobName</span></pre>
+                              <p>where <span class="italic">BrmNameSpace</span> is the namespace in which BRM Kubernetes
+                    objects reside for the BRM Helm chart, and <span class="italic">JobName</span> is the name of the
+                    Kubernetes job.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download the latest 15.0 interim patch release from the My Oracle
+                    Support website (<a href="https://support.oracle.com/" target="_blank">https://support.oracle.com</a>). 
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Extract the interim patch's ECE Helm chart from the archive into a
+                    separate staging area. For example:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">tar xvzf oc-cn-ece-helm-chart-</span><span class="bold">15.0.0.</span><span class="bold">0</span><span class="bold">.0.</span><span class="italic">xyz</span><span class="bold">.tgz</span> <span class="italic">StagingArea</span></pre>
+                              <p>where <span class="italic">xyz</span> is the interim patch number.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In your staging area, create a diff between the 15.0 interim patch
+                        <span class="bold">values.yaml</span> file and your old 15.0
+                        <span class="bold">oc-cn-ece-helm-chart/values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Using the diff, make a list of the keys that were added, changed,
+                    and removed in the 15.0 interim patch release.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Open your 15.0 <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Do the following:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983__UL_VLB_34K_PSB">
+                                 <li>
+                                    
+                                    <p>Add and configure any new keys that you want to use.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Delete the keys that were removed.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>If a key's default value changed, determine whether you want
+                            to override the key's value.</p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Ensure that you have at least three ecs and ecs1 pod replicas
+                    configured in the file: </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983__UL_MRF_44K_PSB">
+                                 <li>
+                                    
+                                    <p><span class="bold">charging.ecs1.replicas</span>: Set this to a value of 3 or
+                            greater.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">charging.ecs.replicas</span>: Set this to a value of 3 or
+                            greater.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Save and close your <span class="bold">override-values.yaml</span> file.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Upgrade your ECE cloud native services to the latest 15.0 interim
+                    patch release by running these commands:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">cd</span> <span class="italic">StagingArea</span><span class="bold">/oc-cn-ece-helm-chart/</span>
+<span class="bold">sh upgradeECE_15.0.0.0.0.sh --override</span> <span class="italic">OverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">BrmNameSpace</span> <span class="bold">--release</span> <span class="italic">EceReleaseName</span></pre>
+                              <p>where:</p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-0835FAA6-4EB9-4E84-9ADE-17F066EC0983__UL_A1X_FNJ_PSB">
+                                 <li>
+                                    
+                                    <p><span class="italic">OverrideValuesFile</span> is the path to a YAML file that
+                            overrides the default configurations in the
+                                <span class="bold">oc-cn-ece-helm-chart/values.yaml</span> file.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="italic">EceReleaseName</span> is the release name for
+                                <span class="bold">oc-cn-ece-helm-chart</span> and is used to track this installation
+                            instance. It must be different from the one used for the BRM Helm
+                            chart.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780" name="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780"></a><h4 id="BRMNV-GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780" class="sect4">Upgrading Your PDC Cloud Native
+        Services</h4>
+                  <div>
+                     <div class="infoboxnote" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__GUID-A6E2E66B-4559-4BD2-B803-E99CFE8B55D7">
+                        <p class="notep1">Note:</p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_PVD_X1G_HQB">
+                           <li>
+                              
+                              <p>When you upgrade your PDC cloud native services, your PDC
+                        database is also upgraded.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>If you reuse an old PDC schema, you must choose the same rating
+                        engine as the old PDC installation. That is, if your old PDC installation
+                        uses Elastic Charging Engine (ECE) for usage rating, you cannot switch to
+                        the Real-time Rating and Batch Rating Engines. Likewise, you cannot switch
+                        to ECE if your old PDC installation uses the Real-time Rating and Batch
+                        Rating Engines for usage rating. If you attempt to switch rating engines,
+                        the PDC upgrade fails and generates an error message.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>You cannot migrate pricing data to PDC cloud native systems,
+                        because the PDC <span class="bold">MigrateBRMPricing</span> utility is not supported in cloud
+                        native environments. 
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </div>
+                     <p>To upgrade your PDC cloud native services and the PDC database to the latest
+                15.0.<span class="italic">x</span>.0.0 release:
+                     </p>
+                     <ol id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__OL_AX4_21S_3LB">
+                        <li id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__LI_PBC_DVQ_CCC">
+                           
+                           <p>Download and extract the BRM 15.0.<span class="italic">x</span>.0.0 cloud native Helm
+                    charts. See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Download and push the PDC 15.0.<span class="italic">x</span>.0.0 component images into
+                    your repository in one of these ways:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_MGW_1GL_WYB">
+                              <li>
+                                 
+                                 <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Remove all PDC pods, services, and volume mounts from your PDC
+                        12.0.0.<span class="italic">x</span>.0 release by doing the following:
+                           </p>
+                           
+                           <ol type="a" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__OL_IK2_STQ_CCC">
+                              <li>
+                                 
+                                 <p>In your <span class="bold">override-values.yaml</span> file for the
+                                12.0.0.<span class="italic">x</span>.0<span class="italic"> </span>version<span class="italic"> </span>of <span class="bold">oc-cn-helm-chart</span>,
+                            set the <span class="bold">ocpdc.isEnabled</span> key to <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Run the <span class="bold">helm upgrade</span> command for the 12.0.0.<span class="italic">x</span>.0
+                            release of <span class="bold">oc-cn-helm-chart</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart</span> <span class="bold">--values</span> <span class="italic">oldBrmOverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                                 <p>where:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_HPQ_FD5_CQB">
+                                    <li>
+                                       
+                                       <p><span class="italic">old</span><span class="italic">BrmReleaseName</span> is the release name
+                                    assigned to your 12.0.0.<span class="italic">x</span>.0 version of the
+                                        <span class="bold">oc-cn-helm-chart</span> installation.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">oldBrmOverrideValuesFile</span> is the file name and
+                                    path of your 12.0.0.<span class="italic">x</span>.0 version of the
+                                        <span class="bold">override-values.yaml</span> file for
+                                    <span class="bold">oc-cn-helm-chart</span>.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">oldBrmNameSpace</span> is the namespace for your
+                                        12.0.0.<span class="italic">x</span>.0 version of the BRM deployment.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                                 <div class="infoboxnote" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__GUID-1B7748B1-C3CF-415C-A1DD-99BD649ABE49">
+                                    <p class="notep1">Note:</p>
+                                    
+                                    <p>Ensure that all PDC pods, services, and volume mounts
+                                have been deleted.</p>
+                                    
+                                 </div>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>If you are upgrading from PDC 12.0.0.8.0 or later to PDC
+                        15.0.<span class="italic">x</span>.0.0, do the following:
+                           </p>
+                           
+                           <ol type="a" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__OL_Q4D_1TQ_CCC">
+                              <li>
+                                 
+                                 <p>In your <span class="bold">override-values.yaml </span>file for your <span class="italic">old
+                                release </span>of <span class="bold">oc-cn-op-job-helm-chart</span>, set the
+                                <span class="bold">ocpdc.isEnabled</span> key to <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Run the <span class="bold">helm upgrade</span> command for your <span class="italic">old
+                                release</span> of <span class="bold">oc-cn-op-job-helm-chart</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldOpJobReleaseName</span> <span class="bold"><span class="bold">oc-cn-op-job-helm-chart</span></span> <span class="bold">--values</span> <span class="italic">oldOpJobOverrideValuesFile</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                                 <p>where:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_BWZ_1TQ_CCC">
+                                    <li>
+                                       
+                                       <p><span class="italic">oldOpJobReleaseName</span> is the release name
+                                    assigned to your old release of the
+                                        <span class="bold">oc-cn-op-job-helm-chart</span> installation.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">oldOpJobOverrideValuesFile</span> is the file name and path of
+                                    your old release of the <span class="bold">override-values.yaml</span> file for
+                                        <span class="bold">oc-cn-op-job-helm-chart</span>.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">oldBrmNameSpace</span> is the namespace for your old
+                                    BRM deployment.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                                 <p>Ensure all PDC jobs are deleted.</p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Compare your old release's
+                                <span class="bold">oc-cn-op-job-helm-chart/values.yaml</span> file with the
+                                15.0.<span class="italic">x</span>.0.0 version of that file.
+                                 </p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_VVT_PBR_CCC">
+                                    <li>Create a diff between your old release's <span class="bold">values.yaml</span> file and
+                                the 15.0.<span class="italic">x</span>.0.0 release's <span class="bold">values.yaml</span> file.
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Using the diff, make a list of the keys that were added, changed,
+                                    and removed in the 15.0.<span class="italic">x</span>.0.0 release.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Open <span class="italic">oldOpJobOverrideValuesFile</span>. This file contains all of
+                                    the customizations that you made in previous releases.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Do the following:</p>
+                                       
+                                       <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_WVT_PBR_CCC">
+                                          <li>
+                                             
+                                             <p>Add and configure any new keys that you want to use.</p>
+                                             
+                                          </li>
+                                          <li>
+                                             
+                                             <p>Delete the keys that were removed.</p>
+                                             
+                                          </li>
+                                          <li>
+                                             
+                                             <p>If a key's default value changed, determine whether you
+                                            want to modify the key's value.</p>
+                                             
+                                          </li>
+                                       </ul>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Close and save the file as
+                                    <span class="bold">new-op-job-override-values.yaml</span>.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Do one of the following:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_Y1S_3JR_CCC">
+                              <li>
+                                 
+                                 <p>If you are upgrading from 12.0 Patch Set 8 or later, open your
+                                <span class="bold">new-op-job-override-values.yaml</span> file.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>If you are upgrading from 12.0 Patch Set 7 or earlier, create
+                            an <span class="bold">override-values.yaml</span> file for the 15.0.<span class="italic">x</span>.0.0 version of
+                                <span class="bold">oc-cn-op-job-helm-chart </span>named
+                                <span class="bold">new-op-job-override-values.yaml</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__LI_KRL_BYQ_CCC">
+                           
+                           <p>In <span class="bold">new-op-job-override-values.yaml</span>, set the following
+                    keys:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_KZ1_TH5_CQB">
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdc.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdc.configEnv.upgrade</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdc.configEnv.deployAndUpgradeSite2</span>: Set this to
+                                <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command for the 15.0.<span class="italic">x</span>.0.0 version
+                    of <span class="bold"><span class="bold">oc-cn-op-job-helm-chart</span></span>:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldOpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart</span> <span class="bold">--values new-op-job-override-values.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                           <p>Wait for the PDC domain job to complete.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Compare your 12.0.0.<span class="italic">x</span>.0 release's <span class="bold">oc-cn-helm-chart/values.yaml</span> file
+                    with the 15.0.<span class="italic">x</span>.0.0 version of the file.
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_AV4_BLR_CCC">
+                              <li>Create a diff between your old release's <span class="bold">values.yaml</span> file and the
+                            15.0.<span class="italic">x</span>.0.0 release's <span class="bold">values.yaml</span> file.
+                              </li>
+                              <li>
+                                 
+                                 <p>Using the diff, make a list of the keys that were added, changed, and
+                            removed in the 15.0.<span class="italic">x</span>.0.0 release.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Open your 12.0.0.<span class="italic">x</span>.0 release's <span class="bold">override-values.yaml</span> file.
+                            This file contains all of the customizations that you made in previous
+                            releases.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Do the following:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__UL_BV4_BLR_CCC">
+                                    <li>
+                                       
+                                       <p>Add and configure any new keys that you want to use.</p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>Delete the keys that were removed.</p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p>If a key's default value changed, determine whether you want to
+                                    modify the key's value.</p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Close and save the file as <span class="bold">new-brm-override-values.yaml</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In <span class="bold">new-brm-override-values.yaml</span>, set the following keys:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;">
+                              <li>
+                                 
+                                 <p><span class="bold">ocbrm.pdc_deployed</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdc.configEnv.upgrade</span>: Set this to <span class="bold">true</span>.<span class="bold"> </span></p>
+                                 
+                                 <p>This value must match the one set in your <span class="bold">override-values.yaml</span>
+                            file for <span class="bold">oc-cn-op-job-helm-chart</span> (in <a href="upgrading-your-brm-cloud-native-environment.html#GUID-E0FE2C9A-B3C2-4345-8873-4DBAE676B780__LI_KRL_BYQ_CCC">Step 6</a>).
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold">ocpdc.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Run the <span class="bold">helm upgrade</span> command for the 15.0.<span class="italic">x</span>.0.0 version of
+                        <span class="bold">oc-cn-helm-chart</span>:
+                           </p>
+                           <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart</span> <span class="bold">--values</span> <span class="bold">new-brm-override-values.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></code></pre>
+                           </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710" name="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710"></a><h4 id="BRMNV-GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710" class="sect4">Upgrading BRM REST Services
+        Manager</h4>
+                  <div>
+                     <p>To upgrade your BRM REST Services Manager cloud native services to the
+                15.0.<span class="italic">x</span>.0.0 release:
+                     </p>
+                     <ol id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710__OL_UJT_CGM_GTB">
+                        <li>
+                           
+                           <p>Download and extract the BRM cloud native Helm charts. See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Download and push the BRM REST Services Manager component image to
+                    your repository in one of these ways:</p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710__UL_F4C_QXK_WYB">
+                              <li>
+                                 
+                                 <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-E8DC0AF2-4005-4F51-BFCC-D1804038A243">Pulling WebLogic Images for PDC, Billing Care, Billing Care REST API, and Business Operations Center</a>".
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Disable the brm-rest-services-manager service in your BRM cloud
+                    native environment.</p>
+                           
+                           <ol type="a" id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710__OL_VJT_CGM_GTB">
+                              <li>
+                                 
+                                 <p>Create an <span class="bold">upgrade-brm-rsm.yaml</span> file. This file will be used by
+                                <span class="bold">oc-cn-helm-chart</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>In your <span class="bold">upgrade-brm-rsm.yaml</span> file, set the
+                                <span class="bold">ocrsm.rsm.isEnabled</span> key to <span class="bold">false</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Stop the brm-rest-services-manager pod by running the Helm
+                            upgrade command for the <span class="bold">oc-cn-helm-chart</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">oldOverrideValues</span> <span class="bold">--values upgrade-brm-rsm.yaml --namespace</span> <span class="italic">oldBrmNamespace</span></pre>
+                                 <p> where:</p>
+                                 
+                                 <ul style="list-style-type: disc;" id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710__UL_YJT_CGM_GTB">
+                                    <li>
+                                       
+                                       <p><span class="italic">oldBrmReleaseName</span> is the BRM release name for
+                                    your old release.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">oldOverrideValues</span> is the file name and path to
+                                    the <span class="bold">override-values.yaml</span> file for your old
+                                        <span class="bold">brm-rest-services-manager</span> installation.
+                                       </p>
+                                       
+                                    </li>
+                                    <li>
+                                       
+                                       <p><span class="italic">oldBrmNamespace</span> is the BRM namespace for your
+                                    old release.
+                                       </p>
+                                       
+                                    </li>
+                                 </ul>
+                                 
+                              </li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Wait for the brm-rest-services-manager pod to stop.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>In your <span class="bold">upgrade-brm-rsm.yaml</span> file, set the these keys:
+                           </p>
+                           
+                           <ul style="list-style-type: disc;" id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710__UL_ZJT_CGM_GTB">
+                              <li>
+                                 
+                                 <p><span class="bold"> ocrsm.rsm.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p><span class="bold"> ocrsm.rsm.deployment.imageTag</span>: Set this to the new
+                            release number in the format 15.0.<span class="italic">x</span>.0.0 or
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                 </p>
+                                 
+                              </li>
+                           </ul>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Copy the SSL Certificate for BRM REST Services Manager.</p>
+                           
+                           <ol type="a" id="GUID-5AF4DBB4-BFEE-4DFB-B117-50C7D4D52710__OL_AKT_CGM_GTB">
+                              <li>
+                                 
+                                 <p>Create a directory named <span class="bold">rsm_keystore</span> under the newly extracted
+                                <span class="bold">oc-cn-helm-chart/rsm</span> directory.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Copy the files created in the step <span class="q">"<a href="configuring-rest-services.html#GUID-E82A43F4-5D99-47A5-B7CD-80E9395338FD">Generating an SSL Certificate for BRM REST Services Manager</a>"</span> to the newly created <span class="bold">oc-cn-helm-chart/rsm</span>
+                            directory.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Start your brm-rest-services-manager services by running the Helm upgrade
+                            command for <span class="bold">oc-cn-helm-chart</span>:
+                                 </p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldBRMReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">oldOverrideValues</span> <span class="bold">--values upgrade-brm-rsm.yaml --namespace</span> <span class="italic">oldBrmNamespace</span></pre>
+                                 </li>
+                           </ol>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-0890C8E2-270C-40E8-9A28-2EDA117049C1" name="GUID-0890C8E2-270C-40E8-9A28-2EDA117049C1"></a><h4 id="BRMNV-GUID-0890C8E2-270C-40E8-9A28-2EDA117049C1" class="sect4">Upgrading Your Business Operations
+        Center Cloud Native Services</h4>
+                  <div>
+                     <p>The instructions to upgrade your Business Operations Center services differ
+            depending on the patch set you are upgrading to or from. </p>
+                     <ul style="list-style-type: disc;" id="GUID-0890C8E2-270C-40E8-9A28-2EDA117049C1__UL_DJ3_RTD_RWB">
+                        <li>
+                           
+                           <p>To upgrade the Business Operations Center service from 12.0.0.7.0 or
+                    earlier to 15.0.<span class="italic">x</span>.0.0, follow the instructions in <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106">Upgrading Your Business Operations Center Cloud Native Service from 12.0.0.7.0 or Earlier to 15.0.x.0.0</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To upgrade the Business Operations Center service from 12.0.0.8.0 to
+                        15.0.<span class="italic">x</span>.0.0, follow the instructions in <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-5A11D855-AE8C-4792-8341-976CB469D315">Upgrading Your Business Operations Center Cloud Native Service from 12.0.0.8.0 to 15.0.x.0.0</a>"</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                     <div class="infoboxnote" id="GUID-0890C8E2-270C-40E8-9A28-2EDA117049C1__GUID-874EFCEC-2152-4C83-B0FC-11B321149826">
+                        <p class="notep1">Note:</p>
+                        
+                        <p>When you upgrade your Business Operations Center cloud native service, you can also
+                upgrade your Business Operations Center database schema.</p>
+                        
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106" name="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106"></a><h5 id="BRMNV-GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106" class="sect5">Upgrading Your Business Operations
+        Center Cloud Native Service from 12.0.0.7.0 or Earlier to 15.0.<span class="italic">x</span>.0.0
+                     </h5>
+                     <div>
+                        <p>To upgrade your Business Operations Center cloud native service and database
+            schema from 12.0.0.7.0 or earlier to 15.0.<span class="italic">x</span>.0.0:
+                        </p>
+                        <ol id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__OL_FKK_4BJ_5KB">
+                           <li>
+                              
+                              <p>Download and extract the 15.0.<span class="italic">x</span>.0.0 versions of the BRM cloud
+                    native Helm chart (<span class="bold">oc-cn-helm-chart</span>) and the cloud native operator job
+                    chart (<span class="bold">oc-cn-op-job-helm-chart</span>). 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download and push the Business Operations Center component image
+                        (<span class="bold">boc</span>) to your repository in one of these ways:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__UL_F4C_QXK_WYB">
+                                 <li>
+                                    
+                                    <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Disable all Business Operations Center 12.0.0.<span class="italic">x</span>.0 services in
+                    your BRM cloud native environment.
+                              </p>
+                              
+                              <ol type="a" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__OL_OVB_CXD_Z4B">
+                                 <li>
+                                    
+                                    <p>Create an <span class="bold">upgrade-boc.yaml</span> file and then set the
+                                <span class="bold">ocboc.boc.isEnabled </span>key to <span class="bold">false</span>.
+                                    </p>
+                                    
+                                    <p>The <span class="bold">upgrade-boc.yaml</span> file will be used with both
+                                <span class="bold">oc-cn-helm-chart</span> and <span class="bold">oc-cn-op-job-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Stop the WebLogic domain by running the <span class="bold">helm upgrade</span>
+                            command for <span class="bold">oc-cn-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBrmReleaseName</span><span class="bold"> oc-cn-helm-chart --values </span><span class="italic">oldOverrideValues</span><span class="bold"> --values upgrade-boc.yaml</span><span class="bold"> --namespace </span><span class="italic">oldBrmNamespace</span></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__UL_ZMZ_23W_1PB">
+                                       <li>
+                                          
+                                          <p><span class="italic">oldBrmReleaseName</span> is the BRM release name for
+                                    your old release.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">oldOverrideValues</span> is the
+                                        <span class="bold">override-values.yaml</span> file for your 12.0.0.<span class="italic">x</span>.0
+                                    release.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">oldBrmNamespace</span> is the BRM namespace for your
+                                    old release.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Remove the WebLogic domain by running the <span class="bold">helm upgrade</span>
+                            command for <span class="bold">oc-cn-op-job-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">old</span><span class="italic">OpJobReleaseName</span><span class="bold"> oc-cn-op-job-helm-chart <span class="bold">--values </span></span><span class="italic">oldOverrideValues</span><span class="bold"> --values </span><span class="bold">upgrade-boc.yaml</span><span class="bold"> --namespace </span><span class="italic">oldBrmNameSpace</span></pre>
+                                    <p>where <span class="italic">oldOpJobReleaseName</span> is the
+                                <span class="bold">oc-cn-op-job-helm-chart</span> release name for the old release.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Clean up the data in your Business Operations Center
+                    12.0.0.<span class="italic">x</span>.0 persistent volumes (PVs).
+                              </p>
+                              
+                              <ol type="a" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__OL_P4T_TCW_1PB">
+                                 <li>
+                                    
+                                    <p>Clean up the domain home from the PV for Business Operations
+                            Center 12.0.0.<span class="italic">x</span>.0:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">rm -rf</span> <span class="italic">Domain_home</span><span class="bold">/domains/</span><span class="italic">domainUID</span></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__UL_NH4_GDW_1PB">
+                                       <li>
+                                          
+                                          <p><span class="italic">Domain_home</span> is the location specified in the
+                                        <span class="bold">ocboc.boc.wop.domainVolHostPath</span> key.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">domainUID</span> is the domain name specified in the
+                                        <span class="bold">ocboc.boc.wop.domainUID</span> key. The default is
+                                        <span class="bold">boc-domain</span>.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                    <p>See <a href="configuring-brm-client-services.html#GUID-EE1A9C3E-0648-44C8-AB30-F8DC58E14F3E__TABLE_PZ4_XWJ_KTB" title="This table lists the Business Operations Center keys to add to your override-values.yaml file.">Table 9-1</a> for more information.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Clean up the application home from the PV for Business
+                            Operations Center:</p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">rm -rf</span> <span class="italic">Application_home</span><span class="bold">/BOC</span></pre>
+                                    <p>where <span class="italic">Application_home</span> is the path specified in the
+                                <span class="bold">ocboc.boc.wop.appVolHostPath</span> key.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Compare your old 12.0.0.<span class="italic">x</span>.0 versions of the
+                        <span class="bold">oc-cn-helm-chart/values.yaml</span> and
+                        <span class="bold">oc-cn-op-job-helm-chart/values.yaml</span> files with the 15.0.<span class="italic">x</span>.0.0
+                    versions of those files. 
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__UL_YT3_LNZ_KZB">
+                                 <li>Create a diff between the 15.0.<span class="italic">x</span>.0.0 <span class="bold">values.yaml</span>
+                        file and your old 12.0.0.<span class="italic">x</span>.0 <span class="bold">values.yaml</span> file.
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Using the diff, make a list of the keys that were added, changed, and
+                            removed in the new release.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Open your old 12.0.0.<span class="italic">x</span>.0 release's
+                                <span class="bold">override-values.yaml</span> file. This file contains all of the
+                            customizations that you made in previous releases.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Do the following:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__UL_DDT_YNZ_KZB">
+                                       <li>
+                                          
+                                          <p>Add and configure any new keys that you want to use.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>Delete the keys that were removed.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>If a key's default value changed, determine whether you want to
+                                    modify the key's value.</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Close and save the files as
+                            <span class="italic">updatedoldOverrideValues</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy Business Operations Center 15.0.<span class="italic">x</span>.0.0 with the latest
+                    changes and upgrade the Business Operations Center database schema.
+                              </p>
+                              
+                              <ol type="a" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__OL_HWT_3XW_DPB">
+                                 <li>
+                                    
+                                    <p>In your <span class="bold">upgrade-boc.yaml</span> file, set these Business
+                            Operations Center keys:
+                                    </p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-59046D55-0AC2-4350-9F2D-7A3C2146A106__UL_QK1_2LB_BPB">
+                                       <li>
+                                          
+                                          <p><span class="bold">ocboc.boc.isEnabled</span>: Set this to
+                                    <span class="bold">true</span>.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="bold">ocboc.boc.deployment.imageTag</span>: Set this to
+                                    the new release number in the format 15.0.<span class="italic">x</span>.0.0 for patch
+                                    sets and 15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim
+                                    patches.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Run the <span class="bold">helm upgrade</span> command for
+                                <span class="bold">oc-cn-op-job-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">old</span><span class="italic">OpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart --values </span><span class="italic"><span class="italic">updatedoldOverrideValues</span></span><span class="bold"> --values</span> <span class="bold">upgrade-boc.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                                    <p>Wait for the jobs to complete their tasks.</p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Start your Business Operations Center 15.0.<span class="italic">x</span>.0.0 services by
+                    running the <span class="bold">helm upgrade</span> command for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBRMReleaseName</span><span class="bold"> oc-cn-helm-chart <span class="bold">--values </span></span><span class="italic"><span class="italic">updatedoldOverrideValues</span></span><span class="bold"> --values upgrade-boc.yaml --namespace </span><span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-5A11D855-AE8C-4792-8341-976CB469D315" name="GUID-5A11D855-AE8C-4792-8341-976CB469D315"></a><h5 id="BRMNV-GUID-5A11D855-AE8C-4792-8341-976CB469D315" class="sect5">Upgrading Your Business Operations
+        Center Cloud Native Service from 12.0.0.8.0 to 15.0.<span class="italic">x</span>.0.0
+                     </h5>
+                     <div>
+                        <p>To upgrade your Business Operations Center cloud native service and database
+            schema from 12.0.0.8.0 to 15.0.<span class="italic">x</span>.0.0:
+                        </p>
+                        <ol id="GUID-5A11D855-AE8C-4792-8341-976CB469D315__OL_FKK_4BJ_5KB">
+                           <li>
+                              
+                              <p>Download and extract the 15.0.<span class="italic">x</span>.0.0 versions of the BRM cloud
+                    native Helm chart (<span class="bold">oc-cn-helm-chart</span>) and the cloud native operator job
+                    chart (<span class="bold">oc-cn-op-job-helm-chart</span>). 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download and push the Business Operations Center 15.0.<span class="italic">x</span>.0.0
+                    image (<span class="bold">boc</span>) to your repository in one of these ways:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-5A11D855-AE8C-4792-8341-976CB469D315__UL_AD5_24L_WYB">
+                                 <li>
+                                    
+                                    <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Compare your old 12.0.0.8.0 versions of the
+                        <span class="bold">oc-cn-helm-chart/values.yaml</span> and
+                        <span class="bold">oc-cn-op-job-helm-chart/values.yaml</span> files with the 15.0.<span class="italic">x</span>.0.0
+                    versions of those files. 
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-5A11D855-AE8C-4792-8341-976CB469D315__UL_YT3_LNZ_KZB">
+                                 <li>Create a diff between the 15.0.<span class="italic">x</span>.0.0 <span class="bold">values.yaml</span>
+                        file and your old 12.0.0.8.0 <span class="bold">values.yaml</span> file.
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Using the diff, make a list of the keys that were added, changed, and
+                            removed in the new release.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Open your old 12.0.0.8.0 release's
+                                <span class="bold">override-values.yaml</span> file. This file contains all of the
+                            customizations that you made in previous releases.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Do the following:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-5A11D855-AE8C-4792-8341-976CB469D315__UL_DDT_YNZ_KZB">
+                                       <li>
+                                          
+                                          <p>Add and configure any new keys that you want to use.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>Delete the keys that were removed.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>If a key's default value changed, determine whether you want to
+                                    modify the key's value.</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Close and save the files as
+                            <span class="italic">updatedOldOverrideValues</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy Business Operations Center 15.0.<span class="italic">x</span>.0.0 with the latest
+                    changes and upgrade the Business Operations Center database schema.
+                              </p>
+                              
+                              <ol type="a" id="GUID-5A11D855-AE8C-4792-8341-976CB469D315__OL_HWT_3XW_DPB">
+                                 <li>
+                                    
+                                    <p>In your <span class="bold">upgrade-boc.yaml</span> file, set the
+                                <span class="bold">ocboc.boc.deployment.app.imageTag</span> key to the new release
+                            number in the format 15.0.<span class="italic">x</span>.0.0 or
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                    </p>
+                                    
+                                    <p>The <span class="bold">upgrade-boc.yaml</span> file will be used with both
+                                <span class="bold">oc-cn-helm-chart</span> and <span class="bold">oc-cn-op-job-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Run the <span class="bold">helm upgrade</span> command for
+                                <span class="bold">oc-cn-op-job-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">old</span><span class="italic">OpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart --values </span><span class="italic">updatedOldOverrideValues</span><span class="bold"> --values</span> <span class="bold">upgrade-boc.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                                    <p>Wait for the jobs to complete their tasks.</p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Start your Business Operations Center 15.0.<span class="italic">x</span>.0.0 services by
+                    running the <span class="bold">helm upgrade</span> command for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBRMReleaseName</span><span class="bold"> oc-cn-helm-chart <span class="bold">--values </span></span><span class="italic">updatedOldOverrideValues</span><span class="bold"> --values upgrade-boc.yaml --namespace </span><span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-F5DA5435-ADB7-4E7F-A463-A71C1681F4B9" name="GUID-F5DA5435-ADB7-4E7F-A463-A71C1681F4B9"></a><h4 id="BRMNV-GUID-F5DA5435-ADB7-4E7F-A463-A71C1681F4B9" class="sect4">Upgrading Your PCC Cloud Native
+        Services</h4>
+                  <div>
+                     <p>The instructions to upgrade your PCC cloud native services differ depending
+            on the release you are upgrading from. </p>
+                     <ul style="list-style-type: disc;" id="GUID-F5DA5435-ADB7-4E7F-A463-A71C1681F4B9__UL_DJ3_RTD_RWB">
+                        <li>
+                           
+                           <p>To upgrade your PCC cloud native services from 12.0.0.<span class="italic">x</span>.0 or
+                    earlier to 15.0.0.0.0, follow the instructions in <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB">Upgrading Your PCC Cloud Native Services from 12.0.0.x.0 or Earlier to 15.0.0.0.0</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To upgrade your PCC cloud native services from 15.0.0.0.0 to
+                        15.0.<span class="italic">x</span>.0.0, follow the instructions in <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD">Upgrading Your PCC Cloud Native Services from 15.0.0.0.0 to 15.0.x.0.0</a>"</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="sect4"><a id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB" name="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB"></a><h5 id="BRMNV-GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB" class="sect5">Upgrading Your PCC Cloud Native
+        Services from 12.0.0.<span class="italic">x</span>.0 or Earlier to 15.0.0.0.0
+                     </h5>
+                     <div>
+                        <p>To upgrade your PCC cloud native services from 12.0.0.<span class="italic">x</span>.0 or earlier
+            to the 15.0.0.0.0 release:
+                        </p>
+                        <ol id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__OL_TGN_GPT_GTB">
+                           <li>
+                              
+                              <p>Download and extract the BRM 15.0.0.0.0 cloud native Helm chart
+                        (<span class="bold">oc-cn-helm-chart</span>). 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download and push the PCC 15.0.0.0.0 component image
+                        (<span class="bold">oracle/pcc:15.0.0.0.0</span>) to your repository in one of these ways:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__UL_OK1_S4L_WYB">
+                                 <li>
+                                    
+                                    <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Disable the PCC 12.0.0.<span class="italic">x</span>.0 cloud native services in your BRM
+                    cloud native environment:
+                              </p>
+                              
+                              <ol type="a" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__OL_S5J_KQT_GTB">
+                                 <li>
+                                    
+                                    <p>Create an <span class="bold">upgrade-pcc.yaml</span> file for
+                                <span class="bold">oc-cn-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>In your <span class="bold">upgrade-pcc.yaml</span> file, set the
+                                <span class="bold">ocpcc.pcc.isEnabled</span> key to <span class="bold">false</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Stop the running pcc pod by running the <span class="bold">helm upgrade</span>
+                            command for the 12.0.0.<span class="italic">x</span>.0 version of
+                            <span class="bold">oc-cn-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">oldOverrideValues</span> <span class="bold">--values upgrade-pcc.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNamespace</span></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__UL_NTY_SQT_GTB">
+                                       <li><span class="italic">oldBrmReleaseName</span> is the BRM release name for
+                                your 12.0.0.<span class="italic">x</span>.0 release.
+                                       </li>
+                                       <li><span class="italic">oldOverrideValues</span> is the file name and path to
+                                the <span class="bold">override-values.yaml</span> file for your 12.0.0.<span class="italic">x</span>.0 BRM
+                                installation.
+                                       </li>
+                                       <li><span class="italic">oldBrmNamespace</span> is the BRM namespace for your
+                                    12.0.0.<span class="italic">x</span>.0 release.
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Wait for the pcc pod to stop.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Copy the SSL Certificate for PCC:</p>
+                              
+                              <ol type="a" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__OL_X1V_WRT_GTB">
+                                 <li>
+                                    
+                                    <p>Create a <span class="bold">keystore_pcc</span> directory under
+                                <span class="bold">oc-cn-helm-chart/pcc</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Copy the default PKCS12 certificate and KeyStore files to
+                            the <span class="bold">oc-cn-helm-chart/pcc</span> directory.
+                                    </p>
+                                    
+                                    <p>During deployment, Helm uses the KeyStore files to create a
+                            Secret, which will be mounted as a volume inside the pcc pod.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>If your KeyStore files have file names different from what
+                            is specified in the <span class="bold">values.yaml</span> file, update the
+                                <span class="bold">keyStoreType</span>, <span class="bold">keyStoreIdentityFileName</span>, and
+                                <span class="bold">keyStoreTrustFileName</span> keys in your
+                                <span class="bold">override-values.yaml</span> file.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Compare your 12.0.0.<span class="italic">x</span>.0 release's
+                        <span class="bold">oc-cn-helm-chart/values.yaml</span> file with the 15.0.0.0.0 version of the
+                    file.
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__UL_AV4_BLR_CCC">
+                                 <li>Create a diff between your 12.0.0.<span class="italic">x</span>.0 release's
+                            <span class="bold">values.yaml</span> file and the 15.0.0.0.0 release's <span class="bold">values.yaml</span>
+                        file.
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Using the diff, make a list of the keys that were added,
+                            changed, and removed in the 15.0.0.0.0 release.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Open your 12.0.0.<span class="italic">x</span>.0 release's
+                                <span class="bold">override-values.yaml</span> file. This file contains all of the
+                            customizations that you made in previous releases.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Do the following:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__UL_BV4_BLR_CCC">
+                                       <li>
+                                          
+                                          <p>Add and configure any new keys that you want to
+                                    use.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>Delete the keys that were removed.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>If a key's default value changed, determine whether
+                                    you want to modify the key's value.</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Close and save the file as
+                                <span class="bold">new-brm-override-values.yaml</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In your <span class="bold">upgrade-pcc.yaml</span> file, set the following keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-0707CB3A-BF41-4BD1-A344-D2B2BE44E6AB__UL_C1F_XST_GTB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocpcc.pcc.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocpcc.pcc.deployment.imageTag</span>: Set this to the new
+                            release number in the format 15.0.0.0.0 or 15.0.0.0.0-<span class="italic">nnnnnnnn</span>
+                            for interim patches.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Start your PCC cloud native services by running the <span class="bold">helm
+                        upgrade</span> command for the 15.0.0.0.0 version of
+                    <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldBRMReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="bold">new-brm-override-values.yaml</span> <span class="bold">--values upgrade-pcc.yaml --namespace</span> <span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD" name="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD"></a><h5 id="BRMNV-GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD" class="sect5">Upgrading Your PCC Cloud Native
+        Services from 15.0.0.0.0 to 15.0.<span class="italic">x</span>.0.0
+                     </h5>
+                     <div>
+                        <p>To upgrade your PCC cloud native services from 15.0.0.0.0 to 15.0.<span class="italic">x</span>.0.0:
+                        </p>
+                        <ol id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__OL_TGN_GPT_GTB">
+                           <li>
+                              
+                              <p>Download and extract the BRM 15.0.<span class="italic">x</span>.0.0 cloud native Helm
+                    charts (<span class="bold">oc-cn-helm-chart</span> and <span class="bold">oc-cn-op-job-helm-chart</span>). 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download and push the PCC 15.0.<span class="italic">x</span>.0.0 component image
+                        (<span class="bold">pcc</span>) to your repository in one of these ways:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__UL_OK1_S4L_WYB">
+                                 <li>
+                                    
+                                    <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Disable all PCC 15.0.0.0.0 cloud native services in your BRM cloud
+                    native environment:</p>
+                              
+                              <ol type="a" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__OL_MQB_WKS_DCC">
+                                 <li>
+                                    
+                                    <p>Create an <span class="bold">upgrade-pcc.yaml</span> file and then set the
+                                <span class="bold">ocpcc.pcc.isEnabled</span> key to <span class="bold">false</span>.
+                                    </p>
+                                    
+                                    <p>The <span class="bold">upgrade-pcc.yaml</span> file will be used with both
+                                <span class="bold">oc-cn-helm-chart</span> and <span class="bold">oc-cn-op-job-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Stop the WebLogic domain by running the <span class="bold">helm upgrade</span>
+                            command for the 15.0.0.0.0 version of <span class="bold">oc-cn-helm-chart</span>:
+                                    </p>
+                                    <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">oldBrmReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="italic">oldOverrideValues</span> <span class="bold">--values upgrade-pcc.yaml --namespace</span> <span class="italic">oldBrmNamespace</span></code></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__UL_YDQ_FLS_DCC">
+                                       <li>
+                                          
+                                          <p><span class="italic">oldBrmReleaseName</span> is the BRM release name for
+                                    your 15.0.0.0.0 release.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">oldOverrideValues</span> is the
+                                        <span class="bold">override-values.yaml</span> file for your 15.0.0.0.0
+                                    release.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">oldBrmNamespace</span> is the BRM namespace for your
+                                    15.0.0.0.0 release.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Remove the WebLogic domain by running the <span class="bold">helm upgrade</span>
+                            command for the 15.0.0.0.0 version of
+                            <span class="bold">oc-cn-op-job-helm-chart</span>:
+                                    </p>
+                                    <pre class="pre codeblock"><code><span class="bold">helm upgrade</span> <span class="italic">oldOpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart</span> <span class="bold">--values</span> <span class="italic">oldOverrideValues</span> <span class="bold">--values upgrade-pcc.yaml --namespace</span> <span class="italic">oldBrmNameSpace</span></code></pre>
+                                    <p>where <span class="italic">oldOpJobReleaseName</span> is the
+                                <span class="bold">oc-cn-op-job-helm-chart</span> release name for the 15.0.0.0.0
+                            release.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Clean up the data in your PCC 15.0.0.0.0 persistent volumes
+                    (PVs).</p>
+                              
+                              <ol type="a" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__OL_TKK_1MS_DCC">
+                                 <li>
+                                    
+                                    <p>Clean up the domain home from the PV for PCC 15.0.0.0.0:</p>
+                                    <pre class="pre codeblock"><code><span class="bold">rm -rf</span> <span class="italic">Domain_home</span><span class="bold">/domains/</span><span class="italic">domainUID</span></code></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__UL_AY4_CMS_DCC">
+                                       <li>
+                                          
+                                          <p><span class="italic">Domain_home</span> is the location specified in the
+                                        <span class="bold">ocpcc.pcc.wop.domainVolHostPath</span> key.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">domainUID</span> is the domain name specified in the
+                                        <span class="bold">ocpcc.pcc.wop.domainUID</span> key. The default is
+                                        <span class="bold">pcc-domain</span>.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Clean up the application home from the PV for PCC
+                            15.0.0.0.0:</p>
+                                    <pre class="pre codeblock"><code><span class="bold">rm -rf</span> <span class="italic">Application_home</span><span class="bold">/PCC</span></code></pre>
+                                    <p>where <span class="italic">Application_home</span> is the path specified in the
+                                o<span class="bold">cpcc.pcc.wop.appVolHostPath</span> key.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Compare your 15.0.0.0.0 version of the
+                        <span class="bold">oc-cn-helm-chart/values.yaml</span> file with the 15.0.<span class="italic">x</span>.0.0 version
+                    of that file.
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__UL_YT3_LNZ_KZB">
+                                 <li>Create a diff between the 15.0.<span class="italic">x</span>.0.0 <span class="bold">values.yaml</span>
+                        file and the 15.0.0.0.0 <span class="bold">values.yaml</span> file.
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Using the diff, make a list of the keys that were added,
+                            changed, and removed in the 15.0.<span class="italic">x</span>.0.0 release.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Open your 15.0.0.0.0 release's <span class="bold">override-values.yaml</span>
+                            file. This file contains all of the customizations that you made in
+                            previous releases.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Do the following:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__UL_DDT_YNZ_KZB">
+                                       <li>
+                                          
+                                          <p>Add and configure any new keys that you want to
+                                    use.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>Delete the keys that were removed.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>If a key's default value changed, determine whether
+                                    you want to modify the key's value.</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Close and save the file as
+                                <span class="bold">new-brm-override-values.yaml</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Configure the 15.0.<span class="italic">x</span>.0.0 version of <span class="bold">oc-cn-op-job-helm-chart</span>:
+                              </p>
+                              
+                              <ol type="a" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__OL_YDH_CKK_FCC">
+                                 <li>
+                                    
+                                    <p>Create an <span class="bold">op-job-override-values.yaml</span> file.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>In the file, set the PCC-related keys for <span class="bold">oc-cn-op-job-helm-chart</span>.
+                            See <span class="q">"<a href="configuring-brm-server-cloud-native.html#GUID-4544B3B1-48E7-47C1-8566-A3A14AFA768A">Adding Pipeline Configuration Center Keys for oc-cn-op-job-helm-chart</a>"</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In your <span class="bold">upgrade-pcc.yaml</span> file, set these PCC keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-E894ED8F-B5F2-4C48-8F50-BAF7BEA702BD__UL_RV2_QNS_DCC">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocpcc.pcc.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocpcc.pcc.deployment.imageTag</span>: Set this to the new release number
+                            in the format 15.0.<span class="italic">x</span>.0.0 for patch sets and
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy PCC 15.0.<span class="italic">x</span>.0.0 with the latest changes by running the
+                        <span class="bold">helm upgrade</span> command for <span class="bold">oc-cn-op-job-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldOpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart --values </span><span class="bold">op-job-override-values.yaml --values</span> <span class="bold">upgrade-pcc.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                              </li>
+                           <li>
+                              
+                              <p>Start your PCC 15.0.<span class="italic">x</span>.0.0 cloud native services by running the
+                        <span class="bold">helm upgrade</span> command for <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">oldBRMReleaseName</span> <span class="bold">oc-cn-helm-chart --values</span> <span class="bold">new-brm-override-values.yaml</span> <span class="bold">--values upgrade-pcc.yaml --namespace</span> <span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+               <div class="sect3"><a id="GUID-0AE7339A-8786-4A44-9078-B9578DF3C475" name="GUID-0AE7339A-8786-4A44-9078-B9578DF3C475"></a><h4 id="BRMNV-GUID-0AE7339A-8786-4A44-9078-B9578DF3C475" class="sect4">Upgrading Your Billing Care and
+        Billing Care REST API Cloud Native Services</h4>
+                  <div>
+                     <p>The instructions to use to upgrade your Billing Care and Billing Care REST
+            API services are different, depending on the patch set you are upgrading from. </p>
+                     <ul style="list-style-type: disc;" id="GUID-0AE7339A-8786-4A44-9078-B9578DF3C475__UL_DJ3_RTD_RWB">
+                        <li>
+                           
+                           <p>To upgrade Billing Care and Billing Care REST API services from 12.0
+                    Patch Set 7 or earlier, follow the instructions in <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5">Upgrading Your Billing Care and Billing Care REST API Cloud Native Services from 12.0.0.7.0 or Earlier to 15.0.x.0.0</a>"</span>.
+                           </p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>To upgrade the Billing Care and Billing Care REST API services from
+                    12.0 Patch Set 8 or later, follow the instructions in <span class="q">"<a href="upgrading-your-brm-cloud-native-environment.html#GUID-241D20FA-4710-486B-BFA5-C9543DCB2404">Upgrading Your Billing Care and Billing Care REST API Cloud Native Services from 12.0.0.8.0 to 15.0.x.0.0</a>"</span>.
+                           </p>
+                           
+                        </li>
+                     </ul>
+                  </div>
+                  <div class="sect4"><a id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5" name="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5"></a><h5 id="BRMNV-GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5" class="sect5">Upgrading Your Billing Care and
+        Billing Care REST API Cloud Native Services from 12.0.0.7.0 or Earlier to
+        15.0.<span class="italic">x</span>.0.0
+                     </h5>
+                     <div>
+                        <p>To upgrade Billing Care and Billing Care REST API from 12.0.0.7.0 or earlier
+            to 15.0.<span class="italic">x</span>.0.0:
+                        </p>
+                        <ol id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__OL_FKK_4BJ_5KB">
+                           <li>
+                              
+                              <p>Download and extract the 15.0.<span class="italic">x</span>.0.0 versions of the BRM cloud
+                    native Helm chart (<span class="bold">oc-cn-helm-chart</span>) and the cloud native operator job
+                    chart (<span class="bold">oc-cn-op-job-helm-chart</span>). 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download and push the 15.0.<span class="italic">x</span>.0.0 versions of the Billing Care
+                    image (<span class="bold">billingcare</span>) and the Billing Care REST API image (<span class="bold">bcws</span>) to
+                    your repository in one of these ways:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_F4C_QXK_WYB">
+                                 <li>
+                                    
+                                    <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Disable all Billing Care and Billing Care REST API services in your
+                    BRM 12.0.0.<span class="italic">x</span>.0 cloud native environment.
+                              </p>
+                              
+                              <ol type="a" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__OL_OVB_CXD_Z4B">
+                                 <li>
+                                    
+                                    <p>Create an <span class="bold">upgrade-billing.yaml</span> file.
+                                    </p>
+                                    
+                                    <p>This file will be used with both <span class="bold">oc-cn-helm-chart</span> and
+                                <span class="bold">oc-cn-op-job-helm-chart</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>In your <span class="bold">upgrade-billing.yaml</span> file, set these
+                            keys:
+                                    </p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_UXW_5DC_BPB">
+                                       <li>
+                                          
+                                          <p><span class="bold">ocbc.bc.isEnabled</span>: Set this to
+                                    <span class="bold">false</span>.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="bold">ocbc.bcws.isEnabled</span>: Set this to
+                                    <span class="bold">false</span>.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Stop the WebLogic domain by running the Helm upgrade command
+                            for <span class="bold">oc-cn-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBrmReleaseName</span><span class="bold"> oc-cn-helm-chart --values </span><span class="italic">oldOverrideValues</span><span class="bold"> --values </span><span class="bold">upgrade-billing.yaml</span><span class="bold"> --namespace </span><span class="italic">oldBrmNamespace</span></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_ZMZ_23W_1PB">
+                                       <li>
+                                          
+                                          <p><span class="italic">oldBrmReleaseName</span> is the BRM release name for
+                                    your old release.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">oldOverrideValues</span> is the file name and path
+                                    to the <span class="bold">override-values.yaml</span> file for your old Billing
+                                    Care installation.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">oldBrmNamespace</span> is the BRM namespace for your
+                                    old release.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Remove the WebLogic domain by running the Helm upgrade
+                            command for <span class="bold">oc-cn-op-job-helm-chart</span>:
+                                    </p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldOpJobReleaseName</span><span class="bold"> oc-cn-op-job-helm-chart <span class="bold">--values </span></span><span class="italic">oldOverrideValues</span><span class="bold"><span class="bold"> </span>--values </span><span class="bold">upgrade-billing.yaml --namespace </span><span class="italic">oldBrmNameSpace</span></pre>
+                                    <p>where <span class="italic">oldOpJobReleaseName</span> is the
+                                <span class="bold">oc-cn-op-job-helm-chart</span> release name for the old release.
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Clean up the data in the 12.0.0.<span class="italic">x</span>.0 versions of the Billing
+                    Care and Billing Care REST API persistent volumes (PVs).
+                              </p>
+                              
+                              <ol type="a" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__OL_P4T_TCW_1PB">
+                                 <li>
+                                    
+                                    <p>Clean up the domain home from the PV for Billing Care and
+                            Billing Care REST API:</p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">rm -rf</span> <span class="italic">Domain_home</span><span class="bold">/domains/</span><span class="italic">domainUID</span></pre>
+                                    <p>where:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_NH4_GDW_1PB">
+                                       <li>
+                                          
+                                          <p><span class="italic">Domain_home</span> is the location specified in the
+                                        <span class="bold">ocbc.bc.wop.domainVolHostPath</span> and
+                                        <span class="bold">ocbc.bcws.wop.domainVolHostPath</span> keys.
+                                          </p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p><span class="italic">domainUID</span> is the domain name specified in the
+                                        <span class="bold">ocbc.bc.wop.domainUID</span> and
+                                        <span class="bold">ocbc.bcws.wop.domainUID</span> keys. The defaults are
+                                        <span class="bold">billingcare-domain</span> and <span class="bold">bcws-domain</span>.
+                                          </p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                    <p>See <a href="configuring-brm-client-services.html#GUID-267FFB8A-0594-4149-B9FC-18EB30F48B39__TABLE_OVH_QJK_KTB" title="This table lists a few important Billing Care keys that you must override.">Table 9-3</a> and <a href="configuring-brm-client-services.html#GUID-2CDF3B82-531A-4EC9-828A-787CEC7B07FF__TABLE_O5Z_B2R_3LB" title="This table lists a few important Billing Care REST API keys that you must override.">Table 9-5</a>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Clean up the application home from the PV for Billing Care
+                            and Billing Care REST API:</p>
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">rm -rf</span> <span class="italic">Application_home</span><span class="bold">/billingcare</span></pre>
+                                    <p>where <span class="italic">Application_home</span> is the path specified in the
+                                <span class="bold">ocbc.bc.wop.appVolHostPath</span> and
+                                <span class="bold">ocbc.bcws.wop.appVolHostPath</span> keys. 
+                                    </p>
+                                    
+                                 </li>
+                              </ol>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Compare your old 12.0.0.<span class="italic">x</span>.0 versions of the
+                        <span class="bold">oc-cn-helm-chart/values.yaml</span> and
+                        <span class="bold">oc-cn-op-job-helm-chart/values.yaml</span> files with the 15.0.<span class="italic">x</span>.0.0
+                    versions of those files. 
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_YT3_LNZ_KZB">
+                                 <li>Create a diff between the 15.0.<span class="italic">x</span>.0.0 <span class="bold">values.yaml</span>
+                        file and your old 12.0.0.<span class="italic">x</span>.0 <span class="bold">values.yaml</span> file.
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Using the diff, make a list of the keys that were added,
+                            changed, and removed in the new release.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Open your old 12.0.0.<span class="italic">x</span>.0 release's
+                                <span class="bold">override-values.yaml</span> file. This file contains all of the
+                            customizations that you made in previous releases.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Do the following:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_DDT_YNZ_KZB">
+                                       <li>
+                                          
+                                          <p>Add and configure any new keys that you want to
+                                    use.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>Delete the keys that were removed.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>If a key's default value changed, determine whether
+                                    you want to modify the key's value.</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Close and save the files as
+                            <span class="italic">updatedOldOverrideValues</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>In your <span class="bold">upgrade-billing.yaml</span> file, set these Billing Care and
+                    Billing Care REST API keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-98500DB4-6CBE-44FB-A25B-97E9170FEEB5__UL_QK1_2LB_BPB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbc.bc.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbc.bcws.isEnabled</span>: Set this to <span class="bold">true</span>.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbc.bc.deployment.imageTag</span>: Set this to the new
+                            release number in the format 15.0.<span class="italic">x</span>.0.0 or
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbc.bcws.deployment.imageTag</span>: Set this to the new
+                            release number in the format 15.0.<span class="italic">x</span>.0.0 or
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy the 15.0.<span class="italic">x</span>.0.0 versions of the Billing Care and
+                    Billing Care REST API with the latest changes by running the Helm upgrade
+                    command for <span class="bold">oc-cn-op-job-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">old</span><span class="italic">OpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart <span class="bold">--values </span></span><span class="italic">updatedOldOverrideValues</span><span class="bold"><span class="bold"> </span>--values</span> <span class="bold">upgrade-billing.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                              <p>Wait for the jobs to complete their tasks.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Start your 15.0.<span class="italic">x</span>.0.0 versions of the Billing Care and
+                    Billing Care REST API services by running the Helm upgrade command for
+                        <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBRMReleaseName</span><span class="bold"> oc-cn-helm-chart <span class="bold">--values </span></span><span class="italic">updatedOldOverrideValues</span><span class="bold"><span class="bold"> </span>--values </span><span class="bold">upgrade-billing.yaml</span><span class="bold"> --namespace </span><span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                     </div>
+                  </div>
+                  <div class="sect4"><a id="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404" name="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404"></a><h5 id="BRMNV-GUID-241D20FA-4710-486B-BFA5-C9543DCB2404" class="sect5">Upgrading Your Billing Care and
+        Billing Care REST API Cloud Native Services from 12.0.0.8.0 to 15.0.<span class="italic">x</span>.0.0
+                     </h5>
+                     <div>
+                        <p>To upgrade Billing Care and Billing Care REST API cloud native from the
+            12.0.0.8.0 release to 15.0.<span class="italic">x</span>.0.0:
+                        </p>
+                        <ol id="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404__OL_FKK_4BJ_5KB">
+                           <li>
+                              
+                              <p>Download and extract the 15.0.<span class="italic">x</span>.0.0 versions of the BRM cloud
+                    native Helm chart (<span class="bold">oc-cn-helm-chart</span>) and the cloud native operator job
+                    chart (<span class="bold">oc-cn-op-job-helm-chart</span>). 
+                              </p>
+                              
+                              <p>See <span class="q">"<a href="preparing-your-brm-cloud-native-environment1.html#GUID-FA201A13-6DAB-4A97-8AD0-556636CBE146">Downloading Packages for the BRM Cloud Native Helm Charts and Docker Files</a>"</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Download and push the 15.0.<span class="italic">x</span>.0.0 versions of the Billing Care
+                    image (<span class="bold">billingcare</span>) and the Billing Care REST API image (<span class="bold">bcws</span>) to
+                    your repository in one of these ways:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404__UL_F4C_QXK_WYB">
+                                 <li>
+                                    
+                                    <p>From the Oracle Container Registry. To do so, see "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-7749E025-F101-4326-B49E-E14755963D87">Pulling BRM Images from the Oracle Container Registry</a>".
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>From the Oracle Software Delivery website. To do so, see
+                                "<a href="preparing-your-brm-cloud-native-environment1.html#GUID-01B18E08-21F0-4348-AEB1-A4B3D648689F">Downloading BRM Images from Oracle Software Delivery Website</a>".
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Compare your old 12.0.0.8.0 versions of the
+                        <span class="bold">oc-cn-helm-chart/values.yaml</span> and
+                        <span class="bold">oc-cn-op-job-helm-chart/values.yaml</span> files with the 15.0.<span class="italic">x</span>.0.0
+                    versions of those files. 
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404__UL_YT3_LNZ_KZB">
+                                 <li>Create a diff between the 15.0.<span class="italic">x</span>.0.0 <span class="bold">values.yaml</span>
+                        file and your old 12.0.0.8.0 <span class="bold">values.yaml</span> file.
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Using the diff, make a list of the keys that were added, changed, and
+                            removed in the new release.</p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Open your old 12.0.0.8.0 release's
+                                <span class="bold">override-values.yaml</span> file. This file contains all of the
+                            customizations that you made in previous releases.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Do the following:</p>
+                                    
+                                    <ul style="list-style-type: disc;" id="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404__UL_DDT_YNZ_KZB">
+                                       <li>
+                                          
+                                          <p>Add and configure any new keys that you want to use.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>Delete the keys that were removed.</p>
+                                          
+                                       </li>
+                                       <li>
+                                          
+                                          <p>If a key's default value changed, determine whether you want to
+                                    modify the key's value.</p>
+                                          
+                                       </li>
+                                    </ul>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p>Close and save the files as
+                            <span class="italic">updatedOldOverrideValues</span>.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Create an <span class="bold">upgrade-billing.yaml</span> file and set these Billing
+                    Care and Billing Care REST API keys:
+                              </p>
+                              
+                              <ul style="list-style-type: disc;" id="GUID-241D20FA-4710-486B-BFA5-C9543DCB2404__UL_QK1_2LB_BPB">
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbc.bc.deployment.app.imageTag</span>: Set this to the new
+                            release number in the format 15.0.<span class="italic">x</span>.0.0 for patch sets and
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                    </p>
+                                    
+                                 </li>
+                                 <li>
+                                    
+                                    <p><span class="bold">ocbc.bcws.deployment.app.imageTag</span>: Set this to the new
+                            release number in the format 15.0.<span class="italic">x</span>.0.0 for patch sets and
+                                15.0.<span class="italic">x</span>.0.0-<span class="italic">nnnnnnnn</span> for interim patches.
+                                    </p>
+                                    
+                                 </li>
+                              </ul>
+                              
+                              <p>The <span class="bold">upgrade-billing.yaml</span> file will be used with both
+                        <span class="bold">oc-cn-helm-chart</span> and <span class="bold">oc-cn-op-job-helm-chart</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Deploy the 15.0.<span class="italic">x</span>.0.0 versions of Billing Care and Billing
+                    Care REST API with the latest changes by running the Helm upgrade command for
+                        <span class="bold">oc-cn-op-job-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">old</span><span class="italic">OpJobReleaseName</span> <span class="bold">oc-cn-op-job-helm-chart <span class="bold">--values </span></span><span class="italic">updatedOldOverrideValues</span><span class="bold"><span class="bold"> </span>--values</span> <span class="bold">upgrade-billing.yaml</span> <span class="bold">--namespace</span> <span class="italic">oldBrmNameSpace</span></pre>
+                              <p>Wait for the jobs to complete their tasks.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Start your 15.0.<span class="italic">x</span>.0.0 versions of the Billing Care and
+                    Billing Care REST API services by running the Helm upgrade command for
+                        <span class="bold">oc-cn-helm-chart</span>:
+                              </p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade </span><span class="italic">oldBRMReleaseName</span><span class="bold"> oc-cn-helm-chart <span class="bold">--values </span></span><span class="italic">updatedOldOverrideValues</span><span class="bold"><span class="bold"> </span>--values </span><span class="bold">upgrade-billing.yaml</span><span class="bold"> --namespace </span><span class="italic">oldBrmNamespace</span></pre>
+                              </li>
+                        </ol>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

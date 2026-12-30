@@ -1,0 +1,280 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring Your BRM System">
+      <meta name="abstract" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <meta name="description" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-71068A36-49E3-4170-AA4C-F47C6DB63CA1">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <meta name="description" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <title>Monitoring Your BRM System</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="starting-stopping-brm-system.html" title="Previous" type="text/html">
+      <link rel="next" href="tracking-failed-brm-operations1.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring Your BRM System","description":"Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM) system.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="starting-stopping-brm-system.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="tracking-failed-brm-operations1.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-71068A36-49E3-4170-AA4C-F47C6DB63CA1" name="GUID-71068A36-49E3-4170-AA4C-F47C6DB63CA1"></a><a id="BRMSA142"></a><a id="BRMSA142"></a><a id="BRMSA142"></a><a id="BRMSA142"></a>
+         
+         <h2 id="BRMSA-GUID-71068A36-49E3-4170-AA4C-F47C6DB63CA1" class="sect2"><span class="enumeration_chapter">2 </span>Monitoring Your BRM System
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor your Oracle Communications Billing and Revenue Management (BRM)
+        system.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="monitoring-your-brm-system.html#GUID-1C7AD029-9D47-4FC1-85D8-2F375C00F156">Monitoring Hardware and Operating Systems</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-your-brm-system.html#GUID-81E4766A-56A6-4BF7-B911-A054F587F4D6">Checking the Number and ID of a BRM Process</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-your-brm-system.html#GUID-D972C2F6-2D29-4199-9E26-2C53305FD14D">Checking the Version Numbers of Components</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-your-brm-system.html#GUID-8FCEF4FF-BC32-4E7B-BB1A-5E9A80CE7DA4">Dumping Business Parameters in XML Format</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-your-brm-system.html#GUID-6B4BCB71-D7CD-4627-AC50-2DA55712A430">Monitoring Global Transactions</a></p>
+                  </li>
+               </ul>
+               <p>See also <span class="q">"<a href="using-logs-monitor-components.html#GUID-406ED870-D103-423D-BCE7-3664A4F51291" title="Learn how to use log files to monitor your Oracle Communications Billing and Revenue Management (BRM) system.">Using Logs to Monitor Components</a>"</span>, <span class="q">"<a href="monitoring-connection-manager-activity.html#GUID-45E2B9F8-8A3D-46A1-883B-53676914440B" title="Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).">Monitoring Connection Manager Activity</a>"</span>, and <span class="q">"<a href="monitoring-data-manager-activity.html#GUID-8518E25A-12C4-4281-BD9C-5C7A3ED7A6CD" title="Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.">Monitoring Data Manager Activity</a>"</span>.
+               </p>
+            </div><a id="BRMSA254"></a><a id="BRMSA254"></a><a id="BRMSA254"></a><a id="BRMSA254"></a><div class="sect2"><a id="GUID-1C7AD029-9D47-4FC1-85D8-2F375C00F156" name="GUID-1C7AD029-9D47-4FC1-85D8-2F375C00F156"></a><h3 id="BRMSA-GUID-1C7AD029-9D47-4FC1-85D8-2F375C00F156" class="sect3">Monitoring Hardware and Operating Systems</h3>
+               <div>
+                  <p>To monitor your system using standard tools, use monitoring utilities such as
+                <span class="bold">vmstat</span>, <span class="bold">sar</span>, and <span class="bold">top</span>. 
+                  </p>
+               </div>
+            </div><a id="BRMSA202"></a><a id="BRMSA202"></a><a id="BRMSA202"></a><a id="BRMSA202"></a><div class="sect2"><a id="GUID-81E4766A-56A6-4BF7-B911-A054F587F4D6" name="GUID-81E4766A-56A6-4BF7-B911-A054F587F4D6"></a><h3 id="BRMSA-GUID-81E4766A-56A6-4BF7-B911-A054F587F4D6" class="sect3">Checking the Number and ID of a BRM Process</h3>
+               <div>
+                  <p>You can check the number of processes running for the CM or a DM. The number should match the number specified in the configuration file (<span class="bold">pin.conf</span>) for that component. If not, the processes either did not start or have stopped. You can also look at the process ID (PID) for each process.
+                  </p>
+                  <p>Enter the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ps -ef | grep</span> <span class="variable" translate="no">process</span></pre><p>The system shows each process and its ID.</p>
+                  <p>For example, to show the processes running for the Paymentech DM, enter the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">ps -ef | grep dm_fusa</span></pre></div>
+            </div><a id="BRMSA255"></a><a id="BRMSA255"></a><a id="BRMSA255"></a><a id="BRMSA255"></a><div class="sect2"><a id="GUID-D972C2F6-2D29-4199-9E26-2C53305FD14D" name="GUID-D972C2F6-2D29-4199-9E26-2C53305FD14D"></a><h3 id="BRMSA-GUID-D972C2F6-2D29-4199-9E26-2C53305FD14D" class="sect3">Checking the Version Numbers of Components</h3>
+               <div>
+                  <p>You can check the version numbers of all BRM components installed on a machine using
+         the <span class="bold">viewInventory.sh</span> script.
+                  </p>
+                  <p>The following information for each component and patch installed on a machine is
+         available in the <span class="italic">Oracle_home</span><span class="bold">/inventory/registry.xml</span> directory, where
+            <span class="italic">Oracle_home</span> is the directory in which the Oracle products are installed.
+                  </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>Distribution name</p>
+                     </li>
+                     <li>
+                        <p>Feature-sets name</p>
+                     </li>
+                     <li>
+                        <p>Feature status</p>
+                     </li>
+                     <li>
+                        <p>Version number</p>
+                     </li>
+                     <li>
+                        <p>Installation time</p>
+                        <p>For example:</p><pre class="oac_no_warn" dir="ltr">&lt;feature status="installed" name="BRMServer" version="15.0.0.0.0"&gt;
+   &lt;sessions&gt;
+      &lt;session id="1" date="2018-09-08T18:53:47.492-07:00" action="install"/&gt;
+   &lt;/sessions&gt;
+&lt;/feature&gt;</pre><div class="infoboxnote" id="GUID-D972C2F6-2D29-4199-9E26-2C53305FD14D__GUID-D98BFEDD-D35D-4CF0-86BB-CDDFBBD26A2C">
+                           <p class="notep1">Note:</p>
+                           <p>Use this file or script when working with Oracle Technical Support to help them
+                  re-create your system environment and troubleshoot your problems.</p>
+                        </div>
+                     </li>
+                  </ul>
+               </div><a id="BRMSA256"></a><a id="BRMSA256"></a><a id="BRMSA256"></a><a id="BRMSA256"></a><div class="sect3"><a id="GUID-762E8D31-FAEF-4270-BCF1-E8DDA2D9D745" name="GUID-762E8D31-FAEF-4270-BCF1-E8DDA2D9D745"></a><h4 id="BRMSA-GUID-762E8D31-FAEF-4270-BCF1-E8DDA2D9D745" class="sect4">Checking BRM Component Version Numbers</h4>
+                  <div>
+                     <p>To check which BRM components are installed on your machine, go to the <span class="italic">Oracle_home</span><span class="bold">/oui/bin</span> directory and run the <span class="bold">viewInventory.sh</span> script:
+                     </p><pre class="oac_no_warn" dir="ltr"><span class="bold">sh viewInventory.sh</span>
+</pre><p>BRM displays the versions of all products installed on your machine.</p>
+                     <div class="infoboxnote" id="GUID-762E8D31-FAEF-4270-BCF1-E8DDA2D9D745__GUID-2E90E716-0AC1-4D8E-B50C-325FE1E9D593">
+                        <p class="notep1">Note:</p>
+                        <p>The <span class="bold">viewInventory.sh</span> script does not display information about the uninstallation of any BRM component. Only installation information is displayed.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div><a id="BRMSA186"></a><a id="BRMSA186"></a><a id="BRMSA186"></a><a id="BRMSA186"></a><div class="sect2"><a id="GUID-8FCEF4FF-BC32-4E7B-BB1A-5E9A80CE7DA4" name="GUID-8FCEF4FF-BC32-4E7B-BB1A-5E9A80CE7DA4"></a><h3 id="BRMSA-GUID-8FCEF4FF-BC32-4E7B-BB1A-5E9A80CE7DA4" class="sect3">Dumping Business Parameters in XML Format</h3>
+               <div>
+                  <p>To dump BRM business parameters (<span class="bold">/config/business_params</span> objects) in XML
+                                    format, use the <span class="bold">pin_cfg_bpdump</span> utility. For more
+                                    information about business parameters, see <span class="q">"<a href="business-parameter-reference.html#GUID-2B2A3157-8847-4332-8EA1-DDF60E853AD2" title="Learn how to use business_params entries to configure Oracle Communications Billing and Revenue Management (BRM).">business_params Reference</a>"</span>.
+                  </p>
+                  <p>You can use the output as input to another application or utility, such as a
+            diagnostic application. You can also direct the XML output to a file. For example, to
+            direct the output to a file named <span class="bold">myfile.xml</span> in the same directory in which the
+            utility is run, enter the following command:
+                  </p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_cfg_bpdump &gt; myfile.xml</span></pre><p>For each <span class="bold">/config/business_params</span> object, the utility outputs a <span class="bold">&lt;RESULTS&gt;</span> element that supplies identifying information about the object. The <span class="bold">&lt;RESULTS&gt;</span> elements include a <span class="bold">&lt;PARAMS&gt;</span> element for each parameter they include. A <span class="bold">&lt;PARAMS&gt;</span> element provides the parameter description, name, type, and value. 
+                  </p>
+                  <p>To dump business parameters by using the <span class="bold">pin_cfg_bpdump</span> utility:
+                  </p>
+                  <ol>
+                     <li>
+                        <p>Go to the <span class="italic">BRM_home</span><span class="bold">/diagnostics/pin_cfg_bpdump</span> directory.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Run the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_cfg_bpdump</span></pre><p>To direct the output to a file, use the following syntax:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pin_cfg_bpdump &gt; </span><span class="variable" translate="no">file_name</span></pre><p>where <span class="variable" translate="no">file_name</span> is the name of a file in the same directory in which the utility is run.
+                        </p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96465"></a><a id="BRMSA96464"></a><a id="BRMSA96465"></a><a id="BRMSA96464"></a><a id="BRMSA96465"></a><a id="BRMSA96464"></a><a id="BRMSA96465"></a><a id="BRMSA96464"></a><div class="props_rev_3"><a id="GUID-6B4BCB71-D7CD-4627-AC50-2DA55712A430" name="GUID-6B4BCB71-D7CD-4627-AC50-2DA55712A430"></a><h3 id="BRMSA-GUID-6B4BCB71-D7CD-4627-AC50-2DA55712A430" class="sect3">Monitoring Global Transactions</h3>
+               <div>
+                  <p>The DBA_2PC_PENDING view stores detailed information about each <span class="bold">Pending</span> global transaction. 
+                  </p>
+                  <p>DBA_2PC_PENDING is a static data dictionary view in the BRM database. To enable Oracle DM processes to access this view, your system administrator must grant read privileges to the BRM database user.</p>
+                  <p><a href="monitoring-your-brm-system.html#GUID-6B4BCB71-D7CD-4627-AC50-2DA55712A430__CHDDAICE" title="Describes the DBA_2PC_PENDING table columns.">Table 2-1</a> describes the columns in the DBA_2PC_PENDING view. 
+                  </p>
+                  <div class="tblformalwide" id="GUID-6B4BCB71-D7CD-4627-AC50-2DA55712A430__CHDDAICE">
+                     <p class="titleintable">Table 2-1 DBA_2PC_PENDING View Description</p>
+                     <table cellpadding="4" cellspacing="0" class="FormalWide" title="DBA_2PC_PENDING View Description" summary="Describes the DBA_2PC_PENDING table columns." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="25%" id="d8824e374">Column Name</th>
+                              <th align="left" valign="bottom" width="75%" id="d8824e377">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e382" headers="d8824e374 ">
+                                 <p>LOCAL_TRAN_ID</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e382 d8824e377 ">
+                                 <p>For extended architecture (XA) transactions, specifies the branch qualifier element of an XA transaction ID (XID), which uniquely identifies the local BRM database branch of the XA transaction.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e389" headers="d8824e374 ">
+                                 <p>GLOBAL_TRAN_ID</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e389 d8824e377 ">
+                                 <p>For XA transactions, specifies the global transaction ID element of an XID, which uniquely identifies the XA transaction. </p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e396" headers="d8824e374 ">
+                                 <p>STATE</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e396 d8824e377 ">
+                                 <p>Specifies the transaction's state, which can be one of the following values:</p>
+                                 <ul style="list-style-type: disc;">
+                                    <li>
+                                       <p><span class="bold">Collecting:</span> Applies only to the global coordinator or local coordinators. The node is currently collecting information from other database servers before it can decide whether it can prepare.
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">Prepared:</span> The node has prepared and may or may not have acknowledged this to its local coordinator or transaction manager with a prepared message. However, no commit request has been received. The node remains prepared, holding any local resource locks necessary for the transaction to commit.	
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">Committed:</span> The node (any type) has committed the transaction, but other nodes involved in the transaction may not have done the same. That is, the transaction is still pending at one or more nodes.	
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">Forced commit:</span> A pending transaction can be forced to commit at the discretion of a database administrator. This entry occurs if a transaction is manually committed at a local node.
+                                       </p>
+                                    </li>
+                                    <li>
+                                       <p><span class="bold">Forced rollback:</span> A pending transaction can be forced to roll back at the discretion of a database administrator. This entry occurs if this transaction is manually rolled back at a local node.
+                                       </p>
+                                    </li>
+                                 </ul>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e429" headers="d8824e374 ">
+                                 <p>MIXED</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e429 d8824e377 ">
+                                 <p>YES means that part of the transaction was committed on one node and rolled back on another node.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e436" headers="d8824e374 ">
+                                 <p>TRAN_COMMIT</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e436 d8824e377 ">
+                                 <p>Specifies the transaction comment or, if transaction naming is used, the transaction name.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e443" headers="d8824e374 ">
+                                 <p>HOST</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e443 d8824e377 ">
+                                 <p>Specifies the host machine name.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="25%" id="d8824e450" headers="d8824e374 ">
+                                 <p>COMMIT#</p>
+                              </td>
+                              <td align="left" valign="top" width="75%" headers="d8824e450 d8824e377 ">
+                                 <p>Specifies the global commit number for committed transactions.</p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

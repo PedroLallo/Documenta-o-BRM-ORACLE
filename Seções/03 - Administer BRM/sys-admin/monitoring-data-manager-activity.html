@@ -1,0 +1,817 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring Data Manager Activity">
+      <meta name="abstract" content="Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.">
+      <meta name="description" content="Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-8518E25A-12C4-4281-BD9C-5C7A3ED7A6CD">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.">
+      <meta name="description" content="Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.">
+      <title>Monitoring Data Manager Activity</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="monitoring-connection-manager-activity.html" title="Previous" type="text/html">
+      <link rel="next" href="getting-quality-service-statistics.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring Data Manager Activity","description":"Learn how to check the status of Oracle Communications Billing and Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage. You can also make inferences about the operation of the DM by checking the status at intervals and comparing the results with what you expect.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="monitoring-connection-manager-activity.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="getting-quality-service-statistics.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-8518E25A-12C4-4281-BD9C-5C7A3ED7A6CD" name="GUID-8518E25A-12C4-4281-BD9C-5C7A3ED7A6CD"></a><a id="BRMSA96773"></a><a id="BRMSA96773"></a><a id="BRMSA96773"></a><a id="BRMSA96773"></a>
+         
+         <h2 id="BRMSA-GUID-8518E25A-12C4-4281-BD9C-5C7A3ED7A6CD" class="sect2"><span class="enumeration_chapter">8 </span>Monitoring Data Manager Activity
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to check the status of Oracle Communications Billing and
+        Revenue Management (BRM) Data Managers (DMs) at regular intervals to monitor resource usage.
+        You can also make inferences about the operation of the DM by checking the status at
+        intervals and comparing the results with what you expect.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-20E92693-1A9F-48E0-A115-0DA636AD938D">Manually Checking the Status of the DM</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-CF52C18D-7647-4724-8D35-3B890612D251">Monitoring DM Shared Memory Usage</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-CC1CB9A8-BAF9-4EB7-92CF-D6E36909B427">Monitoring DM Transaction Queues</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5">Monitoring DM Back Ends</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-70A9D069-FCAA-49AB-AA0C-23F480495AB6">Monitoring DM Front Ends</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-78308A39-B745-42E2-8531-5FB860E151EF">Increasing the Level of Reporting for a DM</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-F43C6BC7-EEF1-494C-8914-15D1DC15745A">Replacing Failed DM Child Processes</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMSA96774"></a><a id="BRMSA96774"></a><a id="BRMSA96774"></a><a id="BRMSA96774"></a><div class="sect2"><a id="GUID-20E92693-1A9F-48E0-A115-0DA636AD938D" name="GUID-20E92693-1A9F-48E0-A115-0DA636AD938D"></a><h3 id="BRMSA-GUID-20E92693-1A9F-48E0-A115-0DA636AD938D" class="sect3">Manually Checking the Status of the DM</h3>
+               <div>
+                  <p>You can check and view the status of the DM in flist format and in a report format.</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p><a href="monitoring-data-manager-activity.html#GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A">Checking the DM Status in flist Format</a></p>
+                     </li>
+                     <li>
+                        <p><a href="monitoring-data-manager-activity.html#GUID-CA2C95FA-5CC1-4A19-826A-E7ED8D3D0107">Checking the DM Status in Report Format</a></p>
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-20E92693-1A9F-48E0-A115-0DA636AD938D__GUID-801DF5D4-5F10-425D-8E85-69D3159FD746">
+                     <p class="notep1">Note:</p>
+                     <p>You can also use Oracle Enterprise Manager to check the status of the DM.</p>
+                  </div>
+               </div><a id="BRMSA96462"></a><a id="BRMSA96461"></a><a id="BRMSA96462"></a><a id="BRMSA96461"></a><a id="BRMSA96462"></a><a id="BRMSA96461"></a><a id="BRMSA96462"></a><a id="BRMSA96461"></a><div class="props_rev_3"><a id="GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A" name="GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A"></a><h4 id="BRMSA-GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A" class="sect4">Checking the DM Status in flist Format</h4>
+                  <div>
+                     <p>To check the status of the DM in flist format:</p>
+                     <ol>
+                        <li>
+                           <p>Go to the <span class="italic">BRM_home</span><span class="bold">/sys/test</span> directory.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Enter the following commands:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">testnap</span>
+<span class="bold">robj</span> <span class="bold">-</span> <span class="variable" translate="no">database_number</span> <span class="bold">/status_dm 1</span>
+</pre><p>where <span class="variable" translate="no">database_number</span> is the database number of the DM for which you want the status.
+                           </p>
+                           <div class="infoboxnote" id="GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A__GUID-D227AF71-36D0-459F-A194-CA025CF7503F">
+                              <p class="notep1">Note:</p>
+                              <p>You can check the status of only one DM at a time.</p>
+                           </div>
+                        </li>
+                     </ol>
+                     <p>BRM displays the status of the DM in flist format.</p>
+                     <p><a href="monitoring-data-manager-activity.html#GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A__CHDDAHBA" title="This table shows the fields in the /status_dm object.">Table 8-1</a> describes the fields in <span class="bold">/status_dm</span>.
+                     </p>
+                     <div class="tblformalwide" id="GUID-50C6A3C3-276F-4B0C-BE2F-5A00B707951A__CHDDAHBA">
+                        <p class="titleintable">Table 8-1 /status_dm Object Fields</p>
+                        <table cellpadding="4" cellspacing="0" class="FormalWide" title="/status_dm Object Fields" summary="This table shows the fields in the /status_dm object." width="100%" frame="hsides" border="1" rules="rows">
+                           <thead>
+                              <tr align="left" valign="top">
+                                 <th align="left" valign="bottom" width="37%" id="d13515e165">/status_dm Object Field</th>
+                                 <th align="left" valign="bottom" width="63%" id="d13515e168">Description</th>
+                              </tr>
+                           </thead>
+                           <tbody>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e173" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_BIGSIZE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e173 d13515e168 ">
+                                    <p>Specifies the size, in bytes, of the big part of the DM shared memory.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e180" headers="d13515e165 ">
+                                    <p>PIN_FLD_SM_PASSTHRU_NAME</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e180 d13515e168 ">
+                                    <p>Specifies the current value of the <span class="bold">dm_sm_pass_thru_obj</span> entry in the DM <span class="bold">pin.conf</span> file.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e193" headers="d13515e165 ">
+                                    <p>PIN_FLD_SM_SHMSIZE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e193 d13515e168 ">
+                                    <p>Specifies the maximum shared memory size, in bytes, for a custom DM.</p>
+                                    <p><span class="bold">Note:</span> Ignore this field if your system uses Oracle DM.
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e204" headers="d13515e165 ">
+                                    <p>PIN_FLD_TRANS_OP_QUEUED</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e204 d13515e168 ">
+                                    <p>Specifies the number of transactions currently queued. This is an instantaneous counter.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e211" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_BACKEND</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e211 d13515e168 ">
+                                    <p>Array that defines the DM back end.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e218" headers="d13515e165 ">
+                                    <p>PIN_FLD_FLAGS</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e218 d13515e168 ">
+                                    <p>Specifies the internal state of the DM back end. These states are used for the internal working of the Oracle DM. </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>DMSHM_ALIVE 0x00001000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_DYING 0x00002000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_DEAD 0x00004000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_INITING 0x00008000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_RESTARTING 0x00010000 </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e241" headers="d13515e165 ">
+                                    <p>PIN_FLD_TATTLE_TALE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e241 d13515e168 ">
+                                    <p>This flag is reset each time you retrieve the DM status report. This allows you to see what happened since the last DM report. </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>DM_TATTLE_SELECT 0x0001</p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_CMD 0x0002 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_IO_IN 0x0004 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_IO_OUT 0x0008 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_ALL (DM_TATTLE_SELECT | DM_TATTLE_CMD | DM_TATTLE_IO_IN | DM_TATTLE_IO_OUT)</p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e264" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_FRONTEND</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e264 d13515e168 ">
+                                    <p>Array that defines the DM back end.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e271" headers="d13515e165 ">
+                                    <p>PIN_FLD_FLAGS</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e271 d13515e168 ">
+                                    <p>Specifies the internal state of the DM front end. These states are used for the internal working of the Oracle DM. </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>DMSHM_ALIVE 0x00001000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_DYING 0x00002000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_DEAD 0x00004000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_INITING 0x00008000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DMSHM_RESTARTING 0x00010000</p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e294" headers="d13515e165 ">
+                                    <p>PIN_FLD_TATTLE_TALE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e294 d13515e168 ">
+                                    <p>This flag is reset each time you retrieve the DM status report. This allows you to see what happened since the last DM report. </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>DM_TATTLE_SELECT 0x0001</p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_CMD 0x0002 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_IO_IN 0x0004 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_IO_OUT 0x0008 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_TATTLE_ALL (DM_TATTLE_SELECT | DM_TATTLE_CMD | DM_TATTLE_IO_IN | DM_TATTLE_IO_OUT)</p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e317" headers="d13515e165 ">
+                                    <p>PIN_FLD_CONNECTS</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e317 d13515e168 ">
+                                    <p>Specifies the number of concurrent connections the front end has received. This is an instantaneous counter.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e325" headers="d13515e165 ">
+                                    <p>PIN_FLD_HIWAT</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e325 d13515e168 ">
+                                    <p>Specifies the maximum number of concurrent connections the front end received during the life of the DM. This is the maximum value reached by PIN_FLD_CONNECTS for this front end</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e332" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_FE_CONNECT</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e332 d13515e168 ">
+                                    <p>Array that defines the front-end connection.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e339" headers="d13515e165 ">
+                                    <p>PIN_FLD_FLAGS</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e339 d13515e168 ">
+                                    <p>Specifies the internal state for a DM context:</p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p>DM_FLAGS_OPEN 0x00000001 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_FLAGS_LOST_MSG_SENT 0x00000004 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_FLAGS_DOING_TRANS 0x01000000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_FLAGS_DIED 0x00000008 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_FLAGS_HEAP_GOT 0x00000010 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_FLAGS_SOFT_SHUTDOWN 0x00001000 </p>
+                                       </li>
+                                       <li>
+                                          <p>DM_FLAGS_SHUTDOWN 0x00002000 </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e368" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_FE_STATE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e368 d13515e168 ">
+                                    <p>Specifies the current front-end state in the DM context.</p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">0</span>: Waiting to receive an operation from the CM. 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">1</span>: Receiving an operation from the CM. 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">2</span>: Sent an operation to be processed and waiting for the back end. 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">3</span>: The operation is complete. 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">4</span>: Sending a response to the CM. 
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e401" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_BE_STATE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e401 d13515e168 ">
+                                    <p>Specifies the current back-end state in the DM context: </p>
+                                    <ul style="list-style-type: disc;">
+                                       <li>
+                                          <p><span class="bold">1</span>: Busy; currently doing an operation. 
+                                          </p>
+                                       </li>
+                                       <li>
+                                          <p><span class="bold">2</span>: Locked to a transaction. 
+                                          </p>
+                                       </li>
+                                    </ul>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e419" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_BE_IDX</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e419 d13515e168 ">
+                                    <p>Specifies the back-end index that is performing this connection (transaction).</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e426" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_BACKEND</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e426 d13515e168 ">
+                                    <p>Array that defines the DM back end.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e433" headers="d13515e165 ">
+                                    <p>PIN_FLD_OPCODE</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e433 d13515e168 ">
+                                    <p>Specifies the number of the opcode that is being run.</p>
+                                    <p><span class="bold">Note:</span> To find an opcode's number, see the opcode header files in the <span class="variable" translate="no">BRM_home</span><span class="bold">/include/ops</span> directory. 
+                                    </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e449" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_USED</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e449 d13515e168 ">
+                                    <p>Specifies the memory, in bytes, dedicated to a DM context. </p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e456" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_LOW</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e456 d13515e168 ">
+                                    <p>Specifies the smallest available free memory, in bytes, in the connection's heap.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e463" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_HIGH</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e463 d13515e168 ">
+                                    <p>Specifies the largest available free memory, in bytes, in the connection's heap.</p>
+                                 </td>
+                              </tr>
+                              <tr align="left" valign="top">
+                                 <td align="left" valign="top" width="37%" id="d13515e471" headers="d13515e165 ">
+                                    <p>PIN_FLD_DM_BIG</p>
+                                 </td>
+                                 <td align="left" valign="top" width="63%" headers="d13515e471 d13515e168 ">
+                                    <p>Specifies how much big memory this connection has allocated. </p>
+                                 </td>
+                              </tr>
+                           </tbody>
+                        </table>
+                     </div>
+                  </div>
+               </div><a id="BRMSA96463"></a><a id="BRMSA96463"></a><a id="BRMSA96463"></a><a id="BRMSA96463"></a><div class="props_rev_3"><a id="GUID-CA2C95FA-5CC1-4A19-826A-E7ED8D3D0107" name="GUID-CA2C95FA-5CC1-4A19-826A-E7ED8D3D0107"></a><h4 id="BRMSA-GUID-CA2C95FA-5CC1-4A19-826A-E7ED8D3D0107" class="sect4">Checking the DM Status in Report Format</h4>
+                  <div>
+                     <p>To check the status of the DM in report format:</p>
+                     <ol>
+                        <li>
+                           <p>Find the process ID (PID) of the DM master process by looking in the <span class="bold">pid</span> file
+                    for the DM in <span class="italic">BRM_home</span><span class="bold">/sys/dm_oracle</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Enter the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">kill -USR1</span> <span class="italic">PID_of_DM</span>
+</pre><p>where <span class="italic">PID_of_DM</span> is the process ID of the DM master process.
+                           </p>
+                        </li>
+                     </ol>
+                     <p>BRM displays the status of the DM in the <span class="bold">dm_oracle.log</span> file. The log file shows information about the DM, such as the PID, memory usage, transaction queue, and information about the back ends and the front ends.
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMSA96775"></a><a id="BRMSA96775"></a><a id="BRMSA96775"></a><a id="BRMSA96775"></a><div class="sect2"><a id="GUID-CF52C18D-7647-4724-8D35-3B890612D251" name="GUID-CF52C18D-7647-4724-8D35-3B890612D251"></a><h3 id="BRMSA-GUID-CF52C18D-7647-4724-8D35-3B890612D251" class="sect3">Monitoring DM Shared Memory Usage</h3>
+               <div>
+                  <p>You can check shared memory usage by looking in the master overview section of the DM report. The number of used and free heap blocks (<span class="bold">#</span> <span class="bold">used</span> and <span class="bold">#</span> <span class="bold">free</span>) shows memory usage, expressed in 8-KB blocks. To prevent failures associated with insufficient memory, verify that <span class="bold">#</span> <span class="bold">free</span> is a relatively large number. If <span class="bold"># free</span> is a small portion of <span class="bold"># used</span>, you should increase the size of the shared memory area. Otherwise, operations might fail, returning PIN_ERR_NO_MEM.
+                  </p>
+               </div>
+            </div><a id="BRMSA96776"></a><a id="BRMSA96776"></a><a id="BRMSA96776"></a><a id="BRMSA96776"></a><div class="sect2"><a id="GUID-CC1CB9A8-BAF9-4EB7-92CF-D6E36909B427" name="GUID-CC1CB9A8-BAF9-4EB7-92CF-D6E36909B427"></a><h3 id="BRMSA-GUID-CC1CB9A8-BAF9-4EB7-92CF-D6E36909B427" class="sect3">Monitoring DM Transaction Queues</h3>
+               <div>
+                  <p>To check the status of transactions, look in the master overview section of the DM report. The <span class="bold">trans_op_cnt</span> entry shows the number of transactions currently being processed, and the <span class="bold">trans_op_queued</span> entry shows the number waiting to be processed. For applications that require rapid response times, you can adjust the load on the system to keep to a minimum the number of transactions waiting to be processed. See <span class="q">"<a href="improving-data-manager-queue-manager-performance.html#GUID-2FD94D6B-306F-458A-BF50-0F032C2376F7" title="Learn how to improve Data Manager (DM) performance in your Oracle Communications Billing and Revenue Management (BRM) system.">Improving Data Manager and Queue Manager Performance</a>"</span>.
+                  </p>
+               </div>
+            </div><a id="BRMSA96100"></a><a id="BRMSA96101"></a><a id="BRMSA96777"></a><a id="BRMSA96100"></a><a id="BRMSA96101"></a><a id="BRMSA96777"></a><a id="BRMSA96100"></a><a id="BRMSA96101"></a><a id="BRMSA96777"></a><a id="BRMSA96100"></a><a id="BRMSA96101"></a><a id="BRMSA96777"></a><div class="sect2"><a id="GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5" name="GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5"></a><h3 id="BRMSA-GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5" class="sect3">Monitoring DM Back Ends</h3>
+               <div>
+                  <p>You can use the back-end report to identify each back-end process ID (PID), the back-end status, and the number of operations processed. A value of <span class="bold">0x1000</span> (4096) for FLAGS shows that the back end is active. The report also gives information on resource usage.
+                  </p>
+                  <p>The second flag value is reset each time the DM status report is received. Therefore, you can tell what has happened (at least once) since the last DM report by a flag bit being clear. </p>
+                  <p><a href="monitoring-data-manager-activity.html#GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5__CHDIJEFE" title="This table shows flag bit values used when monitoring DM back ends.">Table 8-2</a> shows the flag bit values:
+                  </p>
+                  <div class="tblformal" id="GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5__CHDIJEFE">
+                     <p class="titleintable">Table 8-2 DM Flag Bit Values</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="DM Flag Bit Values" summary="This table shows flag bit values used when monitoring DM back ends." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="16%" id="d13515e663">Value</th>
+                              <th align="left" valign="bottom" width="16%" id="d13515e666">Flag</th>
+                              <th align="left" valign="bottom" width="68%" id="d13515e669">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e674" headers="d13515e663 ">
+                                 <p><span class="bold">0x8</span></p>
+                              </td>
+                              <td align="left" valign="top" width="16%" headers="d13515e674 d13515e666 ">
+                                 <p>IO output</p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d13515e674 d13515e669 ">
+                                 <p>Never cleared for back ends.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e685" headers="d13515e663 ">
+                                 <p><span class="bold">0x4</span></p>
+                              </td>
+                              <td align="left" valign="top" width="16%" headers="d13515e685 d13515e666 ">
+                                 <p>IO input </p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d13515e685 d13515e669 ">
+                                 <p>Cleared when the back end starts an operation.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e696" headers="d13515e663 ">
+                                 <p><span class="bold">0x2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="16%" headers="d13515e696 d13515e666 ">
+                                 <p>CMD</p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d13515e696 d13515e669 ">
+                                 <p>Cleared when the back end is given a command or transaction.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e707" headers="d13515e663 ">
+                                 <p><span class="bold">0x1</span></p>
+                              </td>
+                              <td align="left" valign="top" width="16%" headers="d13515e707 d13515e666 ">
+                                 <p>SELECT</p>
+                              </td>
+                              <td align="left" valign="top" width="68%" headers="d13515e707 d13515e669 ">
+                                 <p>Cleared when the back end wakes up using <span class="bold">select(2)</span>.
+                                 </p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>On a quiet back end, the second flag value stays at <span class="bold">f</span>. The counters of most interest are those that keep track of the total number of operations and total transactions.
+                  </p>
+                  <p>As shown in <a href="monitoring-data-manager-activity.html#GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5__CHDGJIDI" title="This table shows back-end state values.">Table 8-3</a>, the back-end state values are a bit mask flag:
+                  </p>
+                  <div class="tblformal" id="GUID-F5880859-9A9E-4060-9BF4-F0CE730B03D5__CHDGJIDI">
+                     <p class="titleintable">Table 8-3 Back-End State Bit Mask Values</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Back-End State Bit Mask Values" summary="This table shows back-end state values." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="16%" id="d13515e742">Value</th>
+                              <th align="left" valign="bottom" width="84%" id="d13515e745">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e750" headers="d13515e742 ">
+                                 <p><span class="bold">0x1</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e750 d13515e745 ">
+                                 <p>Busy; currently doing an operation.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e758" headers="d13515e742 ">
+                                 <p><span class="bold">0x2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e758 d13515e745 ">
+                                 <p>Locked to a transaction.</p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>The back-end index and operation may be left over from the previous operation and may be no longer valid. The <span class="bold">used</span> field indicates memory usage. When idle, one 8-KB chunk is normally used. During an operation or transaction, this amount varies.
+                  </p>
+               </div>
+            </div><a id="BRMSA96102"></a><a id="BRMSA96778"></a><a id="BRMSA96102"></a><a id="BRMSA96778"></a><a id="BRMSA96102"></a><a id="BRMSA96778"></a><a id="BRMSA96102"></a><a id="BRMSA96778"></a><div class="sect2"><a id="GUID-70A9D069-FCAA-49AB-AA0C-23F480495AB6" name="GUID-70A9D069-FCAA-49AB-AA0C-23F480495AB6"></a><h3 id="BRMSA-GUID-70A9D069-FCAA-49AB-AA0C-23F480495AB6" class="sect3">Monitoring DM Front Ends</h3>
+               <div>
+                  <p>You can use the front-end report to identify each front-end process ID (PID), the front-end status, and the number of operations processed. A value of <span class="bold">0x1000</span> (4096) for FLAGS shows that the front end is active.
+                  </p>
+                  <p>For each connection, the report also gives a snapshot of the connection status. When idle, the state values should each be <span class="bold">0</span> (zero). 
+                  </p>
+                  <p><a href="monitoring-data-manager-activity.html#GUID-70A9D069-FCAA-49AB-AA0C-23F480495AB6__CHDIEIHB" title="This table shows front-end state values.">Table 8-4</a> describes the front-end state values:
+                  </p>
+                  <div class="tblformal" id="GUID-70A9D069-FCAA-49AB-AA0C-23F480495AB6__CHDIEIHB">
+                     <p class="titleintable">Table 8-4 Front-End State Values</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="Front-End State Values" summary="This table shows front-end state values." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="16%" id="d13515e820">Value</th>
+                              <th align="left" valign="bottom" width="84%" id="d13515e823">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e828" headers="d13515e820 ">
+                                 <p><span class="bold">0</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e828 d13515e823 ">
+                                 <p>Waiting to receive an operation from the CM.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e836" headers="d13515e820 ">
+                                 <p><span class="bold">1</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e836 d13515e823 ">
+                                 <p>Receiving from the CM.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e844" headers="d13515e820 ">
+                                 <p><span class="bold">2</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e844 d13515e823 ">
+                                 <p>Sent an operation to be processed, waiting for back end.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e852" headers="d13515e820 ">
+                                 <p><span class="bold">3</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e852 d13515e823 ">
+                                 <p>The operation is done.</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="16%" id="d13515e860" headers="d13515e820 ">
+                                 <p><span class="bold">4</span></p>
+                              </td>
+                              <td align="left" valign="top" width="84%" headers="d13515e860 d13515e823 ">
+                                 <p>Sending a response to the CM.</p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+                  <p>The front-end flags are the same as the back-end flags, except that the front ends clear the IO output value when they send a reply back to the CM. The information in the connection report is a snapshot of the connection status.</p>
+               </div>
+            </div><a id="BRMSA96779"></a><a id="BRMSA96779"></a><a id="BRMSA96779"></a><a id="BRMSA96779"></a><div class="sect2"><a id="GUID-78308A39-B745-42E2-8531-5FB860E151EF" name="GUID-78308A39-B745-42E2-8531-5FB860E151EF"></a><h3 id="BRMSA-GUID-78308A39-B745-42E2-8531-5FB860E151EF" class="sect3">Increasing the Level of Reporting for a DM</h3>
+               <div>
+                  <p>By default, DMs report errors and warnings. You can have a DM report debugging messages as well. </p>
+                  <p>You can specify which debugging messages you want written to the log. The following debug settings control which debugging information is logged:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>DM_DEBUG controls which opcode-processing debug messages are logged.</p>
+                     </li>
+                     <li>
+                        <p>DM_DEBUG2 controls which data dictionary processing debug messages are logged.</p>
+                     </li>
+                     <li>
+                        <p>DM_DEBUG3 controls which SQL statement debug messages are logged based on which parts of the DM produced the SQL statements. </p>
+                     </li>
+                     <li>
+                        <p>DM_DEBUG5 controls which queuing debug messages are logged for the Oracle DM
+                        (<span class="bold">dm_oracle</span>).
+                        </p>
+                     </li>
+                  </ul>
+                  <p>The <span class="variable" translate="no">BRM_home</span><span class="bold">/include/dm_debug.h</span> file contains definitions of the flags you can enable for each debug setting. You enable multiple flags for one debug setting by summing the values of the flags and including the sum in the debug setting's corresponding DM configuration (<span class="bold">pin.conf</span>) file entry (see <span class="q">"<a href="monitoring-data-manager-activity.html#GUID-78835688-EA3B-43AC-82C4-8D1CB8DB46AC">Editing the Configuration File to Set Debug Logging Options</a>"</span>) or environment variable (see <span class="q">"<a href="monitoring-data-manager-activity.html#GUID-872817F4-C215-4D91-A097-F2F954F39303">Using Environment Variables to Set Debug Logging Options</a>"</span>).
+                  </p>
+                  <p>For example, to log information about transaction tracing, set DM_DEBUG to <span class="bold">0x70</span>, which is the sum of the following flags:
+                  </p><pre class="oac_no_warn" dir="ltr">DM_DEBUG_TRANS_IN_PR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0x10
+DM_DEBUG_TRANS_OUT_PR&nbsp;&nbsp;&nbsp;&nbsp;0x20
+DM_DEBUG_TRANS_TRACE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0x40</pre><p>Depending on what information you want to log, you can include values for any combination of the debug settings (DM_DEBUG, DM_DEBUG2, DM_DEBUG3, and DM_DEBUG5).</p>
+                  <p>The way you increase the level of reporting depends on the DM:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For all DMs other than <span class="bold">dm_oracle</span> and <span class="bold">dm_tax</span>, you can include debug settings in the DM's configuration (<span class="bold">pin.conf</span>) file. Specify each debug setting separately as in the following example:
+                        </p><pre class="oac_no_warn" dir="ltr">- dm dm_debug&nbsp;&nbsp;&nbsp;&nbsp;0xFFF003FF
+- dm dm_debug2&nbsp;&nbsp;&nbsp;0x10
+- dm dm_debug3&nbsp;&nbsp;&nbsp;0x10</pre><p>See <span class="q">"<a href="monitoring-data-manager-activity.html#GUID-78835688-EA3B-43AC-82C4-8D1CB8DB46AC">Editing the Configuration File to Set Debug Logging Options</a>"</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>For <span class="bold">dm_oracle</span> and <span class="bold">dm_tax</span>, you must specify the debug settings as environment variables. Set a separate environment variable for each debug setting. 
+                        </p>
+                        <p>See <span class="q">"<a href="monitoring-data-manager-activity.html#GUID-872817F4-C215-4D91-A097-F2F954F39303">Using Environment Variables to Set Debug Logging Options</a>"</span>.
+                        </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMSA225"></a><a id="BRMSA225"></a><a id="BRMSA225"></a><a id="BRMSA225"></a><div class="sect3"><a id="GUID-78835688-EA3B-43AC-82C4-8D1CB8DB46AC" name="GUID-78835688-EA3B-43AC-82C4-8D1CB8DB46AC"></a><h4 id="BRMSA-GUID-78835688-EA3B-43AC-82C4-8D1CB8DB46AC" class="sect4">Editing the Configuration File to Set Debug Logging Options</h4>
+                  <div>
+                     <p>To set debug logging options for all DMs except <span class="bold">dm_oracle</span> and <span class="bold">dm_tax</span>:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Stop the DM. See <span class="q">"<a href="starting-stopping-brm-system.html#GUID-A8834635-76CB-4AB3-9E34-A76AA0063F21" title="Learn how to start and stop your Oracle Communications Billing and Revenue Management (BRM) system.">Starting and Stopping the BRM System</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Open the configuration file (<span class="bold">pin.conf</span>) for this DM. 
+                           </p>
+                        </li>
+                        <li>
+                           <p>Edit the debug setting entries to set the level of debugging reporting. </p>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                        <li>
+                           <p>Start the DM. See <span class="q">"<a href="starting-stopping-brm-system.html#GUID-A8834635-76CB-4AB3-9E34-A76AA0063F21" title="Learn how to start and stop your Oracle Communications Billing and Revenue Management (BRM) system.">Starting and Stopping the BRM System</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the DM operations for which you want debugging information.</p>
+                        </li>
+                        <li>
+                           <p>Stop the DM.</p>
+                        </li>
+                        <li>
+                           <p>Open the log file for the DM (for example, <span class="bold">dm_fusa.pinlog</span>) and review the messages.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Return DM logging to its normal level by commenting out the debug setting entries in the configuration file. Otherwise, subsequent DM activity will generate large log files.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMSA224"></a><a id="BRMSA224"></a><a id="BRMSA224"></a><a id="BRMSA224"></a><div class="sect3"><a id="GUID-872817F4-C215-4D91-A097-F2F954F39303" name="GUID-872817F4-C215-4D91-A097-F2F954F39303"></a><h4 id="BRMSA-GUID-872817F4-C215-4D91-A097-F2F954F39303" class="sect4">Using Environment Variables to Set Debug Logging Options</h4>
+                  <div>
+                     <p>To set debug logging options for <span class="bold">dm_oracle</span> and <span class="bold">dm_tax</span>:
+                     </p>
+                     <ol>
+                        <li>
+                           <p>Stop the DM. See <span class="q">"<a href="starting-stopping-brm-system.html#GUID-A8834635-76CB-4AB3-9E34-A76AA0063F21" title="Learn how to start and stop your Oracle Communications Billing and Revenue Management (BRM) system.">Starting and Stopping the BRM System</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>In the environment from which the DM starts, set an environment variable for each debug setting. For example:</p>
+                           <p>C shell:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">setenv DM_DEBUG3 0xFFFF003F</span></pre><p>Korn shell:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">DM_DEBUG3=0xFFFF003F</span>
+<span class="bold">export DM_DEBUG3</span></pre></li>
+                        <li>
+                           <p>Start the DM. See <span class="q">"<a href="starting-stopping-brm-system.html#GUID-A8834635-76CB-4AB3-9E34-A76AA0063F21" title="Learn how to start and stop your Oracle Communications Billing and Revenue Management (BRM) system.">Starting and Stopping the BRM System</a>"</span>.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Run the DM operations for which you want to display debugging information.</p>
+                        </li>
+                        <li>
+                           <p>Stop the DM.</p>
+                        </li>
+                        <li>
+                           <p>Open the log file for the DM (for example, <span class="bold">dm_oracle.pinlog</span>) and review the messages.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Return DM logging to its normal level. Otherwise, subsequent DM activity will generate large log files.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMSA226"></a><a id="BRMSA226"></a><a id="BRMSA226"></a><a id="BRMSA226"></a><div class="sect3"><a id="GUID-0495E58B-D8A1-46BF-9764-30D18CBCFB04" name="GUID-0495E58B-D8A1-46BF-9764-30D18CBCFB04"></a><h4 id="BRMSA-GUID-0495E58B-D8A1-46BF-9764-30D18CBCFB04" class="sect4">Logging the DM Process Time Information for Performance Diagnostics</h4>
+                  <div>
+                     <p>To diagnose performance problems with the DM process, you can configure the DM to log the time it takes to process each opcode. You can use this information to determine the time the DM spends on its internal operations and the time it spends on the database operations.</p>
+                     <p>Before the DM starts processing an opcode, it logs the current time. Then for each SQL statement that the DM sends to the database for the opcode, it logs the following information:</p>
+                     <ul style="list-style-type: disc;">
+                        <li>
+                           <p>Session ID</p>
+                        </li>
+                        <li>
+                           <p>Statement ID</p>
+                        </li>
+                        <li>
+                           <p>Time taken by the database to process the SQL statement</p>
+                        </li>
+                     </ul>
+                     <p>To log the timing information for the SQL statement, set the DM_DEBUG3 flag to <span class="bold">0x00010000</span>, which corresponds to the DM_DEBUG3_TIME_INFO variable defined in the <span class="variable" translate="no">BRM_home</span><span class="bold">/include/dm_debug.h</span> file. 
+                     </p>
+                  </div>
+               </div>
+            </div><a id="BRMSA96780"></a><a id="BRMSA96780"></a><a id="BRMSA96780"></a><a id="BRMSA96780"></a><div class="sect2"><a id="GUID-F43C6BC7-EEF1-494C-8914-15D1DC15745A" name="GUID-F43C6BC7-EEF1-494C-8914-15D1DC15745A"></a><h3 id="BRMSA-GUID-F43C6BC7-EEF1-494C-8914-15D1DC15745A" class="sect3">Replacing Failed DM Child Processes</h3>
+               <div>
+                  <p>All DMs, such as Paymentech DM and Email DM are set to automatically replace child processes that have stopped. This feature prevents the system from losing DM processes as a result of transient failures over time. For initial testing, or if you have recurring errors that would cause a “fork and die" endless loop (in an Oracle database, for example), you can tell the DM to not replace failed child processes:</p>
+                  <ol>
+                     <li>
+                        <p>Open the configuration file (<span class="bold">pin.conf</span>) for this DM.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Change the value of the <span class="bold">dm_restart_children</span> entry to <span class="bold">0</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the DM. </p>
+                     </li>
+                  </ol>
+                  <p>When a child process stops and is replaced, BRM notes the event in the error log file for the DM.</p>
+                  <div class="infoboxnote" id="GUID-F43C6BC7-EEF1-494C-8914-15D1DC15745A__GUID-6D9BA114-8E48-402E-A7A1-1B432AE522C1">
+                     <p class="notep1">Note:</p>
+                     <p>BRM does not automatically replace child processes that are hung. See <span class="q">"<a href="diagnosing-some-common-problems-brm.html#GUID-5A646024-BF47-4C56-A3EB-CF72B2902B70">Problem: Hung and or Looping Processes</a>"</span>.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

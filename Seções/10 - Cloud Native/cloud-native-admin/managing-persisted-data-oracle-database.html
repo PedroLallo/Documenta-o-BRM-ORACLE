@@ -1,0 +1,442 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="concept">
+      <meta name="DC.Title" content="Managing Persisted Data in the Oracle Database">
+      <meta name="abstract" content="Learn about data persistence and the tasks for managing Elastic Charging Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM) cloud native database.">
+      <meta name="description" content="Learn about data persistence and the tasks for managing Elastic Charging Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM) cloud native database.">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-91B5EEAA-6C71-4871-A660-C0CF226B5E6A">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn about data persistence and the tasks for managing Elastic Charging Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM) cloud native database.">
+      <meta name="description" content="Learn about data persistence and the tasks for managing Elastic Charging Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM) cloud native database.">
+      <title>Managing Persisted Data in the Oracle Database</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content="Cloud Native System Administrator's Guide">
+      <meta property="og:description" content="Learn about data persistence and the tasks for managing Elastic Charging Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM) cloud native database.">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="Cloud Native System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="cloud-native-system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-15T13:14:45-07:00">
+      <meta name="dcterms.title" content="Cloud Native System Administrator's Guide">
+      <meta name="dcterms.dateCopyrighted" content="2021, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86185-07">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="administering-ece-cloud-native-services.html" title="Previous" type="text/html">
+      <link rel="next" href="configuring-disaster-recovery-ece-cloud-native.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMNS">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Managing Persisted Data in the Oracle Database","description":"Learn about data persistence and the tasks for managing Elastic Charging Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM) cloud native database.","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="administering-ece-cloud-native-services.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="configuring-disaster-recovery-ece-cloud-native.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-91B5EEAA-6C71-4871-A660-C0CF226B5E6A" name="GUID-91B5EEAA-6C71-4871-A660-C0CF226B5E6A"></a>
+         
+         <h2 id="BRMNS-GUID-91B5EEAA-6C71-4871-A660-C0CF226B5E6A" class="sect2"><span class="enumeration_chapter">25 </span>Managing Persisted Data in the
+        Oracle Database
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn about data persistence and the tasks for managing Elastic Charging
+        Engine (ECE) data stored in an Oracle Communications Billing and Revenue Management (BRM)
+        cloud native database.</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;" id="GUID-91B5EEAA-6C71-4871-A660-C0CF226B5E6A__UL_R3B_XPM_JTB">
+                  <li>
+                     
+                     <p><a href="managing-persisted-data-oracle-database.html#GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6">Enabling Persistence in ECE</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-persisted-data-oracle-database.html#GUID-E3C534C5-38DD-4E37-9CDD-27787105112C">Loading Only Partial Data into ECE Cache</a></p>
+                     
+                  </li>
+                  <li>
+                     
+                     <p><a href="managing-persisted-data-oracle-database.html#GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3">Incremental Customer Loading in ECE Cache</a></p>
+                     
+                  </li>
+               </ul>
+            </div>
+            <div class="sect2"><a id="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6" name="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6"></a><h3 id="BRMNS-GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6" class="sect3">Enabling Persistence in
+        ECE</h3>
+               <div>
+                  <p>You can set up ECE to persist its cache data in the Oracle database, creating
+            a permanent backup of the cache in case a node fails, a partition is lost, or so on. ECE
+            automatically recovers the cache data from the persistence database when needed.</p>
+                  <p>When persistence is enabled, the ECE core components, such as Customer
+            Updater, Pricing Updater, and configLoader, persist the following at startup:</p>
+                  <ul style="list-style-type: disc;" id="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6__UL_C3P_S5P_WMB">
+                     <li>
+                        
+                        <p>The data published from BRM and PDC into the ECE cache</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The mediation specification data loaded into the ECE cache</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>The data that is synchronized or received from BRM</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Other data such as balance, top-up history, recurring bundle history, rated
+                    events, and Portal object IDs (POIDs)</p>
+                        
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6__GUID-0C58C2B2-E3CA-4E6F-878B-5C49447BFB8B">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>If <span class="bold">pricingLoadFromPersistence</span> is set to <span class="bold">FALSE</span> and the state is not
+                    <span class="bold">USAGE_PROCESSING</span>, the Pricing Updater will, upon startup, clean up the
+                existing ECE schema and expect the pricing to be republished. This behavior aligns
+                with the expected persistence process. Similarly, if the state is not
+                    <span class="bold">USAGE_PROCESSING</span> and <span class="bold">customerLoadFromPersistence</span> is set to
+                    <span class="bold">FALSE</span>, the Customer Updater will, upon startup, attempt to clean the ECE
+                schema before reloading all data from BRM.
+                     </p>
+                     
+                  </div>
+                  <p>During installation, upgrade, auto-recovery, and pod restart, ECE uses the Kubernetes
+            REST API to:</p>
+                  <ul style="list-style-type: disc;" id="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6__UL_KVL_DLR_DYB">
+                     <li>
+                        
+                        <p>Automatically update the <span class="bold">charging-settings-</span><span class="italic">namespace</span>
+                    ConfigMap to enable the reloading of cache data from the persistence
+                    database
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Retrieve the metadata from ECE statefulsets and pods</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Automatically apply management labels to ecs pods</p>
+                        
+                     </li>
+                  </ul>
+                  <p>To configure ECE cloud native for persistence:</p>
+                  <ol id="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6__OL_PP2_LHS_DYB">
+                     <li>
+                        
+                        <p>Configure ECE to reload cache data, retrieve metadata, and apply management
+                    labels during installation, upgrade, auto-recovery, and pod restart. To do so,
+                    configure the <span class="bold">ece-</span><span class="italic">namespace</span> service account to authenticate the
+                    API server.
+                        </p>
+                        
+                        <p>For information about the rules defined in the role-based access control (RBAC)
+                        ece-<span class="italic">namespace</span>, see the <span class="bold">ece-clusterrole-sa.yaml</span> file in the ECE
+                    Helm chart.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Enable and configure persistence in ECE cloud native. To do so, set
+                    these keys in the <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>:
+                        </p>
+                        
+                        <div class="infoboxnote" id="GUID-8FF55320-3085-4EA5-967C-7A13600AA0A6__GUID-BFA4CF61-1C9B-4FB8-9FDA-DD14C71940F5">
+                           <p class="notep1">Note:</p>
+                           
+                           <p>Ensure the persistence tablespace names are all uppercase.</p>
+                           
+                        </div>
+                        <pre class="oac_no_warn" dir="ltr">secretEnv:
+   PERSISTENCEDATABASEPASSWORD:
+     - schema: 1
+       PASSWORD: <span class="italic">password</span>
+   PERSISTENCEDBAPASSWORD:
+     - schema: 1
+       PASSWORD: <span class="italic">password</span>     # SYSDBA user
+   PERSISTENCEDATABASEKEYPASS:
+     - schema: 1
+       PASSWORD: <span class="italic">password</span>
+charging:
+   persistenceEnabled: "true"
+   cachePersistenceConfigurations:
+      cachePersistenceConfigurationList:
+         - clusterName: "BRM"
+           persistenceStoreType: "OracleDB"
+           persistenceConnectionName: "oraclePersistence1"
+           reloadThreadPoolSize: "10"
+           configLoadFromPersistence: "true"
+           pricingLoadFromPersistence: "true"
+           customerLoadFromPersistence: "true"
+           partitionLossRecoverFromPersistence: "true"
+           writeBehindThreadPoolSize: "1"
+   connectionConfigurations:
+      OraclePersistenceConnectionConfigurations:
+         - clusterName: "BRM"
+           schemaNumber: "1"
+           name: "oraclePersistence1"
+           dbSysDBAUser: "sys"
+           dbSysDBARole: "sysdba"
+           userName: "ece"
+           hostName: ""
+           port: "1521"
+           sid: ""
+           service: ""
+           tablespace: "ECETABLE"
+           temptablespace: "ECETEMP"
+           cdrstoretablespace: "ECECDRTABLESPACE"
+           cdrstoreindexspace: "ECECDRINDEXSPACE"
+           jdbcUrl: ""
+           retryCount: "3"
+           retryInterval: "1"
+           maxStmtCacheSize: "100"
+           connectionWaitTimeout: "300"
+           timeoutConnectionCheckInterval: "300"
+           inactiveConnectionTimeout: "300"
+           databaseConnectionTimeout: "600"
+           persistenceInitialPoolSize: "4"
+           persistenceMinPoolSize: "4"
+           persistenceMaxPoolSize: "12"
+           reloadInitialPoolSize: "0"
+           reloadMinPoolSize: "0"
+           reloadMaxPoolSize: "20"
+           dbSSLEnabled: "true"
+           dbSSLType: "twoway"
+           sslServerCertDN: "DC=local,DC=oracle,CN=pindb"
+           trustStoreLocation: "/home/charging/ext/ece_ssl_db_wallet/schema1/cwallet.sso"
+           trustStoreType: "SSO"
+           walletLocation: "/home/charging/wallet/ecewallet/"
+           cdrStorePartitionCount: "32"
+           queryTimeout: "5"</pre>
+                        </li>
+                  </ol>
+                  <p>When you deploy <span class="bold">oc-cn-ece-helm-chart</span> with this configuration, the Helm
+            chart creates a schema user if one doesn't already exist, creates ECE tables, creates
+            indexes, and runs stored procedures. 
+                  </p>
+                  <p>To see the ECE deployment logs, run this command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl logs -f</span> <span class="italic">EcePersistenceJobPod</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></pre><p>where <span class="italic">EcePersistenceJobPod</span> is the name of the pod where
+                <span class="bold">ece-persistence-job</span> is deployed, and <span class="italic">BrmNameSpace</span> is the namespace in
+            which to create BRM Kubernetes objects for the BRM Helm chart.
+                  </p>
+               </div>
+               <div class="sect3"><a id="GUID-DB335DCF-5D2D-4CF7-92B2-7726FC31EC39" name="GUID-DB335DCF-5D2D-4CF7-92B2-7726FC31EC39"></a><h4 id="BRMNS-GUID-DB335DCF-5D2D-4CF7-92B2-7726FC31EC39" class="sect4">Re-Creating the ECE Schema After
+        Deployment</h4>
+                  <div>
+                     <p>If you want to re-create the ECE schema, any table, or any index after the
+            ECE Helm chart is already deployed, do the following:</p>
+                     <ol id="GUID-DB335DCF-5D2D-4CF7-92B2-7726FC31EC39__OL_B41_1GP_WMB">
+                        <li>
+                           
+                           <p>Delete the ECE Helm chart.</p>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>Delete the pre-existing <span class="bold">ece-persistence-job</span> from your system by running
+                    this command:
+                           </p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">kubectl delete job</span> <span class="bold">ece-persistence-job</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></pre>
+                           </li>
+                        <li>
+                           
+                           <p>Install the Helm chart again by running the following command:</p>
+                           <pre class="oac_no_warn" dir="ltr"><span class="bold">helm install ece -n</span> <span class="italic">BrmNameSpace</span> <span class="bold">oc-cn-ece-helm-chart</span> [<span class="bold">--no-hooks</span>]</pre>
+                           <div class="infoboxnote" id="GUID-DB335DCF-5D2D-4CF7-92B2-7726FC31EC39__GUID-BD32511E-25BF-4810-9E2A-C41A9D6B09A7">
+                              <p class="notep1">Note:</p>
+                              
+                              <p>Include the <span class="bold">--no-hooks</span> argument only if everything needed
+                        for persistence is already in the persistence database. 
+                              </p>
+                              
+                           </div>
+                           
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-E3C534C5-38DD-4E37-9CDD-27787105112C" name="GUID-E3C534C5-38DD-4E37-9CDD-27787105112C"></a><h3 id="BRMNS-GUID-E3C534C5-38DD-4E37-9CDD-27787105112C" class="sect3">Loading Only Partial Data into ECE
+        Cache</h3>
+               <div>
+                  <p>You can optionally configure ECE to load only partial data from the
+            persistence database into the ECE cache. In this case, the initial load of data into the
+            ECE cache includes data only up to a specified minimum amount (<span class="bold">back-low-limit</span>).
+            If the data required for processing a usage request is not available in the ECE cache,
+            ECE loads that data into the ECE cache from the persistence database and evicts some
+            other data from the ECE cache. This ensures that the maximum limit
+                (<span class="bold">back-high-limit</span>) is not exceeded. Later, when you restart the ECE system,
+            ECE loads the most recently used data into the ECE cache. 
+                  </p>
+                  <p>For more information, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/cloud-native-admin&amp;id=BRMSA-GUID-F22652DF-779A-4A41-A587-235C219D7F43" target="_blank">Enabling Partial Loading of Data</a>"</span> in
+                <span class="italic">BRM System Administrator's Guide</span>.
+                  </p>
+                  <p>To load only partial data into the ECE cache, set these parameters for the
+                <span class="bold">charging-cache-config-persistence.xml</span> file in the
+                <span class="bold">oc-cn-ece-helm-chart/templates/charging-settings.yaml</span> ConfigMap:
+                  </p>
+                  <ul style="list-style-type: disc;" id="GUID-E3C534C5-38DD-4E37-9CDD-27787105112C__UL_RFN_MQY_5MB">
+                     <li>
+                        
+                        <p><span class="bold">back-high-limit</span>: The maximum amount of data that can be
+                    loaded into the ECE cache.
+                        </p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p><span class="bold">back-low-limit</span>: The minimum amount of data that can be loaded
+                    or reloaded into the ECE cache from the persistence database.
+                        </p>
+                        
+                     </li>
+                  </ul>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3" name="GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3"></a><h3 id="BRMNS-GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3" class="sect3">Incremental Customer Loading in
+        ECE Cache</h3>
+               <div>
+                  <p>By default, the customerupdater pod loads all customer data from the BRM
+            database into the ECE cache at startup, but you can configure the pod to load customer
+            data incrementally.</p>
+                  <p>To incrementally load customer data into the ECE cache:</p>
+                  <ol id="GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3__OL_WYP_RZP_WMB">
+                     <li>
+                        
+                        <p>Configure the customerupdater pod to load only an initial set of
+                    customers into the ECE cache and bring ECE to the UsageProcessing state by
+                    setting these keys in the <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3__UL_O24_GXP_WMB">
+                           <li>
+                              
+                              <p><span class="bold">job.customerloader.runjob</span>: Set this to
+                            <span class="bold">false</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.incrementalCustomerLoad</span>: Set this to
+                                <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">migration.loader.initialCustomerLoadFilterQuery</span>: Set
+                            this to a query such as <span class="bold">"and ROWNUM &lt;= 1"</span> to load one
+                            customer.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Install the ECE Helm chart.</p>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Load the remaining customers incrementally into the ECE cache by
+                    setting these keys in the <span class="bold">override-values.yaml</span> file for
+                        <span class="bold">oc-cn-ece-helm-chart</span>:
+                        </p>
+                        
+                        <ul style="list-style-type: disc;" id="GUID-02C944DA-2BD3-4FC7-947B-D03FCFC60FA3__UL_SX3_HBQ_WMB">
+                           <li>
+                              
+                              <p><span class="bold">job.customerloader.runjob</span>: Set this to
+                            <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">job.customerloader.command</span>: Set this to
+                                <span class="bold">-incremental</span>
+                                 <span class="italic">customer_updater_schema_name</span>, where
+                                <span class="italic">customer_updater_schema_name</span> is the schema name specified for
+                            the customerupdater pod.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">charging.incrementalCustomerLoad</span>: Set this to
+                                <span class="bold">true</span>.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p><span class="bold">migration.loader.incrementalCustomerLoadFilterQuery</span>:
+                            Set this to a query such as <span class="bold">"</span><span class="bold">and POID_ID0 NOT IN (select
+                                POID_ID0 from ACCOUNT_T where POID_ID0 &lt;&gt; 1 and ROWNUM &lt;= 1)"
+                            </span>to load remaining customers.
+                              </p>
+                              
+                           </li>
+                        </ul>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>Perform a Helm upgrade by running this command:</p>
+                        <pre class="oac_no_warn" dir="ltr"><span class="bold">helm upgrade</span> <span class="italic">EceReleaseName</span> <span class="bold">oc-cn-ece-helm-chart</span> <span class="bold">--values</span> <span class="italic">OverrideValuesFile</span> <span class="bold">-n</span> <span class="italic">BrmNameSpace</span></pre>
+                        <p>where <span class="italic">EceReleaseName</span> is the release name for
+                        <span class="bold">oc-cn-ece-helm-chart</span> and is used to track this installation instance,
+                    and <span class="italic">OverrideValuesFile</span> is the path to the YAML file that overrides the
+                    default configurations in the chart's <span class="bold">values.yaml</span> file.
+                        </p>
+                        
+                     </li>
+                  </ol>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>

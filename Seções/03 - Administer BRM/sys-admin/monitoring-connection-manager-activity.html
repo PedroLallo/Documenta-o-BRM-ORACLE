@@ -1,0 +1,557 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html xml:lang="en-us" lang="en-us">
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <meta name="DC.Type" content="topic">
+      <meta name="DC.Title" content="Monitoring Connection Manager Activity">
+      <meta name="abstract" content="Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).">
+      <meta name="description" content="Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).">
+      <meta name="DC.Publisher" content="April2026">
+      <meta name="DC.Format" content="XHTML">
+      <meta name="DC.Identifier" content="GUID-45E2B9F8-8A3D-46A1-883B-53676914440B">
+      <meta name="DC.Language" content="en-US">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="abstract" content="Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).">
+      <meta name="description" content="Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).">
+      <title>Monitoring Connection Manager Activity</title>
+      <meta property="og:site_name" content="Oracle Help Center">
+      <meta property="og:title" content=" System Administrator's Guide ">
+      <meta property="og:description" content="Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).">
+      <link rel="stylesheet" href="/sp_common/book-template/ohc-book-template/css/book.css">
+      <link rel="shortcut icon" href="/sp_common/book-template/ohc-common/img/favicon.ico">
+      <meta name="application-name" content="System Administrator's Guide">
+      <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)">
+      <meta name="plugin" content="SP_docbuilder HTML plugin release 18.2.2">
+      <link rel="alternate" href="system-administrators-guide.pdf" title="PDF File" type="application/pdf">
+      <meta name="keywords" content="urn:ohc:tag:,urn:ohc:application:,urn:ohc:application-type:,urn:ohc:industry:">
+      <link rel="schema.dcterms" href="http://purl.org/dc/terms/">
+      <meta name="dcterms.created" content="2026-04-14T08:38:39-07:00">
+      <meta name="dcterms.title" content=" System Administrator's Guide ">
+      <meta name="dcterms.dateCopyrighted" content="2017, 2026">
+      <meta name="dcterms.category" content="industries">
+      <meta name="dcterms.identifier" content="F86223-06">
+      
+      <meta name="dcterms.product" content="en/industries/communications/billing-revenue/15.0">
+      <meta name="dcterms.release" content="15.0">
+      <link rel="prev" href="fine-grained-opcode-tracing.html" title="Previous" type="text/html">
+      <link rel="next" href="monitoring-data-manager-activity.html" title="Next" type="text/html">
+      <script>
+        document.write('<style type="text/css">');
+        document.write('body > .noscript, body > .noscript ~ * { visibility: hidden; }');
+        document.write('</style>');
+     </script>
+      <script data-main="/sp_common/book-template/ohc-book-template/js/book-config" src="/sp_common/book-template/requirejs/require.js"></script>
+      <script>
+            if (window.require === undefined) {
+                document.write('<script data-main="sp_common/book-template/ohc-book-template/js/book-config" src="sp_common/book-template/requirejs/require.js"><\/script>');
+                document.write('<link href="sp_common/book-template/ohc-book-template/css/book.css" rel="stylesheet"/>');
+            }
+        </script>
+      <script type="application/json" id="ssot-metadata">{"primary":{"category":{"short_name":"industries","element_name":"Industries","display_in_url":true},"suite":{"short_name":"communications","element_name":"Communications","display_in_url":true},"product_group":{"short_name":"monetization-orchestration","element_name":"Monetization and Orchestration","display_in_url":false},"product":{"short_name":"billing-revenue","element_name":"Billing and Revenue Management","display_in_url":true},"release":{"short_name":"15.0","element_name":"15.0","display_in_url":true}}}</script>
+      
+    <meta name="dcterms.isVersionOf" content="BRMSA">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Monitoring Connection Manager Activity","description":"Learn how to monitor Oracle Communications Billing and Revenue Management (BRM) Connection Managers (CMs).","datePublished":"2026-04-15 CST","dateModified":"2026-04-15 CST"}</script>
+    <script>window.ohcglobal || document.write('<script src="/en/dcommon/js/global.js">\x3C/script>')</script></head>
+   <body>
+      <div class="noscript alert alert-danger text-center" role="alert">
+         <a href="fine-grained-opcode-tracing.html" class="pull-left"><span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>Previous</a>
+         <a href="monitoring-data-manager-activity.html" class="pull-right">Next<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span></a>
+         <span class="fa fa-exclamation-triangle" aria-hidden="true"></span> JavaScript must be enabled to correctly display this content
+        
+      </div>
+      <article class>
+         <a id="GUID-45E2B9F8-8A3D-46A1-883B-53676914440B" name="GUID-45E2B9F8-8A3D-46A1-883B-53676914440B"></a><a id="BRMSA96767"></a><a id="BRMSA96767"></a><a id="BRMSA96767"></a><a id="BRMSA96767"></a>
+         
+         <h2 id="BRMSA-GUID-45E2B9F8-8A3D-46A1-883B-53676914440B" class="sect2"><span class="enumeration_chapter">7 </span>Monitoring Connection Manager Activity
+         </h2>
+         <div class="ind">
+            <div>
+               <p>Learn how to monitor Oracle Communications Billing and Revenue Management (BRM)
+        Connection Managers (CMs).</p>
+               <p>Topics in this document:</p>
+               <ul style="list-style-type: disc;">
+                  <li>
+                     <p><a href="monitoring-connection-manager-activity.html#GUID-646B2FAA-6A5C-404D-9760-1836BDE23FB9">Manually Checking the Status of the CM</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-connection-manager-activity.html#GUID-AF82E0EC-7927-4DE1-AF61-32F5AF64B2BE">Enabling Java PCM Clients to Use Operating System TCP/IP Keepalive Parameters</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-connection-manager-activity.html#GUID-A91B677A-7890-42D6-B954-199D5321A37F">Setting the CM Log Time Resolution</a></p>
+                  </li>
+                  <li>
+                     <p><a href="monitoring-connection-manager-activity.html#GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5">Setting a Timeout Value for Requests Sent to the CM</a></p>
+                  </li>
+                  <li>
+                     
+                     <p><a href="monitoring-connection-manager-activity.html#GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181">Setting a Timeout Value for Opcode Execution</a></p>
+                     
+                  </li>
+                  <li>
+                     <p><a href="monitoring-connection-manager-activity.html#GUID-1B1B93DC-CE83-4D7C-B6EC-EA470C2902CC">Configuring Multilevel CM Timeout for Client Requests</a></p>
+                  </li>
+               </ul>
+            </div><a id="BRMSA96096"></a><a id="BRMSA96768"></a><a id="BRMSA96096"></a><a id="BRMSA96768"></a><a id="BRMSA96096"></a><a id="BRMSA96768"></a><a id="BRMSA96096"></a><a id="BRMSA96768"></a><div class="sect2"><a id="GUID-646B2FAA-6A5C-404D-9760-1836BDE23FB9" name="GUID-646B2FAA-6A5C-404D-9760-1836BDE23FB9"></a><h3 id="BRMSA-GUID-646B2FAA-6A5C-404D-9760-1836BDE23FB9" class="sect3">Manually Checking the Status of the CM </h3>
+               <div>
+                  <p>You can monitor the operation of the CM by checking the status at regular intervals and comparing the results with what you expect.</p>
+                  <p>To check the status of the CM:</p>
+                  <ol>
+                     <li>
+                        <p>Find the process ID (PID) of the main CM process by looking in the <span class="bold">pid</span> file
+                    for the CM in <span class="italic">BRM_home</span><span class="bold">/sys/cm</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Enter the following command:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">kill -USR1</span> <span class="variable" translate="no">PID_of_CM</span></pre></li>
+                  </ol>
+                  <p>BRM displays a report on the CM, which shows information about the master CM such as the version and the number of children. If there are CM children, the rest of the reports consist of a single line for each child showing the state, the IP address and port for the application, and the IP address and port of the current DM connection.</p>
+                  <p><a href="monitoring-connection-manager-activity.html#GUID-646B2FAA-6A5C-404D-9760-1836BDE23FB9__CHDFAIEB" title="This table lists CM state values.">Table 7-1</a> describes the state values:
+                  </p>
+                  <div class="tblformal" id="GUID-646B2FAA-6A5C-404D-9760-1836BDE23FB9__CHDFAIEB">
+                     <p class="titleintable">Table 7-1 CM State Values</p>
+                     <table cellpadding="4" cellspacing="0" class="Formal" title="CM State Values" summary="This table lists CM state values." width="100%" frame="hsides" border="1" rules="rows">
+                        <thead>
+                           <tr align="left" valign="top">
+                              <th align="left" valign="bottom" width="13%" id="d12096e114">Value</th>
+                              <th align="left" valign="bottom" width="87%" id="d12096e117">Description</th>
+                           </tr>
+                        </thead>
+                        <tbody>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e122" headers="d12096e114 ">
+                                 <p>1</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e122 d12096e117 ">
+                                 <p>Reading from (or waiting to read from) the application</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e129" headers="d12096e114 ">
+                                 <p>2</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e129 d12096e117 ">
+                                 <p>Starting to process the operation</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e136" headers="d12096e114 ">
+                                 <p>3</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e136 d12096e117 ">
+                                 <p>Facilities Module processing in progress (if going to FM)</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e143" headers="d12096e114 ">
+                                 <p>4</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e143 d12096e117 ">
+                                 <p>Facilities Module processing done, sending response</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e150" headers="d12096e114 ">
+                                 <p>5</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e150 d12096e117 ">
+                                 <p>Finding DM address (if going to DM)</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e157" headers="d12096e114 ">
+                                 <p>6</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e157 d12096e117 ">
+                                 <p>Sending operation to DM</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e164" headers="d12096e114 ">
+                                 <p>7</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e164 d12096e117 ">
+                                 <p>Waiting on DM</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e171" headers="d12096e114 ">
+                                 <p>8</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e171 d12096e117 ">
+                                 <p>Forwarding DM response to application</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e178" headers="d12096e114 ">
+                                 <p>9</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e178 d12096e117 ">
+                                 <p>Cleaning up after the operation</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e185" headers="d12096e114 ">
+                                 <p>10</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e185 d12096e117 ">
+                                 <p>Shutting down the child CM</p>
+                              </td>
+                           </tr>
+                           <tr align="left" valign="top">
+                              <td align="left" valign="top" width="13%" id="d12096e192" headers="d12096e114 ">
+                                 <p>11</p>
+                              </td>
+                              <td align="left" valign="top" width="87%" headers="d12096e192 d12096e117 ">
+                                 <p>Starting the child CM</p>
+                              </td>
+                           </tr>
+                        </tbody>
+                     </table>
+                  </div>
+               </div>
+            </div><a id="BRMSA96769"></a><a id="BRMSA96769"></a><a id="BRMSA96769"></a><a id="BRMSA96769"></a><div class="sect2"><a id="GUID-AF82E0EC-7927-4DE1-AF61-32F5AF64B2BE" name="GUID-AF82E0EC-7927-4DE1-AF61-32F5AF64B2BE"></a><h3 id="BRMSA-GUID-AF82E0EC-7927-4DE1-AF61-32F5AF64B2BE" class="sect3">Enabling Java PCM Clients to Use Operating System TCP/IP Keepalive Parameters</h3>
+               <div>
+                  <p>If a connection for a Java PCM client is not in use for some time, a <span class="bold">BAD_READ</span> error may result. If this becomes a recurring problem, you can enable the client to use the underlying operating system TCP/IP keepalive parameters such as keepalive time, keepalive interval, and keepalive retry. 
+                  </p>
+                  <p>To enable Java PCM clients to use operating system TCP/IP keepalive parameters:</p>
+                  <ol>
+                     <li>
+                        <p>Open the <span class="bold">Infranet.properties</span> file of the Java PCM client.
+                        </p>
+                        <p>A Java PCM client is any Java client application that communicates with BRM by using the Java Portal Communication Module (Java PCM) API (for example, Developer Center, or a custom application).</p>
+                     </li>
+                     <li>
+                        <p>Add the following entry:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">infranet.pcp.socket.keepalive.enabled=true</span></pre><ul style="list-style-type: disc;">
+                           <li>
+                              <p><span class="bold">true</span> enables Java PCM clients to use operating system TCP/IP keepalive parameters.
+                              </p>
+                           </li>
+                           <li>
+                              <p><span class="bold">false</span> prevents Java PCM clients from using operating system TCP/IP keepalive parameters.
+                              </p>
+                           </li>
+                        </ul>
+                        <p>By default, BRM prevents Java PCM clients from using operating system TCP/IP keepalive parameters. </p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96770"></a><a id="BRMSA96770"></a><a id="BRMSA96770"></a><a id="BRMSA96770"></a><div class="sect2"><a id="GUID-A91B677A-7890-42D6-B954-199D5321A37F" name="GUID-A91B677A-7890-42D6-B954-199D5321A37F"></a><h3 id="BRMSA-GUID-A91B677A-7890-42D6-B954-199D5321A37F" class="sect3">Setting the CM Log Time Resolution</h3>
+               <div>
+                  <p>By default, the time resolution in CM log files is in seconds. If you need a higher resolution to help diagnose performance issues, change the resolution to milliseconds.</p>
+                  <p>To set the CM log time resolution:</p>
+                  <ol>
+                     <li>
+                        <p>Open the CM <span class="bold">pin.conf</span> file in <span class="italic">BRM_home</span><span class="bold">/sys/cm</span>.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Change the value of the <span class="bold">cm_logformat</span> entry from <span class="bold">0</span> to <span class="bold">1</span>, where <span class="bold">0</span> sets the log time resolution to seconds and <span class="bold">1</span> sets the log time resolution to milliseconds.
+                        </p>
+                     </li>
+                     <li>
+                        <p>Save and close the file.</p>
+                     </li>
+                     <li>
+                        <p>Stop and restart the CM.</p>
+                     </li>
+                  </ol>
+               </div>
+            </div><a id="BRMSA96771"></a><a id="BRMSA96771"></a><a id="BRMSA96771"></a><a id="BRMSA96771"></a><div class="sect2"><a id="GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5" name="GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5"></a><h3 id="BRMSA-GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5" class="sect3">Setting a Timeout Value for Requests Sent to the CM </h3>
+               <div>
+                  <p>BRM client applications contain a parameter for setting the maximum timeout of BRM
+            transactions. If a timeout occurs, the client side of the operation is canceled, and the
+            transaction is not committed to the database. This guarantees that transactions are not
+            committed when timeouts occur and writes to the database do not occur at any point
+            during the transaction. </p>
+                  <p>To specify a timeout value, configure your client applications as follows:</p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>For BRM client applications that use a <span class="bold">pin.conf</span> file:
+                        </p>
+                        <ol>
+                           <li>Open the <span class="bold">pin.conf</span> file in a text editor.
+                              <p>By default, the
+                                <span class="bold">pin.conf</span> file is in
+                                <span class="italic">BRM_home</span><span class="bold">/apps/</span><span class="italic">application_name</span>, where
+                                <span class="italic">application_name</span> is the name of the application, such as
+                                <span class="bold">pin_billd</span>.
+                              </p>
+                           </li>
+                           <li>Add the following entry to the
+                            file:<pre class="oac_no_warn" dir="ltr"><span class="bold">- nap pcm_timeout_in_msecs</span> <span class="italic">milliseconds</span></pre><p>where <span class="italic">milliseconds</span> is the number of milliseconds to
+                            wait before ending the transaction.
+                              </p>
+                           </li>
+                           <li>Save and close the file.</li>
+                        </ol>
+                     </li>
+                     <li>
+                        
+                        <p>For BRM client applications that use an <span class="bold">Infranet.properties</span>
+                    file:
+                        </p>
+                        
+                        <ol id="GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5__OL_V4X_C2W_3ZB">
+                           <li>Open the <span class="bold">Infranet.properties</span> file in a text editor.
+                              <p>By default, the <span class="bold">Infranet.properties</span> file is in
+                                <span class="italic">BRM_home</span><span class="bold">/apps/</span><span class="italic">application_name</span>.
+                              </p>
+                           </li>
+                           <li>Add the following entry to the
+                            file:<pre class="oac_no_warn" dir="ltr"><span class="bold">infranet.PcmTimeoutInMsecs</span> <span class="italic">milliseconds</span></pre><p>where <span class="italic">milliseconds</span> is the number of milliseconds to
+                            wait before ending the transaction.
+                              </p>
+                           </li>
+                           <li>Save and close the file.</li>
+                        </ol>
+                        
+                     </li>
+                     <li>
+                        
+                        <p>For Java Connector Architecture (JCA) Resource Adapter:</p>
+                        
+                        <ol id="GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5__OL_FTV_KQJ_H1C">
+                           <li>
+                              
+                              <p>Open the Adapter deployment descriptor (<span class="bold">ra.xml</span>) file
+                            in a text editor.
+                              </p>
+                              
+                              <div class="infoboxnote" id="GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5__GUID-60A4AC98-9240-44EF-8892-7080B471331E">
+                                 <p class="notep1">Note:</p>
+                                 
+                                 <p>By default, the <span class="bold">ra.xml</span> and <span class="bold">weblogic-ra.xml</span>
+                                files are packaged along with the adapter archive (RAR) file.
+                                 </p>
+                                 
+                              </div>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Set the following parameter in the file:</p>
+                              <pre class="oac_no_warn" dir="ltr"><span class="bold">PcmTimeout</span> <span class="italic">milliseconds</span></pre>
+                              <p>where <span class="italic">milliseconds</span> is the number of milliseconds to
+                            wait before ending the transaction. The default value is <span class="bold">0</span>, which
+                            means JCA waits infinitely for the response from CM.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Save and close the file.</p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Open the Oracle WebLogic Server deployment descriptor
+                                (<span class="bold">weblogic-ra.xml</span>) file in a text editor.
+                              </p>
+                              
+                           </li>
+                           <li>
+                              
+                              <p>Repeat steps 2 and 3.</p>
+                              
+                           </li>
+                        </ol>
+                        
+                     </li>
+                  </ul>
+                  <div class="infoboxnote" id="GUID-C72007DB-A43F-4AD8-8A6B-1CA15C4952E5__GUID-965D8F65-5590-46E0-8A5A-F34BCC0B10A2">
+                     <p class="notep1">Note:</p>
+                     
+                     <p>The timeout value specified in the files is used for all open
+                connections. If a timeout value is set for a connection in the application itself,
+                that value overrides the value in the files. </p>
+                     
+                     <p>For information on setting timeout values for each connection in your
+                custom client applications, see <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMDR729" target="_blank">Implementing Timeout for
+                        Requests in Your Application</a>"</span> and <span class="q">"<a href="/pls/topic/lookup?ctx=en/industries/communications/billing-revenue/15.0/sys-admin&amp;id=BRMDR782" target="_blank">Specifying
+                        a Timeout Value for Requests</a>"</span> in <span class="italic">BRM Developer's Guide</span>.
+                     </p>
+                     
+                  </div>
+               </div>
+            </div>
+            <div class="sect2"><a id="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181" name="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181"></a><h3 id="BRMSA-GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181" class="sect3">Setting a Timeout Value for Opcode
+        Execution</h3>
+               <div>
+                  <p>You can configure a maximum timeout value for the execution of any top-level
+            opcode. When the cumulative execution time across the component layers (such as cm, dm,
+            or the database) exceeds the value specified by the pcm_opcode_timeout_in_usecs
+            parameter, the transaction is aborted immediately. In this case, the system returns the
+            PIN_ERR_TIMEOUT error, which is propagated up to the client.</p>
+                  <p>If a timeout is triggered, no database commit is performed. This ensures that when a
+            timeout occurs, the transaction is not committed and no data is written to the database
+            during the processing of that transaction.</p>
+                  <div class="p">To specify an opcode timeout value, configure your client applications as below:
+                     <ul style="list-style-type: disc;" id="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181__UL_OG4_CJX_MHC">
+                        <li>
+                           
+                           <p>For BRM client applications that use a <span class="bold">pin.conf</span> file:
+                           </p>
+                           
+                           <ol id="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181__OL_TBZ_33X_MHC">
+                              <li>Open the <span class="bold">pin.conf</span> file in a text editor.
+                                 <p>By default, the
+                                    <span class="bold">pin.conf file</span> is located in
+                                    <span class="italic">BRM_home</span><span class="bold">/apps/</span><span class="italic">application_name</span>, where
+                                    <span class="italic">application_name</span> is the name of the application (for
+                                example, <span class="bold">pin_billd</span>).
+                                 </p>
+                              </li>
+                              <li>
+                                 
+                                 <p>Add the following entry:</p>
+                                 
+                                 <div class="p">
+                                    <pre class="oac_no_warn" dir="ltr"><span class="bold">- nap pcm_opcode_timeout_in_usecs</span> <span class="italic">microseconds</span></pre>
+                                    </div>
+                                 
+                                 <p>where microseconds specifies the number of microseconds
+                                to wait before ending the transaction. The default value is -1
+                                (timeout not configured).</p>
+                                 
+                              </li>
+                              <li>Save and close the file.</li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>For BRM client applications that use an
+                            <span class="bold">Infranet.properties</span> file:
+                           </p>
+                           
+                           <ol id="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181__OL_VBZ_33X_MHC">
+                              <li>
+                                 
+                                 <p>Open the <span class="bold">Infranet.properties</span> file in a text editor.
+                                 </p>
+                                 
+                                 <p>By default, <span class="bold">Infranet.properties</span> is in
+                                    <span class="italic">BRM_home</span><span class="bold">/apps/</span><span class="italic">application_name</span>.
+                                 </p>
+                                 
+                              </li>
+                              <li>
+                                 
+                                 <p>Add the following entry:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">infranet.PcmOpcodeTimeoutinUsecs</span> <span class="italic">microseconds</span></pre>
+                                 <p>where microseconds specifies the number of microseconds
+                                to wait before ending the transaction. The default value is -1
+                                (timeout not configured).</p>
+                                 
+                              </li>
+                              <li>Save and close the file.</li>
+                           </ol>
+                           
+                        </li>
+                        <li>
+                           
+                           <p>For Java Connector Architecture (JCA) Resource Adapter:</p>
+                           
+                           <ol id="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181__OL_XBZ_33X_MHC">
+                              <li>Open the adapter deployment descriptor (<span class="bold">ra.xml</span>) in a text
+                                editor.
+                                 <div class="infoboxnote" id="GUID-6BE6EC73-659F-4CA9-8C9E-304FA9A66181__GUID-2B7592A5-7BFD-44B1-9F88-A6DE638C13DD">
+                                    <p class="notep1">Note:</p>By default, <span class="bold">ra.xml</span> and <span class="bold">weblogic-ra.xml</span>
+                                are packaged with the adapter archive (RAR) file.
+                                 </div>
+                              </li>
+                              <li>
+                                 
+                                 <p>Set the following parameter:</p>
+                                 <pre class="oac_no_warn" dir="ltr"><span class="bold">PcmOpcodeTimeoutinUsecs</span> <span class="italic">microseconds</span></pre>
+                                 <p>where <span class="italic">microseconds</span> specifies the number of microseconds to
+                                wait before ending the transaction. The default value is <span class="bold">-1</span>
+                                (timeout not configured).
+                                 </p>
+                                 
+                              </li>
+                              <li>Save and close the file.</li>
+                              <li>Open the Oracle WebLogic Server deployment descriptor
+                                (<span class="bold">weblogic-ra.xml</span>) in a text editor.
+                              </li>
+                              <li>Repeat steps 2 and 3 as needed.</li>
+                           </ol>
+                           
+                        </li>
+                     </ul>
+                  </div>
+               </div>
+            </div><a id="BRMSA96772"></a><a id="BRMSA96772"></a><a id="BRMSA96772"></a><a id="BRMSA96772"></a><div class="sect2"><a id="GUID-1B1B93DC-CE83-4D7C-B6EC-EA470C2902CC" name="GUID-1B1B93DC-CE83-4D7C-B6EC-EA470C2902CC"></a><h3 id="BRMSA-GUID-1B1B93DC-CE83-4D7C-B6EC-EA470C2902CC" class="sect3">Configuring Multilevel CM Timeout for Client Requests</h3>
+               <div>
+                  <p>You can configure the CM to use two timeouts for handling client requests: </p>
+                  <ul style="list-style-type: disc;">
+                     <li>
+                        <p>A short (suspect) timeout </p>
+                     </li>
+                     <li>
+                        <p>A long (failover) timeout </p>
+                     </li>
+                  </ul>
+               </div><a id="BRMSA213"></a><a id="BRMSA213"></a><a id="BRMSA213"></a><a id="BRMSA213"></a><div class="sect3"><a id="GUID-135916B2-A847-4424-AA7C-CFC0F958C132" name="GUID-135916B2-A847-4424-AA7C-CFC0F958C132"></a><h4 id="BRMSA-GUID-135916B2-A847-4424-AA7C-CFC0F958C132" class="sect4">A Short (Suspect) Timeout </h4>
+                  <div>
+                     <p>When this timeout period expires, the request for the DM connection is placed in a suspect state, the current transaction is stopped, and the request is returned to the client with the PIN_ERR_TIMEOUT and PIN_ERRCLASS_SYSTEM_SUSPECT errors. </p>
+                     <p>To configure the suspect timeout:</p>
+                     <ol>
+                        <li>
+                           <p>Open the CM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>) in a text editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Add the following entry to the file:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">pcm_suspect_timeout_in_msecs </span><span class="variable" translate="no">milliseconds</span></pre><p>where <span class="italic">milliseconds</span> is the number of milliseconds in the suspect timeout period.
+                           </p>
+                           <div class="infoboxnote" id="GUID-135916B2-A847-4424-AA7C-CFC0F958C132__GUID-EC4D0050-D77D-4F05-8B50-4CF45A538A56">
+                              <p class="notep1">Note:</p>
+                              <p>The value of this entry must be smaller than the value of the <span class="bold">pcm_timeout_in_msecs</span> entry. 
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div><a id="BRMSA214"></a><a id="BRMSA214"></a><a id="BRMSA214"></a><a id="BRMSA214"></a><div class="sect3"><a id="GUID-E5AE106B-23DE-4660-864B-54B031A21491" name="GUID-E5AE106B-23DE-4660-864B-54B031A21491"></a><h4 id="BRMSA-GUID-E5AE106B-23DE-4660-864B-54B031A21491" class="sect4">A Long (Failover) Timeout </h4>
+                  <div>
+                     <p>When this timeout period expires, the CM returns a PIN_ERR_TIMEOUT error to the
+                                    client. Current timeouts in BRM terminate the client side of the
+                                    operation, and the database operation is rolled back only after
+                                    its execution is completed. In a high-availability system with
+                                    multiple DMs, the CM connects to the secondary DM to process the
+                                    requests.</p>
+                     <p>To configure the failover timeout:</p>
+                     <ol>
+                        <li>
+                           <p>Open the CM configuration file (<span class="italic">BRM_home</span><span class="bold">/sys/cm/pin.conf</span>) in a text editor.
+                           </p>
+                        </li>
+                        <li>
+                           <p>Add the following entry to the file:</p><pre class="oac_no_warn" dir="ltr"><span class="bold">- nap pcm_opcode_timeout_in_usecs</span> <span class="italic">microseconds</span></pre><p>where <span class="italic">microseconds</span> is the number of microseconds in the failover timeout period.
+                           </p>
+                           <div class="infoboxnote" id="GUID-E5AE106B-23DE-4660-864B-54B031A21491__GUID-8268486F-9253-48EE-87CC-2200ED09A5B4">
+                              <p class="notep1">Note:</p>
+                              <p>The value of this entry should be larger than the value of the
+                            <span class="bold">pcm_opcode_timeout_in_usecs</span> entry. 
+                              </p>
+                           </div>
+                        </li>
+                        <li>
+                           <p>Save and close the file.</p>
+                        </li>
+                     </ol>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </article>
+   </body>
+</html>
